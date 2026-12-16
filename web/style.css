@@ -86,7 +86,7 @@ main{display:grid;grid-template-columns:clamp(385px,33vw,510px) 1fr;flex:1;min-h
 figure{margin:0 -2.4vw;position:relative;height:clamp(155px,25vh,295px);background:#395846}
 figure img{width:100%;height:100%;object-fit:cover;object-position:center 44%}
 figcaption{position:absolute;inset:auto 0 0;color:white;background:linear-gradient(transparent,#081e15ab);padding:48px 2.4vw 15px;letter-spacing:.16em;font:600 11px "Segoe UI",sans-serif;text-transform:uppercase}
-.focused figure{display:none}
+.focused figure,.browsing figure{display:none}
 .heading,.stats{justify-content:space-between;gap:8px}
 .heading{padding:28px 0 12px}
 h1,article h2{font:normal clamp(30px,2.55vw,44px)/1.18 var(--serif);letter-spacing:-.04em;text-wrap:balance}
@@ -166,7 +166,7 @@ dialog.card{width:min(940px,96vw);padding:clamp(32px,4vw,70px);background:var(--
  #expand{font-size:13px;padding:9px 20px}
  #expand:before{content:'';width:42px;height:4px;border-radius:4px;background:#aebcb1;display:block;margin:0 auto 3px}
  figure{display:none}
- .expanded:not(.focused) figure{display:block;margin:0 -20px;height:150px}
+ .expanded:not(.focused):not(.browsing) figure{display:block;margin:0 -20px;height:150px}
  .heading{padding:0 0 6px}
  .expanded .heading{padding-top:15px}
  h1,:lang(zh) h1,:lang(ja) h1,:lang(ko) h1{font-size:25px}
@@ -206,3 +206,20 @@ dialog.card{width:100%;height:100dvh;max-height:100dvh;max-width:none;margin:0;b
  #tee{max-width:calc(100% - 38px)}
  .card #ratings{font-size:13px}
 }
+
+#github{white-space:nowrap;padding:8px 0}
+#geography{margin:0 0 16px;background:#edf1e8;border-radius:6px}
+#geography summary{display:flex;align-items:center;gap:9px;list-style:none;padding:12px 14px;font-size:14px;color:var(--green)}
+#geography summary::-webkit-details-marker{display:none}
+#countryTitle{font-weight:600;flex-shrink:0}
+#placeName{margin-left:auto;display:flex;align-items:center;gap:8px;text-align:right;overflow-wrap:anywhere}
+#placeName img{width:21px;flex:none}
+#geography summary:after{content:'';width:6px;height:6px;flex:none;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 3px}
+#geography[open] summary:after{transform:rotate(225deg);margin-top:3px}
+.places{display:grid;gap:9px;padding:0 12px 12px}
+.places select{width:100%;margin:0;background:var(--paper);border:1px solid #bdcabd;border-radius:4px;padding:9px;font-size:14px}
+#clearPlace{justify-self:start;text-decoration:underline;font-size:14px}
+@media(max-width:930px){.bar{gap:10px}nav{gap:10px;font-size:13px}header form{min-width:120px}}
+@media(max-width:800px){#geography{margin-bottom:10px}#geography summary{padding:11px 12px}}
+@media(max-width:720px){nav{order:3;width:100%;justify-content:space-between}#github{padding:4px 0}}
+@media(max-width:380px){#geography summary{font-size:13px;gap:6px}#placeName img{width:17px}}

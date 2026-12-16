@@ -13,6 +13,7 @@ for(const c of directory){
   c.name,c.address,c.district,...c.routes.flatMap(r=>[r.name,...r.tees.map(tee=>tee.name)])].join(' ').toLowerCase()
 }
 let limit=24
+const flagCodes=new Set('au ca cn de es fr gb ie jp kr nz us'.split(' '))
 const geography=['country','area','town']
 function places(){
  let choices=directory
@@ -21,13 +22,38 @@ function places(){
   const picker=$('#'+id), previous=picker.value
   const key=c=>id==='country'?c.code:id==='area'?c.code+'/'+c.region:cityKey(c)
   const label=c=>id==='country'?region(c.code):id==='area'?place(c.area):place(c.city)
-  const entries=new Map(choices.map(c=>[key(c),label(c)]))
+  const entries=new Map(), counts=new Map()
+  for(const c of choices){
+   const value=key(c)
+   entries.set(value,label(c))
+   counts.set(value,(counts.get(value)||0)+1)
+  }
   const sorted=[...entries].sort((a,b)=>collator.compare(a[1],b[1]))
-  picker.replaceChildren(new Option(t(id),''),...sorted.map(([v,name])=>new Option(name,v)))
+  picker.replaceChildren(new Option(t(id),''),...sorted.map(([v,name])=>new Option(name+' ('+counts.get(v)+')',v)))
   picker.setAttribute('aria-label',t(id))
   if(entries.has(previous))picker.value=previous
+  if(id==='country')picker.hidden=entries.size===1
   if(picker.value)choices=choices.filter(c=>key(c)===picker.value)
  }
+ updatePlace(choices[0])
+}
+function updatePlace(club){
+ const selected=geography.some(id=>!$('#'+id).hidden&&$('#'+id).value)
+ const code=selected||$('#country').hidden?club?.code:null
+ const current=$('#placeName')
+ current.replaceChildren()
+ if(flagCodes.has(code)){
+  const flag=document.createElement('img')
+  flag.src='flags/'+code+'.svg'
+  flag.alt=''
+  current.append(flag)
+ }
+ const names=[]
+ if($('#town').value)names.push(place(club.city))
+ if($('#area').value)names.push(place(club.area))
+ if(code)names.push(region(code))
+ current.append(names.join(' · ')||t('country'))
+ $('#clearPlace').hidden=!selected
 }
 function render(){
  document.documentElement.lang=locale
@@ -37,6 +63,8 @@ function render(){
  $('#about').textContent=t('contribute')
  $('h1').textContent=t('directory')
  $('#filterToggle').textContent=t('filters')
+ $('#countryTitle').textContent=t('countries')
+ $('#clearPlace').textContent=t('reset')
  $('#expand').textContent=t($('#list').classList.contains('expanded')?'viewMap':'viewList')
  $('#mapDetails summary').textContent=t('mapInfo')
  field.placeholder=t('placeholder')
@@ -67,9 +95,9 @@ function list(refit=true){
  $('h2').textContent=format(visible.length===1?'oneCourse':'manyCourses',visible.length)
  const unmapped=visible.filter(c=>!c.mapPoint).length
  $('#coverage').textContent=unmapped?t('unmapped')+' · '+unmapped:''
- const filtered=pending.checked||$('#precise').checked||$('#without').checked||geography.some(k=>$('#'+k).value)
+ const filtered=pending.checked||$('#precise').checked||$('#without').checked
  $('#filterToggle').classList.toggle('active',filtered)
- $('#list').classList.toggle('focused',!!(q||filtered||origin||areaBounds))
+ $('#list').classList.toggle('focused',!!(q||filtered||origin||areaBounds||!$('#clearPlace').hidden))
  $('#items').replaceChildren()
  if(!visible.length)$('#items').textContent=t('empty')
  for(const c of visible.slice(0,limit)){
@@ -105,7 +133,20 @@ function refresh(){
  $('#list').scrollTop=0
  list()
 }
+$('#geography').ontoggle=()=>{
+ $('#list').classList.toggle('browsing',$('#geography').open)
+ if($('#geography').open){
+  if(matchMedia('(max-width:800px)').matches)expand(true)
+  $('#list').scrollTop=0
+ }
+}
+$('#clearPlace').onclick=()=>{
+ for(const id of geography)$('#'+id).value=''
+ places()
+ refresh()
+}
 function resetFilters(){
+ $('#geography').open=false
  for(const id of geography)$('#'+id).value=''
  for(const id of ['precise','pending','without'])$('#'+id).checked=false
  places()
