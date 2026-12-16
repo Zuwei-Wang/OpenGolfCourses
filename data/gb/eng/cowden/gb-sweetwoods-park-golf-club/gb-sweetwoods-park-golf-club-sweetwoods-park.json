@@ -1,0 +1,437 @@
+{
+  "id": "gb-sweetwoods-park-golf-club-sweetwoods-park",
+  "name": "Sweetwoods Park (Gold/Silver setup)",
+  "pars": [
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    14,
+    5,
+    15,
+    17,
+    11,
+    9,
+    2,
+    13,
+    6,
+    10,
+    8,
+    1,
+    12,
+    16,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens-blue",
+      "name": "Mens Blue",
+      "yards": [
+        335,
+        352,
+        451,
+        441,
+        122,
+        245,
+        151,
+        297,
+        418,
+        225,
+        382,
+        341,
+        470,
+        406,
+        194,
+        273,
+        114,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "ladies-blue",
+      "name": "Ladies Blue",
+      "pars": [
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4
+      ],
+      "yards": [
+        335,
+        352,
+        451,
+        441,
+        122,
+        245,
+        151,
+        297,
+        418,
+        225,
+        382,
+        341,
+        470,
+        406,
+        194,
+        273,
+        114,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        404,
+        410,
+        529,
+        464,
+        159,
+        279,
+        182,
+        357,
+        455,
+        318,
+        425,
+        390,
+        496,
+        545,
+        215,
+        290,
+        127,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 131
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        377,
+        394,
+        481,
+        453,
+        122,
+        253,
+        170,
+        308,
+        429,
+        309,
+        382,
+        353,
+        482,
+        512,
+        207,
+        281,
+        114,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.5,
+          "slopeRating": 111
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        404,
+        410,
+        529,
+        464,
+        159,
+        279,
+        182,
+        357,
+        455,
+        318,
+        425,
+        390,
+        496,
+        545,
+        215,
+        290,
+        127,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 133
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        377,
+        394,
+        481,
+        453,
+        122,
+        253,
+        170,
+        308,
+        429,
+        309,
+        382,
+        353,
+        482,
+        512,
+        207,
+        281,
+        114,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 123
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}
