@@ -1,0 +1,171 @@
+{
+  "id": "gb-macdonald-portal-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    18,
+    4,
+    2,
+    16,
+    10,
+    8,
+    14,
+    6,
+    15,
+    3,
+    11,
+    9,
+    17,
+    5,
+    13,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        335,
+        603,
+        544,
+        212,
+        374,
+        391,
+        398,
+        361,
+        497,
+        429,
+        518,
+        393,
+        132,
+        417,
+        185,
+        433,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.1,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        272,
+        321,
+        562,
+        522,
+        196,
+        360,
+        383,
+        388,
+        347,
+        420,
+        405,
+        503,
+        381,
+        121,
+        377,
+        170,
+        377,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        260,
+        287,
+        459,
+        419,
+        178,
+        340,
+        289,
+        323,
+        276,
+        404,
+        350,
+        479,
+        323,
+        116,
+        302,
+        161,
+        314,
+        307
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        260,
+        287,
+        459,
+        419,
+        178,
+        340,
+        289,
+        323,
+        276,
+        404,
+        350,
+        479,
+        323,
+        116,
+        302,
+        161,
+        314,
+        307
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "gb-brampton-park-golf-club-18-hole-course",
+  "name": "18-Hole Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    7,
+    1,
+    9,
+    5,
+    13,
+    17,
+    11,
+    18,
+    16,
+    8,
+    4,
+    12,
+    14,
+    6,
+    2,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        422,
+        341,
+        383,
+        182,
+        498,
+        386,
+        170,
+        494,
+        374,
+        334,
+        318,
+        201,
+        388,
+        466,
+        163,
+        310,
+        442,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        387,
+        322,
+        376,
+        173,
+        470,
+        375,
+        143,
+        488,
+        375,
+        324,
+        300,
+        191,
+        337,
+        461,
+        153,
+        305,
+        394,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        291,
+        365,
+        153,
+        421,
+        322,
+        135,
+        427,
+        329,
+        278,
+        240,
+        143,
+        286,
+        403,
+        122,
+        290,
+        380,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

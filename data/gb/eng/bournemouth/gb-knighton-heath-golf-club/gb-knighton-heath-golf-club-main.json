@@ -1,0 +1,174 @@
+{
+  "id": "gb-knighton-heath-golf-club-main",
+  "name": "Knighton Heath",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    7,
+    3,
+    13,
+    11,
+    1,
+    17,
+    15,
+    2,
+    16,
+    8,
+    10,
+    18,
+    14,
+    4,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        390,
+        368,
+        212,
+        406,
+        307,
+        341,
+        392,
+        330,
+        461,
+        430,
+        163,
+        373,
+        302,
+        111,
+        461,
+        448,
+        418,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        355,
+        358,
+        202,
+        390,
+        300,
+        337,
+        376,
+        314,
+        451,
+        408,
+        152,
+        359,
+        294,
+        103,
+        461,
+        435,
+        404,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        296,
+        182,
+        363,
+        252,
+        318,
+        360,
+        301,
+        437,
+        375,
+        154,
+        345,
+        284,
+        105,
+        425,
+        401,
+        400,
+        138
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

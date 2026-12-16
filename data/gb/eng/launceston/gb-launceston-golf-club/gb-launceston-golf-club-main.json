@@ -1,0 +1,157 @@
+{
+  "id": "gb-launceston-golf-club-main",
+  "name": "Launceston",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    5,
+    17,
+    3,
+    13,
+    11,
+    7,
+    15,
+    6,
+    4,
+    18,
+    10,
+    8,
+    16,
+    2,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        498,
+        429,
+        358,
+        195,
+        431,
+        482,
+        377,
+        373,
+        171,
+        448,
+        395,
+        144,
+        372,
+        398,
+        154,
+        440,
+        198,
+        522
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 78.2,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        487,
+        419,
+        293,
+        185,
+        419,
+        474,
+        354,
+        355,
+        160,
+        431,
+        385,
+        133,
+        360,
+        385,
+        150,
+        408,
+        185,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        478,
+        344,
+        268,
+        155,
+        402,
+        412,
+        342,
+        339,
+        152,
+        412,
+        372,
+        123,
+        346,
+        375,
+        128,
+        377,
+        162,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

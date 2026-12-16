@@ -1,0 +1,221 @@
+{
+  "id": "gb-army-golf-club-main",
+  "name": "Army Golf Club",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    16,
+    2,
+    8,
+    10,
+    14,
+    18,
+    6,
+    9,
+    1,
+    15,
+    17,
+    13,
+    7,
+    3,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        501,
+        372,
+        377,
+        434,
+        220,
+        387,
+        353,
+        164,
+        394,
+        360,
+        454,
+        521,
+        322,
+        329,
+        388,
+        433,
+        197,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        501,
+        372,
+        348,
+        434,
+        220,
+        358,
+        353,
+        164,
+        356,
+        360,
+        454,
+        500,
+        322,
+        329,
+        388,
+        433,
+        197,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        490,
+        360,
+        334,
+        423,
+        202,
+        349,
+        333,
+        158,
+        346,
+        348,
+        445,
+        490,
+        313,
+        322,
+        379,
+        424,
+        187,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.4,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 64.8,
+          "slopeRating": 108
+        }
+      ]
+    }
+  ]
+}

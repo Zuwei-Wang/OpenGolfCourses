@@ -1,0 +1,226 @@
+{
+  "id": "gb-telford-golf-club-main",
+  "name": "Telford",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    17,
+    9,
+    11,
+    3,
+    15,
+    5,
+    1,
+    12,
+    18,
+    6,
+    16,
+    2,
+    14,
+    10,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        399,
+        499,
+        166,
+        388,
+        405,
+        534,
+        195,
+        382,
+        428,
+        396,
+        170,
+        400,
+        515,
+        440,
+        312,
+        190,
+        526,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        482,
+        160,
+        375,
+        361,
+        523,
+        173,
+        373,
+        418,
+        386,
+        156,
+        391,
+        506,
+        413,
+        299,
+        181,
+        517,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 78.3,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        354,
+        466,
+        155,
+        330,
+        348,
+        474,
+        157,
+        322,
+        360,
+        350,
+        120,
+        355,
+        464,
+        394,
+        299,
+        151,
+        509,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        328,
+        416,
+        132,
+        319,
+        331,
+        456,
+        146,
+        307,
+        344,
+        330,
+        104,
+        326,
+        413,
+        374,
+        304,
+        138,
+        498,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 54.6,
+          "slopeRating": 86
+        },
+        {
+          "group": "women",
+          "courseRating": 57.0,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-crane-valley-golf-club-headstart-course",
+  "name": "HeadStart Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        136,
+        124,
+        76,
+        140,
+        136,
+        106,
+        88,
+        90,
+        139
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        136,
+        124,
+        76,
+        140,
+        136,
+        106,
+        88,
+        90,
+        139
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

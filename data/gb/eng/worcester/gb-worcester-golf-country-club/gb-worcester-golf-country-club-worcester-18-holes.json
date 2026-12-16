@@ -1,0 +1,149 @@
+{
+  "id": "gb-worcester-golf-country-club-worcester-18-holes",
+  "name": "Worcester (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    9,
+    17,
+    3,
+    15,
+    7,
+    13,
+    1,
+    6,
+    10,
+    2,
+    18,
+    16,
+    14,
+    8,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        345,
+        394,
+        525,
+        505,
+        405,
+        179,
+        373,
+        154,
+        449,
+        534,
+        182,
+        392,
+        148,
+        339,
+        364,
+        368,
+        167,
+        422
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        338,
+        372,
+        509,
+        486,
+        392,
+        170,
+        354,
+        147,
+        429,
+        518,
+        165,
+        384,
+        141,
+        329,
+        345,
+        345,
+        161,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        328,
+        322,
+        447,
+        474,
+        373,
+        150,
+        344,
+        127,
+        375,
+        445,
+        144,
+        358,
+        135,
+        278,
+        336,
+        320,
+        127,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "gb-barton-on-sea-golf-club-stroller-becton",
+  "name": "Stroller/Becton",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    14,
+    2,
+    8,
+    10,
+    16,
+    12,
+    6,
+    9,
+    3,
+    7,
+    17,
+    5,
+    15,
+    1,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        489,
+        390,
+        149,
+        441,
+        377,
+        175,
+        485,
+        176,
+        414,
+        400,
+        363,
+        165,
+        244,
+        401,
+        482,
+        575,
+        141,
+        369
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        463,
+        375,
+        133,
+        432,
+        369,
+        149,
+        476,
+        168,
+        370,
+        385,
+        353,
+        154,
+        232,
+        392,
+        474,
+        519,
+        118,
+        358
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        458,
+        316,
+        117,
+        423,
+        315,
+        131,
+        438,
+        152,
+        348,
+        370,
+        296,
+        151,
+        221,
+        383,
+        431,
+        440,
+        107,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

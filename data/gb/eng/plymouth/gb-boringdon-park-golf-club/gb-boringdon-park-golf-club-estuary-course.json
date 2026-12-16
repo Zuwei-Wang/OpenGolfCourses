@@ -1,0 +1,149 @@
+{
+  "id": "gb-boringdon-park-golf-club-estuary-course",
+  "name": "Estuary Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    11,
+    9,
+    15,
+    5,
+    1,
+    17,
+    7,
+    4,
+    14,
+    12,
+    10,
+    16,
+    6,
+    2,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        468,
+        157,
+        319,
+        325,
+        156,
+        511,
+        484,
+        155,
+        291,
+        468,
+        157,
+        319,
+        325,
+        156,
+        511,
+        484,
+        155,
+        291
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        463,
+        134,
+        307,
+        321,
+        142,
+        483,
+        472,
+        129,
+        286,
+        463,
+        134,
+        307,
+        321,
+        142,
+        483,
+        472,
+        129,
+        286
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        410,
+        110,
+        267,
+        316,
+        94,
+        471,
+        405,
+        112,
+        262,
+        410,
+        110,
+        267,
+        316,
+        94,
+        471,
+        405,
+        112,
+        262
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.6,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

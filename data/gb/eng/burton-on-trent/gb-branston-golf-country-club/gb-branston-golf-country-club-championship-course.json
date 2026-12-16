@@ -1,0 +1,171 @@
+{
+  "id": "gb-branston-golf-country-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    18,
+    2,
+    8,
+    16,
+    14,
+    4,
+    10,
+    17,
+    5,
+    15,
+    1,
+    11,
+    3,
+    7,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        354,
+        330,
+        154,
+        371,
+        563,
+        353,
+        196,
+        609,
+        317,
+        168,
+        404,
+        544,
+        450,
+        522,
+        204,
+        440,
+        379,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        323,
+        305,
+        142,
+        348,
+        547,
+        338,
+        171,
+        587,
+        309,
+        157,
+        370,
+        529,
+        439,
+        508,
+        187,
+        431,
+        362,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        276,
+        133,
+        315,
+        466,
+        312,
+        159,
+        514,
+        276,
+        135,
+        351,
+        470,
+        426,
+        438,
+        152,
+        352,
+        291,
+        291
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        316,
+        276,
+        133,
+        315,
+        466,
+        312,
+        159,
+        514,
+        276,
+        135,
+        351,
+        470,
+        426,
+        438,
+        152,
+        352,
+        291,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

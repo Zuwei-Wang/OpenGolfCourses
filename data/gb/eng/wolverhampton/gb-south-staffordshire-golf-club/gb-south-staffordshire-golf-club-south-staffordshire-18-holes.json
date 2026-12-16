@@ -1,0 +1,234 @@
+{
+  "id": "gb-south-staffordshire-golf-club-south-staffordshire-18-holes",
+  "name": "South Staffordshire (18 holes)",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    5,
+    13,
+    1,
+    17,
+    7,
+    9,
+    3,
+    8,
+    18,
+    2,
+    10,
+    6,
+    14,
+    4,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        535,
+        162,
+        365,
+        355,
+        480,
+        141,
+        435,
+        397,
+        457,
+        424,
+        148,
+        462,
+        412,
+        444,
+        174,
+        504,
+        353,
+        346
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        528,
+        162,
+        347,
+        330,
+        480,
+        141,
+        435,
+        383,
+        457,
+        424,
+        148,
+        444,
+        412,
+        444,
+        174,
+        504,
+        353,
+        346
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        500,
+        152,
+        337,
+        318,
+        467,
+        133,
+        351,
+        374,
+        446,
+        396,
+        139,
+        436,
+        399,
+        433,
+        165,
+        492,
+        339,
+        316
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        450,
+        138,
+        305,
+        296,
+        394,
+        126,
+        341,
+        331,
+        434,
+        387,
+        134,
+        433,
+        342,
+        385,
+        161,
+        410,
+        291,
+        269
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        500,
+        152,
+        337,
+        318,
+        467,
+        133,
+        351,
+        374,
+        446,
+        396,
+        139,
+        436,
+        399,
+        433,
+        165,
+        492,
+        339,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        450,
+        138,
+        305,
+        296,
+        394,
+        126,
+        341,
+        331,
+        434,
+        387,
+        134,
+        433,
+        342,
+        385,
+        161,
+        410,
+        291,
+        269
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

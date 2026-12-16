@@ -1,0 +1,206 @@
+{
+  "id": "gb-kings-norton-golf-club-weatheroak-blue-red",
+  "name": "Weatheroak (Blue/Red)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    7,
+    17,
+    15,
+    1,
+    11,
+    5,
+    13,
+    10,
+    4,
+    18,
+    6,
+    16,
+    8,
+    2,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        440,
+        433,
+        229,
+        340,
+        509,
+        457,
+        183,
+        419,
+        523,
+        446,
+        417,
+        393,
+        549,
+        171,
+        395,
+        362,
+        184,
+        550
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.7,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        433,
+        431,
+        220,
+        334,
+        502,
+        433,
+        163,
+        369,
+        491,
+        441,
+        409,
+        342,
+        548,
+        161,
+        385,
+        359,
+        174,
+        509
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        412,
+        383,
+        212,
+        328,
+        486,
+        427,
+        154,
+        359,
+        479,
+        421,
+        398,
+        334,
+        505,
+        150,
+        376,
+        349,
+        165,
+        500
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        355,
+        378,
+        148,
+        314,
+        419,
+        457,
+        135,
+        361,
+        496,
+        368,
+        367,
+        285,
+        484,
+        132,
+        375,
+        343,
+        167,
+        493
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        402,
+        375,
+        153,
+        318,
+        424,
+        414,
+        118,
+        350,
+        450,
+        377,
+        364,
+        281,
+        471,
+        122,
+        316,
+        333,
+        152,
+        445
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}
