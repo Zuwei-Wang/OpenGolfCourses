@@ -1,0 +1,206 @@
+{
+  "id": "gb-bognor-regis-golf-club-bognor-regis-18-holes",
+  "name": "Bognor Regis (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    12,
+    10,
+    16,
+    18,
+    14,
+    2,
+    8,
+    13,
+    1,
+    5,
+    9,
+    15,
+    7,
+    11,
+    17,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        431,
+        196,
+        322,
+        342,
+        130,
+        286,
+        469,
+        392,
+        559,
+        158,
+        437,
+        391,
+        345,
+        335,
+        214,
+        344,
+        335,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        410,
+        163,
+        273,
+        338,
+        122,
+        279,
+        466,
+        366,
+        514,
+        120,
+        418,
+        379,
+        339,
+        329,
+        195,
+        335,
+        330,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        394,
+        135,
+        269,
+        334,
+        111,
+        274,
+        463,
+        355,
+        495,
+        116,
+        352,
+        367,
+        333,
+        317,
+        177,
+        325,
+        324,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        410,
+        163,
+        273,
+        338,
+        122,
+        279,
+        446,
+        366,
+        514,
+        120,
+        418,
+        379,
+        339,
+        329,
+        195,
+        335,
+        330,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        394,
+        135,
+        269,
+        334,
+        111,
+        274,
+        463,
+        355,
+        495,
+        116,
+        352,
+        367,
+        333,
+        317,
+        177,
+        325,
+        324,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

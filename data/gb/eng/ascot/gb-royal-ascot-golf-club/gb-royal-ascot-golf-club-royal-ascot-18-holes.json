@@ -1,0 +1,299 @@
+{
+  "id": "gb-royal-ascot-golf-club-royal-ascot-18-holes",
+  "name": "Royal Ascot (18 holes)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    8,
+    16,
+    4,
+    14,
+    2,
+    18,
+    12,
+    11,
+    7,
+    1,
+    17,
+    5,
+    15,
+    3,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        229,
+        535,
+        366,
+        320,
+        503,
+        178,
+        398,
+        139,
+        400,
+        371,
+        178,
+        409,
+        186,
+        430,
+        478,
+        425,
+        218,
+        531
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        163,
+        504,
+        349,
+        307,
+        488,
+        164,
+        374,
+        124,
+        373,
+        363,
+        166,
+        377,
+        170,
+        417,
+        470,
+        409,
+        176,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        137,
+        457,
+        315,
+        262,
+        451,
+        148,
+        341,
+        105,
+        329,
+        290,
+        154,
+        332,
+        147,
+        346,
+        455,
+        338,
+        153,
+        420
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        229,
+        535,
+        366,
+        320,
+        503,
+        178,
+        398,
+        139,
+        400,
+        371,
+        178,
+        409,
+        186,
+        430,
+        478,
+        425,
+        218,
+        531
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        163,
+        504,
+        349,
+        307,
+        488,
+        164,
+        374,
+        124,
+        373,
+        363,
+        166,
+        377,
+        170,
+        417,
+        470,
+        409,
+        176,
+        442
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        137,
+        457,
+        315,
+        262,
+        451,
+        148,
+        341,
+        105,
+        329,
+        290,
+        154,
+        332,
+        147,
+        346,
+        455,
+        338,
+        153,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        131,
+        447,
+        205,
+        260,
+        477,
+        137,
+        358,
+        93,
+        323,
+        285,
+        144,
+        325,
+        142,
+        341,
+        397,
+        333,
+        148,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.2,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        131,
+        447,
+        205,
+        260,
+        477,
+        137,
+        358,
+        93,
+        323,
+        285,
+        144,
+        325,
+        142,
+        341,
+        397,
+        333,
+        148,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

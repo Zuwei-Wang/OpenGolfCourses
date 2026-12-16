@@ -1,0 +1,149 @@
+{
+  "id": "gb-bishop-auckland-golf-club-main",
+  "name": "Bishop Auckland",
+  "pars": [
+    4,
+    5,
+    5,
+    5,
+    3,
+    4,
+    3,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        285,
+        557,
+        538,
+        530,
+        211,
+        376,
+        162,
+        179,
+        493,
+        188,
+        500,
+        220,
+        442,
+        385,
+        401,
+        372,
+        388,
+        277
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        278,
+        550,
+        514,
+        505,
+        202,
+        369,
+        138,
+        167,
+        485,
+        180,
+        484,
+        207,
+        431,
+        377,
+        391,
+        350,
+        363,
+        266
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        500,
+        431,
+        386,
+        190,
+        244,
+        104,
+        145,
+        420,
+        170,
+        434,
+        170,
+        409,
+        367,
+        386,
+        289,
+        354,
+        256
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

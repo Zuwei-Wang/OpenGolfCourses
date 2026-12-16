@@ -1,0 +1,172 @@
+{
+  "id": "gb-hendon-golf-club-main",
+  "name": "Hendon",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    7,
+    11,
+    5,
+    3,
+    15,
+    9,
+    17,
+    8,
+    2,
+    10,
+    14,
+    16,
+    18,
+    6,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        343,
+        437,
+        367,
+        367,
+        399,
+        187,
+        344,
+        536,
+        105,
+        399,
+        445,
+        507,
+        146,
+        304,
+        314,
+        407,
+        178,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        343,
+        437,
+        367,
+        367,
+        399,
+        187,
+        344,
+        536,
+        105,
+        399,
+        445,
+        507,
+        146,
+        304,
+        314,
+        407,
+        178,
+        442
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        333,
+        424,
+        358,
+        350,
+        386,
+        171,
+        337,
+        528,
+        103,
+        390,
+        439,
+        501,
+        131,
+        295,
+        302,
+        397,
+        167,
+        433
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        333,
+        424,
+        358,
+        350,
+        386,
+        171,
+        337,
+        528,
+        103,
+        390,
+        439,
+        501,
+        131,
+        295,
+        302,
+        397,
+        167,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

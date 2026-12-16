@@ -1,0 +1,150 @@
+{
+  "id": "gb-shrewsbury-golf-club-condover-18-holes",
+  "name": "Condover (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    14,
+    6,
+    16,
+    2,
+    18,
+    11,
+    12,
+    3,
+    8,
+    4,
+    1,
+    15,
+    10,
+    17,
+    9,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        384,
+        159,
+        523,
+        303,
+        442,
+        135,
+        523,
+        169,
+        441,
+        351,
+        384,
+        446,
+        316,
+        222,
+        487,
+        389,
+        205,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        377,
+        152,
+        515,
+        299,
+        436,
+        132,
+        483,
+        158,
+        434,
+        306,
+        377,
+        436,
+        310,
+        212,
+        481,
+        358,
+        197,
+        325
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        366,
+        141,
+        448,
+        294,
+        420,
+        113,
+        467,
+        139,
+        418,
+        292,
+        361,
+        382,
+        295,
+        200,
+        418,
+        343,
+        184,
+        311
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

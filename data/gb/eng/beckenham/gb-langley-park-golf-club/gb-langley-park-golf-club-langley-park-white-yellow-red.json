@@ -1,0 +1,140 @@
+{
+  "id": "gb-langley-park-golf-club-langley-park-white-yellow-red",
+  "name": "Langley Park (White/Yellow/Red)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    1,
+    3,
+    11,
+    9,
+    15,
+    7,
+    13,
+    12,
+    10,
+    4,
+    16,
+    14,
+    2,
+    8,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        416,
+        364,
+        440,
+        448,
+        196,
+        376,
+        446,
+        411,
+        367,
+        158,
+        341,
+        459,
+        163,
+        472,
+        446,
+        367,
+        435,
+        162
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        397,
+        362,
+        434,
+        445,
+        192,
+        374,
+        444,
+        411,
+        358,
+        146,
+        329,
+        448,
+        161,
+        470,
+        442,
+        365,
+        371,
+        148
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        375,
+        363,
+        404,
+        445,
+        157,
+        309,
+        402,
+        398,
+        318,
+        135,
+        301,
+        426,
+        160,
+        412,
+        421,
+        320,
+        369,
+        146
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 141
+        }
+      ]
+    }
+  ]
+}

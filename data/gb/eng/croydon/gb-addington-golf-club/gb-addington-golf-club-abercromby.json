@@ -1,0 +1,200 @@
+{
+  "id": "gb-addington-golf-club-abercromby",
+  "name": "Abercromby",
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    1,
+    7,
+    15,
+    17,
+    3,
+    9,
+    4,
+    18,
+    12,
+    8,
+    14,
+    2,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        155,
+        560,
+        210,
+        440,
+        435,
+        375,
+        150,
+        415,
+        375,
+        390,
+        140,
+        485,
+        230,
+        360,
+        435,
+        515,
+        195,
+        435
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "composite",
+      "name": "Composite",
+      "yards": [
+        155,
+        545,
+        185,
+        440,
+        435,
+        335,
+        150,
+        415,
+        375,
+        345,
+        140,
+        485,
+        215,
+        360,
+        435,
+        515,
+        175,
+        435
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        145,
+        545,
+        185,
+        425,
+        425,
+        335,
+        140,
+        400,
+        360,
+        345,
+        120,
+        440,
+        215,
+        340,
+        420,
+        500,
+        175,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-par-73",
+      "name": "Red (par 73)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 138
+        }
+      ]
+    }
+  ]
+}

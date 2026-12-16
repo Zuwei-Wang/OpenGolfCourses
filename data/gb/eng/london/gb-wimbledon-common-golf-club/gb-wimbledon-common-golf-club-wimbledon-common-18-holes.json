@@ -1,0 +1,154 @@
+{
+  "id": "gb-wimbledon-common-golf-club-wimbledon-common-18-holes",
+  "name": "Wimbledon Common (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    1,
+    14,
+    11,
+    18,
+    3,
+    10,
+    7,
+    16,
+    12,
+    5,
+    4,
+    13,
+    2,
+    15,
+    17,
+    9,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        223,
+        437,
+        282,
+        167,
+        277,
+        392,
+        325,
+        219,
+        259,
+        311,
+        380,
+        239,
+        282,
+        385,
+        285,
+        126,
+        327,
+        475
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        192,
+        437,
+        250,
+        167,
+        277,
+        392,
+        303,
+        219,
+        240,
+        281,
+        380,
+        230,
+        249,
+        385,
+        285,
+        126,
+        304,
+        463
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.5,
+          "slopeRating": 101
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        192,
+        433,
+        250,
+        136,
+        266,
+        386,
+        303,
+        219,
+        240,
+        281,
+        364,
+        230,
+        249,
+        384,
+        278,
+        116,
+        304,
+        463
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 101
+        },
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

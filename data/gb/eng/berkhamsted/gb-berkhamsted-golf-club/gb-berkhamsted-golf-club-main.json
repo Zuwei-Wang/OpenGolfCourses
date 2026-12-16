@@ -1,0 +1,201 @@
+{
+  "id": "gb-berkhamsted-golf-club-main",
+  "name": "Berkhamsted",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    2,
+    12,
+    8,
+    16,
+    18,
+    6,
+    10,
+    15,
+    17,
+    7,
+    1,
+    13,
+    3,
+    11,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        192,
+        566,
+        417,
+        355,
+        357,
+        202,
+        510,
+        377,
+        403,
+        332,
+        155,
+        431,
+        458,
+        183,
+        426,
+        559,
+        408,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        192,
+        566,
+        398,
+        355,
+        357,
+        202,
+        510,
+        377,
+        367,
+        332,
+        155,
+        396,
+        458,
+        183,
+        401,
+        559,
+        408,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        185,
+        540,
+        387,
+        337,
+        330,
+        157,
+        489,
+        356,
+        348,
+        308,
+        141,
+        374,
+        435,
+        156,
+        393,
+        510,
+        383,
+        339
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        170,
+        504,
+        350,
+        320,
+        297,
+        142,
+        466,
+        335,
+        316,
+        294,
+        125,
+        362,
+        423,
+        135,
+        392,
+        488,
+        342,
+        304
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.7,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

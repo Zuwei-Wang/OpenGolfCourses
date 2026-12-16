@@ -1,0 +1,167 @@
+{
+  "id": "gb-addington-golf-club-colt",
+  "name": "Colt",
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    13,
+    1,
+    11,
+    5,
+    3,
+    7,
+    15,
+    4,
+    18,
+    8,
+    12,
+    16,
+    2,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "colt-white-temp",
+      "name": "COLT White (TEMP)",
+      "yards": [
+        155,
+        560,
+        210,
+        440,
+        435,
+        375,
+        415,
+        375,
+        115,
+        525,
+        140,
+        485,
+        230,
+        360,
+        435,
+        515,
+        195,
+        435
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "colt-composite-white-yellow-temp",
+      "name": "COLT Composite White-Yellow (TEMP)",
+      "yards": [
+        155,
+        545,
+        185,
+        440,
+        435,
+        335,
+        415,
+        375,
+        115,
+        490,
+        140,
+        485,
+        215,
+        360,
+        435,
+        515,
+        175,
+        435
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "colt-yellow-temp",
+      "name": "COLT Yellow (TEMP)",
+      "yards": [
+        145,
+        545,
+        185,
+        425,
+        425,
+        335,
+        400,
+        360,
+        115,
+        490,
+        120,
+        440,
+        215,
+        340,
+        420,
+        500,
+        175,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-temp",
+      "name": "Red (TEMP)",
+      "color": "red",
+      "yards": [
+        135,
+        495,
+        170,
+        410,
+        375,
+        330,
+        385,
+        340,
+        90,
+        390,
+        105,
+        405,
+        190,
+        295,
+        370,
+        450,
+        165,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

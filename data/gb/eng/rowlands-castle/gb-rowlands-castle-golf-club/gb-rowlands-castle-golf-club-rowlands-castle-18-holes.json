@@ -1,0 +1,205 @@
+{
+  "id": "gb-rowlands-castle-golf-club-rowlands-castle-18-holes",
+  "name": "Rowlands Castle (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    6,
+    18,
+    8,
+    2,
+    14,
+    4,
+    16,
+    3,
+    13,
+    17,
+    7,
+    15,
+    1,
+    11,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        319,
+        155,
+        369,
+        343,
+        351,
+        393,
+        522,
+        359,
+        355,
+        434,
+        182,
+        521,
+        381,
+        148,
+        423,
+        343,
+        511,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        311,
+        145,
+        358,
+        331,
+        347,
+        381,
+        504,
+        346,
+        343,
+        418,
+        172,
+        483,
+        371,
+        135,
+        414,
+        335,
+        491,
+        449
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        301,
+        130,
+        296,
+        301,
+        334,
+        372,
+        454,
+        318,
+        330,
+        404,
+        152,
+        428,
+        326,
+        112,
+        396,
+        325,
+        466,
+        431
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        301,
+        130,
+        296,
+        301,
+        334,
+        372,
+        454,
+        318,
+        330,
+        404,
+        152,
+        428,
+        326,
+        112,
+        396,
+        325,
+        466,
+        431
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.9,
+          "slopeRating": 99
+        }
+      ]
+    }
+  ]
+}

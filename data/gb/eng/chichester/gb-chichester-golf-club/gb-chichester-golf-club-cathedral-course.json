@@ -1,0 +1,140 @@
+{
+  "id": "gb-chichester-golf-club-cathedral-course",
+  "name": "Cathedral Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    13,
+    1,
+    17,
+    3,
+    7,
+    11,
+    12,
+    4,
+    14,
+    2,
+    8,
+    18,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        384,
+        434,
+        362,
+        166,
+        608,
+        156,
+        415,
+        569,
+        388,
+        333,
+        389,
+        482,
+        152,
+        499,
+        132,
+        275,
+        298,
+        383
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        345,
+        406,
+        340,
+        102,
+        439,
+        118,
+        391,
+        538,
+        368,
+        310,
+        310,
+        458,
+        132,
+        405,
+        114,
+        266,
+        279,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

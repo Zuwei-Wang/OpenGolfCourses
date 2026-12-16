@@ -1,0 +1,233 @@
+{
+  "id": "gb-ashridge-golf-club-main",
+  "name": "Ashridge",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    15,
+    1,
+    5,
+    13,
+    3,
+    17,
+    9,
+    12,
+    16,
+    4,
+    18,
+    2,
+    8,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        390,
+        526,
+        166,
+        450,
+        530,
+        205,
+        394,
+        181,
+        360,
+        354,
+        166,
+        409,
+        472,
+        446,
+        511,
+        183,
+        495,
+        433
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        389,
+        497,
+        157,
+        410,
+        475,
+        182,
+        382,
+        175,
+        351,
+        341,
+        165,
+        402,
+        464,
+        404,
+        505,
+        160,
+        480,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        368,
+        485,
+        125,
+        398,
+        436,
+        174,
+        358,
+        171,
+        337,
+        341,
+        156,
+        369,
+        446,
+        388,
+        475,
+        144,
+        464,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        320,
+        459,
+        119,
+        383,
+        422,
+        131,
+        315,
+        163,
+        334,
+        297,
+        143,
+        307,
+        445,
+        364,
+        455,
+        136,
+        444,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}
