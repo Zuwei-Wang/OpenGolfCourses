@@ -1,0 +1,139 @@
+{
+  "id": "gb-west-kilbride-golf-club-west-kilbride-18-holes-arran",
+  "name": "West Kilbride (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    10,
+    18,
+    2,
+    14,
+    8,
+    4,
+    16,
+    3,
+    17,
+    13,
+    1,
+    15,
+    7,
+    11,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "arran",
+      "name": "Arran",
+      "yards": [
+        335,
+        347,
+        520,
+        178,
+        392,
+        371,
+        556,
+        418,
+        187,
+        433,
+        255,
+        172,
+        428,
+        319,
+        440,
+        355,
+        438,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "ardneil",
+      "name": "Ardneil",
+      "yards": [
+        326,
+        341,
+        479,
+        163,
+        384,
+        345,
+        527,
+        390,
+        179,
+        368,
+        253,
+        162,
+        406,
+        305,
+        392,
+        324,
+        431,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "seamill",
+      "name": "Seamill",
+      "yards": [
+        315,
+        317,
+        434,
+        147,
+        376,
+        267,
+        495,
+        385,
+        159,
+        367,
+        241,
+        137,
+        413,
+        301,
+        392,
+        261,
+        434,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

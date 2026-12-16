@@ -1,0 +1,115 @@
+{
+  "id": "gb-greenock-whinhill-golf-club-whinhill-18-holes",
+  "name": "Whinhill (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    6,
+    9,
+    17,
+    1,
+    16,
+    12,
+    7,
+    18,
+    2,
+    11,
+    14,
+    8,
+    3,
+    15,
+    10,
+    13,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        363,
+        292,
+        201,
+        406,
+        261,
+        181,
+        298,
+        176,
+        405,
+        355,
+        270,
+        261,
+        447,
+        187,
+        297,
+        275,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        350,
+        340,
+        253,
+        201,
+        406,
+        210,
+        154,
+        220,
+        160,
+        345,
+        289,
+        268,
+        241,
+        347,
+        168,
+        297,
+        270,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

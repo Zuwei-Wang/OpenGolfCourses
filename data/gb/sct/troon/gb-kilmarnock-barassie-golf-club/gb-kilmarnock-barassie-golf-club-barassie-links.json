@@ -1,0 +1,157 @@
+{
+  "id": "gb-kilmarnock-barassie-golf-club-barassie-links",
+  "name": "Barassie Links",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    3,
+    15,
+    11,
+    1,
+    7,
+    9,
+    17,
+    8,
+    4,
+    16,
+    14,
+    18,
+    2,
+    12,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        512,
+        395,
+        430,
+        167,
+        367,
+        436,
+        539,
+        388,
+        355,
+        379,
+        443,
+        147,
+        380,
+        184,
+        428,
+        491,
+        406,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        505,
+        377,
+        361,
+        160,
+        334,
+        410,
+        521,
+        383,
+        344,
+        369,
+        388,
+        139,
+        360,
+        173,
+        413,
+        482,
+        402,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 79.1,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        497,
+        357,
+        355,
+        150,
+        361,
+        341,
+        447,
+        336,
+        329,
+        320,
+        390,
+        117,
+        341,
+        155,
+        370,
+        470,
+        398,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

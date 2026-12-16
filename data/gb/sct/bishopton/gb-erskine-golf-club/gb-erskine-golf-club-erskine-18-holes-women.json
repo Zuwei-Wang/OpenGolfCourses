@@ -1,0 +1,110 @@
+{
+  "id": "gb-erskine-golf-club-erskine-18-holes-women",
+  "name": "Erskine (18 holes) (Women)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    8,
+    18,
+    10,
+    14,
+    2,
+    16,
+    6,
+    15,
+    13,
+    1,
+    7,
+    9,
+    11,
+    3,
+    5,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        333,
+        371,
+        334,
+        308,
+        323,
+        134,
+        434,
+        366,
+        513,
+        370,
+        184,
+        437,
+        351,
+        378,
+        409,
+        476,
+        398,
+        262
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        322,
+        361,
+        316,
+        308,
+        311,
+        124,
+        422,
+        352,
+        478,
+        358,
+        176,
+        427,
+        304,
+        336,
+        409,
+        457,
+        385,
+        253
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "gb-eastwood-twelve-golf-club-main",
+  "name": "Eastwood Twelve",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        171,
+        363,
+        305,
+        422,
+        142,
+        182,
+        320,
+        349,
+        320,
+        105,
+        160,
+        407
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.5,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        154,
+        352,
+        287,
+        396,
+        131,
+        166,
+        306,
+        323,
+        297,
+        94,
+        145,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.7,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        130,
+        312,
+        266,
+        359,
+        95,
+        153,
+        285,
+        303,
+        270,
+        77,
+        128,
+        347
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.1,
+          "slopeRating": 106
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "gb-pumpherston-golf-club-pumpherston-18-holes",
+  "name": "Pumpherston (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    3,
+    13,
+    17,
+    11,
+    9,
+    5,
+    7,
+    14,
+    6,
+    2,
+    18,
+    4,
+    8,
+    16,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        393,
+        414,
+        364,
+        185,
+        326,
+        383,
+        346,
+        225,
+        343,
+        516,
+        177,
+        433,
+        143,
+        362,
+        185,
+        255,
+        500,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        354,
+        408,
+        349,
+        172,
+        295,
+        344,
+        341,
+        212,
+        314,
+        511,
+        157,
+        422,
+        132,
+        336,
+        178,
+        253,
+        482,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        323,
+        370,
+        319,
+        159,
+        270,
+        312,
+        312,
+        200,
+        279,
+        484,
+        147,
+        353,
+        126,
+        303,
+        169,
+        245,
+        468,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

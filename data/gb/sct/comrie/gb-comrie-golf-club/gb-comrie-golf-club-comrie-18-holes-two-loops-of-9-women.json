@@ -1,0 +1,110 @@
+{
+  "id": "gb-comrie-golf-club-comrie-18-holes-two-loops-of-9-women",
+  "name": "Comrie (18 holes, two loops of 9) (Women)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    13,
+    1,
+    15,
+    9,
+    11,
+    7,
+    3,
+    6,
+    18,
+    12,
+    2,
+    16,
+    10,
+    14,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        323,
+        228,
+        152,
+        351,
+        132,
+        439,
+        293,
+        322,
+        384,
+        323,
+        228,
+        152,
+        351,
+        132,
+        439,
+        293,
+        322,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        315,
+        223,
+        122,
+        282,
+        128,
+        437,
+        268,
+        309,
+        364,
+        315,
+        223,
+        122,
+        282,
+        128,
+        437,
+        268,
+        309,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

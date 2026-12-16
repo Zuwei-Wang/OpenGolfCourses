@@ -1,0 +1,153 @@
+{
+  "id": "gb-bonnybridge-golf-club-main",
+  "name": "Bonnybridge",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        367,
+        492,
+        392,
+        193,
+        483,
+        125,
+        313,
+        301,
+        400,
+        367,
+        492,
+        392,
+        193,
+        483,
+        125,
+        313,
+        301,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white-women",
+      "name": "White women",
+      "color": "white",
+      "yards": [
+        367,
+        492,
+        392,
+        193,
+        483,
+        125,
+        313,
+        301,
+        400,
+        367,
+        492,
+        392,
+        193,
+        483,
+        125,
+        313,
+        301,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red-men",
+      "name": "Red Men",
+      "color": "red",
+      "yards": [
+        358,
+        474,
+        372,
+        138,
+        419,
+        101,
+        302,
+        294,
+        393,
+        358,
+        474,
+        372,
+        138,
+        419,
+        101,
+        302,
+        294,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        358,
+        474,
+        372,
+        138,
+        419,
+        101,
+        302,
+        294,
+        393,
+        358,
+        474,
+        372,
+        138,
+        419,
+        101,
+        302,
+        294,
+        393
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

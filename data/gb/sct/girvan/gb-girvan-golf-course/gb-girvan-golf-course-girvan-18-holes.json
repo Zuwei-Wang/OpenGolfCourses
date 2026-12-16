@@ -1,0 +1,150 @@
+{
+  "id": "gb-girvan-golf-course-girvan-18-holes",
+  "name": "Girvan (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    1,
+    12,
+    9,
+    16,
+    6,
+    15,
+    10,
+    7,
+    17,
+    8,
+    2,
+    5,
+    14,
+    3,
+    11,
+    13,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        359,
+        386,
+        222,
+        318,
+        171,
+        298,
+        217,
+        233,
+        340,
+        151,
+        358,
+        378,
+        390,
+        208,
+        424,
+        280,
+        215,
+        138
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.5,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        334,
+        371,
+        218,
+        294,
+        128,
+        292,
+        206,
+        223,
+        330,
+        144,
+        353,
+        372,
+        385,
+        200,
+        300,
+        263,
+        210,
+        130
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.1,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 67.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        319,
+        360,
+        209,
+        282,
+        111,
+        286,
+        157,
+        215,
+        309,
+        118,
+        345,
+        364,
+        347,
+        191,
+        361,
+        253,
+        205,
+        124
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.5,
+          "slopeRating": 101
+        },
+        {
+          "courseRating": 66.4,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}
