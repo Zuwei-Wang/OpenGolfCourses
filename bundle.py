@@ -11,7 +11,7 @@ from scripts.postcodes import postcode
 def map_point(club, centroids):
     if "location" in club:
         return dict(**club["location"], precision="club", source=club["locationSource"])
-    if club["code"] == "gb" and club["region"] != "nir":
+    if club["code"] == "gb":
         code = postcode(club["address"])
         if code in centroids:
             lat, lon = centroids[code]

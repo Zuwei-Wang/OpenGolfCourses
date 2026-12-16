@@ -63,7 +63,7 @@ class BundleTest(unittest.TestCase):
         cache = {"LS28 8NT":[53.8,-1.6]}
         club = dict(code="gb",region="eng",address="Test, LS28 8NT")
         self.assertEqual(map_point(club,cache)["precision"],"postcode")
-        self.assertIsNone(map_point(dict(club,region="nir"),cache))
+        self.assertEqual(map_point(dict(club,region="nir"),cache)["precision"],"postcode")
         self.assertIsNone(map_point(dict(club,address="Unknown"),cache))
         self.assertIsNone(map_point(dict(club,code="us"),cache))
         club.update(location=dict(latitude=53.1,longitude=-1.0),locationSource="https://example.org")
