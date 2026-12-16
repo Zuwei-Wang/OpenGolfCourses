@@ -1,0 +1,174 @@
+{
+  "id": "gb-builth-wells-golf-club-standard-18",
+  "name": "Standard 18",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    16,
+    11,
+    3,
+    18,
+    1,
+    9,
+    7,
+    13,
+    4,
+    14,
+    12,
+    2,
+    6,
+    15,
+    8,
+    17,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67,
+          "slopeRating": 123,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66,
+          "slopeRating": 122,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "blue-junior",
+      "name": "Blue Junior",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 61.6,
+          "slopeRating": 110,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "blue-female",
+      "name": "Blue Female",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66,
+          "slopeRating": 108,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

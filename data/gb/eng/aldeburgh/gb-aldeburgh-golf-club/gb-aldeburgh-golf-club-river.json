@@ -1,0 +1,47 @@
+{
+  "id": "gb-aldeburgh-golf-club-river",
+  "name": "River Course",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        168,
+        113,
+        284,
+        118,
+        249,
+        355,
+        135,
+        266,
+        271
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.0,
+          "slopeRating": 88,
+          "group": "men"
+        },
+        {
+          "courseRating": 30.9,
+          "slopeRating": 96,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

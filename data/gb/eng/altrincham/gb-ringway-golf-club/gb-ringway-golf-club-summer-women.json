@@ -1,0 +1,142 @@
+{
+  "id": "gb-ringway-golf-club-summer-women",
+  "name": "Summer - Women",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    18,
+    14,
+    12,
+    2,
+    8,
+    16,
+    6,
+    7,
+    9,
+    3,
+    11,
+    15,
+    1,
+    17,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        312,
+        509,
+        150,
+        277,
+        407,
+        392,
+        431,
+        118,
+        463,
+        506,
+        344,
+        385,
+        159,
+        438,
+        401,
+        159,
+        386,
+        330
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.7,
+          "slopeRating": 140,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        299,
+        466,
+        144,
+        269,
+        331,
+        376,
+        420,
+        113,
+        452,
+        470,
+        297,
+        369,
+        140,
+        423,
+        352,
+        133,
+        360,
+        278
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.9,
+          "slopeRating": 134,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        222,
+        387,
+        85,
+        206,
+        285,
+        318,
+        342,
+        101,
+        357,
+        360,
+        294,
+        301,
+        132,
+        409,
+        313,
+        127,
+        353,
+        271
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 121,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

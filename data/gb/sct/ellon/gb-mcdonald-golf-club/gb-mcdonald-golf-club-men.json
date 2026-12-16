@@ -1,0 +1,110 @@
+{
+  "id": "gb-mcdonald-golf-club-men",
+  "name": "McDonald – Men",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    5,
+    17,
+    1,
+    7,
+    13,
+    3,
+    9,
+    12,
+    14,
+    6,
+    16,
+    2,
+    18,
+    8,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 122,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

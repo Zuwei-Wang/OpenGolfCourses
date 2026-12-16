@@ -1,0 +1,110 @@
+{
+  "id": "gb-mains-of-taymouth-golf-course-gents",
+  "name": "Mains of Taymouth – Gents",
+  "pars": [
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    9,
+    3,
+    11,
+    1,
+    13,
+    5,
+    17,
+    16,
+    8,
+    10,
+    4,
+    12,
+    2,
+    14,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        210,
+        302,
+        184,
+        543,
+        162,
+        459,
+        170,
+        405,
+        294,
+        210,
+        302,
+        184,
+        543,
+        162,
+        459,
+        170,
+        405,
+        294
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 114,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        205,
+        290,
+        137,
+        507,
+        120,
+        449,
+        156,
+        383,
+        277,
+        205,
+        290,
+        137,
+        507,
+        120,
+        449,
+        156,
+        383,
+        277
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 108,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

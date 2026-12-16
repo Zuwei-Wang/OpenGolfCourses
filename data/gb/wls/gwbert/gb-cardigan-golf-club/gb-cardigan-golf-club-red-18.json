@@ -1,0 +1,83 @@
+{
+  "id": "gb-cardigan-golf-club-red-18",
+  "name": "Red 18",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    3,
+    7,
+    1,
+    17,
+    5,
+    13,
+    9,
+    18,
+    2,
+    6,
+    8,
+    12,
+    4,
+    16,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 113,
+          "group": "men"
+        },
+        {
+          "courseRating": 71.6,
+          "slopeRating": 124,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

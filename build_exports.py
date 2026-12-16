@@ -1,10 +1,12 @@
-"""Build offline demo downloads from demo.json. Run from the repository root."""
+"""Build a clean static site from the validated catalog. Run from the repository root."""
 import csv
 import io
 import json
 import re
 import sqlite3
 import subprocess
+import shutil
+from catalog import catalog
 from datetime import datetime
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -13,9 +15,11 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-OUT = Path("downloads")
+SITE = Path("dist")
+OUT = SITE / "downloads"
 FIELDS = {
     "id": "TEXT", "name": "TEXT", "route": "TEXT", "code": "TEXT",
+    "clubId": "TEXT", "region": "TEXT", "region_en": "TEXT", "source": "TEXT", "reviewed": "TEXT",
     "country_en": "TEXT", "country_zh": "TEXT", "city_en": "TEXT", "city_zh": "TEXT",
     "sample": "INTEGER", "holeCount": "INTEGER", "tee": "TEXT", "ratingGroup": "TEXT",
     "courseRating": "REAL", "slopeRating": "INTEGER", "number": "INTEGER",
@@ -27,8 +31,9 @@ def rows(courses):
     for c in courses:
         for tee in c["tees"]:
             for h in tee["holes"]:
-                yield (c["id"], c["name"], c["route"], c["code"], c["en"], c["cn"],
-                       c["city"][0], c["city"][1], int(c["sample"]), c["holeCount"],
+                yield (c["id"], c["name"], c["route"], c["code"], c["clubId"], c["region"],
+                       c["area"]["en"], c["source"], c["reviewed"], c["en"], c["cn"],
+                       c["city"]["en"], c["city"].get("zh", c["city"]["en"]), int(c["sample"]), c["holeCount"],
                        tee["name"], tee["group"], tee["courseRating"], tee["slopeRating"],
                        h["number"], h["yards"], h["par"], h["strokeIndex"])
 
@@ -48,7 +53,7 @@ def excel(path, data):
         sheet.column_dimensions[get_column_letter(i)].width = max(13, width + 5)
     sheet.freeze_panes = "C2"
     sheet.auto_filter.ref = sheet.dimensions
-    # Keep timestamps out of version control diffs.
+    # Make repeated exports reproducible.
     stamp = datetime(2000, 1, 1)
     book.properties.created = stamp
     buf = io.BytesIO()
@@ -82,15 +87,22 @@ def export(stem, courses):
 
 if __name__ == "__main__":
     subprocess.run(["node", "--test", "catalog.test.js"], check=True)
-    courses = json.loads(Path("demo.json").read_text(encoding="utf-8"))
-    ids = {c["id"] for c in courses}
-    if len(ids) != len(courses) or not all(re.fullmatch("demo-[a-z0-9-]+", key) for key in ids):
-        raise ValueError("Expected unique demo IDs")
-    OUT.mkdir(exist_ok=True)
+    courses = catalog()
+    if SITE.exists():
+        shutil.rmtree(SITE)
+    OUT.mkdir(parents=True)
+    for name in ("index.html", "style.css", "links.png", "app.js", "contribute.js",
+                 "validate.js", "locales.js"):
+        shutil.copyfile(name, SITE / name)
+    index = SITE/"index.html"
+    index.write_text(index.read_text(encoding="utf8").replace("dist/catalog.js","catalog.js"),encoding="utf8")
+    shutil.copytree("flags", SITE / "flags")
+    body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    (SITE/"catalog.js").write_text("const courses = "+body+"\n", encoding="utf8")
+    subprocess.run(["node", "-e",
+        "const fs=require('node:fs');const validate=require('./validate');"
+        "JSON.parse(fs.readFileSync('dist/catalog.js','utf8').split('const courses = ')[1]).forEach(validate)"],
+        check=True)
     export("all", courses)
     for course in courses:
         export(course["id"], [course])
-    # A classic script also works when opening index.html directly over file://.
-    body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"))
-    Path("demo.js").write_text("// Generated from demo.json by build_exports.py\nconst courses = "
-                               + body + "\n", encoding="utf-8", newline="\n")

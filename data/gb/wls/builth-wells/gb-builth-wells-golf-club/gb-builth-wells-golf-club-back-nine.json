@@ -1,0 +1,124 @@
+{
+  "id": "gb-builth-wells-golf-club-back-nine",
+  "name": "Back Nine",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    7,
+    6,
+    1,
+    3,
+    8,
+    4,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.8,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.4,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "blue-junior-b9",
+      "name": "Blue Junior B9",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.8,
+          "slopeRating": 113,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "blue-female-b9",
+      "name": "Blue Female B9",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.3,
+          "slopeRating": 109,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

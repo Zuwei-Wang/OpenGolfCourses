@@ -1,0 +1,110 @@
+{
+  "id": "gb-fleetwood-golf-club-men-white-yellow",
+  "name": "Men - White / Yellow",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    13,
+    7,
+    1,
+    15,
+    5,
+    11,
+    9,
+    12,
+    10,
+    14,
+    4,
+    8,
+    18,
+    2,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        307,
+        391,
+        188,
+        349,
+        452,
+        160,
+        428,
+        172,
+        508,
+        526,
+        144,
+        480,
+        397,
+        360,
+        500,
+        428,
+        400,
+        331
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        303,
+        385,
+        172,
+        344,
+        443,
+        138,
+        418,
+        162,
+        497,
+        483,
+        136,
+        469,
+        392,
+        356,
+        493,
+        421,
+        354,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 122,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

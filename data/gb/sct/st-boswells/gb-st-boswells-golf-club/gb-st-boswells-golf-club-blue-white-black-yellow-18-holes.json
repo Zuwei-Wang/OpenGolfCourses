@@ -1,0 +1,141 @@
+{
+  "id": "gb-st-boswells-golf-club-blue-white-black-yellow-18-holes",
+  "name": "St Boswells – Blue / White-Black / Yellow",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    9,
+    5,
+    1,
+    13,
+    17,
+    3,
+    11,
+    6,
+    16,
+    10,
+    8,
+    2,
+    12,
+    18,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        150,
+        165,
+        340,
+        205,
+        460,
+        320,
+        450,
+        376,
+        295,
+        150,
+        165,
+        340,
+        205,
+        460,
+        320,
+        450,
+        376,
+        295
+      ],
+      "ratings": [
+        {
+          "courseRating": 66,
+          "slopeRating": 114,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white-black",
+      "name": "White / Black",
+      "yards": [
+        140,
+        165,
+        315,
+        205,
+        425,
+        320,
+        450,
+        375,
+        295,
+        150,
+        140,
+        335,
+        190,
+        460,
+        320,
+        420,
+        376,
+        265
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 113,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        139,
+        138,
+        312,
+        193,
+        416,
+        309,
+        412,
+        367,
+        243,
+        139,
+        138,
+        312,
+        193,
+        416,
+        309,
+        412,
+        367,
+        243
+      ],
+      "ratings": [
+        {
+          "courseRating": 64,
+          "slopeRating": 110,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

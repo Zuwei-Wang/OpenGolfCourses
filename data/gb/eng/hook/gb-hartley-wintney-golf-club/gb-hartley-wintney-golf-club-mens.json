@@ -1,0 +1,142 @@
+{
+  "id": "gb-hartley-wintney-golf-club-mens",
+  "name": "Men’s",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    16,
+    18,
+    6,
+    4,
+    2,
+    8,
+    10,
+    12,
+    15,
+    11,
+    5,
+    1,
+    13,
+    9,
+    7,
+    17,
+    3
+  ],
+  "tees": [
+    {
+      "id": "gb-hartley-wintney-golf-club-white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        302,
+        302,
+        147,
+        410,
+        367,
+        389,
+        332,
+        497,
+        174,
+        500,
+        374,
+        414,
+        424,
+        172,
+        387,
+        513,
+        160,
+        413
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 136,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "gb-hartley-wintney-golf-club-yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        291,
+        280,
+        137,
+        403,
+        350,
+        373,
+        322,
+        481,
+        166,
+        489,
+        359,
+        392,
+        408,
+        115,
+        376,
+        473,
+        137,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 133,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "gb-hartley-wintney-golf-club-mens-red",
+      "name": "Men’s Red",
+      "color": "red",
+      "yards": [
+        277,
+        287,
+        126,
+        333,
+        335,
+        365,
+        312,
+        406,
+        144,
+        473,
+        342,
+        398,
+        392,
+        141,
+        369,
+        433,
+        144,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 119,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "gb-effingham-golf-club-women",
+  "name": "Women",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    4,
+    14,
+    8,
+    2,
+    16,
+    12,
+    6,
+    11,
+    5,
+    1,
+    17,
+    13,
+    3,
+    15,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "gb-effingham-golf-club-women-blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        445,
+        283,
+        317,
+        164,
+        445,
+        377,
+        160,
+        516,
+        375,
+        399,
+        348,
+        364,
+        137,
+        378,
+        451,
+        159,
+        490,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.8,
+          "slopeRating": 139,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "gb-effingham-golf-club-women-green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        427,
+        274,
+        313,
+        148,
+        435,
+        375,
+        141,
+        476,
+        372,
+        409,
+        299,
+        355,
+        128,
+        284,
+        375,
+        132,
+        476,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.5,
+          "slopeRating": 135,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

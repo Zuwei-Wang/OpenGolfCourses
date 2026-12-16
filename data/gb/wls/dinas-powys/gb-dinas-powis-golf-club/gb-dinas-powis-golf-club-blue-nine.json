@@ -1,0 +1,57 @@
+{
+  "id": "gb-dinas-powis-golf-club-blue-nine",
+  "name": "Blue 9 New",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    4,
+    8,
+    1,
+    2,
+    6,
+    5,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue 9 New",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 28.9,
+          "slopeRating": 97,
+          "group": "men"
+        },
+        {
+          "courseRating": 30.1,
+          "slopeRating": 89,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

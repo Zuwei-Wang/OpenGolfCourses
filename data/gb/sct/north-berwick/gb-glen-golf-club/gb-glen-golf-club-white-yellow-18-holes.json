@@ -1,0 +1,110 @@
+{
+  "id": "gb-glen-golf-club-white-yellow-18-holes",
+  "name": "The Glen – White / Yellow",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    7,
+    17,
+    3,
+    1,
+    15,
+    5,
+    11,
+    10,
+    14,
+    2,
+    16,
+    6,
+    18,
+    8,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        372,
+        366,
+        180,
+        386,
+        536,
+        375,
+        425,
+        204,
+        346,
+        341,
+        458,
+        148,
+        365,
+        473,
+        190,
+        415,
+        363
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        330,
+        361,
+        343,
+        178,
+        368,
+        488,
+        364,
+        409,
+        200,
+        344,
+        336,
+        448,
+        136,
+        333,
+        467,
+        186,
+        394,
+        363
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 122,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "gb-thornton-golf-club-main",
+  "name": "Thornton — 18 Holes",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    14,
+    6,
+    2,
+    12,
+    16,
+    4,
+    18,
+    13,
+    11,
+    1,
+    9,
+    3,
+    5,
+    17,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        402,
+        207,
+        405,
+        428,
+        477,
+        186,
+        397,
+        130,
+        399,
+        401,
+        421,
+        530,
+        196,
+        355,
+        243,
+        286,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 123,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.0,
+          "slopeRating": 132,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        336,
+        366,
+        195,
+        388,
+        413,
+        456,
+        170,
+        387,
+        120,
+        333,
+        384,
+        410,
+        498,
+        178,
+        348,
+        228,
+        268,
+        381
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "group": "men"
+        },
+        {
+          "courseRating": 73.5,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        322,
+        304,
+        150,
+        377,
+        355,
+        414,
+        156,
+        363,
+        116,
+        313,
+        323,
+        324,
+        410,
+        156,
+        309,
+        206,
+        248,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.2,
+          "slopeRating": 113,
+          "group": "men"
+        },
+        {
+          "courseRating": 70.0,
+          "slopeRating": 119,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

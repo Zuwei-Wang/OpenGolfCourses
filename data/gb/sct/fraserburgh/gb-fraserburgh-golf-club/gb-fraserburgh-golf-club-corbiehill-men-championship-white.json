@@ -1,0 +1,109 @@
+{
+  "id": "gb-fraserburgh-golf-club-corbiehill-men-championship-white",
+  "name": "Corbiehill – Men Championship / White",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    3,
+    17,
+    15,
+    11,
+    7,
+    1,
+    18,
+    2,
+    8,
+    14,
+    16,
+    12,
+    4,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        434,
+        391,
+        331,
+        328,
+        183,
+        529,
+        165,
+        372,
+        458,
+        332,
+        357,
+        389,
+        341,
+        198,
+        508,
+        402,
+        189,
+        435
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        434,
+        391,
+        331,
+        328,
+        183,
+        529,
+        165,
+        372,
+        458,
+        332,
+        357,
+        389,
+        341,
+        198,
+        508,
+        378,
+        189,
+        435
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

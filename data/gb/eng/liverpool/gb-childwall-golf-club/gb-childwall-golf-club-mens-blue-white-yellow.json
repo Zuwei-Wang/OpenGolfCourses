@@ -1,0 +1,142 @@
+{
+  "id": "gb-childwall-golf-club-mens-blue-white-yellow",
+  "name": "Mens Blue / White / Yellow",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    12,
+    4,
+    18,
+    16,
+    10,
+    14,
+    1,
+    9,
+    15,
+    3,
+    13,
+    17,
+    5,
+    11,
+    2,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        401,
+        510,
+        176,
+        392,
+        315,
+        174,
+        360,
+        505,
+        429,
+        538,
+        331,
+        385,
+        155,
+        491,
+        406,
+        159,
+        417,
+        424
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 128,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        390,
+        496,
+        168,
+        373,
+        306,
+        166,
+        353,
+        495,
+        418,
+        523,
+        323,
+        375,
+        145,
+        484,
+        393,
+        135,
+        411,
+        409
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        373,
+        484,
+        157,
+        366,
+        299,
+        171,
+        335,
+        479,
+        414,
+        511,
+        310,
+        370,
+        140,
+        478,
+        382,
+        134,
+        396,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

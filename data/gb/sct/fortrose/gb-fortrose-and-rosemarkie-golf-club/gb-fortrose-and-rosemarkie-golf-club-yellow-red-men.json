@@ -1,0 +1,110 @@
+{
+  "id": "gb-fortrose-and-rosemarkie-golf-club-yellow-red-men",
+  "name": "Fortrose & Rosemarkie – Yellow / Red – Gents",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    7,
+    1,
+    17,
+    15,
+    13,
+    5,
+    9,
+    12,
+    6,
+    2,
+    8,
+    18,
+    16,
+    14,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        320,
+        401,
+        298,
+        456,
+        122,
+        416,
+        270,
+        376,
+        191,
+        313,
+        347,
+        380,
+        300,
+        249,
+        285,
+        329,
+        347,
+        194
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 118,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        390,
+        283,
+        448,
+        107,
+        411,
+        241,
+        364,
+        181,
+        309,
+        326,
+        365,
+        249,
+        237,
+        277,
+        322,
+        333,
+        190
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 115,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

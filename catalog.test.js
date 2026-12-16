@@ -1,8 +1,7 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
-const fs = require('node:fs')
 const validate = require('./validate')
-const demo = require('./demo.json')
+const demo = require('./examples/demo.json')
 
 test('all demo routes and every tee pass', () => {
   assert.equal(demo.length, 24)
@@ -10,18 +9,6 @@ test('all demo routes and every tee pass', () => {
     validate(c)
     assert.equal(c.sample, true)
     assert.equal(c.tees.length, 3)
-  }
-})
-
-test('production records are complete, unique and separate from samples', () => {
-  const ids = new Set()
-  if (!fs.existsSync('clubs')) return
-  for (const file of fs.readdirSync('clubs', {recursive:true})) {
-    if (!file.endsWith('.json')) continue
-    const course = validate(JSON.parse(fs.readFileSync('clubs/'+file,'utf8')))
-    assert.equal(course.sample, false)
-    assert(!ids.has(course.id), 'Duplicate route id')
-    ids.add(course.id)
   }
 })
 

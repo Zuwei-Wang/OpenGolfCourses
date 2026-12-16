@@ -1,0 +1,142 @@
+{
+  "id": "gb-huddersfield-golf-club-summer-white-yellow",
+  "name": "Summer - White / Yellow (M)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    17,
+    13,
+    1,
+    7,
+    15,
+    11,
+    3,
+    16,
+    12,
+    2,
+    8,
+    14,
+    6,
+    4,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        472,
+        348,
+        529,
+        188,
+        521,
+        362,
+        374,
+        150,
+        453,
+        310,
+        175,
+        421,
+        205,
+        496,
+        372,
+        443,
+        193,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 143,
+          "group": "men"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 37.1,
+          "slopeRating": 143,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "front9",
+          "group": "men"
+        },
+        {
+          "courseRating": 35.7,
+          "slopeRating": 142,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "back9",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        465,
+        321,
+        494,
+        166,
+        512,
+        350,
+        361,
+        132,
+        442,
+        276,
+        160,
+        407,
+        153,
+        480,
+        364,
+        432,
+        178,
+        479
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 140,
+          "group": "men"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.4,
+          "slopeRating": 140,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "front9",
+          "group": "men"
+        },
+        {
+          "courseRating": 35.0,
+          "slopeRating": 139,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "back9",
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

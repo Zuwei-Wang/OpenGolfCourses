@@ -1,0 +1,142 @@
+{
+  "id": "gb-barnham-broom-golf-club-steel-men",
+  "name": "The Steel Course – Men",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    13,
+    11,
+    5,
+    1,
+    17,
+    9,
+    3,
+    12,
+    6,
+    10,
+    16,
+    8,
+    2,
+    18,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue (Men)",
+      "color": "blue",
+      "yards": [
+        491,
+        377,
+        218,
+        396,
+        438,
+        539,
+        136,
+        380,
+        413,
+        475,
+        413,
+        174,
+        466,
+        406,
+        403,
+        154,
+        386,
+        424
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 123,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow (Men)",
+      "color": "yellow",
+      "yards": [
+        480,
+        344,
+        188,
+        364,
+        385,
+        514,
+        130,
+        375,
+        402,
+        456,
+        394,
+        165,
+        457,
+        379,
+        379,
+        143,
+        369,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red (Men)",
+      "color": "red",
+      "yards": [
+        409,
+        327,
+        172,
+        353,
+        376,
+        501,
+        125,
+        341,
+        391,
+        444,
+        387,
+        152,
+        425,
+        360,
+        369,
+        130,
+        347,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

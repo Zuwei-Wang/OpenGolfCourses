@@ -1,0 +1,76 @@
+{
+  "id": "gb-denbigh-golf-club-white-back-nine",
+  "name": "White and Yellow Back Nine",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    7,
+    1,
+    5,
+    8,
+    3,
+    9,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        335,
+        385,
+        544,
+        122,
+        234,
+        271,
+        376,
+        353
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.6,
+          "slopeRating": 119,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        323,
+        319,
+        364,
+        495,
+        121,
+        226,
+        262,
+        372,
+        335
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.2,
+          "slopeRating": 118,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "code": "ug",
+  "name": {
+    "en": "Uganda",
+    "zh": "乌干达",
+    "ja": "ウガンダ"
+  },
+  "regions": {
+    "101": {
+      "en": "Kalangala"
+    },
+    "102": {
+      "en": "Kampala"
+    },
+    "103": {
+      "en": "Kiboga"
+    },
+    "104": {
+      "en": "Luwero"
+    },
+    "105": {
+      "en": "Masaka"
+    },
+    "106": {
+      "en": "Mpigi"
+    },
+    "107": {
+      "en": "Mubende"
+    },
+    "108": {
+      "en": "Mukono"
+    },
+    "109": {
+      "en": "Nakasongola"
+    },
+    "110": {
+      "en": "Rakai"
+    },
+    "111": {
+      "en": "Sembabule"
+    },
+    "112": {
+      "en": "Kayunga"
+    },
+    "113": {
+      "en": "Wakiso"
+    },
+    "114": {
+      "en": "Lyantonde"
+    },
+    "115": {
+      "en": "Mityana"
+    },
+    "116": {
+      "en": "Nakaseke"
+    },
+    "117": {
+      "en": "Buikwe"
+    },
+    "118": {
+      "en": "Bukomansibi"
+    },
+    "119": {
+      "en": "Butambala"
+    },
+    "120": {
+      "en": "Buvuma"
+    },
+    "121": {
+      "en": "Gomba"
+    },
+    "122": {
+      "en": "Kalungu"
+    },
+    "123": {
+      "en": "Kyankwanzi"
+    },
+    "124": {
+      "en": "Lwengo"
+    },
+    "125": {
+      "en": "Kyotera"
+    },
+    "126": {
+      "en": "Kasanda"
+    },
+    "201": {
+      "en": "Bugiri"
+    },
+    "202": {
+      "en": "Busia"
+    },
+    "203": {
+      "en": "Iganga"
+    },
+    "204": {
+      "en": "Jinja"
+    },
+    "205": {
+      "en": "Kamuli"
+    },
+    "206": {
+      "en": "Kapchorwa"
+    },
+    "207": {
+      "en": "Katakwi"
+    },
+    "208": {
+      "en": "Kumi"
+    },
+    "209": {
+      "en": "Mbale"
+    },
+    "210": {
+      "en": "Pallisa"
+    },
+    "211": {
+      "en": "Soroti"
+    },
+    "212": {
+      "en": "Tororo"
+    },
+    "213": {
+      "en": "Kaberamaido"
+    },
+    "214": {
+      "en": "Mayuge"
+    },
+    "215": {
+      "en": "Sironko"
+    },
+    "216": {
+      "en": "Amuria"
+    },
+    "217": {
+      "en": "Budaka"
+    },
+    "218": {
+      "en": "Bududa"
+    },
+    "219": {
+      "en": "Bukedea"
+    },
+    "220": {
+      "en": "Bukwo"
+    },
+    "221": {
+      "en": "Butaleja"
+    },
+    "222": {
+      "en": "Kaliro"
+    },
+    "223": {
+      "en": "Manafwa"
+    },
+    "224": {
+      "en": "Namutumba"
+    },
+    "225": {
+      "en": "Bulambuli"
+    },
+    "226": {
+      "en": "Buyende"
+    },
+    "227": {
+      "en": "Kibuku"
+    },
+    "228": {
+      "en": "Kween"
+    },
+    "229": {
+      "en": "Luuka"
+    },
+    "230": {
+      "en": "Namayingo"
+    },
+    "231": {
+      "en": "Ngora"
+    },
+    "232": {
+      "en": "Serere"
+    },
+    "233": {
+      "en": "Butebo"
+    },
+    "234": {
+      "en": "Namisindwa"
+    },
+    "235": {
+      "en": "Bugweri"
+    },
+    "236": {
+      "en": "Kapelebyong"
+    },
+    "237": {
+      "en": "Kalaki"
+    },
+    "301": {
+      "en": "Adjumani"
+    },
+    "302": {
+      "en": "Apac"
+    },
+    "303": {
+      "en": "Arua"
+    },
+    "304": {
+      "en": "Gulu"
+    },
+    "305": {
+      "en": "Kitgum"
+    },
+    "306": {
+      "en": "Kotido"
+    },
+    "307": {
+      "en": "Lira"
+    },
+    "308": {
+      "en": "Moroto"
+    },
+    "309": {
+      "en": "Moyo"
+    },
+    "310": {
+      "en": "Nebbi"
+    },
+    "311": {
+      "en": "Nakapiripirit"
+    },
+    "312": {
+      "en": "Pader"
+    },
+    "313": {
+      "en": "Yumbe"
+    },
+    "314": {
+      "en": "Abim"
+    },
+    "315": {
+      "en": "Amolatar"
+    },
+    "316": {
+      "en": "Amuru"
+    },
+    "317": {
+      "en": "Dokolo"
+    },
+    "318": {
+      "en": "Kaabong"
+    },
+    "319": {
+      "en": "Koboko"
+    },
+    "320": {
+      "en": "Maracha"
+    },
+    "321": {
+      "en": "Oyam"
+    },
+    "322": {
+      "en": "Agago"
+    },
+    "323": {
+      "en": "Alebtong"
+    },
+    "324": {
+      "en": "Amudat"
+    },
+    "325": {
+      "en": "Kole"
+    },
+    "326": {
+      "en": "Lamwo"
+    },
+    "327": {
+      "en": "Napak"
+    },
+    "328": {
+      "en": "Nwoya"
+    },
+    "329": {
+      "en": "Otuke"
+    },
+    "330": {
+      "en": "Zombo"
+    },
+    "331": {
+      "en": "Omoro"
+    },
+    "332": {
+      "en": "Pakwach"
+    },
+    "333": {
+      "en": "Kwania"
+    },
+    "334": {
+      "en": "Nabilatuk"
+    },
+    "335": {
+      "en": "Karenga"
+    },
+    "336": {
+      "en": "Madi-Okollo"
+    },
+    "337": {
+      "en": "Obongi"
+    },
+    "401": {
+      "en": "Bundibugyo"
+    },
+    "402": {
+      "en": "Bushenyi"
+    },
+    "403": {
+      "en": "Hoima"
+    },
+    "404": {
+      "en": "Kabale"
+    },
+    "405": {
+      "en": "Kabarole"
+    },
+    "406": {
+      "en": "Kasese"
+    },
+    "407": {
+      "en": "Kibaale"
+    },
+    "408": {
+      "en": "Kisoro"
+    },
+    "409": {
+      "en": "Masindi"
+    },
+    "410": {
+      "en": "Mbarara"
+    },
+    "411": {
+      "en": "Ntungamo"
+    },
+    "412": {
+      "en": "Rukungiri"
+    },
+    "413": {
+      "en": "Kamwenge"
+    },
+    "414": {
+      "en": "Kanungu"
+    },
+    "415": {
+      "en": "Kyenjojo"
+    },
+    "416": {
+      "en": "Buliisa"
+    },
+    "417": {
+      "en": "Ibanda"
+    },
+    "418": {
+      "en": "Isingiro"
+    },
+    "419": {
+      "en": "Kiruhura"
+    },
+    "420": {
+      "en": "Buhweju"
+    },
+    "421": {
+      "en": "Kiryandongo"
+    },
+    "422": {
+      "en": "Kyegegwa"
+    },
+    "423": {
+      "en": "Mitooma"
+    },
+    "424": {
+      "en": "Ntoroko"
+    },
+    "425": {
+      "en": "Rubirizi"
+    },
+    "426": {
+      "en": "Sheema"
+    },
+    "427": {
+      "en": "Kagadi"
+    },
+    "428": {
+      "en": "Kakumiro"
+    },
+    "429": {
+      "en": "Rubanda"
+    },
+    "430": {
+      "en": "Bunyangabu"
+    },
+    "431": {
+      "en": "Rukiga"
+    },
+    "432": {
+      "en": "Kikuube"
+    },
+    "433": {
+      "en": "Kazo"
+    },
+    "434": {
+      "en": "Kitagwenda"
+    },
+    "435": {
+      "en": "Rwampara"
+    },
+    "c": {
+      "en": "Central"
+    },
+    "e": {
+      "en": "Eastern"
+    },
+    "n": {
+      "en": "Northern"
+    },
+    "w": {
+      "en": "Western"
+    }
+  }
+}

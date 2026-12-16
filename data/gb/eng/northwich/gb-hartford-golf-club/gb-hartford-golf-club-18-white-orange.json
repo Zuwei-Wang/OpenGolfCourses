@@ -1,0 +1,120 @@
+{
+  "id": "gb-hartford-golf-club-18-white-orange",
+  "name": "Hartford Golf Club – 18 holes – White / Orange",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    1,
+    17,
+    15,
+    5,
+    11,
+    7,
+    3,
+    4,
+    14,
+    2,
+    18,
+    16,
+    6,
+    12,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White Tee",
+      "color": "white",
+      "yards": [
+        482,
+        173,
+        503,
+        255,
+        177,
+        259,
+        187,
+        349,
+        381,
+        399,
+        173,
+        503,
+        255,
+        166,
+        259,
+        187,
+        354,
+        381
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 126,
+          "group": "men"
+        },
+        {
+          "courseRating": 73.7,
+          "slopeRating": 123,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange Tee",
+      "color": "orange",
+      "yards": [
+        400,
+        154,
+        397,
+        236,
+        127,
+        222,
+        160,
+        320,
+        308,
+        343,
+        154,
+        397,
+        236,
+        127,
+        222,
+        160,
+        320,
+        308
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.8,
+          "slopeRating": 116,
+          "group": "men"
+        },
+        {
+          "courseRating": 68.7,
+          "slopeRating": 112,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

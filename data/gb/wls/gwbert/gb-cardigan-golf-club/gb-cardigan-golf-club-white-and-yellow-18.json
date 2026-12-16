@@ -1,0 +1,120 @@
+{
+  "id": "gb-cardigan-golf-club-white-and-yellow-18",
+  "name": "White and Yellow 18",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    6,
+    16,
+    2,
+    14,
+    18,
+    8,
+    12,
+    17,
+    3,
+    5,
+    11,
+    1,
+    9,
+    15,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "group": "men"
+        },
+        {
+          "courseRating": 77.6,
+          "slopeRating": 136,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 120,
+          "group": "men"
+        },
+        {
+          "courseRating": 76.3,
+          "slopeRating": 133,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

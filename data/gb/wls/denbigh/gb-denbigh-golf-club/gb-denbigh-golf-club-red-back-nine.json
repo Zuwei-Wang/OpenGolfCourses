@@ -1,0 +1,57 @@
+{
+  "id": "gb-denbigh-golf-club-red-back-nine",
+  "name": "Red Back Nine",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    1,
+    2,
+    7,
+    9,
+    8,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        315,
+        324,
+        420,
+        114,
+        163,
+        257,
+        369,
+        307
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.1,
+          "slopeRating": 111,
+          "group": "men"
+        },
+        {
+          "courseRating": 35.6,
+          "slopeRating": 114,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

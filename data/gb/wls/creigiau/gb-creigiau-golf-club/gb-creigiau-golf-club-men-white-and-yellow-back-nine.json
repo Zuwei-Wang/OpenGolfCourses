@@ -1,0 +1,76 @@
+{
+  "id": "gb-creigiau-golf-club-men-white-and-yellow-back-nine",
+  "name": "Men White and Yellow Back Nine",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    7,
+    4,
+    1,
+    3,
+    6,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.2,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "gb-elderslie-golf-club-mens-white-yellow-18",
+  "name": "Elderslie — Men — White / Yellow — 18 holes",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    15,
+    7,
+    11,
+    13,
+    1,
+    9,
+    5,
+    12,
+    6,
+    18,
+    10,
+    8,
+    2,
+    14,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        143,
+        317,
+        398,
+        341,
+        329,
+        401,
+        192,
+        336,
+        351,
+        215,
+        304,
+        409,
+        547,
+        402,
+        350,
+        309,
+        439
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        367,
+        132,
+        308,
+        377,
+        332,
+        326,
+        391,
+        182,
+        330,
+        325,
+        206,
+        282,
+        406,
+        523,
+        394,
+        343,
+        301,
+        426
+      ],
+      "ratings": [
+        {
+          "courseRating": 70,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

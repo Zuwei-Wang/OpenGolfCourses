@@ -1,0 +1,76 @@
+{
+  "id": "gb-cradoc-golf-club-women-standard-b9",
+  "name": "Women Standard B9",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    9,
+    2,
+    6,
+    8,
+    1,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 37.2,
+          "slopeRating": 131,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.6,
+          "slopeRating": 129,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

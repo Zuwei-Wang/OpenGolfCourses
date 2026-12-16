@@ -1,0 +1,94 @@
+{
+  "id": "gb-huddersfield-golf-club-winter-red",
+  "name": "Winter - Red (W)",
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    15,
+    13,
+    1,
+    9,
+    5,
+    17,
+    3,
+    10,
+    14,
+    2,
+    16,
+    8,
+    18,
+    4,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        465,
+        258,
+        488,
+        153,
+        424,
+        289,
+        356,
+        124,
+        403,
+        244,
+        149,
+        426,
+        140,
+        301,
+        121,
+        374,
+        144,
+        469
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 134,
+          "group": "women"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 37.8,
+          "slopeRating": 138,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "front9",
+          "group": "women"
+        },
+        {
+          "courseRating": 34.4,
+          "slopeRating": 130,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "back9",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

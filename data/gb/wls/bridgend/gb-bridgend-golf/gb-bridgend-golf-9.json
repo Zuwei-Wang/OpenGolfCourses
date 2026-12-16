@@ -1,0 +1,115 @@
+{
+  "id": "gb-bridgend-golf-9",
+  "name": "9 Holes",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    1,
+    5,
+    2,
+    9,
+    3,
+    6,
+    7,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 28.7,
+          "slopeRating": 93,
+          "group": "men"
+        },
+        {
+          "courseRating": 29.8,
+          "slopeRating": 95,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 28.5,
+          "slopeRating": 91,
+          "group": "men"
+        },
+        {
+          "courseRating": 29.6,
+          "slopeRating": 93,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 25.3,
+          "slopeRating": 75,
+          "group": "men"
+        },
+        {
+          "courseRating": 26.9,
+          "slopeRating": 76,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

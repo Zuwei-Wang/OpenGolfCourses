@@ -1,0 +1,179 @@
+{
+  "id": "gb-bawburgh-golf-club-9-hole-two-rounds",
+  "name": "9 Hole Course – Two Rounds (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    11,
+    7,
+    17,
+    9,
+    1,
+    3,
+    15,
+    14,
+    6,
+    12,
+    8,
+    18,
+    10,
+    2,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        371,
+        141,
+        281,
+        141,
+        507,
+        559,
+        399,
+        386,
+        369,
+        371,
+        141,
+        281,
+        141,
+        507,
+        559,
+        399,
+        386
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 117,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        361,
+        356,
+        134,
+        274,
+        132,
+        498,
+        553,
+        392,
+        378,
+        361,
+        356,
+        134,
+        274,
+        132,
+        498,
+        553,
+        392,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 114,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        355,
+        347,
+        126,
+        266,
+        125,
+        401,
+        547,
+        352,
+        341,
+        355,
+        347,
+        126,
+        266,
+        125,
+        401,
+        547,
+        352,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        233,
+        184,
+        126,
+        204,
+        69,
+        322,
+        419,
+        280,
+        254,
+        233,
+        184,
+        126,
+        204,
+        69,
+        322,
+        419,
+        280,
+        254
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.8,
+          "slopeRating": 93,
+          "group": "men"
+        },
+        {
+          "courseRating": 63.0,
+          "slopeRating": 104,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

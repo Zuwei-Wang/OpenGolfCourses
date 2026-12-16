@@ -1,0 +1,100 @@
+{
+  "id": "gb-cardiff-golf-club-men-back-nine",
+  "name": "Men Back Nine",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    7,
+    1,
+    6,
+    3,
+    5,
+    2,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35,
+          "slopeRating": 135,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.7,
+          "slopeRating": 131,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "purple-b9",
+      "name": "Purple B9",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.8,
+          "slopeRating": 127,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

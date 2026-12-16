@@ -1,0 +1,110 @@
+{
+  "id": "gb-brancepeth-castle-golf-club-ladies-bronze-emerald",
+  "name": "Ladies Bronze / Emerald",
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    15,
+    13,
+    9,
+    1,
+    5,
+    17,
+    3,
+    8,
+    14,
+    10,
+    18,
+    2,
+    12,
+    6,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "color": "green",
+      "yards": [
+        298,
+        85,
+        343,
+        258,
+        133,
+        375,
+        242,
+        231,
+        107,
+        46,
+        292,
+        347,
+        283,
+        210,
+        114,
+        332,
+        235,
+        118
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.4,
+          "slopeRating": 117,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        315,
+        129,
+        418,
+        376,
+        180,
+        508,
+        322,
+        235,
+        182,
+        159,
+        299,
+        456,
+        390,
+        307,
+        133,
+        443,
+        373,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 137,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

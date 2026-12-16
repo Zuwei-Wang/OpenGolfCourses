@@ -1,0 +1,110 @@
+{
+  "id": "gb-hazlehead-golf-courses-pines-men-white-yellow",
+  "name": "Pines — Men — White / Yellow",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    18,
+    2,
+    6,
+    4,
+    16,
+    12,
+    8,
+    13,
+    1,
+    5,
+    9,
+    11,
+    3,
+    17,
+    7,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        159,
+        289,
+        182,
+        418,
+        417,
+        407,
+        163,
+        371,
+        317,
+        176,
+        430,
+        480,
+        194,
+        393,
+        422,
+        117,
+        424,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 120,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        153,
+        281,
+        180,
+        414,
+        410,
+        400,
+        157,
+        357,
+        304,
+        162,
+        421,
+        473,
+        186,
+        385,
+        417,
+        111,
+        415,
+        366
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 119,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

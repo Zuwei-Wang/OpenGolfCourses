@@ -1,0 +1,83 @@
+{
+  "id": "gb-hartford-golf-club-18-green",
+  "name": "Hartford Golf Club – 18 holes – Green",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    1,
+    17,
+    15,
+    5,
+    11,
+    7,
+    3,
+    4,
+    14,
+    2,
+    18,
+    16,
+    6,
+    12,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green Tee",
+      "color": "green",
+      "yards": [
+        466,
+        165,
+        488,
+        246,
+        125,
+        247,
+        172,
+        340,
+        353,
+        466,
+        165,
+        488,
+        246,
+        125,
+        247,
+        172,
+        340,
+        353
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 124,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.4,
+          "slopeRating": 120,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

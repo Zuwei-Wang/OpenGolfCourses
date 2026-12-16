@@ -1,0 +1,142 @@
+{
+  "id": "gb-penwortham-golf-club-gents",
+  "name": "Gents — White / Yellow / Orange",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    9,
+    3,
+    1,
+    11,
+    17,
+    7,
+    13,
+    2,
+    10,
+    18,
+    14,
+    8,
+    16,
+    4,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        383,
+        324,
+        177,
+        384,
+        445,
+        480,
+        308,
+        386,
+        160,
+        441,
+        340,
+        122,
+        292,
+        518,
+        141,
+        389,
+        428,
+        150
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        370,
+        319,
+        164,
+        377,
+        428,
+        464,
+        295,
+        374,
+        144,
+        434,
+        328,
+        121,
+        279,
+        512,
+        139,
+        379,
+        416,
+        136
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 123,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        342,
+        306,
+        140,
+        369,
+        387,
+        449,
+        283,
+        332,
+        118,
+        427,
+        318,
+        113,
+        233,
+        468,
+        132,
+        385,
+        405,
+        109
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 115,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

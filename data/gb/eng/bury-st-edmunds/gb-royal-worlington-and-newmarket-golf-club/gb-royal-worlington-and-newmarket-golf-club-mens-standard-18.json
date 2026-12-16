@@ -1,0 +1,142 @@
+{
+  "id": "gb-royal-worlington-and-newmarket-golf-club-mens-standard-18",
+  "name": "Mens - Blue / White / Orange - 18 holes",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    13,
+    5,
+    15,
+    1,
+    17,
+    7,
+    9,
+    12,
+    4,
+    14,
+    6,
+    16,
+    2,
+    18,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue Tees",
+      "color": "blue",
+      "yards": [
+        482,
+        224,
+        362,
+        489,
+        154,
+        463,
+        161,
+        458,
+        328,
+        482,
+        224,
+        362,
+        489,
+        154,
+        463,
+        161,
+        458,
+        328
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 113,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White Tees",
+      "color": "white",
+      "yards": [
+        478,
+        209,
+        344,
+        479,
+        146,
+        435,
+        149,
+        442,
+        301,
+        478,
+        209,
+        344,
+        479,
+        146,
+        435,
+        149,
+        442,
+        301
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 110,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange Tees",
+      "color": "orange",
+      "yards": [
+        477,
+        171,
+        336,
+        437,
+        140,
+        418,
+        135,
+        451,
+        291,
+        477,
+        171,
+        336,
+        437,
+        140,
+        418,
+        135,
+        451,
+        291
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 108,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}
