@@ -1,0 +1,361 @@
+{
+  "id": "gb-sunningdale-golf-club-new-course",
+  "name": "New Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    4,
+    10,
+    12,
+    2,
+    18,
+    14,
+    6,
+    9,
+    1,
+    15,
+    5,
+    11,
+    3,
+    13,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        465,
+        171,
+        409,
+        457,
+        183,
+        515,
+        378,
+        399,
+        461,
+        217,
+        446,
+        396,
+        562,
+        191,
+        431,
+        395,
+        172,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        451,
+        165,
+        395,
+        433,
+        167,
+        485,
+        368,
+        378,
+        424,
+        206,
+        436,
+        385,
+        543,
+        181,
+        404,
+        376,
+        168,
+        469
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        404,
+        152,
+        360,
+        428,
+        162,
+        440,
+        357,
+        369,
+        404,
+        181,
+        431,
+        357,
+        516,
+        159,
+        388,
+        355,
+        156,
+        461
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        404,
+        145,
+        360,
+        428,
+        152,
+        440,
+        346,
+        356,
+        404,
+        181,
+        428,
+        347,
+        510,
+        146,
+        374,
+        345,
+        150,
+        461
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        381,
+        145,
+        359,
+        417,
+        152,
+        432,
+        346,
+        356,
+        371,
+        179,
+        428,
+        347,
+        510,
+        156,
+        374,
+        345,
+        150,
+        386
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        465,
+        171,
+        409,
+        457,
+        183,
+        515,
+        378,
+        399,
+        461,
+        217,
+        446,
+        396,
+        562,
+        191,
+        431,
+        395,
+        172,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        451,
+        165,
+        395,
+        433,
+        167,
+        485,
+        368,
+        378,
+        424,
+        206,
+        436,
+        385,
+        543,
+        181,
+        404,
+        376,
+        168,
+        469
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 151
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        404,
+        152,
+        360,
+        428,
+        162,
+        440,
+        357,
+        369,
+        404,
+        181,
+        431,
+        357,
+        516,
+        159,
+        388,
+        355,
+        156,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "black-ladies",
+      "name": "Black Ladies",
+      "color": "black",
+      "yards": [
+        404,
+        145,
+        360,
+        428,
+        152,
+        440,
+        346,
+        356,
+        404,
+        181,
+        428,
+        347,
+        510,
+        146,
+        374,
+        345,
+        150,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        381,
+        145,
+        359,
+        417,
+        152,
+        432,
+        346,
+        356,
+        371,
+        179,
+        428,
+        347,
+        510,
+        156,
+        374,
+        345,
+        150,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 144
+        }
+      ]
+    }
+  ]
+}

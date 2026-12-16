@@ -1,0 +1,188 @@
+{
+  "id": "gb-stoneham-golf-club-main",
+  "name": "Stoneham Golf Club",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    5,
+    1,
+    13,
+    7,
+    3,
+    17,
+    9,
+    14,
+    2,
+    8,
+    16,
+    10,
+    4,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        504,
+        191,
+        354,
+        458,
+        325,
+        511,
+        228,
+        163,
+        381,
+        189,
+        403,
+        513,
+        271,
+        479,
+        420,
+        132,
+        377,
+        476
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        483,
+        183,
+        336,
+        448,
+        292,
+        480,
+        223,
+        146,
+        334,
+        161,
+        363,
+        492,
+        248,
+        459,
+        409,
+        109,
+        356,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        455,
+        127,
+        290,
+        401,
+        280,
+        465,
+        221,
+        119,
+        258,
+        158,
+        340,
+        392,
+        161,
+        454,
+        376,
+        116,
+        355,
+        403
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

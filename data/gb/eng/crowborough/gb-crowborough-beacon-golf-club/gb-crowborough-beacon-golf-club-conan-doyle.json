@@ -1,0 +1,270 @@
+{
+  "id": "gb-crowborough-beacon-golf-club-conan-doyle",
+  "name": "Conan Doyle",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    15,
+    17,
+    3,
+    11,
+    7,
+    13,
+    5,
+    8,
+    14,
+    2,
+    18,
+    10,
+    6,
+    12,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        410,
+        454,
+        147,
+        373,
+        353,
+        189,
+        513,
+        329,
+        395,
+        495,
+        329,
+        412,
+        141,
+        501,
+        368,
+        341,
+        143,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        380,
+        432,
+        136,
+        348,
+        328,
+        165,
+        499,
+        314,
+        382,
+        482,
+        323,
+        403,
+        129,
+        481,
+        359,
+        331,
+        134,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.3,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.9,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

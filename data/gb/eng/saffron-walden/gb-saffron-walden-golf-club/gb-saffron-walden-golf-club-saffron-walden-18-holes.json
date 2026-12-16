@@ -1,0 +1,171 @@
+{
+  "id": "gb-saffron-walden-golf-club-saffron-walden-18-holes",
+  "name": "Saffron Walden (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    2,
+    12,
+    14,
+    4,
+    8,
+    6,
+    16,
+    11,
+    13,
+    9,
+    5,
+    15,
+    1,
+    7,
+    3,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        368,
+        372,
+        497,
+        354,
+        186,
+        544,
+        197,
+        406,
+        481,
+        505,
+        159,
+        362,
+        438,
+        312,
+        421,
+        364,
+        428,
+        179
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        358,
+        347,
+        489,
+        337,
+        180,
+        535,
+        178,
+        367,
+        475,
+        489,
+        154,
+        352,
+        412,
+        299,
+        409,
+        354,
+        417,
+        158
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        317,
+        409,
+        323,
+        137,
+        492,
+        164,
+        356,
+        421,
+        411,
+        148,
+        333,
+        368,
+        281,
+        396,
+        345,
+        346,
+        140
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        312,
+        317,
+        409,
+        323,
+        137,
+        492,
+        164,
+        356,
+        421,
+        411,
+        148,
+        333,
+        368,
+        281,
+        396,
+        345,
+        346,
+        140
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

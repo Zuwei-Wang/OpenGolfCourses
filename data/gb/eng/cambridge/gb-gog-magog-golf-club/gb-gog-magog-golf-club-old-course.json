@@ -1,0 +1,237 @@
+{
+  "id": "gb-gog-magog-golf-club-old-course",
+  "name": "Old Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    2,
+    12,
+    14,
+    6,
+    10,
+    16,
+    18,
+    7,
+    11,
+    1,
+    13,
+    17,
+    9,
+    3,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        392,
+        364,
+        385,
+        177,
+        340,
+        191,
+        531,
+        483,
+        145,
+        395,
+        378,
+        420,
+        204,
+        500,
+        417,
+        447,
+        160,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        383,
+        359,
+        373,
+        169,
+        324,
+        180,
+        518,
+        473,
+        130,
+        388,
+        369,
+        410,
+        180,
+        485,
+        384,
+        438,
+        160,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        378,
+        305,
+        365,
+        143,
+        298,
+        172,
+        470,
+        413,
+        116,
+        381,
+        320,
+        340,
+        157,
+        462,
+        362,
+        394,
+        154,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        383,
+        359,
+        373,
+        169,
+        324,
+        180,
+        518,
+        473,
+        130,
+        388,
+        369,
+        410,
+        180,
+        485,
+        384,
+        438,
+        160,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        378,
+        305,
+        365,
+        143,
+        298,
+        172,
+        470,
+        413,
+        116,
+        381,
+        320,
+        340,
+        157,
+        462,
+        362,
+        394,
+        154,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

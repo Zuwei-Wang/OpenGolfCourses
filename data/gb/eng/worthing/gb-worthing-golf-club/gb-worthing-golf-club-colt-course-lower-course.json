@@ -1,0 +1,147 @@
+{
+  "id": "gb-worthing-golf-club-colt-course-lower-course",
+  "name": "Colt Course (Lower Course)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    1,
+    12,
+    15,
+    4,
+    6,
+    10,
+    8,
+    18,
+    11,
+    16,
+    2,
+    5,
+    17,
+    3,
+    7,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        461,
+        183,
+        372,
+        427,
+        514,
+        186,
+        502,
+        124,
+        369,
+        279,
+        444,
+        423,
+        168,
+        431,
+        486,
+        400,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        316,
+        445,
+        179,
+        343,
+        414,
+        504,
+        172,
+        486,
+        124,
+        352,
+        257,
+        436,
+        385,
+        154,
+        375,
+        472,
+        389,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        432,
+        168,
+        320,
+        399,
+        466,
+        148,
+        442,
+        123,
+        302,
+        236,
+        407,
+        411,
+        158,
+        357,
+        430,
+        378,
+        322
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

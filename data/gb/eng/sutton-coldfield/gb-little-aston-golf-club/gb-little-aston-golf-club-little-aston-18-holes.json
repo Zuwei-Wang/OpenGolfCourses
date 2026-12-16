@@ -1,0 +1,265 @@
+{
+  "id": "gb-little-aston-golf-club-little-aston-18-holes",
+  "name": "Little Aston (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    7,
+    1,
+    15,
+    9,
+    4,
+    11,
+    18,
+    3,
+    10,
+    6,
+    17,
+    16,
+    2,
+    8,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        387,
+        445,
+        515,
+        312,
+        157,
+        419,
+        359,
+        408,
+        191,
+        439,
+        395,
+        484,
+        182,
+        340,
+        545,
+        419,
+        378,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        387,
+        445,
+        499,
+        312,
+        157,
+        419,
+        359,
+        389,
+        191,
+        426,
+        391,
+        484,
+        176,
+        321,
+        545,
+        397,
+        378,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        377,
+        406,
+        487,
+        311,
+        151,
+        406,
+        342,
+        371,
+        174,
+        422,
+        358,
+        484,
+        156,
+        295,
+        513,
+        373,
+        367,
+        368
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        364,
+        389,
+        441,
+        268,
+        131,
+        384,
+        310,
+        340,
+        140,
+        380,
+        291,
+        440,
+        125,
+        257,
+        468,
+        309,
+        335,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        364,
+        389,
+        441,
+        268,
+        131,
+        384,
+        310,
+        340,
+        140,
+        380,
+        291,
+        440,
+        125,
+        257,
+        468,
+        309,
+        335,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        341,
+        314,
+        441,
+        268,
+        114,
+        359,
+        259,
+        275,
+        140,
+        380,
+        291,
+        374,
+        125,
+        217,
+        423,
+        257,
+        335,
+        252
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        341,
+        314,
+        441,
+        268,
+        114,
+        359,
+        259,
+        275,
+        140,
+        380,
+        291,
+        374,
+        125,
+        217,
+        423,
+        257,
+        335,
+        252
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

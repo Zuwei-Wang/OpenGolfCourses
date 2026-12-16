@@ -1,0 +1,269 @@
+{
+  "id": "gb-blackmoor-golf-club-main",
+  "name": "Blackmoor",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    7,
+    1,
+    5,
+    15,
+    3,
+    11,
+    17,
+    2,
+    6,
+    18,
+    12,
+    14,
+    10,
+    4,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        333,
+        349,
+        386,
+        418,
+        406,
+        196,
+        421,
+        480,
+        145,
+        450,
+        404,
+        128,
+        517,
+        379,
+        199,
+        397,
+        163,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        329,
+        339,
+        369,
+        406,
+        391,
+        181,
+        413,
+        474,
+        136,
+        442,
+        388,
+        124,
+        502,
+        375,
+        190,
+        348,
+        153,
+        391
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        338,
+        358,
+        391,
+        343,
+        174,
+        405,
+        465,
+        120,
+        388,
+        370,
+        117,
+        486,
+        369,
+        184,
+        332,
+        131,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        311,
+        324,
+        298,
+        391,
+        339,
+        170,
+        391,
+        439,
+        115,
+        380,
+        354,
+        108,
+        441,
+        350,
+        167,
+        326,
+        124,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        329,
+        339,
+        369,
+        406,
+        391,
+        181,
+        413,
+        474,
+        136,
+        442,
+        388,
+        124,
+        502,
+        375,
+        190,
+        348,
+        153,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        332,
+        338,
+        358,
+        391,
+        343,
+        174,
+        405,
+        465,
+        120,
+        388,
+        370,
+        117,
+        486,
+        369,
+        184,
+        332,
+        131,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        311,
+        324,
+        298,
+        391,
+        339,
+        170,
+        391,
+        439,
+        115,
+        380,
+        354,
+        108,
+        441,
+        350,
+        167,
+        326,
+        124,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

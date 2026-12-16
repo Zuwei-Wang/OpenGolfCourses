@@ -1,0 +1,267 @@
+{
+  "id": "gb-ipswich-golf-club-purdis-heath-course",
+  "name": "Purdis Heath Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    17,
+    8,
+    1,
+    10,
+    3,
+    11,
+    15,
+    16,
+    4,
+    12,
+    7,
+    2,
+    18,
+    14,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        327,
+        538,
+        158,
+        429,
+        432,
+        187,
+        436,
+        377,
+        304,
+        168,
+        535,
+        363,
+        407,
+        437,
+        138,
+        302,
+        489,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        313,
+        508,
+        151,
+        414,
+        412,
+        173,
+        418,
+        359,
+        293,
+        148,
+        524,
+        348,
+        397,
+        421,
+        135,
+        289,
+        475,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "bronze-ladies",
+      "name": "Bronze Ladies",
+      "color": "bronze",
+      "yards": [
+        313,
+        508,
+        151,
+        414,
+        412,
+        173,
+        418,
+        359,
+        293,
+        148,
+        524,
+        348,
+        397,
+        421,
+        135,
+        289,
+        475,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        291,
+        448,
+        131,
+        394,
+        338,
+        149,
+        355,
+        319,
+        255,
+        118,
+        424,
+        291,
+        353,
+        378,
+        130,
+        273,
+        410,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        291,
+        448,
+        131,
+        394,
+        338,
+        149,
+        355,
+        319,
+        255,
+        118,
+        424,
+        291,
+        353,
+        378,
+        130,
+        273,
+        410,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

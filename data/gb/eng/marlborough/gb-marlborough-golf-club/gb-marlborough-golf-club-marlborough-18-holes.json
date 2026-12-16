@@ -1,0 +1,174 @@
+{
+  "id": "gb-marlborough-golf-club-marlborough-18-holes",
+  "name": "Marlborough (18 holes)",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    5,
+    1,
+    13,
+    7,
+    3,
+    15,
+    11,
+    10,
+    16,
+    8,
+    2,
+    14,
+    4,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        513,
+        149,
+        396,
+        407,
+        199,
+        359,
+        497,
+        195,
+        493,
+        534,
+        346,
+        369,
+        393,
+        181,
+        405,
+        309,
+        186,
+        538
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        501,
+        149,
+        367,
+        395,
+        178,
+        348,
+        492,
+        185,
+        493,
+        525,
+        335,
+        348,
+        384,
+        160,
+        389,
+        292,
+        177,
+        526
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        401,
+        141,
+        357,
+        372,
+        166,
+        325,
+        398,
+        122,
+        400,
+        462,
+        326,
+        319,
+        357,
+        155,
+        340,
+        277,
+        168,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "purple-women",
+      "name": "Purple (Women)",
+      "color": "purple",
+      "yards": [
+        401,
+        141,
+        357,
+        372,
+        166,
+        325,
+        398,
+        122,
+        400,
+        462,
+        326,
+        319,
+        357,
+        155,
+        340,
+        277,
+        168,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

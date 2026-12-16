@@ -1,0 +1,235 @@
+{
+  "id": "gb-royal-ashdown-forest-golf-club-old-course",
+  "name": "Old Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    5,
+    14,
+    3,
+    7,
+    16,
+    1,
+    9,
+    17,
+    10,
+    6,
+    13,
+    2,
+    11,
+    18,
+    4,
+    8,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        384,
+        328,
+        353,
+        510,
+        125,
+        387,
+        495,
+        143,
+        498,
+        249,
+        568,
+        391,
+        202,
+        312,
+        407,
+        486,
+        351
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        308,
+        376,
+        315,
+        341,
+        501,
+        115,
+        374,
+        470,
+        143,
+        479,
+        249,
+        528,
+        365,
+        195,
+        298,
+        376,
+        472,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        286,
+        300,
+        305,
+        325,
+        478,
+        107,
+        328,
+        424,
+        121,
+        385,
+        249,
+        471,
+        299,
+        180,
+        225,
+        312,
+        455,
+        300
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        308,
+        376,
+        315,
+        341,
+        501,
+        115,
+        374,
+        470,
+        143,
+        479,
+        249,
+        528,
+        365,
+        195,
+        298,
+        376,
+        472,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        286,
+        300,
+        305,
+        325,
+        478,
+        107,
+        328,
+        424,
+        121,
+        385,
+        249,
+        471,
+        299,
+        180,
+        225,
+        312,
+        455,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        238,
+        270,
+        227,
+        262,
+        427,
+        91,
+        257,
+        381,
+        101,
+        346,
+        102,
+        377,
+        267,
+        111,
+        203,
+        280,
+        405,
+        236
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "gb-forest-of-arden-hotel-country-club-aylesford-course",
+  "name": "Aylesford Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    12,
+    10,
+    18,
+    16,
+    6,
+    14,
+    4,
+    13,
+    3,
+    11,
+    1,
+    7,
+    5,
+    17,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        377,
+        446,
+        475,
+        184,
+        268,
+        132,
+        330,
+        282,
+        409,
+        151,
+        379,
+        187,
+        387,
+        378,
+        397,
+        165,
+        347,
+        479
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        369,
+        440,
+        469,
+        166,
+        256,
+        123,
+        321,
+        277,
+        378,
+        141,
+        348,
+        180,
+        372,
+        370,
+        393,
+        148,
+        342,
+        473
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        349,
+        434,
+        375,
+        150,
+        235,
+        113,
+        249,
+        261,
+        352,
+        132,
+        303,
+        167,
+        349,
+        358,
+        373,
+        135,
+        313,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

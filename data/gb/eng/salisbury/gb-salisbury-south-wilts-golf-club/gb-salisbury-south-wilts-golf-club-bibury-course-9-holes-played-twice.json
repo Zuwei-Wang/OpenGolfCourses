@@ -1,0 +1,235 @@
+{
+  "id": "gb-salisbury-south-wilts-golf-club-bibury-course-9-holes-played-twice",
+  "name": "Bibury Course (9 holes played twice)",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    18,
+    14,
+    12,
+    6,
+    2,
+    10,
+    8,
+    15,
+    3,
+    17,
+    13,
+    11,
+    5,
+    1,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        131,
+        461,
+        154,
+        311,
+        352,
+        369,
+        448,
+        234,
+        379,
+        131,
+        461,
+        154,
+        311,
+        352,
+        369,
+        448,
+        234,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow-white",
+      "name": "Yellow/White",
+      "color": "yellow",
+      "yards": [
+        122,
+        439,
+        150,
+        297,
+        336,
+        362,
+        433,
+        230,
+        354,
+        131,
+        461,
+        154,
+        311,
+        352,
+        369,
+        448,
+        234,
+        379
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        122,
+        439,
+        150,
+        297,
+        336,
+        362,
+        433,
+        230,
+        354,
+        122,
+        439,
+        150,
+        297,
+        336,
+        362,
+        433,
+        230,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        109,
+        429,
+        145,
+        256,
+        297,
+        356,
+        403,
+        217,
+        366,
+        109,
+        429,
+        145,
+        256,
+        297,
+        356,
+        403,
+        217,
+        366
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.6,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        109,
+        429,
+        145,
+        256,
+        297,
+        356,
+        403,
+        217,
+        366,
+        109,
+        429,
+        145,
+        256,
+        297,
+        356,
+        403,
+        217,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "academy-ladies",
+      "name": "Academy Ladies",
+      "yards": [
+        79,
+        345,
+        92,
+        156,
+        226,
+        231,
+        320,
+        112,
+        242,
+        79,
+        345,
+        92,
+        156,
+        226,
+        231,
+        320,
+        112,
+        242
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 60.2,
+          "slopeRating": 101
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "gb-dartmouth-golf-country-club-dartmouth-9-holes-played-twice",
+  "name": "Dartmouth (9 holes played twice)",
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    5,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    5,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    5,
+    3,
+    17,
+    15,
+    1,
+    13,
+    11,
+    10,
+    8,
+    6,
+    4,
+    18,
+    16,
+    2,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "color": "blue",
+      "yards": [
+        130,
+        314,
+        324,
+        448,
+        130,
+        132,
+        490,
+        165,
+        141,
+        168,
+        369,
+        338,
+        511,
+        128,
+        170,
+        515,
+        175,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-blue",
+      "name": "Red/Blue",
+      "color": "red",
+      "yards": [
+        112,
+        275,
+        282,
+        405,
+        100,
+        113,
+        421,
+        135,
+        133,
+        130,
+        314,
+        324,
+        448,
+        130,
+        132,
+        490,
+        165,
+        141
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red-blue-women",
+      "name": "Red/Blue (Women)",
+      "color": "red",
+      "yards": [
+        112,
+        275,
+        282,
+        405,
+        100,
+        113,
+        421,
+        135,
+        133,
+        130,
+        314,
+        324,
+        448,
+        130,
+        132,
+        490,
+        165,
+        141
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.3,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

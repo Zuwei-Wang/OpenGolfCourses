@@ -1,0 +1,234 @@
+{
+  "id": "gb-felixstowe-ferry-golf-club-martello-course",
+  "name": "Martello Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    11,
+    7,
+    17,
+    1,
+    13,
+    3,
+    15,
+    4,
+    10,
+    18,
+    14,
+    2,
+    8,
+    12,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        428,
+        546,
+        305,
+        328,
+        133,
+        449,
+        491,
+        538,
+        160,
+        487,
+        364,
+        144,
+        336,
+        365,
+        379,
+        204,
+        441,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        428,
+        499,
+        305,
+        328,
+        133,
+        418,
+        491,
+        504,
+        151,
+        487,
+        318,
+        144,
+        336,
+        365,
+        379,
+        204,
+        441,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        424,
+        491,
+        301,
+        324,
+        129,
+        414,
+        487,
+        499,
+        148,
+        481,
+        310,
+        137,
+        327,
+        360,
+        375,
+        194,
+        438,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        411,
+        464,
+        288,
+        307,
+        116,
+        377,
+        394,
+        441,
+        138,
+        453,
+        303,
+        129,
+        298,
+        340,
+        362,
+        184,
+        428,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        424,
+        491,
+        301,
+        324,
+        129,
+        414,
+        487,
+        499,
+        148,
+        481,
+        310,
+        137,
+        327,
+        360,
+        375,
+        194,
+        438,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        411,
+        464,
+        288,
+        307,
+        116,
+        377,
+        394,
+        441,
+        138,
+        453,
+        303,
+        129,
+        298,
+        340,
+        362,
+        184,
+        428,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 140
+        }
+      ]
+    }
+  ]
+}

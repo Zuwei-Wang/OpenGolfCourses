@@ -1,0 +1,238 @@
+{
+  "id": "gb-hawkstone-park-golf-club-hawkstone-course",
+  "name": "Hawkstone Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    15,
+    9,
+    5,
+    13,
+    1,
+    7,
+    17,
+    10,
+    2,
+    18,
+    12,
+    4,
+    14,
+    16,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        402,
+        217,
+        333,
+        367,
+        364,
+        434,
+        482,
+        192,
+        518,
+        438,
+        145,
+        382,
+        485,
+        310,
+        254,
+        383,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        357,
+        378,
+        142,
+        321,
+        360,
+        332,
+        421,
+        477,
+        155,
+        480,
+        395,
+        133,
+        371,
+        477,
+        303,
+        247,
+        369,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        342,
+        354,
+        133,
+        315,
+        357,
+        312,
+        362,
+        423,
+        151,
+        458,
+        399,
+        127,
+        338,
+        410,
+        301,
+        245,
+        310,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        374,
+        402,
+        217,
+        333,
+        367,
+        364,
+        434,
+        482,
+        192,
+        518,
+        438,
+        145,
+        382,
+        485,
+        310,
+        254,
+        383,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.9,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        357,
+        378,
+        142,
+        321,
+        360,
+        332,
+        421,
+        477,
+        155,
+        480,
+        395,
+        133,
+        371,
+        477,
+        303,
+        247,
+        369,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        342,
+        354,
+        133,
+        315,
+        357,
+        312,
+        362,
+        423,
+        151,
+        458,
+        399,
+        127,
+        338,
+        410,
+        301,
+        245,
+        310,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}
