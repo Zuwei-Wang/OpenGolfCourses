@@ -1,0 +1,194 @@
+{
+  "id": "gb-wareham-golf-club-wareham-18-holes",
+  "name": "Wareham (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    13,
+    11,
+    17,
+    9,
+    15,
+    3,
+    5,
+    16,
+    18,
+    2,
+    4,
+    12,
+    10,
+    8,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        365,
+        421,
+        205,
+        180,
+        272,
+        376,
+        300,
+        341,
+        511,
+        304,
+        144,
+        405,
+        353,
+        361,
+        176,
+        385,
+        311,
+        142
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        351,
+        372,
+        198,
+        156,
+        261,
+        363,
+        283,
+        331,
+        472,
+        295,
+        121,
+        357,
+        311,
+        348,
+        170,
+        373,
+        304,
+        125
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        334,
+        342,
+        191,
+        145,
+        250,
+        319,
+        258,
+        323,
+        389,
+        284,
+        108,
+        343,
+        280,
+        339,
+        163,
+        361,
+        297,
+        110
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.8,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        259,
+        259,
+        116,
+        94,
+        118,
+        255,
+        113,
+        271,
+        234,
+        260,
+        78,
+        299,
+        250,
+        265,
+        107,
+        268,
+        257,
+        90
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.1,
+          "slopeRating": 92
+        },
+        {
+          "group": "women",
+          "courseRating": 61.2,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

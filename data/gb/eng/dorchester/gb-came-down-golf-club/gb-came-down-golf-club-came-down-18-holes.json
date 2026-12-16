@@ -1,0 +1,231 @@
+{
+  "id": "gb-came-down-golf-club-came-down-18-holes",
+  "name": "Came Down (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    15,
+    11,
+    3,
+    7,
+    5,
+    13,
+    1,
+    16,
+    6,
+    8,
+    14,
+    12,
+    10,
+    4,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        433,
+        153,
+        275,
+        576,
+        400,
+        229,
+        402,
+        359,
+        408,
+        130,
+        384,
+        187,
+        507,
+        491,
+        174,
+        404,
+        251,
+        443
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        423,
+        144,
+        267,
+        458,
+        361,
+        218,
+        396,
+        326,
+        395,
+        123,
+        372,
+        176,
+        492,
+        480,
+        169,
+        397,
+        250,
+        443
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green-winter",
+      "name": "Green Winter",
+      "color": "green",
+      "yards": [
+        423,
+        144,
+        250,
+        458,
+        361,
+        202,
+        380,
+        326,
+        371,
+        92,
+        372,
+        176,
+        454,
+        480,
+        169,
+        373,
+        250,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        423,
+        125,
+        260,
+        454,
+        360,
+        221,
+        306,
+        302,
+        380,
+        115,
+        363,
+        170,
+        447,
+        397,
+        154,
+        392,
+        248,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        431,
+        134,
+        242,
+        423,
+        340,
+        202,
+        307,
+        286,
+        319,
+        105,
+        362,
+        163,
+        365,
+        398,
+        167,
+        340,
+        250,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

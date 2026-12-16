@@ -1,0 +1,354 @@
+{
+  "id": "gb-boyce-hill-golf-club-boyce-hill-18-holes",
+  "name": "Boyce Hill (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    3,
+    7,
+    1,
+    13,
+    17,
+    15,
+    11,
+    18,
+    16,
+    10,
+    4,
+    6,
+    8,
+    2,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        448,
+        461,
+        210,
+        482,
+        315,
+        337,
+        159,
+        279,
+        319,
+        140,
+        526,
+        383,
+        459,
+        211,
+        412,
+        336,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        379,
+        448,
+        461,
+        210,
+        482,
+        315,
+        337,
+        159,
+        279,
+        319,
+        140,
+        526,
+        383,
+        459,
+        211,
+        412,
+        336,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        367,
+        436,
+        447,
+        198,
+        459,
+        303,
+        331,
+        152,
+        283,
+        281,
+        138,
+        512,
+        373,
+        453,
+        199,
+        394,
+        334,
+        141
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        367,
+        436,
+        447,
+        198,
+        459,
+        303,
+        331,
+        152,
+        283,
+        281,
+        138,
+        512,
+        373,
+        453,
+        199,
+        394,
+        334,
+        141
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        318,
+        420,
+        433,
+        160,
+        472,
+        262,
+        319,
+        140,
+        280,
+        246,
+        131,
+        485,
+        346,
+        390,
+        175,
+        388,
+        238,
+        127
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        318,
+        420,
+        433,
+        160,
+        472,
+        262,
+        319,
+        140,
+        280,
+        246,
+        131,
+        485,
+        346,
+        390,
+        175,
+        388,
+        238,
+        127
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        276,
+        317,
+        294,
+        159,
+        391,
+        199,
+        238,
+        92,
+        222,
+        225,
+        118,
+        408,
+        334,
+        330,
+        150,
+        331,
+        192,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.5,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        276,
+        317,
+        294,
+        159,
+        391,
+        199,
+        238,
+        92,
+        222,
+        225,
+        118,
+        408,
+        334,
+        330,
+        150,
+        331,
+        192,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.7,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        276,
+        317,
+        294,
+        159,
+        391,
+        199,
+        238,
+        92,
+        222,
+        225,
+        118,
+        408,
+        334,
+        330,
+        150,
+        331,
+        192,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

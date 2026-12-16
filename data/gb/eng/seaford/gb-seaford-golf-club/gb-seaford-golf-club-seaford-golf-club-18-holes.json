@@ -1,0 +1,180 @@
+{
+  "id": "gb-seaford-golf-club-seaford-golf-club-18-holes",
+  "name": "Seaford Golf Club (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    15,
+    9,
+    11,
+    5,
+    17,
+    1,
+    7,
+    16,
+    10,
+    18,
+    2,
+    6,
+    12,
+    8,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        436,
+        179,
+        392,
+        418,
+        421,
+        163,
+        446,
+        409,
+        325,
+        370,
+        182,
+        444,
+        416,
+        221,
+        555,
+        398,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        354,
+        426,
+        169,
+        366,
+        383,
+        393,
+        145,
+        441,
+        395,
+        314,
+        363,
+        156,
+        432,
+        407,
+        205,
+        532,
+        388,
+        373
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        338,
+        378,
+        147,
+        348,
+        368,
+        372,
+        143,
+        414,
+        370,
+        274,
+        329,
+        148,
+        383,
+        328,
+        168,
+        471,
+        372,
+        349
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        410,
+        140,
+        294,
+        347,
+        376,
+        138,
+        417,
+        363,
+        271,
+        304,
+        142,
+        394,
+        320,
+        165,
+        437,
+        369,
+        326
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

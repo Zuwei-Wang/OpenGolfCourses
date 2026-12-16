@@ -1,0 +1,246 @@
+{
+  "id": "gb-highwoods-golf-club-highwoods-18-holes",
+  "name": "Highwoods (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    10,
+    14,
+    16,
+    12,
+    18,
+    6,
+    4,
+    17,
+    5,
+    13,
+    3,
+    9,
+    1,
+    11,
+    7,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        380,
+        420,
+        387,
+        306,
+        161,
+        339,
+        145,
+        380,
+        412,
+        158,
+        492,
+        354,
+        418,
+        381,
+        444,
+        215,
+        498,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        365,
+        414,
+        381,
+        297,
+        157,
+        326,
+        142,
+        374,
+        409,
+        151,
+        486,
+        348,
+        413,
+        377,
+        426,
+        201,
+        491,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        340,
+        405,
+        374,
+        280,
+        155,
+        308,
+        125,
+        357,
+        406,
+        146,
+        482,
+        334,
+        405,
+        365,
+        421,
+        190,
+        482,
+        275
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "challenger-course-m-silver",
+      "name": "Challenger Course (M) Silver",
+      "yards": [
+        339,
+        406,
+        355,
+        270,
+        139,
+        295,
+        124,
+        369,
+        400,
+        144,
+        477,
+        342,
+        399,
+        367,
+        417,
+        188,
+        483,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        366,
+        367,
+        266,
+        139,
+        294,
+        120,
+        343,
+        398,
+        142,
+        425,
+        335,
+        395,
+        321,
+        349,
+        162,
+        446,
+        239
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "challenger-course-f-grey",
+      "name": "Challenger Course (F) Grey",
+      "yards": [
+        339,
+        406,
+        355,
+        270,
+        139,
+        295,
+        124,
+        369,
+        400,
+        144,
+        477,
+        342,
+        399,
+        367,
+        417,
+        188,
+        483,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

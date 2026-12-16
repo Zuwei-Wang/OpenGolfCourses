@@ -1,0 +1,140 @@
+{
+  "id": "gb-penn-golf-club-main",
+  "name": "Penn Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    3,
+    15,
+    7,
+    5,
+    17,
+    1,
+    11,
+    12,
+    18,
+    2,
+    16,
+    4,
+    8,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        399,
+        369,
+        371,
+        548,
+        347,
+        397,
+        129,
+        455,
+        211,
+        340,
+        146,
+        400,
+        529,
+        400,
+        383,
+        170,
+        405,
+        454
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

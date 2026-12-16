@@ -1,0 +1,221 @@
+{
+  "id": "gb-bungay-waveney-valley-golf-club-bungay-waveney-valley-18-holes",
+  "name": "Bungay & Waveney Valley (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    5,
+    11,
+    13,
+    3,
+    15,
+    1,
+    9,
+    12,
+    2,
+    16,
+    6,
+    18,
+    14,
+    4,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        336,
+        386,
+        444,
+        152,
+        346,
+        441,
+        172,
+        418,
+        337,
+        354,
+        422,
+        162,
+        425,
+        314,
+        166,
+        390,
+        535,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        320,
+        366,
+        435,
+        152,
+        346,
+        425,
+        172,
+        418,
+        337,
+        354,
+        422,
+        159,
+        417,
+        293,
+        157,
+        390,
+        535,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        315,
+        340,
+        421,
+        142,
+        332,
+        416,
+        163,
+        409,
+        328,
+        344,
+        412,
+        152,
+        404,
+        288,
+        145,
+        378,
+        519,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        315,
+        322,
+        404,
+        129,
+        322,
+        394,
+        152,
+        335,
+        316,
+        337,
+        334,
+        144,
+        385,
+        288,
+        133,
+        309,
+        447,
+        257
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        264,
+        264,
+        384,
+        117,
+        306,
+        290,
+        147,
+        289,
+        225,
+        232,
+        324,
+        119,
+        315,
+        252,
+        127,
+        304,
+        435,
+        202
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.9,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

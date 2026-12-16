@@ -1,0 +1,189 @@
+{
+  "id": "gb-eaton-golf-club-eaton-18-holes",
+  "name": "Eaton (18 holes)",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    1,
+    5,
+    11,
+    3,
+    7,
+    15,
+    13,
+    8,
+    16,
+    6,
+    18,
+    2,
+    10,
+    14,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        477,
+        159,
+        454,
+        416,
+        520,
+        365,
+        190,
+        346,
+        194,
+        359,
+        184,
+        349,
+        157,
+        367,
+        332,
+        506,
+        299,
+        464
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        472,
+        155,
+        446,
+        401,
+        513,
+        359,
+        184,
+        340,
+        184,
+        353,
+        163,
+        343,
+        146,
+        348,
+        324,
+        495,
+        293,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        445,
+        135,
+        409,
+        379,
+        498,
+        340,
+        160,
+        340,
+        162,
+        346,
+        149,
+        323,
+        121,
+        329,
+        317,
+        476,
+        279,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        439,
+        101,
+        415,
+        360,
+        476,
+        328,
+        179,
+        331,
+        156,
+        339,
+        150,
+        324,
+        127,
+        312,
+        309,
+        466,
+        272,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

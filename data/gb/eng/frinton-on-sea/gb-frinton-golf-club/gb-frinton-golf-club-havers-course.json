@@ -1,0 +1,328 @@
+{
+  "id": "gb-frinton-golf-club-havers-course",
+  "name": "The Havers Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    13,
+    9,
+    5,
+    17,
+    7,
+    15,
+    1,
+    4,
+    12,
+    14,
+    18,
+    6,
+    2,
+    16,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        350,
+        446,
+        178,
+        506,
+        385,
+        148,
+        369,
+        162,
+        436,
+        418,
+        494,
+        313,
+        117,
+        416,
+        408,
+        178,
+        490,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        350,
+        446,
+        178,
+        480,
+        385,
+        148,
+        369,
+        162,
+        419,
+        418,
+        474,
+        313,
+        117,
+        387,
+        408,
+        178,
+        490,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        350,
+        446,
+        178,
+        480,
+        360,
+        148,
+        369,
+        162,
+        419,
+        418,
+        474,
+        313,
+        117,
+        387,
+        408,
+        178,
+        490,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        346,
+        436,
+        166,
+        468,
+        347,
+        140,
+        360,
+        154,
+        408,
+        409,
+        464,
+        294,
+        107,
+        375,
+        393,
+        168,
+        484,
+        458
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        341,
+        416,
+        145,
+        460,
+        342,
+        144,
+        342,
+        147,
+        399,
+        398,
+        457,
+        308,
+        81,
+        364,
+        386,
+        160,
+        478,
+        460
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        346,
+        436,
+        166,
+        468,
+        347,
+        140,
+        360,
+        154,
+        408,
+        409,
+        464,
+        294,
+        107,
+        375,
+        393,
+        168,
+        484,
+        458
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        341,
+        416,
+        145,
+        460,
+        342,
+        144,
+        342,
+        147,
+        399,
+        398,
+        457,
+        308,
+        81,
+        364,
+        386,
+        160,
+        478,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        341,
+        392,
+        144,
+        424,
+        337,
+        125,
+        332,
+        135,
+        390,
+        382,
+        420,
+        289,
+        93,
+        348,
+        383,
+        151,
+        435,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        341,
+        392,
+        144,
+        424,
+        337,
+        125,
+        332,
+        135,
+        390,
+        382,
+        420,
+        289,
+        93,
+        348,
+        383,
+        151,
+        435,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}
