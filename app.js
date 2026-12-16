@@ -14,8 +14,8 @@ for(const c of directory){
  c.search=[c.code,...Object.values(c.country),...Object.values(c.city),...Object.values(c.area),
   c.name,c.address,c.district,...c.routes.flatMap(r=>[r.name,...r.tees.map(tee=>tee.name)])].join(' ').toLowerCase()
 }
-const modes={map:['clubs'],clubs:['clubs'],cities:['cities','clubs'],countries:['countries','areas','cities','clubs']}
-let mode='clubs', path=[], limit=24
+const modes={map:['clubs'],clubs:['clubs'],countries:['countries','areas','cities','clubs']}
+let mode='countries', path=[], limit=24
 function render(){
  document.documentElement.lang=locale
  $('#language').value=locale
@@ -65,9 +65,10 @@ function list(){
   if(!groups.has(id)) groups.set(id,[])
   groups.get(id).push(c)
  }
- const heading=mode==='map'?t('map'):path.length?label(path.at(-1),levels[path.length-1]):t(level)
- $('h2').textContent=heading+' ('+groups.size+')'
- $('#more').hidden=!q&&!path.length
+ const heading=path.length?label(path.at(-1),levels[path.length-1]):
+  mode==='map'?t('map'):mode==='clubs'&&!q?t('clubs'):t('courses')
+ $('h2').textContent=heading+' ('+(level==='countries'?matching.length:groups.size)+')'
+ $('#more').hidden=!q&&!path.length&&mode!=='clubs'
  $('#more').textContent=t('back')
  for(const b of document.querySelectorAll('[data-mode]')) b.setAttribute('aria-pressed',b.dataset.mode===mode)
  $('#items').className=level==='clubs'?'results':''
@@ -128,7 +129,12 @@ function browse(next){
 }
 for(const b of document.querySelectorAll('[data-mode]')) b.onclick=()=>browse(b.dataset.mode)
 pending.onchange=()=>{limit=24;list()}
-$('#more').onclick=()=>{if(path.length)path.pop();else field.value='';show()}
+$('#more').onclick=()=>{
+ if(path.length)path.pop()
+ else if(mode==='clubs')return browse('countries')
+ else field.value=''
+ show()
+}
 $('#next').onclick=()=>{
  const previous=limit
  limit+=24
@@ -136,13 +142,18 @@ $('#next').onclick=()=>{
  $('#items').children[previous]?.focus()
 }
 $('#browse').onclick=()=>{pending.checked=false;browse('clubs')}
-$('.brand').onclick=()=>{pending.checked=false;browse('clubs');window.scrollTo(0,0)}
+$('.brand').onclick=()=>{pending.checked=false;browse('countries');window.scrollTo(0,0)}
 $('#language').onchange=e=>{
  locale=e.target.value
  try{localStorage.setItem('ogc-lang',locale)}catch{}
  render()
 }
-field.oninput=()=>{if(mode!=='map')mode='clubs';path=[];limit=24;list()}
+field.oninput=()=>{
+ if(mode!=='map')mode=field.value.trim()?'clubs':'countries'
+ path=[]
+ limit=24
+ list()
+}
 $('form').onsubmit=e=>{e.preventDefault();search()}
 $('.close').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal && (e.offsetX<0||e.offsetY<0||e.offsetX>modal.clientWidth||e.offsetY>modal.clientHeight))modal.close()}
