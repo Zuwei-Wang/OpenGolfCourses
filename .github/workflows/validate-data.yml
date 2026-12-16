@@ -1,0 +1,43 @@
+name: Validate JSON and places
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+concurrency:
+  group: data-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Identify published changes
+        id: changes
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/ci_scope.py "$BASE" | tee -a "$GITHUB_OUTPUT"
+        shell: bash
+      - name: Check documentation diff
+        if: steps.changes.outputs.scope == 'docs'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: git diff --check "$BASE" HEAD
+      - uses: actions/setup-python@v5
+        if: steps.changes.outputs.scope == 'full'
+        with:
+          python-version: '3.13'
+          cache: pip
+      - if: steps.changes.outputs.scope == 'full'
+        run: python -m pip install -r requirements.txt
+      - name: Check JSON schema, IDs, locations and scorecards
+        if: steps.changes.outputs.scope == 'full'
+        run: |
+          python catalog.py
+          python -m unittest test_catalog test_ci_scope

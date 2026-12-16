@@ -51,7 +51,7 @@ Store the revision alongside your deployed database. Keep the old copy available
 - Each route has a name, 1–18 pars, a strokeIndex array and tees. An empty strokeIndex means unknown. A null entry in yards means that hole distance is unknown. Never count it as zero.
 - The ratings array contains group, courseRating and slopeRating for explicitly identified groups. Keep nineHoleRatings and otherRatings separate. A segment is not a full-route rating. A club is complete only if every listed tee option has a group, ratings, yardages and stroke indexes. The complete flag is independent of coordinates.
 - location is optional and reserved for sourced club coordinates. mapPoint can be null, or has latitude, longitude, source and precision. Precision is club or postcode. A postcode centre can be far from an entrance. For nearby queries, filter on latitude/longitude and calculate straight-line distances locally. Retain precision labels.
-- In Swift, add OpenGolfCourses.swift and use an extracted folder URL. Load files off the UI thread. For an existing compatible Decodable model, call `try OpenGolfCourses(folder: folder).load(CatalogClub.self)`. Use `index()` for summaries. Keep IDs and unknown values intact. The repository's CI decodes every card with a sample Swift consumer.
+- In Swift, add OpenGolfCourses.swift and use an extracted folder URL. Load files off the UI thread. For an existing compatible Decodable model, call `try OpenGolfCourses(folder: folder).load(CatalogClub.self)`. Use `index()` for summaries. Keep IDs and unknown values intact. The reader is an optional example. The JSON schema and versioned package define the data contract.
 
 ## SwingPlus files
 

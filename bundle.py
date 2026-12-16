@@ -63,7 +63,7 @@ def write_bundle(site, clubs, courses, native):
         for route in club["routes"]:
             card = {**route, "tees":[]}
             for tee in route["tees"]:
-                # Swift requires a group on every rating. Preserve other facts separately.
+                # Preserve ungrouped ratings separately in the v1 package.
                 item = {**tee, "ratings":[]}
                 for rating in tee["ratings"]:
                     if not rating.get("group") or "segment" in rating:

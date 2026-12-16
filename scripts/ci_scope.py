@@ -6,7 +6,7 @@ import sys
 
 # DATA-LICENSE.md and DEVELOPERS.md ship inside the developer archive.
 DOCS = {"README.md", "AGENTS.md", "CONTRIBUTING.md", ".github/PULL_REQUEST_TEMPLATE.md"}
-WEB = {"index.html", "style.css", "links.png", "app.js", "contribute.js",
+WEB = {"index.html", "style.css", "dumbarnie.jpg", "app.js", "contribute.js",
        "coverage.js", "downloads.js", "explore.js", "locales.js", "tees.js"}
 
 

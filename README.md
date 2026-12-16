@@ -2,7 +2,7 @@
 
 [Browse the directory](https://opengolfcourses.airelane.com) · [Contribute](CONTRIBUTING.md) · [Agent guide](AGENTS.md) · [Languages](#languages) · [Source schema](schema/catalog.json)
 
-A community golf course directory available in the eight interface languages supported by SwingPlus. Look up a club, compare rated tees and download scorecards in JSON, CSV, Excel or SQLite. Confirm current conditions and ratings with the club before use.
+A community golf course directory available in eight languages. Look up a club, compare rated tees and download scorecards in JSON, CSV, Excel or SQLite. Confirm current conditions and ratings with the club before use.
 
 ## Languages
 
@@ -16,7 +16,7 @@ Edit [locales](locales) for interface text and [tee-labels.json](tee-labels.json
 
 Choose all rated data, country, region, city, club, route or tee and rating group. All seven scopes support JSON, CSV, Excel and SQLite. The [developer ZIP](https://opengolfcourses.airelane.com/packages/open-golf-courses-v1.zip) also includes incomplete clubs. See the [offline import and self-hosting guide](DEVELOPERS.md) for SQLite, Swift and GeoJSON.
 
-Select **Map & nearby** to load the online basemap. Click a point or grant location access, then select a radius in kilometres. Results use local straight-line distance. The site does not store or send your position to a golf service. OpenStreetMap receives tile requests for the visible area. When opened via file URLs, only points and distances are available. Postcode centres are approximate and can be filtered out. The optional maintenance script `python scripts/postcodes.py` refreshes the cached GB postcode table using public postcodes only. It does not run during builds.
+The directory opens on a map with a searchable list, including clubs without coordinates. Click a point or grant location access, then select a radius in kilometres. Results use local straight-line distance. The site does not store or send your position to a golf service. OpenStreetMap receives tile requests for the visible area. When opened via file URLs, only points and distances are available. Postcode centres are approximate and can be filtered out. The optional maintenance script `python scripts/postcodes.py` refreshes the cached GB postcode table using public postcodes only. It does not run during builds.
 
 ## Data and contributions
 
@@ -35,7 +35,7 @@ The initial import contains 663 clubs and 2,076 routes. The catalog owner confir
 
 Geographic registries were initialized with [pycountry 26.2.16](https://pypi.org/project/pycountry/26.2.16/) (iso-codes) and Node ICU. The 246 top-level entries follow this project's grouping. Taiwan, Hong Kong and Macao use `cn/tw`, `cn/hk` and `cn/mo`. The UK uses ENG, SCT, WLS and NIR. Other registries can include multiple administrative levels. Only populated locations appear online. [places.py](scripts/places.py) regenerates registry files and can overwrite local labels. [import_catalog.py](scripts/import_catalog.py) is a one-time offline importer for the original GB snapshot into an empty staging directory.
 
-## SwingPlus
+## Optional application exports
 
 From a scorecard, select the route and rating group, then download the .swingcourse file. Open it in SwingPlus. Partial cards are supported. Never use a missing value for handicapping. Read the [field mapping](DEVELOPERS.md#swingplus-files) before importing a batch.
 
@@ -56,12 +56,12 @@ Open [localhost:8000](http://127.0.0.1:8000) or open `dist/index.html` directly 
 
 ## Deployment
 
-Use a pull request against `main`. Branch protection requires an up-to-date branch, the GitHub Actions `build` check and resolved review threads, including for administrators. A sole maintainer can merge without a second reviewer. Force pushes and deletion are disabled.
+Use a pull request against `main`. Branch protection requires an up-to-date branch, the GitHub Actions `build` and `web` checks and resolved review threads, including for administrators. A sole maintainer can merge without a second reviewer. Force pushes and deletion are disabled.
 
-[GitHub Actions](.github/workflows/catalog.yml) cancels obsolete PR runs. The required check always reports a result. [Change detection](scripts/ci_scope.py) selects the work.
+The public JSON schema is independent of any client application. Three workflows share [change detection](scripts/ci_scope.py). Obsolete PR runs are canceled. Documentation outside the developer package only needs a diff check.
 
-- Documentation outside the published site and developer archive gets a Git diff check and no deployment. Changes to DEVELOPERS.md and DATA-LICENSE.md rebuild the package.
-- Interface-only PRs validate the website, catalog and developer package without generating individual CSV, Excel or SQLite downloads. Merging builds and reads back every download before publishing.
-- Data, build, contract and unknown changes get full verification including Swift. Manual runs use the full suite. Set `OGC_EXPORT_WORKERS=4` to parallelize generation and readback locally.
+- [Data](.github/workflows/validate-data.yml) checks JSON, identifiers, geography and scorecards when catalog inputs change.
+- [Website](.github/workflows/validate-web.yml) checks scripts, translations, site assets and the developer package without generating thousands of downloads.
+- [Publication](.github/workflows/deploy.yml) builds the complete site on main, reads back CSV, Excel and SQLite and checks the package before upload. Manual runs also use the full suite. Set `OGC_EXPORT_WORKERS=4` to parallelize generation and readback locally.
 
 The deployment job publishes the tested artifact from a main run only while the site inputs still match main. Artifacts expire after one day. The Cloudflare Pages Direct Upload project is `opengolfcourses`. Set the repository variable `CLOUDFLARE_ACCOUNT_ID` and Actions secret `CLOUDFLARE_API_TOKEN` (Cloudflare Pages Edit for this account). To retry, run the workflow on main. Revert a bad change through a pull request to republish the previous content. The custom domain is `opengolfcourses.airelane.com`.

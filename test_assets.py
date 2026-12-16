@@ -28,6 +28,17 @@ class SiteAssetsTest(unittest.TestCase):
                 self.assertEqual(url, expected.as_posix().removeprefix("dist/"))
                 self.assertEqual((SITE / url).read_bytes(), data)
 
+    def test_directory_controls(self):
+        html = (SITE / "index.html").read_text(encoding="utf8")
+        ids = re.findall(r'\bid="([^"]+)"', html)
+        self.assertEqual(len(ids), len(set(ids)))
+        for key in ("map", "items", "locate", "radius", "here", "language",
+                    "filters", "country", "town", "area", "without", "submit"):
+            self.assertIn(key, ids)
+        self.assertIn('type="search"', html)
+        self.assertIn('src="dumbarnie.jpg"', html)
+        self.assertTrue((SITE / "dumbarnie.jpg").is_file())
+
     def test_returning_browser(self):
         with TemporaryDirectory() as tmp:
             site = Path(tmp)

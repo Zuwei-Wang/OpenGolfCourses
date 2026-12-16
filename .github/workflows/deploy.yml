@@ -1,7 +1,5 @@
-name: Catalog and Pages
+name: Build and publish
 on:
-  pull_request:
-    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -9,18 +7,13 @@ on:
 permissions:
   contents: read
 
-# Superseded PR commits can be canceled. Never interrupt a production upload.
-concurrency:
-  group: catalog-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
-
 jobs:
-  build:
+  package:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
       site: ${{ steps.changes.outputs.site }}
-      publish: ${{ steps.changes.outputs.scope != 'docs' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+      publish: ${{ steps.changes.outputs.scope != 'docs' && github.ref == 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,13 +22,13 @@ jobs:
       - name: Identify published changes
         id: changes
         env:
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          BASE: ${{ github.event.before }}
         run: python3 scripts/ci_scope.py "$BASE" | tee -a "$GITHUB_OUTPUT"
         shell: bash
       - name: Check documentation diff
         if: steps.changes.outputs.scope == 'docs'
         env:
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          BASE: ${{ github.event.before }}
         run: git diff --check "$BASE" HEAD
       - uses: actions/setup-node@v4
         if: steps.changes.outputs.scope != 'docs'
@@ -48,30 +41,15 @@ jobs:
           cache: pip
       - if: steps.changes.outputs.scope != 'docs'
         run: python -m pip install -r requirements.txt
-      - name: Check interface and catalog
-        if: steps.changes.outputs.scope == 'web' && github.event_name == 'pull_request'
-        run: |
-          python build_exports.py --web-check
-          python -m unittest test_assets test_catalog test_languages test_bundle test_swingplus test_ci_scope test_exports.ExportTest.test_web_catalog
-      - name: Build and verify all downloads
-        if: steps.changes.outputs.scope == 'full' || (steps.changes.outputs.scope == 'web' && github.event_name != 'pull_request')
+      - name: Generate and read back all downloads
+        if: steps.changes.outputs.scope != 'docs'
         env:
           OGC_EXPORT_WORKERS: 4
-          SCOPE: ${{ steps.changes.outputs.scope }}
         run: |
-          if [[ "$SCOPE" == full ]]; then
-            swiftc examples/OpenGolfCourses.swift examples/CheckCatalog.swift -o /tmp/check-catalog &
-            compiler=$!
-          fi
           python build_exports.py
           python -m unittest discover
-          if [[ "$SCOPE" == full ]]; then
-            wait "$compiler"
-            unzip -q dist/packages/open-golf-courses-v1.zip -d /tmp/ogc-pack
-            /tmp/check-catalog /tmp/ogc-pack
-          fi
       - uses: actions/upload-artifact@v4
-        if: steps.changes.outputs.scope != 'docs' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: steps.changes.outputs.scope != 'docs' && github.ref == 'refs/heads/main'
         with:
           name: site
           path: dist/
@@ -79,8 +57,8 @@ jobs:
           if-no-files-found: error
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.build.outputs.publish == 'true'
-    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.package.outputs.publish == 'true'
+    needs: package
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency:
@@ -102,7 +80,7 @@ jobs:
         working-directory: current
         run: python3 scripts/ci_scope.py >> "$GITHUB_OUTPUT"
       - name: Publish tested site to Cloudflare Pages
-        if: steps.head.outputs.site == needs.build.outputs.site
+        if: steps.head.outputs.site == needs.package.outputs.site
         uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

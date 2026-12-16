@@ -46,9 +46,9 @@ git diff --check
 git status --short
 ```
 
-- Compare club, route and rated tee counts before and after. Explain every change. Open the affected club in the built site, confirm the tee, missing fields, units and ratings, then inspect the relevant download. Check the scoped SwingPlus file if the route or ratings changed.
+- Compare club, route and rated tee counts before and after. Explain every change. Open the affected club in the built site, confirm the tee, missing fields, units and ratings, then inspect the relevant download. Treat application-specific files as optional derivatives of the catalog.
 - Review the diff and any untracked JSON. Stage only intended files if requested and inspect `git diff --cached`. Keep generated files and local inputs out of version control. Do not weaken validation to make a record pass.
-- Report affected IDs, old and new values, public evidence, reuse basis, review date, checks run, failures and remaining gaps. Distinguish local checks from the Swift check in CI. Never claim a check ran if it was skipped.
+- Report affected IDs, old and new values, public evidence, reuse basis, review date, checks run, failures and remaining gaps. Never claim a check ran if it was skipped.
 - Obtain authorization before publishing, opening issues or merging. A merge to main triggers production deployment. Stop on unresolved validation failures.
 
 ## Interface and documentation changes
