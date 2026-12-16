@@ -1,0 +1,235 @@
+{
+  "id": "gb-ealing-golf-club-main",
+  "name": "Ealing",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    13,
+    5,
+    1,
+    11,
+    7,
+    17,
+    14,
+    16,
+    8,
+    2,
+    6,
+    12,
+    4,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        435,
+        391,
+        210,
+        308,
+        220,
+        456,
+        507,
+        477,
+        155,
+        333,
+        288,
+        472,
+        429,
+        217,
+        334,
+        385,
+        356,
+        175
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        435,
+        391,
+        210,
+        308,
+        220,
+        456,
+        507,
+        477,
+        155,
+        333,
+        288,
+        472,
+        429,
+        217,
+        334,
+        385,
+        356,
+        175
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        429,
+        374,
+        183,
+        292,
+        195,
+        443,
+        489,
+        450,
+        150,
+        325,
+        264,
+        454,
+        406,
+        215,
+        325,
+        373,
+        329,
+        155
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        429,
+        374,
+        183,
+        292,
+        195,
+        443,
+        489,
+        450,
+        150,
+        325,
+        264,
+        454,
+        406,
+        215,
+        325,
+        373,
+        329,
+        155
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        419,
+        340,
+        175,
+        283,
+        184,
+        434,
+        472,
+        396,
+        145,
+        323,
+        249,
+        443,
+        389,
+        209,
+        289,
+        362,
+        309,
+        107
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        419,
+        340,
+        175,
+        283,
+        184,
+        434,
+        472,
+        396,
+        145,
+        323,
+        249,
+        443,
+        389,
+        209,
+        289,
+        362,
+        309,
+        107
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

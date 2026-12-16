@@ -1,0 +1,203 @@
+{
+  "id": "gb-thorndon-park-golf-club-thorndon-park-18-holes",
+  "name": "Thorndon Park (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    3,
+    9,
+    15,
+    17,
+    5,
+    1,
+    11,
+    6,
+    12,
+    18,
+    2,
+    10,
+    14,
+    16,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        420,
+        171,
+        404,
+        377,
+        141,
+        332,
+        389,
+        422,
+        511,
+        404,
+        513,
+        156,
+        394,
+        378,
+        179,
+        488,
+        415,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        400,
+        158,
+        391,
+        365,
+        127,
+        320,
+        381,
+        414,
+        507,
+        392,
+        485,
+        149,
+        377,
+        356,
+        163,
+        477,
+        365,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        349,
+        141,
+        383,
+        347,
+        115,
+        299,
+        358,
+        406,
+        425,
+        386,
+        425,
+        131,
+        333,
+        295,
+        119,
+        421,
+        293,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.9,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "green-w",
+      "name": "Green (W)",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

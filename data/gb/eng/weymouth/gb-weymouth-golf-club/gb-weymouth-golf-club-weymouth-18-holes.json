@@ -1,0 +1,190 @@
+{
+  "id": "gb-weymouth-golf-club-weymouth-18-holes",
+  "name": "Weymouth (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    9,
+    17,
+    11,
+    1,
+    13,
+    7,
+    3,
+    18,
+    12,
+    2,
+    6,
+    16,
+    14,
+    4,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        311,
+        373,
+        399,
+        332,
+        167,
+        381,
+        375,
+        182,
+        522,
+        152,
+        319,
+        428,
+        326,
+        320,
+        161,
+        598,
+        315,
+        411
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        300,
+        357,
+        382,
+        309,
+        150,
+        370,
+        360,
+        171,
+        513,
+        149,
+        302,
+        419,
+        317,
+        296,
+        133,
+        533,
+        296,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold/Blue",
+      "color": "gold",
+      "yards": [
+        300,
+        347,
+        382,
+        309,
+        141,
+        360,
+        360,
+        161,
+        455,
+        149,
+        293,
+        419,
+        317,
+        296,
+        133,
+        487,
+        232,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        289,
+        347,
+        374,
+        288,
+        141,
+        360,
+        351,
+        161,
+        455,
+        142,
+        293,
+        416,
+        305,
+        292,
+        113,
+        487,
+        232,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

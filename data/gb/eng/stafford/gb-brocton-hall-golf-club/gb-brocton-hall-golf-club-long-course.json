@@ -1,0 +1,172 @@
+{
+  "id": "gb-brocton-hall-golf-club-long-course",
+  "name": "Long Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    14,
+    12,
+    8,
+    2,
+    16,
+    18,
+    6,
+    15,
+    7,
+    1,
+    13,
+    3,
+    11,
+    5,
+    9,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        436,
+        129,
+        300,
+        411,
+        474,
+        291,
+        299,
+        187,
+        324,
+        424,
+        458,
+        338,
+        444,
+        362,
+        385,
+        171,
+        306
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        310,
+        410,
+        117,
+        293,
+        385,
+        450,
+        276,
+        293,
+        180,
+        276,
+        407,
+        455,
+        328,
+        432,
+        352,
+        368,
+        160,
+        297
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        327,
+        436,
+        129,
+        300,
+        411,
+        474,
+        291,
+        299,
+        187,
+        324,
+        386,
+        458,
+        310,
+        444,
+        362,
+        385,
+        171,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        310,
+        410,
+        117,
+        293,
+        385,
+        450,
+        276,
+        293,
+        180,
+        276,
+        386,
+        455,
+        310,
+        432,
+        352,
+        368,
+        160,
+        297
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

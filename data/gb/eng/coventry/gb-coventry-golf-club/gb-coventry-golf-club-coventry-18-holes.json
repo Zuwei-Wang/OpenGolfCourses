@@ -1,0 +1,141 @@
+{
+  "id": "gb-coventry-golf-club-coventry-18-holes",
+  "name": "Coventry (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    14,
+    2,
+    16,
+    4,
+    18,
+    8,
+    10,
+    13,
+    3,
+    15,
+    17,
+    1,
+    5,
+    11,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        482,
+        404,
+        330,
+        365,
+        179,
+        532,
+        148,
+        370,
+        327,
+        483,
+        392,
+        354,
+        498,
+        402,
+        219,
+        543,
+        191,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

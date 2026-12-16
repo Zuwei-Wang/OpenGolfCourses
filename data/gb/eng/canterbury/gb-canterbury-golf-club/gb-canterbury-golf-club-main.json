@@ -1,0 +1,135 @@
+{
+  "id": "gb-canterbury-golf-club-main",
+  "name": "Canterbury",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    14,
+    12,
+    2,
+    16,
+    4,
+    6,
+    18,
+    10,
+    5,
+    11,
+    1,
+    13,
+    17,
+    3,
+    7,
+    9,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        472,
+        166,
+        385,
+        376,
+        155,
+        385,
+        540,
+        140,
+        499,
+        453,
+        180,
+        365,
+        380,
+        321,
+        392,
+        378,
+        195,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        417,
+        139,
+        313,
+        314,
+        145,
+        313,
+        434,
+        128,
+        404,
+        375,
+        161,
+        357,
+        331,
+        255,
+        351,
+        363,
+        145,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

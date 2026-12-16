@@ -1,0 +1,151 @@
+{
+  "id": "gb-thornbury-golf-centre-marlwood-course",
+  "name": "The Marlwood Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    4,
+    12,
+    6,
+    14,
+    16,
+    8,
+    2,
+    3,
+    17,
+    13,
+    1,
+    15,
+    9,
+    11,
+    5,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        504,
+        158,
+        353,
+        376,
+        357,
+        142,
+        296,
+        394,
+        448,
+        420,
+        316,
+        162,
+        440,
+        168,
+        482,
+        355,
+        378,
+        516
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        484,
+        139,
+        330,
+        352,
+        333,
+        135,
+        306,
+        368,
+        400,
+        392,
+        291,
+        130,
+        413,
+        158,
+        472,
+        325,
+        354,
+        500
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        461,
+        121,
+        301,
+        295,
+        284,
+        113,
+        278,
+        335,
+        379,
+        362,
+        256,
+        101,
+        391,
+        133,
+        460,
+        301,
+        322,
+        444
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "gb-handsworth-golf-club-handsworth-18-holes",
+  "name": "Handsworth (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    13,
+    17,
+    5,
+    15,
+    11,
+    7,
+    1,
+    12,
+    10,
+    4,
+    14,
+    2,
+    6,
+    8,
+    16,
+    18
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "gold-w",
+      "name": "Gold (W)",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        337,
+        339,
+        384,
+        137,
+        457,
+        133,
+        367,
+        413,
+        408,
+        392,
+        376,
+        414,
+        179,
+        417,
+        354,
+        352,
+        152,
+        496
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "silver-w",
+      "name": "Silver (W)",
+      "color": "silver",
+      "yards": [
+        337,
+        339,
+        384,
+        137,
+        457,
+        133,
+        367,
+        413,
+        408,
+        392,
+        376,
+        414,
+        179,
+        417,
+        354,
+        352,
+        152,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        327,
+        336,
+        378,
+        132,
+        437,
+        126,
+        360,
+        386,
+        396,
+        378,
+        359,
+        411,
+        166,
+        400,
+        342,
+        340,
+        131,
+        492
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "bronze-w",
+      "name": "Bronze (W)",
+      "color": "bronze",
+      "yards": [
+        327,
+        336,
+        378,
+        132,
+        437,
+        126,
+        360,
+        386,
+        396,
+        378,
+        359,
+        411,
+        166,
+        400,
+        342,
+        340,
+        131,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        320,
+        317,
+        375,
+        129,
+        423,
+        121,
+        352,
+        365,
+        385,
+        346,
+        336,
+        371,
+        155,
+        381,
+        337,
+        311,
+        125,
+        488
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

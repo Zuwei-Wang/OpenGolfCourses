@@ -1,0 +1,83 @@
+{
+  "id": "gb-croham-hurst-golf-club-red-tees",
+  "name": "Red Tees",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    18,
+    16,
+    14,
+    2,
+    12,
+    6,
+    10,
+    15,
+    5,
+    3,
+    17,
+    11,
+    1,
+    7,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        390,
+        372,
+        279,
+        258,
+        127,
+        466,
+        117,
+        470,
+        345,
+        403,
+        158,
+        381,
+        143,
+        357,
+        441,
+        188,
+        278,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

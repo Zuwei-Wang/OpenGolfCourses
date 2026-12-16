@@ -1,0 +1,149 @@
+{
+  "id": "gb-chichester-golf-club-tower-course",
+  "name": "Tower Course",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    17,
+    9,
+    1,
+    15,
+    5,
+    7,
+    13,
+    10,
+    4,
+    8,
+    18,
+    2,
+    16,
+    14,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        130,
+        418,
+        148,
+        303,
+        432,
+        451,
+        343,
+        219,
+        439,
+        408,
+        412,
+        515,
+        284,
+        196,
+        341,
+        320,
+        446,
+        261
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        118,
+        411,
+        145,
+        290,
+        419,
+        443,
+        326,
+        215,
+        431,
+        399,
+        403,
+        504,
+        274,
+        186,
+        333,
+        306,
+        438,
+        257
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        103,
+        291,
+        136,
+        204,
+        276,
+        359,
+        255,
+        205,
+        326,
+        293,
+        259,
+        401,
+        261,
+        175,
+        231,
+        193,
+        236,
+        162
+      ],
+      "ratings": [
+        {
+          "courseRating": 61.8,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 65.7,
+          "slopeRating": 106
+        }
+      ]
+    }
+  ]
+}
