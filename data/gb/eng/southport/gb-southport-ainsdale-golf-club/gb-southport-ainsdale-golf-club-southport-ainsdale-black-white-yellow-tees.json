@@ -1,0 +1,179 @@
+{
+  "id": "gb-southport-ainsdale-golf-club-southport-ainsdale-black-white-yellow-tees",
+  "name": "Southport & Ainsdale (Black/White/Yellow tees)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    3,
+    15,
+    1,
+    9,
+    11,
+    17,
+    5,
+    16,
+    6,
+    2,
+    18,
+    10,
+    12,
+    4,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black-1",
+      "name": "Black 1",
+      "color": "black",
+      "yards": [
+        202,
+        577,
+        450,
+        363,
+        446,
+        415,
+        504,
+        170,
+        531,
+        179,
+        445,
+        437,
+        159,
+        396,
+        342,
+        540,
+        499,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.6,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "black-2",
+      "name": "Black 2",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        202,
+        565,
+        417,
+        363,
+        446,
+        394,
+        484,
+        165,
+        483,
+        179,
+        445,
+        419,
+        159,
+        396,
+        342,
+        529,
+        457,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        183,
+        554,
+        371,
+        316,
+        400,
+        374,
+        473,
+        144,
+        443,
+        156,
+        427,
+        404,
+        148,
+        381,
+        333,
+        514,
+        426,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 79.5,
+          "slopeRating": 154
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "gb-temple-newsam-golf-club-new-course-tees-white-red",
+  "name": "New Course Tees White & Red",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    17,
+    7,
+    1,
+    15,
+    13,
+    9,
+    5,
+    14,
+    4,
+    8,
+    2,
+    18,
+    12,
+    10,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        445,
+        304,
+        150,
+        397,
+        400,
+        147,
+        507,
+        370,
+        422,
+        319,
+        394,
+        417,
+        421,
+        310,
+        161,
+        379,
+        320,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        403,
+        228,
+        128,
+        326,
+        340,
+        125,
+        341,
+        295,
+        383,
+        311,
+        323,
+        359,
+        336,
+        276,
+        124,
+        341,
+        279,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

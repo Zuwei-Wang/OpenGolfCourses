@@ -1,0 +1,174 @@
+{
+  "id": "gb-woodhall-spa-golf-club-hotchkin-course",
+  "name": "Hotchkin Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    3,
+    11,
+    16,
+    1,
+    9,
+    13,
+    5,
+    12,
+    6,
+    18,
+    2,
+    8,
+    14,
+    4,
+    15,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        358,
+        440,
+        413,
+        411,
+        142,
+        525,
+        469,
+        189,
+        583,
+        340,
+        436,
+        170,
+        452,
+        518,
+        320,
+        393,
+        331,
+        534
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        358,
+        409,
+        413,
+        411,
+        142,
+        508,
+        435,
+        189,
+        555,
+        340,
+        436,
+        170,
+        439,
+        486,
+        320,
+        393,
+        331,
+        534
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 151
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        351,
+        399,
+        406,
+        379,
+        138,
+        464,
+        409,
+        184,
+        545,
+        330,
+        404,
+        147,
+        430,
+        455,
+        314,
+        366,
+        317,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        355,
+        367,
+        354,
+        105,
+        409,
+        367,
+        161,
+        461,
+        278,
+        372,
+        123,
+        373,
+        419,
+        288,
+        316,
+        275,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 149
+        }
+      ]
+    }
+  ]
+}

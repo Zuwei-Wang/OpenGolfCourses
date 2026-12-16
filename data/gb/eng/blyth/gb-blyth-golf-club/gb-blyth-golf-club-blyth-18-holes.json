@@ -1,0 +1,141 @@
+{
+  "id": "gb-blyth-golf-club-blyth-18-holes",
+  "name": "Blyth (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    1,
+    11,
+    3,
+    5,
+    17,
+    7,
+    15,
+    8,
+    2,
+    12,
+    14,
+    4,
+    16,
+    18,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        393,
+        338,
+        434,
+        394,
+        539,
+        374,
+        266,
+        362,
+        155,
+        370,
+        410,
+        484,
+        183,
+        371,
+        346,
+        133,
+        381,
+        491
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

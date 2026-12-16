@@ -1,0 +1,144 @@
+{
+  "id": "gb-knaresborough-golf-club-knaresborough-18-holes",
+  "name": "Knaresborough (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    18,
+    8,
+    16,
+    2,
+    14,
+    6,
+    12,
+    5,
+    15,
+    3,
+    7,
+    17,
+    1,
+    13,
+    11,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        412,
+        130,
+        351,
+        161,
+        435,
+        410,
+        534,
+        501,
+        413,
+        182,
+        427,
+        423,
+        268,
+        451,
+        387,
+        548,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        347,
+        393,
+        119,
+        335,
+        147,
+        429,
+        404,
+        513,
+        492,
+        409,
+        169,
+        398,
+        420,
+        256,
+        450,
+        376,
+        513,
+        396
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        387,
+        100,
+        328,
+        142,
+        422,
+        370,
+        341,
+        413,
+        402,
+        162,
+        349,
+        394,
+        241,
+        446,
+        311,
+        460,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "gb-whitby-golf-club-whitby-18-holes-white",
+  "name": "Whitby (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    7,
+    15,
+    9,
+    3,
+    1,
+    13,
+    5,
+    10,
+    2,
+    6,
+    14,
+    12,
+    18,
+    4,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        300,
+        450,
+        339,
+        156,
+        341,
+        398,
+        437,
+        331,
+        332,
+        163,
+        391,
+        334,
+        276,
+        171,
+        243,
+        371,
+        334,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        283,
+        446,
+        335,
+        145,
+        337,
+        385,
+        432,
+        310,
+        316,
+        153,
+        391,
+        312,
+        272,
+        162,
+        240,
+        365,
+        322,
+        469
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        429,
+        324,
+        126,
+        306,
+        382,
+        312,
+        297,
+        274,
+        119,
+        382,
+        297,
+        261,
+        152,
+        236,
+        355,
+        305,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-winter",
+      "name": "Red Winter",
+      "color": "red",
+      "yards": [
+        262,
+        428,
+        303,
+        125,
+        310,
+        365,
+        312,
+        292,
+        308,
+        120,
+        335,
+        260,
+        257,
+        160,
+        245,
+        359,
+        289,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}
