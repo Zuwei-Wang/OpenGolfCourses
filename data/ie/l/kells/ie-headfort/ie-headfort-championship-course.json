@@ -1,0 +1,237 @@
+{
+  "id": "ie-headfort-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    10,
+    14,
+    2,
+    8,
+    16,
+    4,
+    12,
+    9,
+    11,
+    5,
+    1,
+    15,
+    3,
+    17,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        437,
+        523,
+        370,
+        171,
+        435,
+        562,
+        184,
+        418,
+        410,
+        409,
+        177,
+        398,
+        428,
+        556,
+        433,
+        561,
+        195,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.2,
+          "slopeRating": 137,
+          "group": "men",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-championship-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        404,
+        506,
+        350,
+        159,
+        417,
+        551,
+        167,
+        405,
+        363,
+        371,
+        168,
+        376,
+        402,
+        534,
+        417,
+        552,
+        165,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 132,
+          "group": "men",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-championship-course"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        382,
+        491,
+        325,
+        141,
+        397,
+        539,
+        145,
+        382,
+        349,
+        342,
+        154,
+        342,
+        381,
+        510,
+        402,
+        536,
+        143,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-championship-course"
+        },
+        {
+          "courseRating": 78.1,
+          "slopeRating": 142,
+          "group": "women",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-championship-course"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        328,
+        485,
+        319,
+        127,
+        312,
+        509,
+        117,
+        357,
+        321,
+        302,
+        142,
+        338,
+        365,
+        481,
+        372,
+        468,
+        137,
+        363
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-championship-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        308,
+        459,
+        299,
+        114,
+        341,
+        479,
+        102,
+        337,
+        317,
+        289,
+        128,
+        323,
+        316,
+        447,
+        331,
+        410,
+        118,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-championship-course"
+        }
+      ],
+      "strokeIndex": [
+        13,
+        11,
+        3,
+        15,
+        1,
+        5,
+        17,
+        9,
+        7,
+        14,
+        12,
+        2,
+        6,
+        4,
+        10,
+        18,
+        16,
+        8
+      ]
+    }
+  ]
+}

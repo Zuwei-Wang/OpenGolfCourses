@@ -1,0 +1,184 @@
+{
+  "id": "ie-druids-glen-druids-glen",
+  "name": "Druids Glen",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    12,
+    4,
+    6,
+    2,
+    14,
+    18,
+    10,
+    7,
+    13,
+    17,
+    1,
+    15,
+    5,
+    9,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        440,
+        195,
+        335,
+        458,
+        569,
+        462,
+        439,
+        160,
+        386,
+        423,
+        580,
+        163,
+        493,
+        408,
+        451,
+        572,
+        199,
+        481
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.4,
+          "slopeRating": 139,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        421,
+        183,
+        335,
+        444,
+        565,
+        435,
+        386,
+        150,
+        369,
+        400,
+        514,
+        157,
+        463,
+        339,
+        390,
+        538,
+        179,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 134,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        374,
+        167,
+        327,
+        407,
+        508,
+        409,
+        375,
+        140,
+        353,
+        386,
+        452,
+        146,
+        444,
+        302,
+        365,
+        487,
+        113,
+        440
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 127,
+          "group": "men"
+        },
+        {
+          "courseRating": 76.7,
+          "slopeRating": 135,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        119,
+        295,
+        399,
+        418,
+        351,
+        338,
+        118,
+        338,
+        355,
+        383,
+        114,
+        336,
+        280,
+        308,
+        418,
+        106,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 111,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.2,
+          "slopeRating": 125,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

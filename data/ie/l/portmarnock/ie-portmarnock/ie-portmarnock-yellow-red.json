@@ -1,0 +1,264 @@
+{
+  "id": "ie-portmarnock-yellow-red",
+  "name": "Yellow / Red",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    18,
+    12,
+    16,
+    2,
+    8,
+    10,
+    14,
+    7,
+    15,
+    13,
+    1,
+    9,
+    5,
+    17,
+    11,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        427,
+        398,
+        166,
+        283,
+        503,
+        448,
+        540,
+        190,
+        500,
+        417,
+        411,
+        398,
+        474,
+        442,
+        603,
+        184,
+        427,
+        454
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.1,
+          "slopeRating": 141,
+          "group": "men"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 37.1,
+          "slopeRating": 139,
+          "group": "men",
+          "segment": "front9"
+        },
+        {
+          "courseRating": 39.0,
+          "slopeRating": 143,
+          "group": "men",
+          "segment": "back9"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        420,
+        389,
+        151,
+        283,
+        492,
+        441,
+        507,
+        182,
+        492,
+        397,
+        360,
+        377,
+        441,
+        385,
+        583,
+        171,
+        378,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.5,
+          "slopeRating": 135,
+          "group": "men"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.7,
+          "slopeRating": 131,
+          "group": "men",
+          "segment": "front9"
+        },
+        {
+          "courseRating": 37.8,
+          "slopeRating": 139,
+          "group": "men",
+          "segment": "back9"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        413,
+        381,
+        142,
+        269,
+        480,
+        393,
+        498,
+        177,
+        487,
+        381,
+        343,
+        372,
+        435,
+        371,
+        564,
+        157,
+        362,
+        408
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 132,
+          "group": "men"
+        },
+        {
+          "courseRating": 79.9,
+          "slopeRating": 146,
+          "group": "women"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.1,
+          "slopeRating": 125,
+          "group": "men",
+          "segment": "front9"
+        },
+        {
+          "courseRating": 39.7,
+          "slopeRating": 145,
+          "group": "women",
+          "segment": "front9"
+        },
+        {
+          "courseRating": 37.1,
+          "slopeRating": 138,
+          "group": "men",
+          "segment": "back9"
+        },
+        {
+          "courseRating": 40.2,
+          "slopeRating": 147,
+          "group": "women",
+          "segment": "back9"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        386,
+        350,
+        130,
+        256,
+        405,
+        375,
+        411,
+        172,
+        422,
+        376,
+        295,
+        319,
+        386,
+        326,
+        440,
+        133,
+        293,
+        347
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 123,
+          "group": "men"
+        },
+        {
+          "courseRating": 74.6,
+          "slopeRating": 137,
+          "group": "women"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.7,
+          "slopeRating": 118,
+          "group": "men",
+          "segment": "front9"
+        },
+        {
+          "courseRating": 37.2,
+          "slopeRating": 136,
+          "group": "women",
+          "segment": "front9"
+        },
+        {
+          "courseRating": 34.7,
+          "slopeRating": 127,
+          "group": "men",
+          "segment": "back9"
+        },
+        {
+          "courseRating": 37.4,
+          "slopeRating": 137,
+          "group": "women",
+          "segment": "back9"
+        }
+      ]
+    }
+  ]
+}
