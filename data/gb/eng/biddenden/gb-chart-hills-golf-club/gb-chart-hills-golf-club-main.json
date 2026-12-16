@@ -1,0 +1,237 @@
+{
+  "id": "gb-chart-hills-golf-club-main",
+  "name": "Chart Hills",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    16,
+    4,
+    18,
+    12,
+    14,
+    2,
+    8,
+    5,
+    11,
+    17,
+    1,
+    13,
+    3,
+    7,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "yards": [
+        599,
+        459,
+        183,
+        424,
+        511,
+        309,
+        234,
+        439,
+        365,
+        453,
+        215,
+        530,
+        426,
+        407,
+        481,
+        506,
+        147,
+        449
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.2,
+          "slopeRating": 153
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        562,
+        445,
+        165,
+        391,
+        474,
+        289,
+        206,
+        399,
+        350,
+        405,
+        165,
+        487,
+        412,
+        350,
+        409,
+        482,
+        126,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        492,
+        364,
+        133,
+        354,
+        452,
+        274,
+        157,
+        375,
+        304,
+        391,
+        145,
+        451,
+        374,
+        312,
+        379,
+        444,
+        115,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        492,
+        364,
+        133,
+        354,
+        452,
+        274,
+        157,
+        375,
+        304,
+        391,
+        145,
+        451,
+        374,
+        312,
+        379,
+        444,
+        115,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        498,
+        364,
+        111,
+        329,
+        420,
+        230,
+        147,
+        358,
+        276,
+        391,
+        127,
+        412,
+        347,
+        305,
+        363,
+        402,
+        78,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        498,
+        364,
+        111,
+        329,
+        420,
+        230,
+        147,
+        358,
+        276,
+        391,
+        127,
+        412,
+        347,
+        305,
+        363,
+        402,
+        78,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

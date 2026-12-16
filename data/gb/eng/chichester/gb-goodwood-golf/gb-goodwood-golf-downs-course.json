@@ -1,0 +1,179 @@
+{
+  "id": "gb-goodwood-golf-downs-course",
+  "name": "Downs Course",
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    1,
+    9,
+    11,
+    17,
+    3,
+    15,
+    7,
+    4,
+    12,
+    18,
+    16,
+    6,
+    2,
+    10,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        202,
+        445,
+        466,
+        565,
+        355,
+        329,
+        468,
+        185,
+        448,
+        424,
+        543,
+        160,
+        355,
+        487,
+        428,
+        599,
+        204,
+        471
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "brabazon",
+      "name": "Brabazon",
+      "yards": [
+        181,
+        389,
+        426,
+        536,
+        337,
+        326,
+        459,
+        161,
+        426,
+        400,
+        507,
+        154,
+        341,
+        472,
+        392,
+        574,
+        186,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        159,
+        366,
+        396,
+        477,
+        327,
+        304,
+        459,
+        161,
+        418,
+        400,
+        481,
+        143,
+        335,
+        457,
+        376,
+        523,
+        186,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        140,
+        302,
+        357,
+        458,
+        291,
+        242,
+        344,
+        141,
+        384,
+        328,
+        403,
+        129,
+        292,
+        420,
+        321,
+        448,
+        129,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "gb-st-mellion-estate-kernow-course",
+  "name": "Kernow Course",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    7,
+    5,
+    17,
+    1,
+    11,
+    3,
+    9,
+    14,
+    8,
+    12,
+    2,
+    4,
+    18,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        455,
+        476,
+        200,
+        386,
+        172,
+        353,
+        206,
+        541,
+        358,
+        237,
+        332,
+        276,
+        358,
+        174,
+        232,
+        125,
+        396,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        435,
+        464,
+        189,
+        379,
+        147,
+        342,
+        193,
+        526,
+        337,
+        220,
+        319,
+        264,
+        349,
+        142,
+        226,
+        116,
+        348,
+        301
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        401,
+        434,
+        163,
+        377,
+        139,
+        330,
+        159,
+        469,
+        329,
+        190,
+        304,
+        236,
+        339,
+        122,
+        212,
+        105,
+        280,
+        282
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        455,
+        476,
+        200,
+        386,
+        172,
+        353,
+        206,
+        541,
+        358,
+        237,
+        332,
+        276,
+        358,
+        174,
+        232,
+        125,
+        396,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        435,
+        464,
+        189,
+        379,
+        147,
+        342,
+        193,
+        526,
+        337,
+        220,
+        319,
+        264,
+        349,
+        142,
+        226,
+        116,
+        348,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        401,
+        434,
+        163,
+        377,
+        139,
+        330,
+        159,
+        469,
+        329,
+        190,
+        304,
+        236,
+        339,
+        122,
+        212,
+        105,
+        280,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

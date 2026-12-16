@@ -1,0 +1,142 @@
+{
+  "id": "gb-salisbury-south-wilts-golf-club-cathedral-course",
+  "name": "Cathedral Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    9,
+    1,
+    13,
+    11,
+    15,
+    17,
+    5,
+    8,
+    2,
+    6,
+    10,
+    16,
+    4,
+    18,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        432,
+        425,
+        336,
+        416,
+        398,
+        185,
+        509,
+        166,
+        473,
+        519,
+        451,
+        357,
+        157,
+        318,
+        367,
+        491,
+        311,
+        163
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        422,
+        420,
+        330,
+        408,
+        369,
+        171,
+        489,
+        147,
+        460,
+        500,
+        388,
+        345,
+        139,
+        309,
+        367,
+        483,
+        302,
+        148
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        432,
+        413,
+        326,
+        354,
+        346,
+        140,
+        396,
+        147,
+        446,
+        455,
+        376,
+        330,
+        124,
+        288,
+        348,
+        477,
+        284,
+        140
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

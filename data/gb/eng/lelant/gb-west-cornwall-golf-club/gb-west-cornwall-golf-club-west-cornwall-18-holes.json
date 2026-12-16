@@ -1,0 +1,363 @@
+{
+  "id": "gb-west-cornwall-golf-club-west-cornwall-18-holes",
+  "name": "West Cornwall (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    11,
+    9,
+    13,
+    7,
+    5,
+    17,
+    1,
+    8,
+    4,
+    12,
+    16,
+    2,
+    18,
+    6,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white-men",
+      "name": "White Men",
+      "color": "white",
+      "yards": [
+        172,
+        378,
+        336,
+        354,
+        179,
+        355,
+        190,
+        322,
+        405,
+        328,
+        362,
+        518,
+        268,
+        440,
+        136,
+        526,
+        191,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow-men",
+      "name": "Yellow Men",
+      "color": "yellow",
+      "yards": [
+        168,
+        369,
+        335,
+        344,
+        174,
+        334,
+        184,
+        319,
+        398,
+        319,
+        354,
+        481,
+        260,
+        429,
+        131,
+        507,
+        186,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-men",
+      "name": "Red Men",
+      "color": "red",
+      "yards": [
+        164,
+        359,
+        325,
+        340,
+        170,
+        287,
+        138,
+        315,
+        392,
+        269,
+        335,
+        462,
+        248,
+        377,
+        127,
+        455,
+        180,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "black-men",
+      "name": "Black Men",
+      "color": "black",
+      "yards": [
+        158,
+        278,
+        308,
+        234,
+        161,
+        242,
+        130,
+        309,
+        364,
+        190,
+        325,
+        443,
+        149,
+        359,
+        126,
+        358,
+        152,
+        308
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.5,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        172,
+        378,
+        336,
+        354,
+        179,
+        355,
+        190,
+        322,
+        405,
+        328,
+        362,
+        518,
+        268,
+        440,
+        136,
+        526,
+        191,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        168,
+        369,
+        335,
+        344,
+        174,
+        334,
+        184,
+        319,
+        398,
+        319,
+        354,
+        481,
+        260,
+        429,
+        131,
+        507,
+        186,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        164,
+        359,
+        325,
+        340,
+        170,
+        287,
+        138,
+        315,
+        392,
+        269,
+        335,
+        462,
+        248,
+        377,
+        127,
+        455,
+        180,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "black-ladies",
+      "name": "Black Ladies",
+      "color": "black",
+      "yards": [
+        158,
+        278,
+        308,
+        234,
+        161,
+        242,
+        130,
+        309,
+        364,
+        190,
+        325,
+        443,
+        149,
+        359,
+        126,
+        358,
+        152,
+        308
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "winter-league-yellow",
+      "name": "Winter League Yellow",
+      "yards": [
+        168,
+        369,
+        335,
+        344,
+        174,
+        334,
+        184,
+        319,
+        398,
+        190,
+        354,
+        481,
+        260,
+        429,
+        131,
+        507,
+        186,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green-seniors",
+      "name": "Green (Seniors)",
+      "color": "green",
+      "yards": [
+        168,
+        369,
+        335,
+        344,
+        174,
+        334,
+        184,
+        319,
+        364,
+        319,
+        354,
+        481,
+        260,
+        429,
+        131,
+        507,
+        186,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

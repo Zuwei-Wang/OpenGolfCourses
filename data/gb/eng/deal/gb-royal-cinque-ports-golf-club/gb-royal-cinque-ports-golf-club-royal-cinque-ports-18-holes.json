@@ -1,0 +1,295 @@
+{
+  "id": "gb-royal-cinque-ports-golf-club-royal-cinque-ports-18-holes",
+  "name": "Royal Cinque Ports (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    4,
+    18,
+    2,
+    14,
+    6,
+    16,
+    10,
+    11,
+    3,
+    13,
+    5,
+    15,
+    1,
+    7,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        420,
+        434,
+        566,
+        151,
+        600,
+        356,
+        413,
+        169,
+        458,
+        361,
+        402,
+        460,
+        485,
+        219,
+        476,
+        549,
+        394,
+        454
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.9,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        359,
+        395,
+        566,
+        151,
+        545,
+        323,
+        413,
+        169,
+        406,
+        361,
+        402,
+        433,
+        420,
+        219,
+        417,
+        519,
+        361,
+        408
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.3,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "yards": [
+        346,
+        359,
+        510,
+        139,
+        498,
+        291,
+        368,
+        160,
+        386,
+        361,
+        379,
+        413,
+        394,
+        195,
+        409,
+        480,
+        333,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        308,
+        333,
+        423,
+        111,
+        414,
+        249,
+        312,
+        132,
+        352,
+        326,
+        362,
+        391,
+        340,
+        153,
+        373,
+        416,
+        303,
+        337
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        308,
+        289,
+        423,
+        116,
+        411,
+        237,
+        312,
+        132,
+        352,
+        326,
+        322,
+        391,
+        340,
+        163,
+        324,
+        416,
+        303,
+        337
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.5,
+          "slopeRating": 103
+        }
+      ]
+    },
+    {
+      "id": "club-ladies",
+      "name": "Club Ladies",
+      "yards": [
+        346,
+        359,
+        510,
+        139,
+        498,
+        291,
+        368,
+        160,
+        386,
+        361,
+        379,
+        413,
+        394,
+        195,
+        409,
+        480,
+        333,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 78.6,
+          "slopeRating": 150
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        308,
+        333,
+        423,
+        111,
+        414,
+        249,
+        312,
+        132,
+        352,
+        326,
+        362,
+        391,
+        340,
+        153,
+        373,
+        416,
+        303,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        308,
+        289,
+        423,
+        116,
+        411,
+        237,
+        312,
+        132,
+        352,
+        326,
+        322,
+        391,
+        340,
+        163,
+        324,
+        416,
+        303,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.1,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

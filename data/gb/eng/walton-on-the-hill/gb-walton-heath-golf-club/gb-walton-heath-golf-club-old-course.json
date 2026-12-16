@@ -1,0 +1,329 @@
+{
+  "id": "gb-walton-heath-golf-club-old-course",
+  "name": "Old Course",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    17,
+    1,
+    11,
+    7,
+    15,
+    3,
+    13,
+    4,
+    16,
+    14,
+    6,
+    12,
+    2,
+    8,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        235,
+        461,
+        289,
+        519,
+        485,
+        440,
+        190,
+        588,
+        400,
+        442,
+        222,
+        396,
+        529,
+        564,
+        426,
+        535,
+        206,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.4,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        235,
+        451,
+        289,
+        441,
+        391,
+        427,
+        174,
+        494,
+        400,
+        399,
+        189,
+        371,
+        512,
+        510,
+        408,
+        510,
+        181,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        225,
+        438,
+        279,
+        430,
+        381,
+        390,
+        158,
+        476,
+        367,
+        386,
+        168,
+        343,
+        497,
+        485,
+        371,
+        448,
+        155,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        217,
+        425,
+        274,
+        425,
+        333,
+        390,
+        141,
+        418,
+        355,
+        327,
+        132,
+        291,
+        457,
+        469,
+        331,
+        433,
+        141,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        193,
+        420,
+        220,
+        425,
+        329,
+        329,
+        139,
+        414,
+        344,
+        325,
+        128,
+        289,
+        455,
+        414,
+        328,
+        428,
+        113,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        235,
+        451,
+        289,
+        441,
+        391,
+        427,
+        174,
+        494,
+        400,
+        399,
+        189,
+        371,
+        512,
+        510,
+        408,
+        510,
+        181,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        225,
+        438,
+        279,
+        430,
+        381,
+        390,
+        158,
+        476,
+        367,
+        386,
+        168,
+        343,
+        497,
+        485,
+        371,
+        448,
+        155,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        217,
+        425,
+        274,
+        425,
+        333,
+        390,
+        141,
+        418,
+        355,
+        327,
+        132,
+        291,
+        457,
+        469,
+        331,
+        433,
+        141,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        193,
+        420,
+        220,
+        425,
+        329,
+        329,
+        139,
+        414,
+        344,
+        325,
+        128,
+        289,
+        455,
+        414,
+        328,
+        428,
+        113,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

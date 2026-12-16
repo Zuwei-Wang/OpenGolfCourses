@@ -1,0 +1,149 @@
+{
+  "id": "gb-goodwood-golf-park-course",
+  "name": "Park Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    12,
+    10,
+    14,
+    18,
+    6,
+    16,
+    2,
+    9,
+    7,
+    1,
+    17,
+    13,
+    3,
+    15,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        389,
+        200,
+        380,
+        333,
+        482,
+        292,
+        361,
+        178,
+        427,
+        355,
+        192,
+        418,
+        341,
+        493,
+        459,
+        342,
+        389,
+        562
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        380,
+        185,
+        372,
+        330,
+        459,
+        285,
+        352,
+        157,
+        367,
+        339,
+        182,
+        408,
+        330,
+        484,
+        371,
+        309,
+        380,
+        554
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        369,
+        172,
+        327,
+        327,
+        421,
+        252,
+        311,
+        137,
+        345,
+        323,
+        151,
+        316,
+        309,
+        438,
+        352,
+        247,
+        369,
+        445
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "gb-royal-cromer-golf-club-royal-cromer-18-holes",
+  "name": "Royal Cromer (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    15,
+    7,
+    13,
+    1,
+    3,
+    17,
+    11,
+    12,
+    6,
+    16,
+    10,
+    4,
+    2,
+    14,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        425,
+        388,
+        308,
+        454,
+        511,
+        453,
+        407,
+        310,
+        157,
+        539,
+        516,
+        289,
+        182,
+        395,
+        392,
+        316,
+        119,
+        383
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        419,
+        379,
+        291,
+        444,
+        480,
+        437,
+        399,
+        298,
+        148,
+        503,
+        495,
+        282,
+        167,
+        382,
+        379,
+        307,
+        114,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

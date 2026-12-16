@@ -1,0 +1,203 @@
+{
+  "id": "gb-bishop-s-stortford-golf-club-bishop-s-stortford-18-holes",
+  "name": "Bishop's Stortford (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    18,
+    8,
+    2,
+    14,
+    16,
+    12,
+    6,
+    9,
+    1,
+    15,
+    7,
+    17,
+    13,
+    3,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        366,
+        364,
+        478,
+        155,
+        426,
+        500,
+        337,
+        173,
+        346,
+        388,
+        433,
+        473,
+        384,
+        252,
+        170,
+        456,
+        187,
+        405
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        360,
+        358,
+        465,
+        131,
+        415,
+        493,
+        319,
+        155,
+        340,
+        371,
+        418,
+        436,
+        365,
+        243,
+        161,
+        438,
+        170,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        321,
+        339,
+        444,
+        105,
+        398,
+        468,
+        306,
+        130,
+        315,
+        354,
+        399,
+        406,
+        311,
+        234,
+        149,
+        427,
+        146,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        321,
+        339,
+        444,
+        105,
+        398,
+        468,
+        306,
+        130,
+        315,
+        354,
+        399,
+        406,
+        311,
+        234,
+        149,
+        427,
+        146,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        282,
+        274,
+        383,
+        104,
+        322,
+        375,
+        257,
+        110,
+        264,
+        284,
+        326,
+        339,
+        282,
+        163,
+        124,
+        340,
+        114,
+        298
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

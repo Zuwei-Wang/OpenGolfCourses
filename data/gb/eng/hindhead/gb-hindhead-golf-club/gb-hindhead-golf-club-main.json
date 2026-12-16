@@ -1,0 +1,326 @@
+{
+  "id": "gb-hindhead-golf-club-main",
+  "name": "Hindhead",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    7,
+    13,
+    1,
+    15,
+    5,
+    9,
+    3,
+    12,
+    4,
+    8,
+    18,
+    2,
+    16,
+    14,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "navy",
+      "name": "Navy",
+      "yards": [
+        413,
+        456,
+        189,
+        535,
+        383,
+        156,
+        411,
+        196,
+        415,
+        173,
+        430,
+        420,
+        271,
+        386,
+        124,
+        505,
+        406,
+        441
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        400,
+        394,
+        175,
+        525,
+        371,
+        140,
+        386,
+        181,
+        406,
+        167,
+        432,
+        392,
+        247,
+        366,
+        116,
+        467,
+        380,
+        430
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "heather",
+      "name": "Heather",
+      "yards": [
+        374,
+        394,
+        175,
+        525,
+        348,
+        140,
+        386,
+        167,
+        366,
+        167,
+        414,
+        358,
+        247,
+        349,
+        116,
+        428,
+        342,
+        407
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        374,
+        385,
+        144,
+        475,
+        348,
+        121,
+        324,
+        167,
+        366,
+        134,
+        414,
+        358,
+        227,
+        349,
+        108,
+        428,
+        342,
+        407
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        290,
+        313,
+        132,
+        470,
+        351,
+        117,
+        319,
+        150,
+        358,
+        117,
+        288,
+        314,
+        225,
+        318,
+        103,
+        417,
+        254,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        400,
+        394,
+        175,
+        525,
+        371,
+        140,
+        386,
+        181,
+        406,
+        167,
+        432,
+        392,
+        247,
+        366,
+        116,
+        467,
+        380,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "heather-ladies",
+      "name": "Heather Ladies",
+      "yards": [
+        374,
+        394,
+        175,
+        525,
+        348,
+        140,
+        386,
+        167,
+        366,
+        167,
+        414,
+        358,
+        247,
+        349,
+        116,
+        428,
+        342,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        374,
+        385,
+        144,
+        475,
+        348,
+        121,
+        324,
+        167,
+        366,
+        134,
+        414,
+        358,
+        227,
+        349,
+        108,
+        428,
+        342,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        290,
+        313,
+        132,
+        470,
+        351,
+        117,
+        319,
+        150,
+        358,
+        117,
+        288,
+        314,
+        225,
+        318,
+        103,
+        417,
+        254,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.5,
+          "slopeRating": 106
+        }
+      ]
+    }
+  ]
+}

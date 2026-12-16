@@ -1,0 +1,179 @@
+{
+  "id": "gb-west-sussex-golf-club-main",
+  "name": "West Sussex Golf Club",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    6,
+    12,
+    4,
+    18,
+    8,
+    2,
+    10,
+    14,
+    9,
+    1,
+    13,
+    7,
+    3,
+    17,
+    15,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "yards": [
+        488,
+        410,
+        364,
+        390,
+        157,
+        222,
+        440,
+        183,
+        377,
+        394,
+        448,
+        221,
+        378,
+        456,
+        145,
+        364,
+        459,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        488,
+        410,
+        364,
+        390,
+        157,
+        222,
+        440,
+        183,
+        377,
+        394,
+        448,
+        221,
+        378,
+        431,
+        145,
+        364,
+        439,
+        414
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        459,
+        398,
+        350,
+        348,
+        138,
+        210,
+        427,
+        170,
+        351,
+        385,
+        433,
+        199,
+        361,
+        418,
+        127,
+        353,
+        431,
+        403
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        433,
+        405,
+        321,
+        339,
+        134,
+        199,
+        391,
+        141,
+        284,
+        379,
+        423,
+        159,
+        343,
+        393,
+        119,
+        350,
+        391,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}
