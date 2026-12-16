@@ -37,8 +37,8 @@
     18,
     2,
     8,
-    4,
     12,
+    4,
     10
   ],
   "tees": [
@@ -171,12 +171,6 @@
           "slopeRating": 126,
           "group": "men",
           "source": "https://clubs.glfr.com/ie/donegal-golf-club"
-        },
-        {
-          "courseRating": 79.0,
-          "slopeRating": 138,
-          "group": "women",
-          "source": "https://clubs.glfr.com/ie/donegal-golf-club"
         }
       ]
     },
@@ -206,17 +200,31 @@
       ],
       "ratings": [
         {
-          "courseRating": 68.7,
-          "slopeRating": 120,
-          "group": "men",
-          "source": "https://clubs.glfr.com/ie/donegal-golf-club"
-        },
-        {
           "courseRating": 74.3,
           "slopeRating": 127,
           "group": "women",
           "source": "https://clubs.glfr.com/ie/donegal-golf-club"
         }
+      ],
+      "strokeIndex": [
+        6,
+        2,
+        18,
+        8,
+        16,
+        10,
+        14,
+        4,
+        12,
+        11,
+        13,
+        3,
+        17,
+        1,
+        9,
+        15,
+        7,
+        5
       ]
     }
   ]
