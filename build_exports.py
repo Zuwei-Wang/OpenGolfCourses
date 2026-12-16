@@ -166,6 +166,8 @@ if __name__ == "__main__":
     body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     (SITE/"catalog.js").write_text("const courses = "+body+"\n", encoding="utf8")
     publish_index(SITE)
+    for name in ("robots.txt", "sitemap.xml"):
+        shutil.copyfile(name, SITE / name)
     subprocess.run(["node", "-e",
         "const fs=require('node:fs');const validate=require('./web/validate');"
         "JSON.parse(fs.readFileSync('dist/catalog.js','utf8').split('const courses = ')[1]).forEach(validate)"],
