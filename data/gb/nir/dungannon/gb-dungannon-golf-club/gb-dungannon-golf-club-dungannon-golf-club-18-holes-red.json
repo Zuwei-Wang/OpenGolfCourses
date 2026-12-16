@@ -1,0 +1,109 @@
+{
+  "id": "gb-dungannon-golf-club-dungannon-golf-club-18-holes-red",
+  "name": "Dungannon Golf Club (18 holes)",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    3,
+    13,
+    1,
+    15,
+    17,
+    5,
+    11,
+    10,
+    6,
+    16,
+    2,
+    8,
+    14,
+    18,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        452,
+        154,
+        515,
+        315,
+        321,
+        123,
+        410,
+        364,
+        118,
+        308,
+        143,
+        430,
+        290,
+        319,
+        262,
+        90,
+        441,
+        322
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        346,
+        153,
+        510,
+        251,
+        321,
+        122,
+        400,
+        364,
+        116,
+        305,
+        137,
+        382,
+        215,
+        316,
+        258,
+        88,
+        438,
+        312
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.2,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

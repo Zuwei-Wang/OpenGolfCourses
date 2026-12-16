@@ -1,0 +1,152 @@
+{
+  "id": "gb-portadown-golf-club-portadown-18-holes",
+  "name": "Portadown (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    3,
+    11,
+    1,
+    17,
+    7,
+    5,
+    9,
+    12,
+    6,
+    2,
+    10,
+    18,
+    16,
+    14,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        285,
+        340,
+        422,
+        161,
+        428,
+        116,
+        375,
+        399,
+        481,
+        357,
+        368,
+        408,
+        181,
+        282,
+        139,
+        357,
+        555,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        266,
+        325,
+        400,
+        137,
+        424,
+        109,
+        362,
+        385,
+        469,
+        346,
+        352,
+        392,
+        165,
+        256,
+        133,
+        344,
+        521,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        262,
+        329,
+        407,
+        153,
+        425,
+        102,
+        328,
+        381,
+        433,
+        353,
+        351,
+        353,
+        160,
+        262,
+        129,
+        314,
+        435,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

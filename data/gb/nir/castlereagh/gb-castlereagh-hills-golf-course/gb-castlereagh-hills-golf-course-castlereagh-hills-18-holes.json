@@ -1,0 +1,154 @@
+{
+  "id": "gb-castlereagh-hills-golf-course-castlereagh-hills-18-holes",
+  "name": "Castlereagh Hills (18 holes)",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    14,
+    12,
+    4,
+    6,
+    18,
+    2,
+    10,
+    8,
+    1,
+    7,
+    9,
+    3,
+    11,
+    13,
+    17,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        309,
+        472,
+        143,
+        313,
+        367,
+        125,
+        394,
+        337,
+        185,
+        410,
+        152,
+        504,
+        329,
+        165,
+        337,
+        294,
+        317,
+        410
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        296,
+        423,
+        133,
+        297,
+        342,
+        110,
+        373,
+        308,
+        160,
+        398,
+        141,
+        493,
+        316,
+        152,
+        324,
+        279,
+        309,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        282,
+        395,
+        110,
+        281,
+        319,
+        103,
+        295,
+        265,
+        139,
+        400,
+        126,
+        438,
+        303,
+        139,
+        313,
+        264,
+        301,
+        373
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.6,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

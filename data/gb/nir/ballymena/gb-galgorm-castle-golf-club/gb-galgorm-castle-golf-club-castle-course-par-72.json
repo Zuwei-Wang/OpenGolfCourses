@@ -1,0 +1,203 @@
+{
+  "id": "gb-galgorm-castle-golf-club-castle-course-par-72",
+  "name": "Castle Course (Par 72)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    14,
+    16,
+    8,
+    12,
+    2,
+    18,
+    4,
+    10,
+    13,
+    3,
+    17,
+    7,
+    15,
+    11,
+    1,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        405,
+        312,
+        479,
+        323,
+        197,
+        419,
+        138,
+        401,
+        486,
+        521,
+        446,
+        158,
+        384,
+        177,
+        384,
+        417,
+        408,
+        526
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        384,
+        295,
+        471,
+        300,
+        167,
+        382,
+        131,
+        352,
+        469,
+        477,
+        428,
+        143,
+        347,
+        139,
+        337,
+        362,
+        390,
+        509
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        370,
+        260,
+        405,
+        279,
+        146,
+        345,
+        119,
+        322,
+        449,
+        421,
+        354,
+        130,
+        337,
+        115,
+        319,
+        333,
+        344,
+        457
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        384,
+        295,
+        471,
+        300,
+        167,
+        382,
+        131,
+        352,
+        469,
+        477,
+        428,
+        143,
+        347,
+        139,
+        337,
+        362,
+        390,
+        509
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "bronze-ladies",
+      "name": "Bronze Ladies",
+      "color": "bronze",
+      "yards": [
+        370,
+        260,
+        405,
+        279,
+        146,
+        345,
+        119,
+        322,
+        449,
+        421,
+        354,
+        130,
+        337,
+        115,
+        319,
+        333,
+        344,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

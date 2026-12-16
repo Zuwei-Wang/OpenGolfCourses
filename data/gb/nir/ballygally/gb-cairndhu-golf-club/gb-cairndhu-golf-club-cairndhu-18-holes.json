@@ -1,0 +1,152 @@
+{
+  "id": "gb-cairndhu-golf-club-cairndhu-18-holes",
+  "name": "Cairndhu (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    12,
+    10,
+    16,
+    6,
+    14,
+    8,
+    2,
+    18,
+    5,
+    9,
+    1,
+    11,
+    13,
+    3,
+    17,
+    7,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        378,
+        156,
+        416,
+        306,
+        433,
+        170,
+        320,
+        365,
+        276,
+        410,
+        212,
+        444,
+        156,
+        498,
+        417,
+        301,
+        535,
+        298
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        360,
+        152,
+        415,
+        293,
+        432,
+        156,
+        309,
+        362,
+        273,
+        404,
+        203,
+        407,
+        146,
+        440,
+        404,
+        292,
+        518,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        281,
+        139,
+        326,
+        283,
+        379,
+        152,
+        301,
+        359,
+        268,
+        402,
+        197,
+        397,
+        127,
+        432,
+        320,
+        282,
+        452,
+        277
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

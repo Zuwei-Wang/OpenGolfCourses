@@ -1,0 +1,62 @@
+{
+  "id": "gb-foyle-golf-centre-woodlands-par-3-course",
+  "name": "Woodlands Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        170,
+        182,
+        116,
+        180,
+        152,
+        114,
+        153,
+        161,
+        121
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        170,
+        182,
+        116,
+        180,
+        152,
+        114,
+        153,
+        161,
+        121
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

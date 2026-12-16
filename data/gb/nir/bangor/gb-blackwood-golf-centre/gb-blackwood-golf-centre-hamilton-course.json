@@ -1,0 +1,142 @@
+{
+  "id": "gb-blackwood-golf-centre-hamilton-course",
+  "name": "The Hamilton Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    8,
+    18,
+    2,
+    14,
+    10,
+    4,
+    16,
+    5,
+    9,
+    13,
+    1,
+    17,
+    3,
+    7,
+    11,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        354,
+        542,
+        212,
+        331,
+        415,
+        327,
+        165,
+        380,
+        480,
+        439,
+        354,
+        170,
+        438,
+        494,
+        404,
+        180,
+        365,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        343,
+        532,
+        206,
+        313,
+        398,
+        319,
+        165,
+        331,
+        471,
+        424,
+        343,
+        157,
+        420,
+        480,
+        385,
+        164,
+        355,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        441,
+        210,
+        302,
+        335,
+        307,
+        158,
+        309,
+        439,
+        402,
+        296,
+        132,
+        378,
+        418,
+        291,
+        135,
+        263,
+        239
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

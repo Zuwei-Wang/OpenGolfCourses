@@ -1,0 +1,149 @@
+{
+  "id": "gb-lurgan-golf-club-lurgan-18-holes",
+  "name": "Lurgan (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    5,
+    15,
+    7,
+    1,
+    3,
+    13,
+    9,
+    18,
+    2,
+    16,
+    8,
+    4,
+    10,
+    6,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        171,
+        391,
+        475,
+        414,
+        421,
+        422,
+        141,
+        393,
+        281,
+        228,
+        124,
+        405,
+        415,
+        556,
+        422,
+        161,
+        568
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        298,
+        157,
+        380,
+        459,
+        405,
+        402,
+        412,
+        119,
+        380,
+        240,
+        209,
+        117,
+        392,
+        384,
+        539,
+        413,
+        158,
+        560
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        164,
+        329,
+        461,
+        303,
+        309,
+        416,
+        131,
+        368,
+        267,
+        220,
+        98,
+        394,
+        362,
+        413,
+        340,
+        130,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

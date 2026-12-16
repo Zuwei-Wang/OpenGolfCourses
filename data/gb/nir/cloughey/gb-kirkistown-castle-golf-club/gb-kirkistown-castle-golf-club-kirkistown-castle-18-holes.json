@@ -1,0 +1,152 @@
+{
+  "id": "gb-kirkistown-castle-golf-club-kirkistown-castle-18-holes",
+  "name": "Kirkistown Castle (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    18,
+    16,
+    6,
+    4,
+    14,
+    12,
+    8,
+    9,
+    17,
+    3,
+    1,
+    13,
+    7,
+    11,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        518,
+        402,
+        304,
+        152,
+        397,
+        430,
+        322,
+        148,
+        384,
+        485,
+        127,
+        434,
+        440,
+        193,
+        353,
+        164,
+        393,
+        524
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        500,
+        387,
+        299,
+        142,
+        387,
+        410,
+        302,
+        138,
+        374,
+        450,
+        117,
+        420,
+        420,
+        180,
+        343,
+        154,
+        383,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        484,
+        398,
+        283,
+        148,
+        340,
+        424,
+        299,
+        145,
+        375,
+        435,
+        114,
+        423,
+        349,
+        177,
+        319,
+        151,
+        381,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

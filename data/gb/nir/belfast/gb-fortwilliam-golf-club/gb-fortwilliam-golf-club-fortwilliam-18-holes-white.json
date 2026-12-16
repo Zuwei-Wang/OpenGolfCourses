@@ -1,0 +1,188 @@
+{
+  "id": "gb-fortwilliam-golf-club-fortwilliam-18-holes-white",
+  "name": "Fortwilliam (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    6,
+    8,
+    16,
+    4,
+    14,
+    12,
+    10,
+    18,
+    7,
+    9,
+    17,
+    1,
+    15,
+    13,
+    5,
+    11,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        421,
+        329,
+        437,
+        330,
+        474,
+        186,
+        311,
+        421,
+        272,
+        195,
+        381,
+        146,
+        377,
+        502,
+        321,
+        345,
+        150,
+        432
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        412,
+        298,
+        418,
+        306,
+        442,
+        153,
+        292,
+        402,
+        260,
+        188,
+        362,
+        120,
+        358,
+        491,
+        315,
+        331,
+        140,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        403,
+        255,
+        415,
+        305,
+        403,
+        137,
+        282,
+        393,
+        253,
+        189,
+        354,
+        130,
+        369,
+        445,
+        309,
+        340,
+        142,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        213,
+        201,
+        235,
+        218,
+        220,
+        133,
+        179,
+        232,
+        194,
+        148,
+        221,
+        115,
+        223,
+        256,
+        191,
+        210,
+        128,
+        222
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 58.6,
+          "slopeRating": 85
+        },
+        {
+          "group": "women",
+          "courseRating": 60.2,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "gb-portstewart-golf-club-old-course",
+  "name": "The Old Course",
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    5,
+    15,
+    12,
+    14,
+    4,
+    6,
+    18,
+    1,
+    2,
+    7,
+    11,
+    13,
+    16,
+    3,
+    9,
+    8,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        186,
+        366,
+        122,
+        196,
+        136,
+        278,
+        342,
+        146,
+        460,
+        420,
+        336,
+        273,
+        276,
+        256,
+        428,
+        216,
+        339,
+        124
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.1,
+          "slopeRating": 94
+        },
+        {
+          "group": "women",
+          "courseRating": 65.8,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red (Ladies)",
+      "color": "red",
+      "yards": [
+        144,
+        347,
+        105,
+        107,
+        125,
+        220,
+        308,
+        127,
+        448,
+        408,
+        327,
+        260,
+        234,
+        242,
+        399,
+        186,
+        310,
+        98
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.8,
+          "slopeRating": 89
+        },
+        {
+          "group": "women",
+          "courseRating": 63.7,
+          "slopeRating": 99
+        }
+      ]
+    }
+  ]
+}

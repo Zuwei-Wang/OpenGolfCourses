@@ -1,0 +1,151 @@
+{
+  "id": "gb-omagh-golf-club-omagh-golf-club-18-holes",
+  "name": "Omagh Golf Club (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    11,
+    9,
+    1,
+    5,
+    13,
+    3,
+    15,
+    12,
+    16,
+    8,
+    10,
+    2,
+    6,
+    4,
+    14,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        354,
+        307,
+        217,
+        511,
+        412,
+        554,
+        366,
+        416,
+        339,
+        161,
+        289,
+        334,
+        163,
+        427,
+        529,
+        334,
+        174,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        346,
+        307,
+        206,
+        481,
+        381,
+        528,
+        352,
+        396,
+        329,
+        152,
+        282,
+        306,
+        143,
+        421,
+        514,
+        326,
+        167,
+        293
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        339,
+        274,
+        159,
+        399,
+        304,
+        401,
+        331,
+        323,
+        276,
+        114,
+        257,
+        282,
+        110,
+        405,
+        437,
+        318,
+        158,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

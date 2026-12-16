@@ -1,0 +1,185 @@
+{
+  "id": "gb-lisburn-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    6,
+    18,
+    4,
+    14,
+    2,
+    8,
+    12,
+    5,
+    1,
+    13,
+    17,
+    9,
+    15,
+    7,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        474,
+        357,
+        376,
+        152,
+        356,
+        154,
+        465,
+        501,
+        366,
+        457,
+        394,
+        505,
+        163,
+        501,
+        363,
+        372,
+        446,
+        220
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        458,
+        340,
+        351,
+        134,
+        343,
+        144,
+        441,
+        484,
+        340,
+        447,
+        381,
+        482,
+        151,
+        477,
+        349,
+        348,
+        376,
+        203
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        448,
+        330,
+        342,
+        130,
+        333,
+        135,
+        408,
+        451,
+        332,
+        377,
+        372,
+        472,
+        140,
+        469,
+        340,
+        340,
+        364,
+        197
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        417,
+        282,
+        320,
+        120,
+        325,
+        122,
+        425,
+        345,
+        322,
+        363,
+        320,
+        404,
+        140,
+        465,
+        330,
+        324,
+        325,
+        169
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "gb-edenmore-golf-club-edenmore-18-holes",
+  "name": "Edenmore (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    5,
+    17,
+    3,
+    13,
+    7,
+    15,
+    9,
+    10,
+    14,
+    4,
+    18,
+    8,
+    16,
+    2,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        566,
+        426,
+        392,
+        145,
+        403,
+        382,
+        200,
+        311,
+        363,
+        530,
+        199,
+        284,
+        481,
+        150,
+        474,
+        407,
+        192,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        531,
+        368,
+        330,
+        135,
+        373,
+        372,
+        170,
+        285,
+        322,
+        502,
+        172,
+        249,
+        470,
+        125,
+        450,
+        380,
+        155,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        477,
+        357,
+        290,
+        130,
+        343,
+        337,
+        145,
+        270,
+        297,
+        477,
+        151,
+        244,
+        436,
+        88,
+        412,
+        352,
+        126,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

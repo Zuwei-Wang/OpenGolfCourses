@@ -1,0 +1,193 @@
+{
+  "id": "gb-knock-golf-club-knock-18-holes",
+  "name": "Knock (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    14,
+    2,
+    17,
+    10,
+    3,
+    5,
+    6,
+    15,
+    13,
+    8,
+    16,
+    11,
+    1,
+    4,
+    12,
+    18,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        328,
+        379,
+        457,
+        145,
+        374,
+        453,
+        394,
+        409,
+        363,
+        493,
+        406,
+        147,
+        377,
+        447,
+        403,
+        185,
+        270,
+        396
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        319,
+        370,
+        452,
+        122,
+        364,
+        447,
+        299,
+        400,
+        353,
+        483,
+        400,
+        130,
+        367,
+        440,
+        393,
+        178,
+        260,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        321,
+        354,
+        388,
+        129,
+        330,
+        429,
+        299,
+        300,
+        345,
+        450,
+        404,
+        116,
+        334,
+        440,
+        325,
+        179,
+        268,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        248,
+        233,
+        280,
+        73,
+        244,
+        314,
+        247,
+        267,
+        259,
+        332,
+        311,
+        66,
+        235,
+        317,
+        275,
+        104,
+        171,
+        217
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.7,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 64.8,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

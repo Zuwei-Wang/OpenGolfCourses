@@ -1,0 +1,214 @@
+{
+  "id": "gb-st-patrick-s-golf-club-st-patrick-s-18-holes",
+  "name": "St. Patrick's (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    13,
+    9,
+    3,
+    11,
+    1,
+    15,
+    7,
+    16,
+    12,
+    4,
+    6,
+    2,
+    10,
+    18,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        298,
+        506,
+        180,
+        464,
+        330,
+        441,
+        155,
+        343,
+        366,
+        155,
+        548,
+        391,
+        427,
+        181,
+        370,
+        291,
+        171
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        368,
+        294,
+        497,
+        166,
+        464,
+        324,
+        431,
+        137,
+        331,
+        327,
+        161,
+        538,
+        379,
+        417,
+        171,
+        356,
+        280,
+        171
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        291,
+        448,
+        148,
+        457,
+        271,
+        379,
+        127,
+        320,
+        274,
+        120,
+        449,
+        330,
+        390,
+        148,
+        330,
+        264,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        295,
+        268,
+        409,
+        144,
+        412,
+        271,
+        385,
+        115,
+        314,
+        274,
+        119,
+        449,
+        322,
+        390,
+        136,
+        321,
+        264,
+        160
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.1,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        182,
+        215,
+        251,
+        144,
+        392,
+        270,
+        271,
+        115,
+        271,
+        190,
+        119,
+        388,
+        262,
+        295,
+        136,
+        295,
+        240,
+        130
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.8,
+          "slopeRating": 93
+        },
+        {
+          "group": "women",
+          "courseRating": 64.1,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

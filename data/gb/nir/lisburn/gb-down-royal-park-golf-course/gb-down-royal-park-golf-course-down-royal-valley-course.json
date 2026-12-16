@@ -1,0 +1,201 @@
+{
+  "id": "gb-down-royal-park-golf-course-down-royal-valley-course",
+  "name": "Down Royal Valley Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    14,
+    18,
+    4,
+    16,
+    12,
+    10,
+    8,
+    13,
+    17,
+    1,
+    11,
+    3,
+    15,
+    9,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        353,
+        526,
+        175,
+        331,
+        372,
+        479,
+        162,
+        361,
+        353,
+        503,
+        163,
+        418,
+        183,
+        412,
+        506,
+        355,
+        374,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 71,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        332,
+        504,
+        148,
+        320,
+        351,
+        455,
+        133,
+        344,
+        327,
+        472,
+        152,
+        365,
+        168,
+        357,
+        495,
+        343,
+        365,
+        354
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        297,
+        483,
+        148,
+        312,
+        343,
+        449,
+        124,
+        329,
+        314,
+        445,
+        130,
+        349,
+        151,
+        339,
+        480,
+        343,
+        351,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow-second-rating-row",
+      "name": "Yellow (second rating row)",
+      "color": "yellow",
+      "yards": [
+        332,
+        504,
+        148,
+        320,
+        351,
+        455,
+        133,
+        344,
+        327,
+        472,
+        152,
+        365,
+        168,
+        357,
+        495,
+        343,
+        365,
+        354
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-second-rating-row",
+      "name": "Red (second rating row)",
+      "color": "red",
+      "yards": [
+        297,
+        483,
+        148,
+        312,
+        343,
+        449,
+        124,
+        329,
+        314,
+        445,
+        130,
+        349,
+        151,
+        339,
+        480,
+        343,
+        351,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

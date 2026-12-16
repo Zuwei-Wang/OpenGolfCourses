@@ -1,0 +1,147 @@
+{
+  "id": "gb-dungannon-golf-club-dungannon-golf-club-18-holes-white",
+  "name": "Dungannon Golf Club (18 holes)",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    3,
+    13,
+    1,
+    15,
+    17,
+    5,
+    11,
+    10,
+    6,
+    16,
+    2,
+    8,
+    14,
+    18,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        477,
+        160,
+        557,
+        341,
+        421,
+        144,
+        492,
+        390,
+        159,
+        347,
+        183,
+        488,
+        336,
+        374,
+        281,
+        89,
+        554,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        455,
+        154,
+        549,
+        332,
+        329,
+        127,
+        467,
+        374,
+        143,
+        337,
+        171,
+        460,
+        318,
+        364,
+        269,
+        89,
+        523,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        454,
+        161,
+        512,
+        315,
+        314,
+        129,
+        410,
+        364,
+        118,
+        308,
+        143,
+        457,
+        290,
+        319,
+        262,
+        90,
+        441,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

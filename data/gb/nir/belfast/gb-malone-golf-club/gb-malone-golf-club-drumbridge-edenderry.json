@@ -1,0 +1,142 @@
+{
+  "id": "gb-malone-golf-club-drumbridge-edenderry",
+  "name": "Drumbridge/Edenderry",
+  "pars": [
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    9,
+    17,
+    3,
+    15,
+    1,
+    13,
+    7,
+    10,
+    6,
+    2,
+    18,
+    16,
+    14,
+    4,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        366,
+        501,
+        526,
+        148,
+        424,
+        165,
+        464,
+        360,
+        363,
+        383,
+        402,
+        383,
+        317,
+        171,
+        347,
+        372,
+        375,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        364,
+        481,
+        466,
+        141,
+        398,
+        151,
+        451,
+        340,
+        351,
+        383,
+        375,
+        368,
+        308,
+        156,
+        337,
+        358,
+        359,
+        144
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        361,
+        415,
+        441,
+        137,
+        388,
+        143,
+        413,
+        317,
+        321,
+        383,
+        318,
+        334,
+        276,
+        142,
+        241,
+        346,
+        375,
+        135
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}
