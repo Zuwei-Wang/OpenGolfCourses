@@ -1,0 +1,203 @@
+{
+  "id": "gb-belvoir-park-golf-club-main",
+  "name": "Belvoir Park",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    6,
+    2,
+    8,
+    14,
+    10,
+    4,
+    16,
+    12,
+    15,
+    11,
+    1,
+    5,
+    13,
+    17,
+    7,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        279,
+        402,
+        417,
+        183,
+        524,
+        389,
+        427,
+        141,
+        481,
+        478,
+        177,
+        455,
+        405,
+        176,
+        509,
+        204,
+        430,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        270,
+        375,
+        412,
+        163,
+        510,
+        377,
+        423,
+        134,
+        471,
+        458,
+        170,
+        435,
+        375,
+        166,
+        465,
+        185,
+        413,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        266,
+        338,
+        406,
+        146,
+        472,
+        324,
+        392,
+        117,
+        378,
+        420,
+        159,
+        413,
+        373,
+        120,
+        441,
+        163,
+        399,
+        301
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        270,
+        375,
+        412,
+        163,
+        510,
+        377,
+        423,
+        134,
+        471,
+        458,
+        170,
+        435,
+        375,
+        166,
+        465,
+        185,
+        413,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        266,
+        338,
+        406,
+        146,
+        472,
+        324,
+        392,
+        117,
+        378,
+        420,
+        159,
+        413,
+        373,
+        120,
+        441,
+        163,
+        399,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "gb-caerleon-golf-club-caerleon-18-holes-9-played-twice",
+  "name": "Caerleon (18 holes, 9 played twice)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    11,
+    7,
+    17,
+    3,
+    1,
+    13,
+    10,
+    16,
+    6,
+    12,
+    8,
+    18,
+    4,
+    2,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        324,
+        338,
+        335,
+        205,
+        330,
+        139,
+        436,
+        448,
+        345,
+        324,
+        338,
+        335,
+        205,
+        330,
+        139,
+        436,
+        448,
+        345
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        321,
+        334,
+        362,
+        175,
+        317,
+        132,
+        443,
+        446,
+        344,
+        321,
+        334,
+        362,
+        175,
+        317,
+        132,
+        443,
+        446,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        273,
+        301,
+        332,
+        147,
+        302,
+        102,
+        400,
+        378,
+        306,
+        273,
+        301,
+        332,
+        147,
+        302,
+        102,
+        400,
+        378,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

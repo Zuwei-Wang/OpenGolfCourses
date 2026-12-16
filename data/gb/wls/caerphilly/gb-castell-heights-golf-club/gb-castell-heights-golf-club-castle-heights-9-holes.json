@@ -1,0 +1,74 @@
+{
+  "id": "gb-castell-heights-golf-club-castle-heights-9-holes",
+  "name": "Castle Heights (9 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    1,
+    8,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        330,
+        138,
+        348,
+        323,
+        329,
+        343,
+        445,
+        185,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 33.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        330,
+        138,
+        348,
+        323,
+        329,
+        343,
+        445,
+        185,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.1,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

@@ -16,7 +16,7 @@ STRIP = {
     'visitors','main','18','9','holes','hole',
     'as','published','by','thegrint','vpar','golfshake','hole19','card',
     'scorecard','official','website','layout','version','new','old',
-    'current','former','original','revised','temp','temporary',
+    'current','former','original','revised','temp','temporary','par','pinto',
 }
 # words that distinguish real layouts even if everything else matches
 KEEP = {'east','west','north','south','old','new','championship','resort',
@@ -26,6 +26,15 @@ COLORS = {'white','yellow','red','blue','black','green','gold','purple',
           'orange','silver','bronze','copper','pink','teal','grey','gray'}
 
 def base_name(name):
+    # drop parenthetical tee/gender/par descriptors: "(Women)", "(White tees)",
+    # "(par 71)", "(18 holes)" etc. keep other parentheticals as words
+    def _paren(m):
+        inner = m.group(1).lower()
+        if re.search(r'\b(men|women|ladies|gents|tee|tees|par|holes?|card|scorecard|white|yellow|red|blue|black|green|gold|purple|orange|silver|bronze)\b', inner):
+            return ' '
+        return ' ' + inner + ' '
+    name = re.sub(r'\(([^)]*)\)', _paren, name)
+    name = name.replace("'", '').replace('\u2019', '')
     words = re.findall(r"[a-z0-9']+", name.lower())
     kept = []
     for i, w in enumerate(words):
@@ -34,6 +43,8 @@ def base_name(name):
             kept.append(w); continue
         if w == 'course' and i and words[i-1] in COLORS:
             kept.append(w); continue
+        if w.isdigit():
+            continue
         if w not in STRIP or w in KEEP:
             kept.append(w)
     return ' '.join(kept)
@@ -61,6 +72,13 @@ for club_dir in sorted(glob.glob(f'{ROOT}/*/*/*/*')):
         pair_sets = [frozenset(w for w in re.findall(r"[a-z]+", r['name'].lower())
                                if w in COLORS) for _, r in group]
         if all('/' in r['name'] for _, r in group) and len(set(pair_sets)) > 1:
+            continue
+        # numbers that distinguish layouts (No.1 vs No.2, Holes 1-9 vs
+        # 10-18, Winter 2 vs 3): never merge across different small numbers;
+        # par totals (>36) may differ freely
+        small = [tuple(sorted(int(x) for x in re.findall(r'\d+', r['name'])
+                              if int(x) <= 36)) for _, r in group]
+        if len(set(small)) > 1:
             continue
         # only merge if at least one route name actually carried a tee word
         if all(base_name(r['name']) == ' '.join(
@@ -100,15 +118,32 @@ for club_dir in sorted(glob.glob(f'{ROOT}/*/*/*/*')):
             cleaned = re.sub(r'\s*[-–—]\s*[^-–—]*$', '', cand).strip()
             if cleaned and base_name(cleaned) == base and cleaned.lower() != base:
                 name = cleaned; break
+        name = re.sub(r"\s*[-–—]\s*(par|men|women|ladies|womens|mens)\b.*$", '', name, flags=re.I).strip()
+        name = re.sub(r"\s+par$", '', name, flags=re.I).strip() or club['name']
+        name = re.sub(r"\b(men's|women's|mens|womens|ladies|men|women)\s*", '', name, flags=re.I)
+        name = re.sub(r'\s{2,}', ' ', name).strip(' -–—·') or club['name']
         route_id = club['id'] + ('-' + slug(base) if base else '-course')
         # avoid clashing with a route outside the group
         other_ids = {r['id'] for p, r in routes if (p, r) not in group}
         if route_id in other_ids:
             route_id += '-merged'
         # dedupe same tee recorded on several split routes
+        # catalog requires unique (tee name, rating group): merge same-name
+        # tees, keeping first rating per group; conflicting setups keep the
+        # first-seen yards/pars for that tee name
         deduped = {}
         for tee in tees:
-            key = (tee['name'].strip().casefold(), tuple(tee['yards']))
+            key = tee['name'].strip().casefold()
+            if key in deduped and tuple(deduped[key]['yards']) != tuple(tee['yards']):
+                # same tee name, different setup: keep both, suffix the name
+                base_name_tee = tee['name']
+                i = 2
+                while f"{base_name_tee} (alt {i})".casefold() in deduped:
+                    i += 1
+                tee = dict(tee)
+                tee['name'] = f"{base_name_tee} (alt {i})"
+                tee['id'] = tee['id'] + f"-alt{i}"
+                key = tee['name'].casefold()
             if key in deduped:
                 have = {r.get('group') for r in deduped[key]['ratings']}
                 for r in tee['ratings']:
@@ -126,7 +161,7 @@ for club_dir in sorted(glob.glob(f'{ROOT}/*/*/*/*')):
                 for _, r in group)
         merged_clubs += 1
         merged_routes += len(group) - 1
-        if len(examples) < 15:
+        if True:
             examples.append((club['name'], [r['name'] for _, r in group], name))
         if not dry:
             for p, _ in group:

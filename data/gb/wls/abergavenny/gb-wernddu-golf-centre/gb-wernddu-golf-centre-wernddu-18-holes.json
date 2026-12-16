@@ -1,0 +1,237 @@
+{
+  "id": "gb-wernddu-golf-centre-wernddu-18-holes",
+  "name": "Wernddu (18 holes)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    7,
+    5,
+    11,
+    15,
+    3,
+    17,
+    9,
+    2,
+    10,
+    18,
+    4,
+    16,
+    6,
+    14,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        178,
+        551,
+        333,
+        359,
+        203,
+        476,
+        206,
+        312,
+        484,
+        615,
+        288,
+        130,
+        222,
+        146,
+        324,
+        320,
+        263,
+        203
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        138,
+        533,
+        319,
+        338,
+        187,
+        465,
+        186,
+        270,
+        472,
+        595,
+        282,
+        115,
+        217,
+        130,
+        296,
+        298,
+        240,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.1,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        126,
+        423,
+        298,
+        315,
+        170,
+        350,
+        157,
+        250,
+        368,
+        472,
+        272,
+        112,
+        212,
+        120,
+        286,
+        290,
+        237,
+        141
+      ],
+      "ratings": [
+        {
+          "courseRating": 61.8,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        178,
+        551,
+        333,
+        359,
+        203,
+        476,
+        206,
+        312,
+        484,
+        615,
+        288,
+        130,
+        222,
+        146,
+        324,
+        320,
+        263,
+        203
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        138,
+        533,
+        319,
+        338,
+        187,
+        465,
+        186,
+        270,
+        472,
+        595,
+        282,
+        115,
+        217,
+        130,
+        296,
+        298,
+        240,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        126,
+        423,
+        298,
+        315,
+        170,
+        350,
+        157,
+        250,
+        368,
+        472,
+        272,
+        112,
+        212,
+        120,
+        286,
+        290,
+        237,
+        141
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.3,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

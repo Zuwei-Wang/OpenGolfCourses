@@ -1,0 +1,157 @@
+{
+  "id": "gb-mond-valley-golf-club-mond-valley-course",
+  "name": "Mond Valley Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    14,
+    4,
+    16,
+    2,
+    10,
+    6,
+    18,
+    12,
+    11,
+    1,
+    3,
+    15,
+    9,
+    17,
+    7,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        487,
+        375,
+        353,
+        376,
+        185,
+        351,
+        129,
+        324,
+        378,
+        401,
+        382,
+        128,
+        273,
+        153,
+        525,
+        369,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        371,
+        477,
+        366,
+        343,
+        368,
+        176,
+        341,
+        119,
+        314,
+        369,
+        391,
+        372,
+        121,
+        265,
+        144,
+        517,
+        359,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        454,
+        319,
+        299,
+        321,
+        157,
+        288,
+        115,
+        290,
+        335,
+        350,
+        339,
+        112,
+        243,
+        122,
+        420,
+        348,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.1,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

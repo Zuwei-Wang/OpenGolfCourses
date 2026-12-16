@@ -1,0 +1,140 @@
+{
+  "id": "gb-alva-golf-club-alva-9-holes-played-twice",
+  "name": "Alva (9 holes played twice)",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    13,
+    15,
+    1,
+    9,
+    17,
+    3,
+    5,
+    8,
+    12,
+    14,
+    16,
+    2,
+    10,
+    18,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        281,
+        171,
+        130,
+        397,
+        326,
+        93,
+        377,
+        379,
+        301,
+        281,
+        171,
+        130,
+        397,
+        326,
+        93,
+        377,
+        379
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        272,
+        171,
+        142,
+        392,
+        335,
+        92,
+        320,
+        377,
+        301,
+        272,
+        171,
+        142,
+        392,
+        335,
+        92,
+        320,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.4,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        301,
+        272,
+        171,
+        142,
+        392,
+        335,
+        92,
+        320,
+        377,
+        301,
+        272,
+        171,
+        142,
+        392,
+        335,
+        92,
+        320,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.2,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}
