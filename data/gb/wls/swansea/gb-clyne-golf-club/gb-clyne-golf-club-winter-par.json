@@ -1,0 +1,83 @@
+{
+  "id": "gb-clyne-golf-club-winter-par",
+  "name": "Winter White 18 · Par 70",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    13,
+    17,
+    5,
+    1,
+    15,
+    9,
+    10,
+    4,
+    18,
+    8,
+    2,
+    14,
+    6,
+    16,
+    12
+  ],
+  "tees": [
+    {
+      "id": "winter-white",
+      "name": "Winter White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70,
+          "slopeRating": 122,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.5,
+          "slopeRating": 130,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "gb-baron-hill-golf-club-course",
+  "name": "Baron Hill Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    3,
+    2,
+    11,
+    9,
+    18,
+    16,
+    8,
+    14,
+    6,
+    4,
+    1,
+    12,
+    10,
+    17,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 111,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70,
+          "slopeRating": 114,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4
+      ],
+      "strokeIndex": [
+        10,
+        3,
+        1,
+        12,
+        18,
+        8,
+        14,
+        16,
+        6,
+        11,
+        4,
+        2,
+        13,
+        5,
+        9,
+        15,
+        17,
+        7
+      ]
+    }
+  ]
+}

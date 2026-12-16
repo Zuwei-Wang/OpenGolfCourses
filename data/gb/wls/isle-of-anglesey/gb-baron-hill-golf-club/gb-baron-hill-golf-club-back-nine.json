@@ -1,0 +1,122 @@
+{
+  "id": "gb-baron-hill-golf-club-back-nine",
+  "name": "Back Nine",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    2,
+    1,
+    6,
+    5,
+    9,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.7,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.9,
+          "slopeRating": 108,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red-b9",
+      "name": "Red B9",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.1,
+          "slopeRating": 114,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4
+      ],
+      "strokeIndex": [
+        6,
+        2,
+        1,
+        7,
+        3,
+        5,
+        8,
+        9,
+        4
+      ]
+    }
+  ]
+}
