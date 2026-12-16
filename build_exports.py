@@ -1,5 +1,6 @@
 """Build a clean static site from the validated catalog. Run from the repository root."""
 import csv
+import hashlib
 import io
 import json
 import re
@@ -105,6 +106,24 @@ def export(stem, courses):
     db.close()
 
 
+def publish_index(site):
+    """Give each script and stylesheet a URL tied to its exact bytes."""
+    html = Path("index.html").read_text(encoding="utf8")
+
+    def versioned(match):
+        attribute, path = match.groups()
+        asset = site / path.removeprefix("dist/")
+        digest = hashlib.sha256(asset.read_bytes()).hexdigest()[:16]
+        # Keep the original for older pages and local tools. Keep the same
+        # directory so relative download paths and CSS URLs keep working.
+        target = asset.with_name(f"{asset.stem}.{digest}{asset.suffix}")
+        shutil.copyfile(asset, target)
+        return f'{attribute}="{target.relative_to(site).as_posix()}"'
+
+    html = re.sub(r'\b(src|href)="([\w./-]+\.(?:js|css))"', versioned, html)
+    (site / "index.html").write_text(html, encoding="utf8")
+
+
 if __name__ == "__main__":
     subprocess.run(["node", "--test", "catalog.test.js"], check=True)
     directory = []
@@ -113,11 +132,9 @@ if __name__ == "__main__":
     if SITE.exists():
         shutil.rmtree(SITE)
     OUT.mkdir(parents=True)
-    for name in ("index.html", "style.css", "links.png", "app.js", "contribute.js",
+    for name in ("style.css", "links.png", "app.js", "contribute.js",
                  "validate.js", "locales.js", "coverage.js", "tees.js", "explore.js", "downloads.js"):
         shutil.copyfile(name, SITE / name)
-    index = SITE/"index.html"
-    index.write_text(index.read_text(encoding="utf8").replace('src="dist/','src="'),encoding="utf8")
     shutil.copytree("flags", SITE / "flags")
     shutil.copytree("vendor", SITE/"vendor")
     bundle_languages(SITE)
@@ -135,6 +152,7 @@ if __name__ == "__main__":
     (SITE/"directory.js").write_text("const directory = "+listings+"\n", encoding="utf8")
     body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     (SITE/"catalog.js").write_text("const courses = "+body+"\n", encoding="utf8")
+    publish_index(SITE)
     subprocess.run(["node", "-e",
         "const fs=require('node:fs');const validate=require('./validate');"
         "JSON.parse(fs.readFileSync('dist/catalog.js','utf8').split('const courses = ')[1]).forEach(validate)"],
