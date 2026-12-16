@@ -7,7 +7,7 @@
     "url": {"type":"string","format":"uri","pattern":"^https?://[^/\\s]+"},
     "label": {
       "type":"object","required":["en"],"additionalProperties":false,
-      "properties":{"en":{"$ref":"#/$defs/text"},"zh":{"$ref":"#/$defs/text"},"ja":{"$ref":"#/$defs/text"}}
+      "properties":{"en":{"$ref":"#/$defs/text"},"zh":{"$ref":"#/$defs/text"},"ja":{"$ref":"#/$defs/text"},"zh-Hant":{"$ref":"#/$defs/text"},"zh-Hans":{"$ref":"#/$defs/text"},"es":{"$ref":"#/$defs/text"},"fr":{"$ref":"#/$defs/text"},"de":{"$ref":"#/$defs/text"},"ko":{"$ref":"#/$defs/text"}}
     },
     "registry": {
       "type":"object","additionalProperties":false,"required":["code","name","regions"],

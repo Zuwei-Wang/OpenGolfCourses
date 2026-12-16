@@ -33,4 +33,11 @@ for code, labels in zip(codes, names):
     root = Path('data',code.lower())
     root.mkdir(parents=True,exist_ok=True)
     record = {'code':code.lower(),'name':dict(zip(('en','zh','ja'),labels)), 'regions':areas}
-    (root/'regions.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    path = root / 'regions.json'
+    if path.exists():
+        # Preserve manually maintained translations when refreshing base labels.
+        previous = json.loads(path.read_text(encoding='utf8'))
+        record['name'] = {**previous['name'], **record['name']}
+        for key, labels in areas.items():
+            areas[key] = {**previous['regions'].get(key, {}), **labels}
+    path.write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n',encoding='utf8')

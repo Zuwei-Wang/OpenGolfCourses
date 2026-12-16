@@ -52,6 +52,12 @@ function mapRows(rows){
   return rows
  }
  if(!atlas) startMap()
+ for(const [selector,key] of [['in','zoomIn'],['out','zoomOut']]){
+  const b=$('.leaflet-control-zoom-'+selector)
+  b.title=t(key)
+  b.setAttribute('aria-label',t(key))
+ }
+ if($('#mapNotice').textContent)$('#mapNotice').textContent=t('tileError')
  atlas.invalidateSize()
  markers.clearLayers()
  for(const id of ['locate','clearOrigin','legend','mapHelp']) $('#'+id).textContent=t(id)

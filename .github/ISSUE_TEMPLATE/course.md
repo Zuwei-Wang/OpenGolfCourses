@@ -1,14 +1,14 @@
 ---
-name: Course data / 球场资料
-about: Add a club, supply missing data or correct a scorecard / 新增、补充或纠错
+name: Course data
+about: Add a club, supply missing data or correct a scorecard
 ---
 
-**Club and location / 球场及地点**
+**Club and location**
 
-**Route, tee, group and hole / 路线、发球台、组别及洞号**
+**Route, tee, group and hole**
 
-**Proposed change, units and date / 补充或更正内容、单位和日期**
+**Proposed change, units and date**
 
-**Public source and reuse information / 公开来源与复用许可**
+**Public source and reuse information**
 
-<!-- Do not post player data or copies of scorecards. 请勿附上个人数据或整张计分卡。 -->
+<!-- Do not post player data or copies of scorecards. -->

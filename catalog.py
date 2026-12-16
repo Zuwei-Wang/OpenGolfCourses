@@ -22,7 +22,18 @@ def require(ok, message):
 
 
 def read(path, kind):
-    value = json.loads(path.read_text(encoding="utf8"))
+    def unique(pairs):
+        values = {}
+        for key, item in pairs:
+            require(key not in values, f"{path}: duplicate JSON key {key}")
+            values[key] = item
+        return values
+
+    def invalid_number(token):
+        raise ValueError(f"{path}: invalid number {token}")
+
+    value = json.loads(path.read_text(encoding="utf8"), object_pairs_hook=unique,
+                       parse_constant=invalid_number)
     error = next(VALIDATORS[kind].iter_errors(value), None)
     if error:
         raise ValueError(f"{path} {error.json_path}: {error.message}")

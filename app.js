@@ -19,6 +19,7 @@ let mode='countries', path=[], limit=24
 function render(){
  document.documentElement.lang=locale
  $('#language').value=locale
+ $('#language').setAttribute('aria-label',t('language'))
  for(const id of ['browse','download','intro']) $('#'+id).textContent=t(id)
  $('#about').textContent=t('contribute')
  $('h1').innerHTML=t('title')
@@ -58,7 +59,7 @@ function list(){
  const matching=directory.filter(c=>{
   if(!path.every((parent,i)=>key(c,levels[i])===key(parent,levels[i]))) return false
   if(pending.checked&&!c.missing.length) return false
-  return !q||c.search.includes(q)
+  return !q||c.search.includes(q)||region(c.code).toLowerCase().includes(q)
  })
  for(const c of mapRows(matching)){
   const id=key(c,level)
@@ -87,11 +88,11 @@ function list(){
   }
   const title=document.createElement('span'), sub=document.createElement('small')
   title.textContent=label(c,level)
-  sub.textContent=level==='clubs'?local(c)+' · '+format('routes',c.routes.length):
+  sub.textContent=level==='clubs'?local(c)+' · '+format(c.routes.length===1?'oneRoute':'routes',c.routes.length):
    (level==='cities'?place(c.area)+' · '+region(c.code)+' · ':'')+format(n===1?'oneCourse':'manyCourses',n)
   if(mode==='map'){
    const km=distances.get(c.id)
-   sub.textContent=(km!=null?km.toFixed(1)+' km · ':'')+t(c.mapPoint.precision==='club'?'exact':'approx')+' · '+place(c.city)
+   sub.textContent=(km!=null?km.toLocaleString(locale,{minimumFractionDigits:1,maximumFractionDigits:1})+' km · ':'')+t(c.mapPoint.precision==='club'?'exact':'approx')+' · '+place(c.city)
   }
   title.append(sub)
   const status=document.createElement('small')
