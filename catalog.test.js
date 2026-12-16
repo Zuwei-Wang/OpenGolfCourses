@@ -63,3 +63,14 @@ test('nearby distances use kilometres and handle the date line',()=>{
   assert.ok(Math.abs(distance(point(0,179),point(0,-179))-222.39)<0.01)
   assert.ok(Math.abs(distance(point(60,0),point(60,1))-55.597)<0.01)
 })
+
+test('tee options group ratings by route-local ID without changing the source',()=>{
+ const {groupTees}=require('./tees')
+ const red={id:'red',name:'Red',group:'men',courseRating:70.6}
+ const white={id:'white',name:'White'}
+ const women={...red,group:'women',courseRating:77.4}
+ const custom={id:'red-winter',name:'Red'}
+ const options=[red,white,women,custom]
+ assert.deepEqual(groupTees(options),[[red,women],[white],[custom]])
+ assert.equal(options.length,4)
+})

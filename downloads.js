@@ -18,9 +18,11 @@ function downloadLinks(data,stem){
  return group
 }
 function downloadPicker(initial='all',selection=''){
- popup(t('download'),'<p id="description"></p><div id="choices"><select id="scopeType"></select><select id="scopeValue"></select></div><strong id="chosen"></strong><p id="summary"></p><div id="files"></div><p id="packLinks"></p>')
+ popup(t('download'),'<p id="description"></p><div id="choices"><select id="scopeType"></select><select id="scopeValue"></select><label id="ratingChoice" hidden><select id="downloadGroup"></select></label></div><strong id="chosen"></strong><p id="summary"></p><div id="files"></div><p id="packLinks"></p>')
  $('#description').textContent=t('ratedOnly')
  const type=$('#scopeType'),value=$('#scopeValue')
+ const rating=$('#downloadGroup'),choice=$('#ratingChoice')
+ choice.prepend(t('group')+' ')
  type.setAttribute('aria-label',t('scope'))
  value.setAttribute('aria-label',t('selection'))
  const labels={all:'global',country:'country',region:'area',city:'town',club:'club',route:'route',tee:'tee'}
@@ -43,8 +45,8 @@ function downloadPicker(initial='all',selection=''){
     case 'club':add('club/'+c.clubId,c.name+' · '+place(c.city),c); break
     case 'route':add(c.id,name,c); break
     case 'tee':
-     for(const tee of c.tees){
-      add(['tee',c.id,tee.id,tee.group].join('/'),[name,teeName(tee),t(tee.group)].join(' · '),{...c,tees:[tee]})
+     for(const tees of groupTees(c.tees)){
+      add(['tee',c.id,tees[0].id].join('/'),[name,teeName(tees[0])].join(' · '),{...c,tees})
      }
    }
   }
@@ -52,13 +54,34 @@ function downloadPicker(initial='all',selection=''){
   const options=[...groups].sort((a,b)=>collator.compare(a[1].label,b[1].label))
   value.replaceChildren(...options.map(([id,g])=>new Option(g.label,id)))
   value.hidden=type.value==='all'
-  if(groups.has(selection)) value.value=selection
-  value.onchange=()=>{
+  const singleTee=type.value==='tee'
+  const target=singleTee?selection.slice(0,selection.lastIndexOf('/')):selection
+  if(groups.has(target)) value.value=target
+  choice.hidden=!singleTee
+  function refresh(){
    const {label,records}=groups.get(value.value)
    $('#chosen').textContent=type.value==='all'?'':label
    $('#summary').textContent=t('dataset').replace('{clubs}',new Set(records.map(c=>c.clubId)).size).replace('{routes}',records.length)
-   $('#files').replaceChildren(downloadLinks(['tee','route'].includes(type.value)?records[0]:records,value.value))
+   let data=type.value==='route'?records[0]:records
+   let stem=value.value
+   if(singleTee){
+    const course=records[0]
+    data={...course,tees:[course.tees[rating.selectedIndex]]}
+    stem+='/'+rating.value
+   }
+   $('#files').replaceChildren(downloadLinks(data,stem))
   }
+  value.onchange=()=>{
+   if(singleTee){
+    const tees=groups.get(value.value).records[0].tees
+    const previous=rating.value
+    rating.replaceChildren(...tees.map(tee=>new Option(t(tee.group),tee.group)))
+    const preferred=value.value===target?selection.split('/').at(-1):previous
+    if(tees.some(tee=>tee.group===preferred))rating.value=preferred
+   }
+   refresh()
+  }
+  rating.onchange=refresh
   value.onchange()
  }
  type.onchange=populate
