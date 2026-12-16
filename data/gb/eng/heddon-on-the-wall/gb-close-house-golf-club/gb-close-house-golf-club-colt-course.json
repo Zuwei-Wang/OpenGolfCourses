@@ -1,0 +1,247 @@
+{
+  "id": "gb-close-house-golf-club-colt-course",
+  "name": "Colt Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    16,
+    8,
+    14,
+    10,
+    18,
+    12,
+    4,
+    13,
+    3,
+    9,
+    11,
+    17,
+    1,
+    7,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        435,
+        392,
+        350,
+        221,
+        398,
+        445,
+        525,
+        477,
+        206,
+        497,
+        399,
+        198,
+        462,
+        175,
+        373,
+        457,
+        526,
+        443
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.9,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        355,
+        327,
+        199,
+        341,
+        383,
+        493,
+        437,
+        185,
+        471,
+        373,
+        184,
+        423,
+        157,
+        353,
+        412,
+        504,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        332,
+        326,
+        316,
+        177,
+        304,
+        354,
+        448,
+        399,
+        170,
+        440,
+        336,
+        166,
+        388,
+        131,
+        349,
+        389,
+        477,
+        323
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        271,
+        268,
+        293,
+        151,
+        262,
+        313,
+        448,
+        324,
+        145,
+        380,
+        278,
+        151,
+        388,
+        131,
+        241,
+        348,
+        418,
+        323
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "gb-moortown-golf-club-main",
+  "name": "Moortown",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    5,
+    17,
+    11,
+    1,
+    9,
+    15,
+    7,
+    16,
+    14,
+    6,
+    2,
+    12,
+    10,
+    4,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        486,
+        460,
+        446,
+        181,
+        380,
+        446,
+        519,
+        218,
+        473,
+        173,
+        365,
+        556,
+        437,
+        430,
+        389,
+        419,
+        187,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.8,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        486,
+        436,
+        436,
+        172,
+        341,
+        446,
+        519,
+        189,
+        447,
+        165,
+        365,
+        550,
+        427,
+        385,
+        376,
+        419,
+        153,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        479,
+        428,
+        423,
+        159,
+        309,
+        403,
+        468,
+        169,
+        434,
+        157,
+        361,
+        544,
+        421,
+        377,
+        364,
+        403,
+        137,
+        419
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 78.6,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        454,
+        382,
+        384,
+        136,
+        302,
+        321,
+        456,
+        165,
+        416,
+        144,
+        324,
+        507,
+        388,
+        357,
+        319,
+        361,
+        120,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 146
+        }
+      ]
+    }
+  ]
+}

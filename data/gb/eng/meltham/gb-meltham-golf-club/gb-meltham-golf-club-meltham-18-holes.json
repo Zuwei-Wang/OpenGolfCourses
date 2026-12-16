@@ -1,0 +1,179 @@
+{
+  "id": "gb-meltham-golf-club-meltham-18-holes",
+  "name": "Meltham (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    14,
+    2,
+    16,
+    12,
+    6,
+    8,
+    4,
+    13,
+    5,
+    17,
+    3,
+    15,
+    1,
+    7,
+    11,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        295,
+        178,
+        385,
+        174,
+        505,
+        433,
+        410,
+        444,
+        393,
+        548,
+        143,
+        366,
+        291,
+        421,
+        369,
+        197,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        356,
+        284,
+        171,
+        379,
+        160,
+        502,
+        414,
+        404,
+        422,
+        378,
+        534,
+        126,
+        334,
+        275,
+        389,
+        351,
+        181,
+        330
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        222,
+        261,
+        145,
+        248,
+        152,
+        451,
+        401,
+        334,
+        409,
+        306,
+        521,
+        111,
+        308,
+        266,
+        368,
+        324,
+        155,
+        285
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        350,
+        270,
+        142,
+        347,
+        148,
+        440,
+        408,
+        399,
+        415,
+        296,
+        520,
+        111,
+        322,
+        263,
+        358,
+        345,
+        159,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

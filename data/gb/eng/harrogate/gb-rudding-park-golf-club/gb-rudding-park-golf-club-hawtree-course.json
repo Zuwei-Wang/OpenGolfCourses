@@ -1,0 +1,174 @@
+{
+  "id": "gb-rudding-park-golf-club-hawtree-course",
+  "name": "Hawtree Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    1,
+    7,
+    15,
+    5,
+    3,
+    11,
+    9,
+    18,
+    14,
+    16,
+    2,
+    10,
+    4,
+    8,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        390,
+        374,
+        460,
+        433,
+        180,
+        534,
+        453,
+        202,
+        520,
+        494,
+        161,
+        378,
+        338,
+        173,
+        291,
+        395,
+        527,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        369,
+        357,
+        448,
+        418,
+        151,
+        521,
+        433,
+        177,
+        491,
+        477,
+        156,
+        367,
+        318,
+        163,
+        281,
+        372,
+        517,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        369,
+        357,
+        448,
+        408,
+        137,
+        521,
+        407,
+        177,
+        487,
+        477,
+        152,
+        338,
+        318,
+        139,
+        271,
+        356,
+        510,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        320,
+        401,
+        374,
+        126,
+        476,
+        407,
+        150,
+        440,
+        443,
+        139,
+        320,
+        284,
+        139,
+        269,
+        325,
+        457,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

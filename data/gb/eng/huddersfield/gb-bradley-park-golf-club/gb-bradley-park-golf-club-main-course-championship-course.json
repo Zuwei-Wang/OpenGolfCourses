@@ -1,0 +1,129 @@
+{
+  "id": "gb-bradley-park-golf-club-main-course-championship-course",
+  "name": "Main Course (Championship Course)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    7,
+    3,
+    11,
+    9,
+    17,
+    13,
+    1,
+    10,
+    12,
+    2,
+    18,
+    14,
+    6,
+    8,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        177,
+        448,
+        408,
+        509,
+        175,
+        303,
+        290,
+        447,
+        371,
+        390,
+        458,
+        138,
+        349,
+        382,
+        386,
+        176,
+        491
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

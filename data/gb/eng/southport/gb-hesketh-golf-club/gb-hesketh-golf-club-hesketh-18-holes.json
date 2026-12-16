@@ -1,0 +1,184 @@
+{
+  "id": "gb-hesketh-golf-club-hesketh-18-holes",
+  "name": "Hesketh (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    3,
+    17,
+    7,
+    1,
+    13,
+    9,
+    5,
+    10,
+    18,
+    4,
+    14,
+    2,
+    8,
+    16,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        361,
+        149,
+        420,
+        161,
+        371,
+        436,
+        432,
+        338,
+        424,
+        318,
+        167,
+        373,
+        474,
+        374,
+        351,
+        171,
+        504,
+        442
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 141
+        },
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

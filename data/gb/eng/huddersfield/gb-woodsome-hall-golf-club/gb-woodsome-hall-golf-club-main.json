@@ -1,0 +1,179 @@
+{
+  "id": "gb-woodsome-hall-golf-club-main",
+  "name": "Woodsome Hall",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    3,
+    15,
+    7,
+    17,
+    1,
+    9,
+    12,
+    14,
+    4,
+    16,
+    2,
+    18,
+    8,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        405,
+        391,
+        204,
+        451,
+        288,
+        405,
+        177,
+        467,
+        517,
+        159,
+        315,
+        326,
+        145,
+        371,
+        302,
+        488,
+        376,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        399,
+        389,
+        196,
+        420,
+        270,
+        392,
+        159,
+        409,
+        495,
+        152,
+        307,
+        317,
+        125,
+        370,
+        286,
+        478,
+        327,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        353,
+        382,
+        180,
+        395,
+        262,
+        323,
+        148,
+        372,
+        466,
+        143,
+        301,
+        264,
+        114,
+        364,
+        280,
+        428,
+        286,
+        289
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        398,
+        383,
+        185,
+        426,
+        278,
+        371,
+        151,
+        401,
+        471,
+        152,
+        310,
+        265,
+        125,
+        371,
+        304,
+        433,
+        309,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

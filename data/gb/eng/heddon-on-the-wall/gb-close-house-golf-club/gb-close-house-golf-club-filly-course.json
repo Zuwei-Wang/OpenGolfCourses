@@ -1,0 +1,210 @@
+{
+  "id": "gb-close-house-golf-club-filly-course",
+  "name": "Filly Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    4,
+    18,
+    1,
+    13,
+    6,
+    17,
+    10,
+    12,
+    7,
+    15,
+    16,
+    2,
+    9,
+    3,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        380,
+        424,
+        315,
+        382,
+        300,
+        317,
+        295,
+        163,
+        166,
+        342,
+        159,
+        478,
+        423,
+        525,
+        454,
+        160,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        329,
+        357,
+        403,
+        299,
+        337,
+        262,
+        274,
+        289,
+        150,
+        157,
+        301,
+        143,
+        473,
+        414,
+        518,
+        435,
+        155,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blended",
+      "name": "Blended",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

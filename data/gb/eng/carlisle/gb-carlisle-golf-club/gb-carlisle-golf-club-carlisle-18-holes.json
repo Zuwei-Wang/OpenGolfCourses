@@ -1,0 +1,176 @@
+{
+  "id": "gb-carlisle-golf-club-carlisle-18-holes",
+  "name": "Carlisle (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    4,
+    8,
+    18,
+    14,
+    2,
+    12,
+    6,
+    9,
+    1,
+    17,
+    15,
+    3,
+    7,
+    5,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        378,
+        183,
+        419,
+        137,
+        283,
+        351,
+        421,
+        371,
+        488,
+        382,
+        383,
+        478,
+        135,
+        347,
+        556,
+        434,
+        161,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        363,
+        170,
+        360,
+        129,
+        277,
+        339,
+        404,
+        359,
+        473,
+        370,
+        365,
+        468,
+        128,
+        339,
+        529,
+        419,
+        141,
+        331
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 138
+        },
+        {
+          "courseRating": 67.7,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

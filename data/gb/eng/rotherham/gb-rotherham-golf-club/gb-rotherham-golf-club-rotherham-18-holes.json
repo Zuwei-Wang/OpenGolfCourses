@@ -1,0 +1,206 @@
+{
+  "id": "gb-rotherham-golf-club-rotherham-18-holes",
+  "name": "Rotherham (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    17,
+    13,
+    1,
+    7,
+    9,
+    3,
+    11,
+    14,
+    16,
+    8,
+    6,
+    12,
+    2,
+    18,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        374,
+        446,
+        190,
+        525,
+        402,
+        364,
+        408,
+        395,
+        196,
+        473,
+        296,
+        378,
+        378,
+        164,
+        387,
+        160,
+        394,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        411,
+        171,
+        525,
+        402,
+        364,
+        408,
+        395,
+        196,
+        473,
+        296,
+        366,
+        378,
+        164,
+        387,
+        154,
+        394,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        368,
+        394,
+        149,
+        508,
+        380,
+        349,
+        356,
+        382,
+        185,
+        457,
+        286,
+        358,
+        360,
+        149,
+        374,
+        145,
+        317,
+        401
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        347,
+        376,
+        149,
+        489,
+        380,
+        319,
+        356,
+        342,
+        193,
+        457,
+        262,
+        358,
+        360,
+        149,
+        362,
+        145,
+        317,
+        368
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

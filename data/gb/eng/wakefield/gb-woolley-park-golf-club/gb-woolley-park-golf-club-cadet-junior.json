@@ -1,0 +1,62 @@
+{
+  "id": "gb-woolley-park-golf-club-cadet-junior",
+  "name": "Cadet Junior",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        171,
+        114,
+        256,
+        115,
+        151,
+        182,
+        121,
+        189,
+        211
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 28.6,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        171,
+        114,
+        256,
+        115,
+        151,
+        182,
+        121,
+        189,
+        211
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.9,
+          "slopeRating": 94
+        }
+      ]
+    }
+  ]
+}

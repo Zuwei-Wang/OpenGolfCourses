@@ -1,0 +1,178 @@
+{
+  "id": "gb-altrincham-golf-club-altrincham-18-holes",
+  "name": "Altrincham (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    12,
+    8,
+    2,
+    16,
+    6,
+    14,
+    18,
+    13,
+    17,
+    1,
+    11,
+    3,
+    7,
+    15,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        320,
+        386,
+        178,
+        342,
+        387,
+        324,
+        356,
+        392,
+        366,
+        341,
+        300,
+        594,
+        157,
+        426,
+        509,
+        158,
+        379,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        283,
+        365,
+        161,
+        332,
+        380,
+        314,
+        350,
+        358,
+        341,
+        326,
+        295,
+        554,
+        148,
+        417,
+        500,
+        148,
+        359,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        255,
+        310,
+        159,
+        290,
+        353,
+        275,
+        321,
+        338,
+        324,
+        288,
+        271,
+        479,
+        118,
+        318,
+        417,
+        128,
+        288,
+        304
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.5,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        230,
+        263,
+        159,
+        215,
+        352,
+        275,
+        320,
+        322,
+        194,
+        276,
+        271,
+        478,
+        117,
+        317,
+        349,
+        106,
+        287,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

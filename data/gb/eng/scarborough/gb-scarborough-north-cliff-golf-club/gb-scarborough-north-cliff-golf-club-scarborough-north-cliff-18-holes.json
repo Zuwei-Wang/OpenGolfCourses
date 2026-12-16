@@ -1,0 +1,144 @@
+{
+  "id": "gb-scarborough-north-cliff-golf-club-scarborough-north-cliff-18-holes",
+  "name": "Scarborough North Cliff (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    9,
+    13,
+    7,
+    1,
+    17,
+    15,
+    5,
+    6,
+    16,
+    2,
+    18,
+    8,
+    14,
+    12,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        269,
+        430,
+        304,
+        328,
+        479,
+        412,
+        141,
+        481,
+        496,
+        369,
+        147,
+        354,
+        306,
+        312,
+        183,
+        371,
+        347,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        248,
+        396,
+        287,
+        301,
+        415,
+        394,
+        123,
+        422,
+        436,
+        330,
+        130,
+        322,
+        298,
+        285,
+        170,
+        324,
+        326,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}
