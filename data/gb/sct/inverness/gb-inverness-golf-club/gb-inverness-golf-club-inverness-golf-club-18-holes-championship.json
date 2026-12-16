@@ -1,0 +1,201 @@
+{
+  "id": "gb-inverness-golf-club-inverness-golf-club-18-holes-championship",
+  "name": "Inverness Golf Club (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    14,
+    6,
+    2,
+    16,
+    12,
+    8,
+    4,
+    10,
+    9,
+    3,
+    13,
+    15,
+    1,
+    11,
+    7,
+    17,
+    5
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        303,
+        178,
+        478,
+        458,
+        474,
+        305,
+        174,
+        348,
+        196,
+        392,
+        420,
+        393,
+        186,
+        458,
+        159,
+        374,
+        323,
+        475
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "medal",
+      "name": "Medal",
+      "yards": [
+        303,
+        160,
+        478,
+        458,
+        474,
+        305,
+        174,
+        348,
+        180,
+        392,
+        420,
+        353,
+        186,
+        458,
+        159,
+        374,
+        323,
+        455
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "medal-ladies",
+      "name": "Medal Ladies",
+      "yards": [
+        303,
+        160,
+        478,
+        458,
+        474,
+        305,
+        174,
+        348,
+        180,
+        392,
+        420,
+        353,
+        186,
+        458,
+        159,
+        374,
+        323,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        293,
+        139,
+        443,
+        446,
+        460,
+        280,
+        158,
+        336,
+        170,
+        390,
+        409,
+        341,
+        164,
+        422,
+        145,
+        347,
+        313,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        281,
+        125,
+        428,
+        449,
+        453,
+        293,
+        139,
+        314,
+        134,
+        379,
+        378,
+        328,
+        141,
+        417,
+        137,
+        367,
+        277,
+        442
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

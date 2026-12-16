@@ -1,0 +1,142 @@
+{
+  "id": "gb-grantown-on-spey-golf-club-grantown-on-spey-18-holes",
+  "name": "Grantown-on-Spey (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    2,
+    6,
+    14,
+    9,
+    5,
+    3,
+    17,
+    11,
+    8,
+    13,
+    1,
+    16,
+    4,
+    12,
+    18,
+    7,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        287,
+        441,
+        401,
+        308,
+        359,
+        475,
+        380,
+        161,
+        275,
+        367,
+        191,
+        413,
+        295,
+        388,
+        265,
+        137,
+        277,
+        290
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

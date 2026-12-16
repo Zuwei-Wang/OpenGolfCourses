@@ -1,0 +1,203 @@
+{
+  "id": "gb-machrie-golf-links-machrie-links",
+  "name": "The Machrie Links",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    10,
+    14,
+    6,
+    2,
+    12,
+    18,
+    4,
+    16,
+    5,
+    13,
+    17,
+    1,
+    15,
+    9,
+    3,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        422,
+        533,
+        222,
+        378,
+        448,
+        426,
+        329,
+        394,
+        143,
+        472,
+        322,
+        584,
+        456,
+        175,
+        381,
+        464,
+        342,
+        533
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        389,
+        511,
+        174,
+        373,
+        396,
+        363,
+        303,
+        346,
+        138,
+        426,
+        282,
+        495,
+        450,
+        151,
+        348,
+        444,
+        316,
+        495
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        463,
+        156,
+        322,
+        365,
+        354,
+        286,
+        339,
+        114,
+        382,
+        252,
+        461,
+        423,
+        142,
+        315,
+        418,
+        308,
+        489
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        360,
+        463,
+        156,
+        322,
+        365,
+        354,
+        286,
+        339,
+        114,
+        382,
+        252,
+        461,
+        423,
+        142,
+        315,
+        418,
+        308,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        314,
+        442,
+        131,
+        307,
+        288,
+        287,
+        242,
+        300,
+        97,
+        332,
+        205,
+        405,
+        395,
+        97,
+        212,
+        388,
+        245,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

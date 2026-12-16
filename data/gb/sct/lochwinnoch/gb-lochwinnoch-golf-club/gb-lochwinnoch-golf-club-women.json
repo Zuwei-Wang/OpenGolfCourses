@@ -1,0 +1,110 @@
+{
+  "id": "gb-lochwinnoch-golf-club-women",
+  "name": "Lochwinnoch (Women)",
+  "pars": [
+    5,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    9,
+    7,
+    1,
+    11,
+    13,
+    15,
+    5,
+    8,
+    10,
+    2,
+    14,
+    4,
+    16,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        432,
+        472,
+        213,
+        379,
+        441,
+        307,
+        480,
+        116,
+        338,
+        394,
+        421,
+        351,
+        128,
+        365,
+        227,
+        269,
+        494,
+        190
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        423,
+        463,
+        206,
+        359,
+        432,
+        302,
+        416,
+        102,
+        330,
+        389,
+        406,
+        343,
+        121,
+        359,
+        213,
+        260,
+        481,
+        178
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "gb-banchory-golf-club-banchory-18-holes",
+  "name": "Banchory (18 holes)",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    18,
+    2,
+    12,
+    6,
+    14,
+    4,
+    16,
+    7,
+    11,
+    9,
+    1,
+    15,
+    3,
+    17,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        315,
+        224,
+        125,
+        444,
+        366,
+        490,
+        189,
+        326,
+        158,
+        527,
+        353,
+        183,
+        420,
+        351,
+        521,
+        88,
+        430,
+        354
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        315,
+        220,
+        125,
+        424,
+        354,
+        447,
+        180,
+        312,
+        150,
+        501,
+        342,
+        171,
+        396,
+        302,
+        491,
+        80,
+        412,
+        345
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        220,
+        121,
+        434,
+        286,
+        460,
+        177,
+        255,
+        136,
+        489,
+        329,
+        159,
+        376,
+        296,
+        458,
+        85,
+        351,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "gb-portmahomack-tarbat-golf-club-portmahomack-tarbat-18-holes",
+  "name": "Portmahomack (Tarbat) (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    10,
+    2,
+    16,
+    8,
+    4,
+    18,
+    12,
+    6,
+    15,
+    11,
+    1,
+    17,
+    5,
+    3,
+    7,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        318,
+        406,
+        268,
+        177,
+        353,
+        126,
+        297,
+        327,
+        295,
+        316,
+        402,
+        263,
+        178,
+        389,
+        167,
+        292,
+        326
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        277,
+        292,
+        395,
+        218,
+        165,
+        340,
+        121,
+        288,
+        327,
+        277,
+        292,
+        395,
+        218,
+        165,
+        340,
+        155,
+        288,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.2,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        281,
+        314,
+        328,
+        263,
+        162,
+        278,
+        124,
+        290,
+        310,
+        281,
+        314,
+        328,
+        263,
+        162,
+        278,
+        160,
+        290,
+        310
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.6,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 67.6,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}
