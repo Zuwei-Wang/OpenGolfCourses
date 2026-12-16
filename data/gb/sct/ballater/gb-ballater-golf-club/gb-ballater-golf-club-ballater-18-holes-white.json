@@ -1,0 +1,115 @@
+{
+  "id": "gb-ballater-golf-club-ballater-18-holes-white",
+  "name": "Ballater (18 holes)",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    15,
+    1,
+    13,
+    5,
+    7,
+    17,
+    9,
+    12,
+    4,
+    2,
+    18,
+    14,
+    6,
+    8,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        465,
+        422,
+        223,
+        410,
+        186,
+        370,
+        509,
+        328,
+        216,
+        389,
+        488,
+        402,
+        158,
+        319,
+        368,
+        346,
+        175,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        387,
+        390,
+        178,
+        390,
+        112,
+        275,
+        448,
+        285,
+        190,
+        373,
+        412,
+        364,
+        152,
+        269,
+        327,
+        310,
+        152,
+        230
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

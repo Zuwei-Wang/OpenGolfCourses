@@ -1,0 +1,140 @@
+{
+  "id": "gb-vale-of-leven-golf-club-northfield-course-white",
+  "name": "Northfield Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    17,
+    1,
+    13,
+    7,
+    11,
+    9,
+    5,
+    12,
+    4,
+    10,
+    2,
+    14,
+    16,
+    18,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        480,
+        280,
+        422,
+        180,
+        350,
+        183,
+        375,
+        199,
+        289,
+        398,
+        164,
+        176,
+        325,
+        287,
+        272,
+        172,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        338,
+        466,
+        266,
+        404,
+        174,
+        318,
+        174,
+        369,
+        193,
+        284,
+        371,
+        136,
+        171,
+        318,
+        268,
+        265,
+        163,
+        359
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        333,
+        202,
+        369,
+        149,
+        281,
+        130,
+        369,
+        141,
+        230,
+        319,
+        129,
+        168,
+        307,
+        248,
+        223,
+        162,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.5,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

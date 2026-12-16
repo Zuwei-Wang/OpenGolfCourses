@@ -1,0 +1,108 @@
+{
+  "id": "gb-helmsdale-golf-club-helmsdale-18-holes-two-loops",
+  "name": "Helmsdale (18 holes, two loops)",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    13,
+    1,
+    9,
+    7,
+    17,
+    11,
+    3,
+    6,
+    14,
+    12,
+    2,
+    16,
+    8,
+    18,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        256,
+        82,
+        137,
+        301,
+        179,
+        308,
+        238,
+        167,
+        192,
+        256,
+        82,
+        137,
+        301,
+        179,
+        308,
+        238,
+        167,
+        192
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.2,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        256,
+        82,
+        137,
+        301,
+        179,
+        308,
+        238,
+        167,
+        192,
+        256,
+        82,
+        137,
+        301,
+        179,
+        308,
+        238,
+        167,
+        192
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 59.9,
+          "slopeRating": 95
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "gb-ballumbie-castle-golf-club-main",
+  "name": "Ballumbie Castle",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    13,
+    3,
+    15,
+    1,
+    9,
+    5,
+    17,
+    10,
+    4,
+    12,
+    16,
+    2,
+    18,
+    14,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        382,
+        272,
+        299,
+        176,
+        360,
+        481,
+        421,
+        172,
+        378,
+        360,
+        212,
+        156,
+        329,
+        146,
+        145,
+        371,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        358,
+        364,
+        265,
+        292,
+        162,
+        316,
+        467,
+        409,
+        162,
+        360,
+        338,
+        202,
+        141,
+        320,
+        140,
+        142,
+        363,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        358,
+        350,
+        254,
+        287,
+        145,
+        305,
+        371,
+        400,
+        151,
+        346,
+        311,
+        184,
+        121,
+        307,
+        133,
+        138,
+        358,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.3,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

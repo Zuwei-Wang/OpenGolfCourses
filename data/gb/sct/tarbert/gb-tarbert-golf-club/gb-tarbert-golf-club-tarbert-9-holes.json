@@ -1,0 +1,87 @@
+{
+  "id": "gb-tarbert-golf-club-tarbert-9-holes",
+  "name": "Tarbert (9 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        264,
+        295,
+        145,
+        160,
+        332,
+        303,
+        324,
+        128,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.2,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        257,
+        284,
+        141,
+        156,
+        315,
+        282,
+        311,
+        128,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.0,
+          "slopeRating": 103
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        216,
+        257,
+        140,
+        103,
+        236,
+        221,
+        216,
+        95,
+        241
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 30.3,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

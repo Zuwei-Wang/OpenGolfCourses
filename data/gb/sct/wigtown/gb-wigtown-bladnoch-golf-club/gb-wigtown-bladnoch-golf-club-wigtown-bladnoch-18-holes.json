@@ -1,0 +1,110 @@
+{
+  "id": "gb-wigtown-bladnoch-golf-club-wigtown-bladnoch-18-holes",
+  "name": "Wigtown & Bladnoch (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    10,
+    2,
+    18,
+    14,
+    4,
+    6,
+    12,
+    8,
+    15,
+    9,
+    1,
+    17,
+    13,
+    3,
+    5,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        306,
+        370,
+        195,
+        275,
+        149,
+        362,
+        356,
+        342,
+        376,
+        306,
+        370,
+        195,
+        275,
+        149,
+        362,
+        356,
+        342,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        295,
+        346,
+        195,
+        259,
+        141,
+        349,
+        303,
+        271,
+        374,
+        295,
+        346,
+        195,
+        259,
+        141,
+        349,
+        303,
+        271,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

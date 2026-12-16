@@ -1,0 +1,149 @@
+{
+  "id": "gb-portlethen-golf-club-main",
+  "name": "Portlethen",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    7,
+    13,
+    8,
+    18,
+    5,
+    3,
+    16,
+    1,
+    6,
+    14,
+    17,
+    11,
+    10,
+    2,
+    15,
+    4,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        388,
+        495,
+        417,
+        460,
+        146,
+        380,
+        431,
+        178,
+        439,
+        235,
+        341,
+        183,
+        522,
+        364,
+        402,
+        365,
+        415,
+        502
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        487,
+        404,
+        455,
+        131,
+        368,
+        412,
+        167,
+        430,
+        222,
+        331,
+        171,
+        510,
+        356,
+        394,
+        356,
+        408,
+        492
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 78.6,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        400,
+        352,
+        425,
+        104,
+        323,
+        359,
+        145,
+        328,
+        198,
+        308,
+        146,
+        483,
+        301,
+        305,
+        332,
+        345,
+        422
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

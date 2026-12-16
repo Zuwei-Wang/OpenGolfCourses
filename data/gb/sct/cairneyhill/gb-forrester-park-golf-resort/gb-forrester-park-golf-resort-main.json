@@ -1,0 +1,152 @@
+{
+  "id": "gb-forrester-park-golf-resort-main",
+  "name": "Forrester Park",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        340,
+        175,
+        317,
+        313,
+        320,
+        144,
+        602,
+        438,
+        503,
+        379,
+        417,
+        439,
+        476,
+        194,
+        551,
+        424,
+        416,
+        407
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        322,
+        128,
+        317,
+        282,
+        305,
+        123,
+        548,
+        407,
+        503,
+        358,
+        417,
+        398,
+        380,
+        194,
+        503,
+        390,
+        379,
+        342
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        317,
+        121,
+        280,
+        266,
+        297,
+        113,
+        526,
+        407,
+        474,
+        350,
+        391,
+        392,
+        370,
+        163,
+        478,
+        383,
+        349,
+        332
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        306,
+        114,
+        253,
+        198,
+        285,
+        104,
+        491,
+        388,
+        439,
+        329,
+        387,
+        362,
+        347,
+        134,
+        457,
+        363,
+        331,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}
