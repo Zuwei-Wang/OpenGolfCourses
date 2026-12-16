@@ -1,0 +1,172 @@
+{
+  "id": "gb-springs-resort-golf-club-main",
+  "name": "The Springs Resort & Golf Club",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    18,
+    10,
+    2,
+    14,
+    4,
+    16,
+    8,
+    6,
+    9,
+    13,
+    5,
+    1,
+    11,
+    3,
+    15,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        137,
+        501,
+        472,
+        362,
+        413,
+        320,
+        183,
+        495,
+        195,
+        353,
+        395,
+        419,
+        499,
+        534,
+        183,
+        296,
+        402
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        313,
+        116,
+        489,
+        440,
+        329,
+        385,
+        299,
+        169,
+        473,
+        168,
+        338,
+        376,
+        393,
+        478,
+        511,
+        168,
+        272,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        307,
+        94,
+        448,
+        411,
+        297,
+        354,
+        294,
+        143,
+        422,
+        144,
+        333,
+        335,
+        389,
+        431,
+        456,
+        138,
+        266,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        259,
+        81,
+        414,
+        377,
+        297,
+        330,
+        283,
+        125,
+        404,
+        144,
+        312,
+        335,
+        360,
+        431,
+        417,
+        106,
+        248,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

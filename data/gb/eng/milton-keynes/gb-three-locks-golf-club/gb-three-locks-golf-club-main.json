@@ -1,0 +1,142 @@
+{
+  "id": "gb-three-locks-golf-club-main",
+  "name": "Three Locks Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    13,
+    1,
+    3,
+    11,
+    7,
+    5,
+    15,
+    18,
+    8,
+    2,
+    10,
+    4,
+    14,
+    6,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

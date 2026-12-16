@@ -1,0 +1,202 @@
+{
+  "id": "gb-chase-golf-country-club-main",
+  "name": "The Chase Golf & Country Club",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    14,
+    4,
+    16,
+    18,
+    2,
+    8,
+    12,
+    9,
+    15,
+    7,
+    5,
+    13,
+    1,
+    17,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white-long",
+      "name": "White Long",
+      "color": "white",
+      "yards": [
+        466,
+        377,
+        184,
+        388,
+        486,
+        157,
+        441,
+        513,
+        179,
+        399,
+        172,
+        405,
+        514,
+        204,
+        535,
+        335,
+        440,
+        554
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white-short",
+      "name": "White Short",
+      "color": "white",
+      "yards": [
+        466,
+        377,
+        184,
+        388,
+        486,
+        157,
+        441,
+        513,
+        179,
+        399,
+        172,
+        368,
+        514,
+        204,
+        535,
+        335,
+        440,
+        554
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        448,
+        350,
+        175,
+        376,
+        477,
+        150,
+        431,
+        501,
+        168,
+        365,
+        140,
+        357,
+        505,
+        188,
+        527,
+        330,
+        426,
+        542
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        387,
+        350,
+        159,
+        362,
+        477,
+        140,
+        411,
+        501,
+        155,
+        365,
+        140,
+        357,
+        505,
+        155,
+        459,
+        305,
+        366,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        387,
+        329,
+        159,
+        362,
+        430,
+        140,
+        411,
+        459,
+        127,
+        351,
+        145,
+        309,
+        451,
+        157,
+        459,
+        305,
+        424,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "gb-kilton-forest-golf-club-kilton-forest-course",
+  "name": "Kilton Forest Course",
+  "pars": [
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    1,
+    15,
+    17,
+    5,
+    13,
+    11,
+    3,
+    8,
+    4,
+    18,
+    2,
+    12,
+    16,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        177,
+        505,
+        447,
+        160,
+        299,
+        394,
+        505,
+        194,
+        436,
+        538,
+        443,
+        113,
+        400,
+        502,
+        279,
+        334,
+        381,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        167,
+        495,
+        437,
+        148,
+        289,
+        384,
+        495,
+        184,
+        427,
+        528,
+        433,
+        100,
+        392,
+        491,
+        269,
+        325,
+        371,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        162,
+        479,
+        377,
+        138,
+        235,
+        346,
+        436,
+        144,
+        369,
+        447,
+        376,
+        90,
+        338,
+        444,
+        234,
+        280,
+        291,
+        255
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

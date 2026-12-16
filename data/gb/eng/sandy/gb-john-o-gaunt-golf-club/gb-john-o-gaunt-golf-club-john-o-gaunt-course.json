@@ -1,0 +1,157 @@
+{
+  "id": "gb-john-o-gaunt-golf-club-john-o-gaunt-course",
+  "name": "John O'Gaunt Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    9,
+    15,
+    3,
+    1,
+    7,
+    13,
+    11,
+    8,
+    12,
+    16,
+    2,
+    10,
+    4,
+    18,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        283,
+        416,
+        369,
+        173,
+        444,
+        466,
+        331,
+        381,
+        504,
+        190,
+        361,
+        338,
+        452,
+        354,
+        427,
+        157,
+        479,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        276,
+        388,
+        360,
+        164,
+        429,
+        454,
+        322,
+        372,
+        492,
+        180,
+        351,
+        328,
+        442,
+        341,
+        420,
+        146,
+        471,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        326,
+        268,
+        144,
+        420,
+        438,
+        309,
+        340,
+        444,
+        154,
+        301,
+        318,
+        430,
+        321,
+        399,
+        135,
+        409,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

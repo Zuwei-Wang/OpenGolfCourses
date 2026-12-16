@@ -1,0 +1,62 @@
+{
+  "id": "gb-tregenna-castle-golf-course-main",
+  "name": "Tregenna Castle Golf Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        149,
+        115,
+        110,
+        97,
+        51,
+        87,
+        106,
+        119,
+        155
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.5,
+          "slopeRating": 89
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        149,
+        115,
+        110,
+        97,
+        51,
+        87,
+        106,
+        119,
+        155
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.0,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

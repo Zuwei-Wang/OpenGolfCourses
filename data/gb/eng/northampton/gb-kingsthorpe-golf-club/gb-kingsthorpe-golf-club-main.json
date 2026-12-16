@@ -1,0 +1,206 @@
+{
+  "id": "gb-kingsthorpe-golf-club-main",
+  "name": "Kingsthorpe Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    14,
+    12,
+    1,
+    4,
+    16,
+    8,
+    18,
+    15,
+    17,
+    2,
+    9,
+    5,
+    7,
+    11,
+    13,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        365,
+        298,
+        175,
+        441,
+        397,
+        145,
+        358,
+        114,
+        277,
+        294,
+        406,
+        213,
+        395,
+        540,
+        338,
+        370,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        313,
+        359,
+        288,
+        164,
+        434,
+        383,
+        141,
+        349,
+        111,
+        273,
+        261,
+        379,
+        201,
+        382,
+        534,
+        326,
+        361,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        269,
+        280,
+        160,
+        425,
+        364,
+        141,
+        294,
+        108,
+        268,
+        253,
+        360,
+        159,
+        369,
+        527,
+        312,
+        345,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        307,
+        269,
+        280,
+        160,
+        425,
+        364,
+        141,
+        294,
+        108,
+        268,
+        253,
+        360,
+        159,
+        369,
+        527,
+        312,
+        345,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        277,
+        271,
+        272,
+        147,
+        416,
+        374,
+        145,
+        287,
+        116,
+        254,
+        267,
+        354,
+        188,
+        367,
+        518,
+        287,
+        355,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

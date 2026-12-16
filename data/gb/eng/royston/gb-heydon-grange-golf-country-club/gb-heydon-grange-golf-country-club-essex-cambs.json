@@ -1,0 +1,203 @@
+{
+  "id": "gb-heydon-grange-golf-country-club-essex-cambs",
+  "name": "Essex / Cambs",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    16,
+    4,
+    8,
+    2,
+    14,
+    6,
+    18,
+    10,
+    11,
+    7,
+    5,
+    17,
+    15,
+    1,
+    13,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        490,
+        291,
+        363,
+        162,
+        403,
+        320,
+        338,
+        162,
+        482,
+        344,
+        216,
+        372,
+        286,
+        511,
+        436,
+        540,
+        427,
+        196
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        480,
+        287,
+        344,
+        156,
+        380,
+        308,
+        326,
+        151,
+        462,
+        342,
+        194,
+        348,
+        282,
+        485,
+        423,
+        514,
+        404,
+        176
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        442,
+        265,
+        332,
+        129,
+        333,
+        295,
+        299,
+        139,
+        444,
+        327,
+        168,
+        321,
+        268,
+        460,
+        359,
+        478,
+        369,
+        168
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        480,
+        287,
+        344,
+        156,
+        380,
+        308,
+        326,
+        151,
+        462,
+        342,
+        194,
+        348,
+        282,
+        485,
+        423,
+        514,
+        404,
+        176
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        442,
+        265,
+        332,
+        129,
+        333,
+        295,
+        299,
+        139,
+        444,
+        327,
+        168,
+        321,
+        268,
+        460,
+        359,
+        478,
+        369,
+        168
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

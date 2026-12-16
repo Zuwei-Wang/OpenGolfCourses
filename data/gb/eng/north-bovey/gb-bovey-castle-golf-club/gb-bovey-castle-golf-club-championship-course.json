@@ -1,0 +1,142 @@
+{
+  "id": "gb-bovey-castle-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    7,
+    11,
+    5,
+    17,
+    1,
+    3,
+    15,
+    10,
+    2,
+    6,
+    16,
+    18,
+    4,
+    12,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        309,
+        382,
+        208,
+        582,
+        409,
+        154,
+        384,
+        402,
+        156,
+        512,
+        451,
+        208,
+        323,
+        280,
+        395,
+        338,
+        374,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

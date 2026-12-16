@@ -1,0 +1,202 @@
+{
+  "id": "gb-delapre-golf-centre-oaks",
+  "name": "The Oaks",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    1,
+    7,
+    13,
+    11,
+    5,
+    17,
+    6,
+    8,
+    10,
+    4,
+    14,
+    12,
+    16,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        334,
+        423,
+        381,
+        375,
+        176,
+        378,
+        203,
+        405,
+        342,
+        409,
+        182,
+        324,
+        424,
+        182,
+        365,
+        486,
+        439,
+        356
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        322,
+        412,
+        319,
+        368,
+        165,
+        370,
+        192,
+        396,
+        335,
+        394,
+        178,
+        312,
+        416,
+        176,
+        356,
+        480,
+        431,
+        343
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        307,
+        401,
+        293,
+        358,
+        153,
+        357,
+        179,
+        382,
+        322,
+        376,
+        153,
+        297,
+        410,
+        171,
+        346,
+        475,
+        422,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        294,
+        390,
+        273,
+        347,
+        140,
+        341,
+        170,
+        370,
+        304,
+        330,
+        136,
+        288,
+        403,
+        165,
+        339,
+        469,
+        416,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

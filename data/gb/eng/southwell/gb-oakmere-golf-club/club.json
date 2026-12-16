@@ -1,0 +1,26 @@
+{
+  "id": "gb-oakmere-golf-club",
+  "name": "Oakmere Golf Club",
+  "address": "Oaks Lane, Oxton, Southwell, Nottingham, NG25 0RH",
+  "reviewed": "2026-12-16",
+  "sources": [
+    "https://www.oakmeregolfclub.co.uk/golf/admirals-course/",
+    "https://www.oakmeregolfclub.co.uk/golf/commanders-course/",
+    "https://www.oakmeregolfclub.co.uk/golf/captains-course-par-3/",
+    "https://vpar.com/courses/oakmere-park",
+    "https://www.thestimp.co.uk/data/uk-golf-courses.csv"
+  ],
+  "code": "gb",
+  "region": "eng",
+  "district": "nottinghamshire",
+  "city": {
+    "en": "Southwell"
+  },
+  "cityId": "southwell",
+  "permission": "Factual data compiled from public club sources; redistribution confirmed by catalog owner, 2026-12-16",
+  "location": {
+    "latitude": 53.070078,
+    "longitude": -1.082667
+  },
+  "locationSource": "https://www.oakmeregolfclub.co.uk/golf/admirals-course/"
+}

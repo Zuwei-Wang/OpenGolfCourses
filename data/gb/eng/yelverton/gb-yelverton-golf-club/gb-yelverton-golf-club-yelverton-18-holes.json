@@ -1,0 +1,192 @@
+{
+  "id": "gb-yelverton-golf-club-yelverton-18-holes",
+  "name": "Yelverton (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    18,
+    12,
+    10,
+    16,
+    4,
+    6,
+    14,
+    3,
+    9,
+    17,
+    1,
+    15,
+    11,
+    5,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "golden",
+      "name": "Golden",
+      "yards": [
+        205,
+        422,
+        281,
+        314,
+        469,
+        148,
+        432,
+        568,
+        284,
+        416,
+        477,
+        179,
+        445,
+        343,
+        332,
+        421,
+        188,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        202,
+        418,
+        256,
+        313,
+        469,
+        124,
+        432,
+        566,
+        284,
+        408,
+        412,
+        170,
+        437,
+        328,
+        320,
+        406,
+        188,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        183,
+        387,
+        246,
+        307,
+        434,
+        128,
+        397,
+        498,
+        258,
+        369,
+        398,
+        159,
+        329,
+        294,
+        293,
+        399,
+        180,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "yards": [
+        169,
+        399,
+        158,
+        300,
+        467,
+        137,
+        410,
+        552,
+        202,
+        371,
+        378,
+        172,
+        364,
+        306,
+        308,
+        397,
+        177,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

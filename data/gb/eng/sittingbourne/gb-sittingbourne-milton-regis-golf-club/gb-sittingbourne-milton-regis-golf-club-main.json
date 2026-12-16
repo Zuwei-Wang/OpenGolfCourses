@@ -1,0 +1,149 @@
+{
+  "id": "gb-sittingbourne-milton-regis-golf-club-main",
+  "name": "Sittingbourne & Milton Regis",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    16,
+    18,
+    14,
+    1,
+    6,
+    12,
+    8,
+    10,
+    5,
+    17,
+    7,
+    2,
+    15,
+    9,
+    3,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        415,
+        476,
+        304,
+        170,
+        441,
+        387,
+        169,
+        382,
+        330,
+        376,
+        133,
+        543,
+        379,
+        335,
+        208,
+        388,
+        361,
+        502
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        407,
+        471,
+        285,
+        161,
+        425,
+        363,
+        161,
+        372,
+        322,
+        366,
+        129,
+        527,
+        375,
+        328,
+        201,
+        382,
+        353,
+        469
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        395,
+        398,
+        279,
+        149,
+        341,
+        351,
+        148,
+        352,
+        309,
+        351,
+        121,
+        515,
+        320,
+        273,
+        191,
+        335,
+        306,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

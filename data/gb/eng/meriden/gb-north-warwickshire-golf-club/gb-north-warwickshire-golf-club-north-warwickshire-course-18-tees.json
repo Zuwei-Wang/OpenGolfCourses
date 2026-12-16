@@ -1,0 +1,142 @@
+{
+  "id": "gb-north-warwickshire-golf-club-north-warwickshire-course-18-tees",
+  "name": "North Warwickshire Course (18 tees)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    16,
+    14,
+    6,
+    2,
+    18,
+    4,
+    10,
+    3,
+    15,
+    9,
+    5,
+    17,
+    1,
+    7,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        326,
+        353,
+        347,
+        495,
+        186,
+        494,
+        269,
+        373,
+        184,
+        442,
+        349,
+        363,
+        502,
+        166,
+        406,
+        206,
+        369,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        301,
+        348,
+        334,
+        487,
+        178,
+        478,
+        261,
+        361,
+        166,
+        430,
+        336,
+        358,
+        490,
+        160,
+        395,
+        179,
+        361,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        293,
+        284,
+        325,
+        479,
+        136,
+        409,
+        229,
+        347,
+        160,
+        363,
+        325,
+        281,
+        432,
+        156,
+        379,
+        149,
+        320,
+        271
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

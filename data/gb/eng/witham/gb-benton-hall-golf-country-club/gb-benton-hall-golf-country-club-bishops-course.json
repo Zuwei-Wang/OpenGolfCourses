@@ -1,0 +1,62 @@
+{
+  "id": "gb-benton-hall-golf-country-club-bishops-course",
+  "name": "Bishops Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        82,
+        75,
+        113,
+        116,
+        97,
+        82,
+        130,
+        106,
+        84
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        82,
+        75,
+        113,
+        116,
+        97,
+        82,
+        130,
+        106,
+        84
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

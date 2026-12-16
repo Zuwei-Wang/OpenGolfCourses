@@ -1,0 +1,279 @@
+{
+  "id": "gb-newbury-crookham-golf-club-main",
+  "name": "Newbury & Crookham",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        400,
+        290,
+        160,
+        395,
+        352,
+        125,
+        462,
+        426,
+        179,
+        336,
+        356,
+        292,
+        493,
+        406,
+        183,
+        376,
+        165,
+        506
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        141,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        127,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "black-ladies",
+      "name": "Black Ladies",
+      "color": "black",
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        5
+      ],
+      "yards": [
+        400,
+        290,
+        160,
+        395,
+        352,
+        125,
+        462,
+        426,
+        179,
+        336,
+        356,
+        292,
+        493,
+        406,
+        183,
+        376,
+        165,
+        506
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        5
+      ],
+      "yards": [
+        null,
+        null,
+        141,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        5
+      ],
+      "yards": [
+        null,
+        null,
+        127,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

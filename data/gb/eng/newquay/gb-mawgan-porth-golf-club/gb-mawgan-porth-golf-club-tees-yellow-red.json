@@ -1,0 +1,172 @@
+{
+  "id": "gb-mawgan-porth-golf-club-tees-yellow-red",
+  "name": "Tees Yellow & Red",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    12,
+    6,
+    18,
+    8,
+    14,
+    2,
+    10,
+    3,
+    15,
+    5,
+    1,
+    13,
+    11,
+    9,
+    7,
+    17
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        142,
+        369,
+        440,
+        357,
+        117,
+        440,
+        161,
+        349,
+        383,
+        402,
+        329,
+        178,
+        371,
+        188,
+        338,
+        474,
+        421,
+        334
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        128,
+        355,
+        412,
+        336,
+        107,
+        421,
+        159,
+        326,
+        373,
+        400,
+        324,
+        170,
+        364,
+        177,
+        323,
+        463,
+        409,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        142,
+        369,
+        440,
+        357,
+        117,
+        440,
+        161,
+        349,
+        383,
+        402,
+        329,
+        178,
+        371,
+        188,
+        338,
+        474,
+        421,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        128,
+        355,
+        412,
+        336,
+        107,
+        421,
+        159,
+        326,
+        373,
+        400,
+        324,
+        170,
+        364,
+        177,
+        323,
+        463,
+        409,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

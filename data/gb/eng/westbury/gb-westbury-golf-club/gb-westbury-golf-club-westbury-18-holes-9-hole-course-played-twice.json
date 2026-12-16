@@ -1,0 +1,142 @@
+{
+  "id": "gb-westbury-golf-club-westbury-18-holes-9-hole-course-played-twice",
+  "name": "Westbury (18 holes, 9-hole course played twice)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    6,
+    11,
+    12,
+    1,
+    5,
+    3,
+    15,
+    9,
+    18,
+    7,
+    10,
+    13,
+    8,
+    14,
+    4,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        251,
+        344,
+        345,
+        178,
+        418,
+        273,
+        375,
+        126,
+        537,
+        251,
+        318,
+        348,
+        168,
+        460,
+        192,
+        373,
+        130,
+        562
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        239,
+        324,
+        338,
+        175,
+        407,
+        265,
+        363,
+        121,
+        531,
+        239,
+        312,
+        339,
+        160,
+        455,
+        184,
+        366,
+        128,
+        555
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        242,
+        329,
+        259,
+        169,
+        364,
+        269,
+        366,
+        112,
+        459,
+        242,
+        314,
+        259,
+        163,
+        412,
+        192,
+        368,
+        125,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

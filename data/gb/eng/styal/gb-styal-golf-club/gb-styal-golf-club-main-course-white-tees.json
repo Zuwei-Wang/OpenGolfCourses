@@ -1,0 +1,83 @@
+{
+  "id": "gb-styal-golf-club-main-course-white-tees",
+  "name": "Main Course (White tees)",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    3,
+    15,
+    17,
+    5,
+    11,
+    1,
+    13,
+    4,
+    10,
+    12,
+    8,
+    18,
+    2,
+    16,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        186,
+        323,
+        391,
+        150,
+        298,
+        237,
+        300,
+        418,
+        482,
+        454,
+        383,
+        345,
+        373,
+        118,
+        398,
+        302,
+        478,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 148
+        }
+      ]
+    }
+  ]
+}

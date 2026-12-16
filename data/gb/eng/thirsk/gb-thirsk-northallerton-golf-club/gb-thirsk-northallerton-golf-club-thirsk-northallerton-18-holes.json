@@ -1,0 +1,145 @@
+{
+  "id": "gb-thirsk-northallerton-golf-club-thirsk-northallerton-18-holes",
+  "name": "Thirsk & Northallerton (18 holes)",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    15,
+    5,
+    3,
+    1,
+    13,
+    11,
+    17,
+    16,
+    6,
+    14,
+    10,
+    12,
+    2,
+    8,
+    4,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        404,
+        515,
+        163,
+        384,
+        531,
+        457,
+        348,
+        208,
+        343,
+        150,
+        493,
+        321,
+        551,
+        382,
+        407,
+        330,
+        395,
+        182
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        399,
+        504,
+        151,
+        373,
+        511,
+        443,
+        334,
+        198,
+        312,
+        135,
+        484,
+        300,
+        539,
+        359,
+        398,
+        322,
+        386,
+        166
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        349,
+        423,
+        138,
+        342,
+        455,
+        388,
+        312,
+        187,
+        219,
+        124,
+        442,
+        276,
+        472,
+        335,
+        351,
+        275,
+        361,
+        151
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

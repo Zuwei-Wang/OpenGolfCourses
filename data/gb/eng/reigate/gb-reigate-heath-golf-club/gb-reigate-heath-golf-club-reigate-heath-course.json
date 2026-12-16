@@ -1,0 +1,204 @@
+{
+  "id": "gb-reigate-heath-golf-club-reigate-heath-course",
+  "name": "Reigate Heath Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    8,
+    14,
+    2,
+    10,
+    16,
+    4,
+    18,
+    9,
+    11,
+    3,
+    1,
+    7,
+    17,
+    15,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        390,
+        384,
+        176,
+        479,
+        403,
+        219,
+        299,
+        323,
+        141,
+        377,
+        381,
+        213,
+        446,
+        394,
+        180,
+        294,
+        314,
+        154
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        379,
+        374,
+        158,
+        445,
+        381,
+        165,
+        288,
+        302,
+        135,
+        312,
+        373,
+        169,
+        446,
+        388,
+        168,
+        281,
+        279,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        372,
+        353,
+        168,
+        446,
+        399,
+        160,
+        269,
+        281,
+        122,
+        366,
+        376,
+        126,
+        450,
+        389,
+        159,
+        293,
+        311,
+        142
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "yards": [
+        288,
+        350,
+        120,
+        397,
+        302,
+        109,
+        265,
+        270,
+        113,
+        288,
+        350,
+        120,
+        397,
+        302,
+        109,
+        265,
+        270,
+        113
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.8,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

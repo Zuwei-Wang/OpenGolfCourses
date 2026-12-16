@@ -1,0 +1,157 @@
+{
+  "id": "gb-mitcham-golf-club-main",
+  "name": "Mitcham",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    14,
+    16,
+    2,
+    18,
+    6,
+    8,
+    12,
+    9,
+    7,
+    11,
+    5,
+    1,
+    15,
+    17,
+    3,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        393,
+        414,
+        176,
+        336,
+        395,
+        259,
+        307,
+        192,
+        323,
+        538,
+        375,
+        394,
+        387,
+        383,
+        357,
+        180,
+        392,
+        196
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        376,
+        387,
+        174,
+        307,
+        369,
+        254,
+        288,
+        166,
+        302,
+        507,
+        305,
+        347,
+        382,
+        350,
+        344,
+        156,
+        393,
+        166
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        379,
+        379,
+        174,
+        304,
+        287,
+        229,
+        255,
+        179,
+        306,
+        494,
+        311,
+        339,
+        313,
+        358,
+        269,
+        148,
+        330,
+        162
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

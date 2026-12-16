@@ -1,0 +1,62 @@
+{
+  "id": "gb-ingrebourne-links-golf-club-par-3-course",
+  "name": "Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        82,
+        83,
+        112,
+        98,
+        115,
+        67,
+        120,
+        89,
+        65
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.2,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        82,
+        83,
+        112,
+        98,
+        115,
+        67,
+        120,
+        89,
+        65
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "gb-loch-lomond-golf-club-tees-silver-par-74-setup",
+  "name": "Tees Silver (Par 74 setup)",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    7,
+    11,
+    15,
+    1,
+    3,
+    17,
+    13,
+    2,
+    18,
+    8,
+    4,
+    14,
+    10,
+    12,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "mens-silver",
+      "name": "Mens Silver",
+      "yards": [
+        360,
+        280,
+        330,
+        315,
+        110,
+        460,
+        330,
+        125,
+        290,
+        315,
+        85,
+        255,
+        340,
+        255,
+        335,
+        255,
+        140,
+        315
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "ladies-silver",
+      "name": "Ladies Silver",
+      "yards": [
+        360,
+        280,
+        330,
+        315,
+        110,
+        460,
+        330,
+        125,
+        290,
+        315,
+        85,
+        255,
+        340,
+        255,
+        335,
+        255,
+        140,
+        315
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

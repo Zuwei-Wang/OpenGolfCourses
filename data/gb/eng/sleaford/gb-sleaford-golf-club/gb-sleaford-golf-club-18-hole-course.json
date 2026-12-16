@@ -1,0 +1,139 @@
+{
+  "id": "gb-sleaford-golf-club-18-hole-course",
+  "name": "18 Hole Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    9,
+    1,
+    13,
+    11,
+    5,
+    7,
+    15,
+    10,
+    6,
+    14,
+    18,
+    2,
+    12,
+    8,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        285,
+        448,
+        419,
+        428,
+        179,
+        305,
+        380,
+        499,
+        324,
+        517,
+        392,
+        138,
+        323,
+        542,
+        208,
+        401,
+        430,
+        308
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "gb-george-washington-golf-club-main",
+  "name": "George Washington Golf Club",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    13,
+    3,
+    15,
+    7,
+    1,
+    9,
+    11,
+    6,
+    16,
+    4,
+    12,
+    2,
+    18,
+    10,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        488,
+        228,
+        549,
+        396,
+        512,
+        352,
+        385,
+        369,
+        174,
+        367,
+        499,
+        376,
+        194,
+        405,
+        153,
+        373,
+        494,
+        362
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        469,
+        211,
+        495,
+        382,
+        489,
+        341,
+        361,
+        354,
+        139,
+        357,
+        482,
+        359,
+        178,
+        365,
+        143,
+        363,
+        479,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        417,
+        180,
+        422,
+        360,
+        421,
+        311,
+        322,
+        329,
+        137,
+        324,
+        452,
+        324,
+        151,
+        330,
+        124,
+        338,
+        457,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "gb-paultons-golf-centre-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    8,
+    12,
+    6,
+    2,
+    11,
+    4,
+    17,
+    14,
+    13,
+    10,
+    18,
+    7,
+    5,
+    9,
+    3,
+    1,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        318,
+        536,
+        174,
+        404,
+        406,
+        191,
+        545,
+        148,
+        467,
+        379,
+        344,
+        126,
+        476,
+        382,
+        161,
+        430,
+        456,
+        295
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        309,
+        517,
+        170,
+        396,
+        369,
+        183,
+        476,
+        143,
+        459,
+        371,
+        338,
+        120,
+        468,
+        376,
+        154,
+        424,
+        448,
+        290
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        295,
+        475,
+        153,
+        388,
+        354,
+        177,
+        460,
+        132,
+        401,
+        343,
+        324,
+        108,
+        431,
+        363,
+        114,
+        383,
+        406,
+        284
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        295,
+        475,
+        153,
+        388,
+        354,
+        177,
+        460,
+        132,
+        401,
+        343,
+        324,
+        108,
+        431,
+        363,
+        114,
+        383,
+        406,
+        284
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

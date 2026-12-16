@@ -1,0 +1,120 @@
+{
+  "id": "gb-ingestre-park-golf-club-new-course-red-blue-tees",
+  "name": "New Course - Red, Blue Tees",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    13,
+    1,
+    9,
+    7,
+    17,
+    3,
+    10,
+    4,
+    16,
+    18,
+    8,
+    2,
+    14,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        267,
+        147,
+        494,
+        320,
+        342,
+        449,
+        352,
+        118,
+        363,
+        296,
+        325,
+        291,
+        141,
+        302,
+        319,
+        281,
+        429,
+        143
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        201,
+        116,
+        326,
+        244,
+        269,
+        343,
+        275,
+        95,
+        280,
+        229,
+        248,
+        224,
+        109,
+        238,
+        251,
+        216,
+        331,
+        107
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.5,
+          "slopeRating": 90
+        },
+        {
+          "group": "women",
+          "courseRating": 63.6,
+          "slopeRating": 106
+        }
+      ]
+    }
+  ]
+}

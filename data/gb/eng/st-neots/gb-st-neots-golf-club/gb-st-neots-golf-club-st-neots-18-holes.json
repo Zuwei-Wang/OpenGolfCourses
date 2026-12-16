@@ -1,0 +1,149 @@
+{
+  "id": "gb-st-neots-golf-club-st-neots-18-holes",
+  "name": "St Neots (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    7,
+    15,
+    3,
+    11,
+    1,
+    17,
+    13,
+    12,
+    6,
+    16,
+    4,
+    10,
+    2,
+    14,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        409,
+        347,
+        166,
+        528,
+        355,
+        429,
+        143,
+        305,
+        352,
+        365,
+        309,
+        214,
+        477,
+        420,
+        198,
+        335,
+        362
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        369,
+        386,
+        337,
+        153,
+        479,
+        353,
+        422,
+        135,
+        293,
+        341,
+        363,
+        283,
+        208,
+        464,
+        412,
+        162,
+        324,
+        350
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        326,
+        386,
+        285,
+        141,
+        451,
+        351,
+        413,
+        89,
+        278,
+        319,
+        346,
+        276,
+        176,
+        443,
+        407,
+        152,
+        288,
+        325
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

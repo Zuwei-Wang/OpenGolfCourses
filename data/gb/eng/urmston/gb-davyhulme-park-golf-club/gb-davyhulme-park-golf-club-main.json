@@ -1,0 +1,159 @@
+{
+  "id": "gb-davyhulme-park-golf-club-main",
+  "name": "Davyhulme Park Golf Club",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    7,
+    3,
+    1,
+    9,
+    17,
+    5,
+    13,
+    2,
+    14,
+    12,
+    6,
+    16,
+    10,
+    4,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        161,
+        489,
+        326,
+        427,
+        435,
+        483,
+        254,
+        398,
+        170,
+        402,
+        303,
+        321,
+        478,
+        147,
+        338,
+        407,
+        131,
+        502
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "strokeIndex": [
+        17,
+        11,
+        9,
+        1,
+        7,
+        5,
+        13,
+        3,
+        15,
+        6,
+        14,
+        12,
+        2,
+        18,
+        8,
+        4,
+        16,
+        10
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

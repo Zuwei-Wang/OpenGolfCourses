@@ -1,0 +1,62 @@
+{
+  "id": "gb-chadwell-springs-golf-club-pitch-putt",
+  "name": "Pitch & Putt",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        60,
+        64,
+        56,
+        65,
+        94,
+        93,
+        65,
+        62,
+        73
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.7,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        60,
+        64,
+        56,
+        65,
+        94,
+        93,
+        65,
+        62,
+        73
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.3,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

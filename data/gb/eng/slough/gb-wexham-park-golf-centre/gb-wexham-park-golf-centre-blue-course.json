@@ -1,0 +1,154 @@
+{
+  "id": "gb-wexham-park-golf-centre-blue-course",
+  "name": "Blue Course",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    11,
+    15,
+    1,
+    7,
+    17,
+    5,
+    3,
+    8,
+    12,
+    14,
+    4,
+    16,
+    18,
+    2,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        325,
+        161,
+        503,
+        122,
+        574,
+        478,
+        124,
+        410,
+        424,
+        365,
+        198,
+        343,
+        367,
+        159,
+        291,
+        490,
+        308,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        302,
+        147,
+        491,
+        118,
+        566,
+        468,
+        119,
+        402,
+        413,
+        354,
+        183,
+        313,
+        360,
+        153,
+        284,
+        481,
+        292,
+        322
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        240,
+        119,
+        464,
+        114,
+        552,
+        458,
+        115,
+        367,
+        396,
+        343,
+        156,
+        285,
+        352,
+        149,
+        273,
+        440,
+        266,
+        255
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

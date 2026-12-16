@@ -1,0 +1,174 @@
+{
+  "id": "gb-ladbrook-park-golf-club-main",
+  "name": "Ladbrook Park",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    1,
+    5,
+    15,
+    3,
+    9,
+    17,
+    7,
+    6,
+    18,
+    16,
+    2,
+    10,
+    14,
+    4,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        482,
+        376,
+        434,
+        352,
+        168,
+        429,
+        476,
+        172,
+        528,
+        396,
+        324,
+        181,
+        446,
+        354,
+        210,
+        420,
+        342,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        475,
+        357,
+        423,
+        348,
+        152,
+        418,
+        471,
+        141,
+        507,
+        337,
+        304,
+        169,
+        435,
+        329,
+        199,
+        409,
+        330,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red-women",
+      "name": "Red (Women)",
+      "color": "red",
+      "yards": [
+        447,
+        319,
+        423,
+        343,
+        142,
+        360,
+        444,
+        141,
+        478,
+        317,
+        283,
+        145,
+        385,
+        271,
+        161,
+        357,
+        284,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red-men",
+      "name": "Red (Men)",
+      "color": "red",
+      "yards": [
+        447,
+        319,
+        423,
+        343,
+        142,
+        360,
+        444,
+        141,
+        478,
+        317,
+        283,
+        145,
+        385,
+        271,
+        161,
+        357,
+        284,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

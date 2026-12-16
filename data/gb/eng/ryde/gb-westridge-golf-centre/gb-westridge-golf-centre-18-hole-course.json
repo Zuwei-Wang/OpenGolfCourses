@@ -1,0 +1,235 @@
+{
+  "id": "gb-westridge-golf-centre-18-hole-course",
+  "name": "18 Hole Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    1,
+    11,
+    9,
+    13,
+    17,
+    5,
+    15,
+    8,
+    4,
+    2,
+    12,
+    10,
+    14,
+    18,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        233,
+        345,
+        256,
+        95,
+        284,
+        139,
+        373,
+        220,
+        134,
+        233,
+        345,
+        256,
+        95,
+        284,
+        139,
+        337,
+        220,
+        134
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.8,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        227,
+        339,
+        242,
+        89,
+        266,
+        126,
+        361,
+        206,
+        124,
+        227,
+        339,
+        242,
+        89,
+        266,
+        126,
+        327,
+        206,
+        124
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.4,
+          "slopeRating": 85
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        219,
+        333,
+        229,
+        84,
+        241,
+        116,
+        348,
+        192,
+        113,
+        219,
+        333,
+        229,
+        84,
+        241,
+        116,
+        318,
+        192,
+        113
+      ],
+      "ratings": [
+        {
+          "courseRating": 59.5,
+          "slopeRating": 84
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        233,
+        345,
+        256,
+        95,
+        284,
+        139,
+        373,
+        220,
+        134,
+        233,
+        345,
+        256,
+        95,
+        284,
+        139,
+        337,
+        220,
+        134
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.9,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        227,
+        339,
+        242,
+        89,
+        266,
+        126,
+        361,
+        206,
+        124,
+        227,
+        339,
+        242,
+        89,
+        266,
+        126,
+        327,
+        206,
+        124
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 62.5,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        219,
+        333,
+        229,
+        84,
+        241,
+        116,
+        348,
+        192,
+        113,
+        219,
+        333,
+        229,
+        84,
+        241,
+        116,
+        318,
+        192,
+        113
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.4,
+          "slopeRating": 100
+        }
+      ]
+    }
+  ]
+}

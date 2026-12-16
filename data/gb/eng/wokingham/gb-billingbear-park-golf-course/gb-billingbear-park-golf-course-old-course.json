@@ -1,0 +1,174 @@
+{
+  "id": "gb-billingbear-park-golf-course-old-course",
+  "name": "Old Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    13,
+    11,
+    2,
+    7,
+    15,
+    9,
+    6,
+    3,
+    16,
+    12,
+    10,
+    1,
+    8,
+    14,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        395,
+        305,
+        467,
+        159,
+        383,
+        390,
+        179,
+        210,
+        370,
+        427,
+        331,
+        487,
+        159,
+        406,
+        352,
+        184,
+        245,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        385,
+        298,
+        454,
+        153,
+        354,
+        350,
+        150,
+        204,
+        358,
+        385,
+        329,
+        454,
+        153,
+        383,
+        350,
+        161,
+        244,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-men",
+      "name": "Red (Men)",
+      "color": "red",
+      "yards": [
+        263,
+        284,
+        403,
+        141,
+        337,
+        302,
+        141,
+        196,
+        350,
+        375,
+        325,
+        403,
+        141,
+        354,
+        316,
+        160,
+        244,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.8,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red-women",
+      "name": "Red (Women)",
+      "color": "red",
+      "yards": [
+        263,
+        284,
+        403,
+        141,
+        337,
+        302,
+        141,
+        196,
+        350,
+        375,
+        325,
+        403,
+        141,
+        354,
+        316,
+        160,
+        244,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "gb-farleigh-golf-club-orange-course-red-yellow",
+  "name": "Orange Course (Red & Yellow)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    9,
+    15,
+    7,
+    1,
+    13,
+    3,
+    5,
+    14,
+    18,
+    10,
+    2,
+    12,
+    4,
+    16,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        314,
+        507,
+        147,
+        477,
+        396,
+        173,
+        423,
+        442,
+        537,
+        313,
+        502,
+        358,
+        169,
+        410,
+        349,
+        202,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        328,
+        288,
+        488,
+        122,
+        450,
+        372,
+        155,
+        377,
+        424,
+        488,
+        283,
+        472,
+        335,
+        147,
+        385,
+        324,
+        179,
+        371
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        258,
+        420,
+        106,
+        426,
+        333,
+        124,
+        332,
+        359,
+        424,
+        263,
+        426,
+        288,
+        118,
+        339,
+        280,
+        147,
+        346
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.3,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

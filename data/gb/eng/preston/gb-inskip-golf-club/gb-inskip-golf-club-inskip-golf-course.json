@@ -1,0 +1,108 @@
+{
+  "id": "gb-inskip-golf-club-inskip-golf-course",
+  "name": "Inskip Golf Course",
+  "pars": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    15,
+    1,
+    7,
+    5,
+    13,
+    11,
+    9,
+    3,
+    18,
+    16,
+    2,
+    8,
+    6,
+    14,
+    12,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens-red",
+      "name": "Mens Red",
+      "yards": [
+        154,
+        195,
+        395,
+        283,
+        242,
+        152,
+        149,
+        189,
+        302,
+        154,
+        195,
+        395,
+        283,
+        242,
+        152,
+        149,
+        189,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.1,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "ladies-red-ladies",
+      "name": "Ladies Red Ladies",
+      "yards": [
+        154,
+        195,
+        395,
+        283,
+        242,
+        152,
+        149,
+        189,
+        302,
+        154,
+        195,
+        395,
+        283,
+        242,
+        152,
+        149,
+        189,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.6,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

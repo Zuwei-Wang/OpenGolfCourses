@@ -1,0 +1,145 @@
+{
+  "id": "gb-three-rivers-golf-country-club-kings-course",
+  "name": "Kings Course",
+  "pars": [
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    5,
+    3,
+    15,
+    1,
+    7,
+    9,
+    11,
+    14,
+    6,
+    16,
+    2,
+    12,
+    18,
+    10,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        352,
+        515,
+        484,
+        380,
+        414,
+        370,
+        393,
+        169,
+        361,
+        335,
+        336,
+        385,
+        483,
+        135,
+        184,
+        420,
+        386
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        336,
+        343,
+        506,
+        473,
+        371,
+        314,
+        361,
+        373,
+        156,
+        303,
+        325,
+        331,
+        375,
+        474,
+        108,
+        175,
+        412,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        333,
+        462,
+        452,
+        361,
+        414,
+        349,
+        359,
+        135,
+        296,
+        310,
+        323,
+        346,
+        454,
+        99,
+        158,
+        403,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

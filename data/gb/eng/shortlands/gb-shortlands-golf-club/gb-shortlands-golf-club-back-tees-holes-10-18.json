@@ -1,0 +1,131 @@
+{
+  "id": "gb-shortlands-golf-club-back-tees-holes-10-18",
+  "name": "Back tees (holes 10-18)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white-back",
+      "name": "White - Back",
+      "color": "white",
+      "yards": [
+        457,
+        134,
+        381,
+        135,
+        449,
+        158,
+        166,
+        475,
+        229
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.8,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow-back",
+      "name": "Yellow - Back",
+      "color": "yellow",
+      "yards": [
+        443,
+        128,
+        373,
+        116,
+        431,
+        146,
+        159,
+        467,
+        222
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.3,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-back-l",
+      "name": "Red - Back (L)",
+      "color": "red",
+      "pars": [
+        5,
+        3,
+        4,
+        3,
+        5,
+        3,
+        3,
+        5,
+        4
+      ],
+      "yards": [
+        448,
+        129,
+        376,
+        120,
+        431,
+        149,
+        163,
+        458,
+        224
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow-back-par-33-card",
+      "name": "Yellow - Back (par 33 card)",
+      "color": "yellow",
+      "pars": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        5,
+        4
+      ],
+      "yards": [
+        443,
+        128,
+        373,
+        116,
+        431,
+        146,
+        159,
+        467,
+        222
+      ],
+      "ratings": [
+        {
+          "courseRating": 34.6,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

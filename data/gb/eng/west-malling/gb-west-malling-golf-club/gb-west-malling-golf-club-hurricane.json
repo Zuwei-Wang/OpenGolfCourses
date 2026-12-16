@@ -1,0 +1,147 @@
+{
+  "id": "gb-west-malling-golf-club-hurricane",
+  "name": "Hurricane",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    10,
+    8,
+    14,
+    6,
+    4,
+    18,
+    2,
+    1,
+    13,
+    7,
+    17,
+    15,
+    5,
+    9,
+    11,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        316,
+        164,
+        345,
+        168,
+        306,
+        363,
+        386,
+        156,
+        383,
+        445,
+        515,
+        438,
+        143,
+        145,
+        380,
+        360,
+        185,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        287,
+        142,
+        318,
+        157,
+        285,
+        334,
+        354,
+        149,
+        330,
+        429,
+        476,
+        412,
+        124,
+        138,
+        303,
+        335,
+        173,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        134,
+        305,
+        130,
+        274,
+        330,
+        348,
+        144,
+        304,
+        429,
+        476,
+        412,
+        124,
+        138,
+        303,
+        335,
+        153,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.5,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

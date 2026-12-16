@@ -1,0 +1,194 @@
+{
+  "id": "gb-market-rasen-golf-club-main",
+  "name": "Market Rasen",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    16,
+    14,
+    18,
+    2,
+    8,
+    6,
+    12,
+    3,
+    7,
+    9,
+    1,
+    13,
+    5,
+    17,
+    15,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        452,
+        363,
+        304,
+        332,
+        148,
+        387,
+        337,
+        331,
+        501,
+        406,
+        522,
+        189,
+        389,
+        194,
+        553,
+        304,
+        340,
+        187
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 139
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        447,
+        356,
+        300,
+        327,
+        144,
+        357,
+        330,
+        324,
+        493,
+        401,
+        502,
+        159,
+        357,
+        194,
+        546,
+        300,
+        335,
+        182
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 139
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        395,
+        346,
+        278,
+        309,
+        136,
+        344,
+        321,
+        276,
+        426,
+        383,
+        471,
+        125,
+        319,
+        179,
+        489,
+        290,
+        263,
+        136
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

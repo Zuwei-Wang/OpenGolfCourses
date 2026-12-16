@@ -1,0 +1,148 @@
+{
+  "id": "gb-garon-park-golf-club-south-east",
+  "name": "South & East",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        409,
+        128,
+        446,
+        140,
+        413,
+        329,
+        513,
+        152,
+        533,
+        347,
+        467,
+        165,
+        282,
+        380,
+        573,
+        419,
+        129,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        398,
+        116,
+        420,
+        132,
+        399,
+        318,
+        509,
+        115,
+        529,
+        340,
+        454,
+        149,
+        243,
+        362,
+        553,
+        385,
+        120,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4
+      ],
+      "yards": [
+        385,
+        105,
+        395,
+        103,
+        388,
+        308,
+        386,
+        112,
+        452,
+        335,
+        442,
+        139,
+        226,
+        272,
+        542,
+        315,
+        106,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

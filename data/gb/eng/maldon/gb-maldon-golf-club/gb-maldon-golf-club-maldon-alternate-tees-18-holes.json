@@ -1,0 +1,139 @@
+{
+  "id": "gb-maldon-golf-club-maldon-alternate-tees-18-holes",
+  "name": "Maldon (Alternate Tees, 18 holes)",
+  "pars": [
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    3,
+    17,
+    7,
+    13,
+    11,
+    1,
+    12,
+    2,
+    6,
+    14,
+    18,
+    8,
+    10,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        452,
+        407,
+        351,
+        357,
+        122,
+        299,
+        312,
+        202,
+        377,
+        447,
+        477,
+        351,
+        307,
+        107,
+        280,
+        318,
+        279,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

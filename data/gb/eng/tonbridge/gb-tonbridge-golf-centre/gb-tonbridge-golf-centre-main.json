@@ -1,0 +1,72 @@
+{
+  "id": "gb-tonbridge-golf-centre-main",
+  "name": "Tonbridge Golf Centre",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    2,
+    4,
+    7,
+    5,
+    3,
+    1,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        82,
+        170,
+        150,
+        76,
+        95,
+        143,
+        175,
+        137,
+        99
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.2,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        82,
+        170,
+        150,
+        76,
+        95,
+        143,
+        175,
+        137,
+        99
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.6,
+          "slopeRating": 88
+        }
+      ]
+    }
+  ]
+}

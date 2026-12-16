@@ -1,0 +1,60 @@
+{
+  "id": "gb-south-herefordshire-golf-club-par-3-academy-course",
+  "name": "Par 3 Academy Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        74,
+        83,
+        110,
+        94,
+        165,
+        120,
+        124,
+        88,
+        113
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        74,
+        83,
+        110,
+        94,
+        165,
+        120,
+        124,
+        88,
+        113
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

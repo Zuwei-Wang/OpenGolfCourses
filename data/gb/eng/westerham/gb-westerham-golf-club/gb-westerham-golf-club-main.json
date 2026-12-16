@@ -1,0 +1,203 @@
+{
+  "id": "gb-westerham-golf-club-main",
+  "name": "Westerham Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    4,
+    18,
+    6,
+    2,
+    12,
+    10,
+    16,
+    5,
+    13,
+    11,
+    15,
+    1,
+    7,
+    17,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        338,
+        386,
+        502,
+        171,
+        467,
+        411,
+        336,
+        145,
+        336,
+        483,
+        189,
+        309,
+        187,
+        366,
+        400,
+        455,
+        415,
+        409
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        305,
+        376,
+        472,
+        155,
+        462,
+        402,
+        316,
+        137,
+        319,
+        462,
+        170,
+        295,
+        171,
+        359,
+        378,
+        448,
+        400,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        296,
+        361,
+        419,
+        126,
+        422,
+        380,
+        296,
+        128,
+        303,
+        402,
+        144,
+        269,
+        150,
+        313,
+        347,
+        402,
+        353,
+        349
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        305,
+        376,
+        472,
+        155,
+        462,
+        402,
+        316,
+        137,
+        319,
+        462,
+        170,
+        295,
+        171,
+        359,
+        378,
+        448,
+        400,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        296,
+        361,
+        419,
+        126,
+        422,
+        380,
+        296,
+        128,
+        303,
+        402,
+        144,
+        269,
+        150,
+        313,
+        347,
+        402,
+        353,
+        349
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

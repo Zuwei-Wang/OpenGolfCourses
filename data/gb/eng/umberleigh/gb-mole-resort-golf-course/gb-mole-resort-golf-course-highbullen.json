@@ -1,0 +1,149 @@
+{
+  "id": "gb-mole-resort-golf-course-highbullen",
+  "name": "Highbullen",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    3,
+    1,
+    15,
+    13,
+    5,
+    9,
+    7,
+    4,
+    14,
+    8,
+    12,
+    2,
+    10,
+    6,
+    16,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        142,
+        413,
+        448,
+        308,
+        369,
+        202,
+        378,
+        500,
+        336,
+        149,
+        373,
+        316,
+        386,
+        120,
+        379,
+        136,
+        309
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        296,
+        128,
+        400,
+        427,
+        293,
+        356,
+        179,
+        377,
+        491,
+        324,
+        149,
+        373,
+        289,
+        357,
+        107,
+        366,
+        131,
+        302
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.6,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        266,
+        128,
+        347,
+        392,
+        278,
+        304,
+        121,
+        348,
+        421,
+        227,
+        95,
+        284,
+        271,
+        311,
+        73,
+        293,
+        102,
+        245
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

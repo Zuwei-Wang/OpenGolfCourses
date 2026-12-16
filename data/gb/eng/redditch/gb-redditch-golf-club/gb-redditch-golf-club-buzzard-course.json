@@ -1,0 +1,108 @@
+{
+  "id": "gb-redditch-golf-club-buzzard-course",
+  "name": "Buzzard Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    6,
+    4,
+    10,
+    14,
+    18,
+    2,
+    16,
+    9,
+    17,
+    5,
+    15,
+    3,
+    1,
+    13,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "buzzards",
+      "name": "Buzzards",
+      "yards": [
+        262,
+        149,
+        474,
+        309,
+        301,
+        441,
+        120,
+        377,
+        309,
+        360,
+        126,
+        327,
+        153,
+        353,
+        382,
+        266,
+        301,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "buzzards-ladies",
+      "name": "Buzzards Ladies",
+      "yards": [
+        262,
+        149,
+        474,
+        309,
+        301,
+        441,
+        120,
+        377,
+        309,
+        360,
+        126,
+        327,
+        153,
+        353,
+        382,
+        266,
+        301,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

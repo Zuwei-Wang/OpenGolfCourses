@@ -1,0 +1,109 @@
+{
+  "id": "gb-strawberry-hill-golf-club-waldegrave",
+  "name": "Waldegrave",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    3,
+    1,
+    15,
+    17,
+    7,
+    5,
+    13,
+    10,
+    8,
+    4,
+    2,
+    16,
+    14,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "yellow-blue-m",
+      "name": "Yellow/Blue M",
+      "color": "yellow",
+      "yards": [
+        423,
+        207,
+        194,
+        227,
+        225,
+        123,
+        327,
+        157,
+        250,
+        432,
+        190,
+        201,
+        227,
+        235,
+        106,
+        327,
+        142,
+        261
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow-blue-l-ladies",
+      "name": "Yellow/Blue L Ladies",
+      "color": "yellow",
+      "yards": [
+        423,
+        207,
+        194,
+        227,
+        225,
+        123,
+        327,
+        157,
+        250,
+        432,
+        190,
+        201,
+        227,
+        235,
+        106,
+        327,
+        142,
+        261
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.1,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

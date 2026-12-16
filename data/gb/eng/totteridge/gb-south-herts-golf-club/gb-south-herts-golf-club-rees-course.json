@@ -1,0 +1,45 @@
+{
+  "id": "gb-south-herts-golf-club-rees-course",
+  "name": "Rees Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        131,
+        143,
+        74,
+        214,
+        101,
+        169,
+        212,
+        268,
+        177
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.0,
+          "slopeRating": 85
+        },
+        {
+          "group": "women",
+          "courseRating": 29.3,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

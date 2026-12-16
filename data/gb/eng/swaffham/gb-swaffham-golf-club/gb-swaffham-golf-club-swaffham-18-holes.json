@@ -1,0 +1,188 @@
+{
+  "id": "gb-swaffham-golf-club-swaffham-18-holes",
+  "name": "Swaffham (18 holes)",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    15,
+    7,
+    1,
+    13,
+    3,
+    17,
+    9,
+    12,
+    2,
+    16,
+    4,
+    14,
+    8,
+    18,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        551,
+        412,
+        199,
+        405,
+        400,
+        203,
+        378,
+        366,
+        399,
+        318,
+        406,
+        157,
+        510,
+        324,
+        477,
+        137,
+        393,
+        438
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        516,
+        391,
+        190,
+        381,
+        372,
+        194,
+        352,
+        341,
+        396,
+        299,
+        359,
+        162,
+        501,
+        319,
+        465,
+        131,
+        372,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.9,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        483,
+        399,
+        149,
+        347,
+        345,
+        149,
+        330,
+        316,
+        381,
+        277,
+        354,
+        148,
+        502,
+        299,
+        480,
+        129,
+        371,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        460,
+        369,
+        147,
+        367,
+        358,
+        164,
+        339,
+        303,
+        352,
+        295,
+        334,
+        160,
+        431,
+        317,
+        448,
+        116,
+        351,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

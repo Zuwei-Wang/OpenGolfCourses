@@ -1,0 +1,139 @@
+{
+  "id": "gb-toot-hill-golf-club-main",
+  "name": "Toot Hill",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    16,
+    2,
+    6,
+    12,
+    14,
+    18,
+    8,
+    3,
+    9,
+    13,
+    7,
+    1,
+    15,
+    5,
+    17,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        442,
+        382,
+        153,
+        410,
+        358,
+        171,
+        466,
+        258,
+        386,
+        410,
+        529,
+        153,
+        418,
+        422,
+        173,
+        580,
+        132,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

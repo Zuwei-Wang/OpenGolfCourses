@@ -1,0 +1,108 @@
+{
+  "id": "gb-broome-manor-golf-complex-9-hole-course-main",
+  "name": "9 Hole Course",
+  "pars": [
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        113,
+        292,
+        131,
+        478,
+        176,
+        135,
+        378,
+        302,
+        126
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.1,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        104,
+        292,
+        109,
+        410,
+        151,
+        121,
+        370,
+        252,
+        126
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.0,
+          "slopeRating": 100
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        113,
+        292,
+        131,
+        478,
+        176,
+        135,
+        378,
+        302,
+        126
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.2,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        104,
+        292,
+        109,
+        410,
+        151,
+        121,
+        370,
+        252,
+        126
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.1,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

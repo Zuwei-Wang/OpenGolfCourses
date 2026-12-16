@@ -1,0 +1,175 @@
+{
+  "id": "gb-batchworth-park-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    1,
+    13,
+    15,
+    5,
+    17,
+    3,
+    7,
+    18,
+    6,
+    16,
+    4,
+    8,
+    12,
+    2,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        424,
+        361,
+        439,
+        150,
+        314,
+        234,
+        493,
+        351,
+        498,
+        326,
+        407,
+        167,
+        556,
+        581,
+        219,
+        429,
+        384,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        408,
+        343,
+        439,
+        124,
+        314,
+        203,
+        468,
+        336,
+        481,
+        305,
+        395,
+        157,
+        544,
+        562,
+        188,
+        390,
+        352,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        364,
+        332,
+        401,
+        105,
+        302,
+        178,
+        468,
+        336,
+        452,
+        293,
+        385,
+        140,
+        534,
+        545,
+        168,
+        378,
+        342,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        340,
+        305,
+        370,
+        102,
+        291,
+        157,
+        435,
+        316,
+        417,
+        265,
+        355,
+        135,
+        507,
+        435,
+        141,
+        346,
+        328,
+        311
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

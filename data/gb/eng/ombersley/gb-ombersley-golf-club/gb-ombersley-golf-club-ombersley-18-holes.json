@@ -1,0 +1,154 @@
+{
+  "id": "gb-ombersley-golf-club-ombersley-18-holes",
+  "name": "Ombersley (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    2,
+    18,
+    16,
+    6,
+    12,
+    4,
+    14,
+    15,
+    11,
+    1,
+    7,
+    3,
+    13,
+    17,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        337,
+        378,
+        530,
+        294,
+        149,
+        501,
+        316,
+        190,
+        364,
+        314,
+        198,
+        528,
+        381,
+        393,
+        323,
+        326,
+        172,
+        505
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        320,
+        354,
+        511,
+        274,
+        137,
+        479,
+        282,
+        183,
+        337,
+        290,
+        182,
+        511,
+        369,
+        386,
+        318,
+        305,
+        167,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        311,
+        332,
+        466,
+        253,
+        121,
+        432,
+        261,
+        167,
+        325,
+        283,
+        172,
+        444,
+        355,
+        376,
+        308,
+        294,
+        162,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

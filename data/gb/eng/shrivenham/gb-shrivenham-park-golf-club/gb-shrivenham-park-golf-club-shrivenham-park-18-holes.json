@@ -1,0 +1,197 @@
+{
+  "id": "gb-shrivenham-park-golf-club-shrivenham-park-18-holes",
+  "name": "Shrivenham Park (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    9,
+    15,
+    3,
+    1,
+    7,
+    5,
+    13,
+    18,
+    12,
+    10,
+    2,
+    8,
+    16,
+    4,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        318,
+        166,
+        372,
+        257,
+        481,
+        338,
+        295,
+        413,
+        202,
+        153,
+        187,
+        323,
+        504,
+        312,
+        155,
+        373,
+        500,
+        181
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        278,
+        136,
+        343,
+        228,
+        460,
+        338,
+        283,
+        392,
+        191,
+        147,
+        176,
+        303,
+        471,
+        270,
+        132,
+        331,
+        473,
+        149
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        269,
+        152,
+        318,
+        221,
+        409,
+        338,
+        249,
+        367,
+        182,
+        141,
+        152,
+        287,
+        433,
+        268,
+        117,
+        318,
+        491,
+        171
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "pars": [
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        3,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3
+      ],
+      "yards": [
+        257,
+        107,
+        330,
+        209,
+        428,
+        338,
+        131,
+        384,
+        168,
+        144,
+        159,
+        276,
+        428,
+        243,
+        114,
+        311,
+        456,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.1,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 67.5,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

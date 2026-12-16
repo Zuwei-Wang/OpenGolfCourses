@@ -1,0 +1,26 @@
+{
+  "id": "gb-overstone-park-golf-club",
+  "name": "Overstone Park Golf Club",
+  "address": "Billing Lane, Overstone, Northampton, Northamptonshire, NN6 0AS",
+  "reviewed": "2026-12-16",
+  "sources": [
+    "https://www.overstonepark.com/golf/course-information",
+    "https://www.overstonepark.com/contact-us",
+    "https://www.thecaddy.co.uk/courses/overstone-park-golf-club",
+    "https://clubs.glfr.com/gb/overstone-park-golf-club",
+    "https://www.thestimp.co.uk/data/uk-golf-courses.csv"
+  ],
+  "code": "gb",
+  "region": "eng",
+  "district": "northamptonshire",
+  "city": {
+    "en": "Northampton"
+  },
+  "cityId": "northampton",
+  "permission": "Factual data compiled from public club sources; redistribution confirmed by catalog owner, 2026-12-16",
+  "location": {
+    "latitude": 52.281577,
+    "longitude": -0.816236
+  },
+  "locationSource": "https://www.overstonepark.com/golf/course-information"
+}

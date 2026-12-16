@@ -1,0 +1,184 @@
+{
+  "id": "gb-park-wood-golf-club-park-wood-18-holes",
+  "name": "Park Wood (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    16,
+    6,
+    18,
+    10,
+    2,
+    8,
+    14,
+    4,
+    11,
+    9,
+    17,
+    3,
+    15,
+    1,
+    5,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        367,
+        475,
+        381,
+        478,
+        365,
+        245,
+        390,
+        180,
+        448,
+        388,
+        339,
+        517,
+        383,
+        174,
+        468,
+        556,
+        206,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        467,
+        374,
+        468,
+        354,
+        211,
+        381,
+        174,
+        443,
+        378,
+        330,
+        509,
+        364,
+        141,
+        453,
+        549,
+        175,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        355,
+        467,
+        374,
+        468,
+        354,
+        176,
+        275,
+        128,
+        400,
+        366,
+        330,
+        509,
+        364,
+        125,
+        394,
+        461,
+        175,
+        304
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        316,
+        443,
+        356,
+        449,
+        276,
+        176,
+        275,
+        128,
+        400,
+        366,
+        299,
+        491,
+        338,
+        125,
+        394,
+        461,
+        121,
+        304
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

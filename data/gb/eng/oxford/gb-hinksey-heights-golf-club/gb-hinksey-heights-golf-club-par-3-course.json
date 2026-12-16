@@ -1,0 +1,62 @@
+{
+  "id": "gb-hinksey-heights-golf-club-par-3-course",
+  "name": "Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        102,
+        127,
+        103,
+        95,
+        70,
+        133,
+        113,
+        46,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.2,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        102,
+        127,
+        103,
+        95,
+        70,
+        133,
+        113,
+        46,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

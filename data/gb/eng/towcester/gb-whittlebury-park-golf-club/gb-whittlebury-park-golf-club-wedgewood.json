@@ -1,0 +1,63 @@
+{
+  "id": "gb-whittlebury-park-golf-club-wedgewood",
+  "name": "Wedgewood",
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        141,
+        265,
+        101,
+        102,
+        140,
+        96,
+        229,
+        281,
+        125
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.2,
+          "slopeRating": 90
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        141,
+        265,
+        101,
+        102,
+        140,
+        96,
+        229,
+        281,
+        125
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.1,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

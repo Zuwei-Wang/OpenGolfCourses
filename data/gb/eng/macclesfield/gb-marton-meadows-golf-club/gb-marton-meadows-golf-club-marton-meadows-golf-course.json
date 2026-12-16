@@ -1,0 +1,62 @@
+{
+  "id": "gb-marton-meadows-golf-club-marton-meadows-golf-course",
+  "name": "Marton Meadows Golf Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        145,
+        92,
+        113,
+        103,
+        125,
+        143,
+        131,
+        122,
+        270
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.9,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        145,
+        92,
+        113,
+        103,
+        125,
+        143,
+        131,
+        122,
+        270
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.1,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

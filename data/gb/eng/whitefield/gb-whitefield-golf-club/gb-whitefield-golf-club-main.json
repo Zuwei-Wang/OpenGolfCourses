@@ -1,0 +1,153 @@
+{
+  "id": "gb-whitefield-golf-club-main",
+  "name": "Whitefield",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        298,
+        352,
+        151,
+        436,
+        208,
+        423,
+        313,
+        283,
+        188,
+        263,
+        185,
+        472,
+        439,
+        511,
+        408,
+        417,
+        198,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        289,
+        350,
+        147,
+        428,
+        199,
+        411,
+        301,
+        275,
+        186,
+        256,
+        179,
+        387,
+        434,
+        505,
+        403,
+        396,
+        190,
+        403
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-men-s",
+      "name": "Red (men's)",
+      "color": "red",
+      "yards": [
+        287,
+        334,
+        139,
+        398,
+        143,
+        323,
+        288,
+        275,
+        122,
+        253,
+        119,
+        383,
+        312,
+        465,
+        329,
+        367,
+        181,
+        275
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red-women-s",
+      "name": "Red (women's)",
+      "color": "red",
+      "yards": [
+        287,
+        334,
+        139,
+        398,
+        143,
+        323,
+        288,
+        275,
+        122,
+        253,
+        119,
+        383,
+        312,
+        465,
+        329,
+        367,
+        181,
+        275
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

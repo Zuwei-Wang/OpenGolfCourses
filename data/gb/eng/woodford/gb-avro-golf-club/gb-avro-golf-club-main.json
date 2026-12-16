@@ -1,0 +1,45 @@
+{
+  "id": "gb-avro-golf-club-main",
+  "name": "Avro Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    8,
+    7,
+    1,
+    9,
+    2,
+    6,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        242,
+        216,
+        181,
+        455,
+        120,
+        320,
+        118,
+        334,
+        447
+      ],
+      "ratings": []
+    }
+  ]
+}

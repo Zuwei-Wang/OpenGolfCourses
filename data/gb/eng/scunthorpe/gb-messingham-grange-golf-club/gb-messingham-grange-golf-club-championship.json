@@ -1,0 +1,140 @@
+{
+  "id": "gb-messingham-grange-golf-club-championship",
+  "name": "Championship",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    10,
+    2,
+    16,
+    4,
+    12,
+    18,
+    6,
+    14,
+    17,
+    5,
+    15,
+    1,
+    11,
+    7,
+    13,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        352,
+        339,
+        436,
+        134,
+        516,
+        375,
+        107,
+        410,
+        334,
+        305,
+        509,
+        450,
+        410,
+        186,
+        385,
+        299,
+        416,
+        208
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        322,
+        327,
+        429,
+        130,
+        507,
+        360,
+        100,
+        397,
+        322,
+        292,
+        484,
+        437,
+        390,
+        155,
+        378,
+        287,
+        388,
+        190
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        298,
+        311,
+        422,
+        130,
+        494,
+        343,
+        100,
+        361,
+        282,
+        257,
+        438,
+        388,
+        377,
+        143,
+        371,
+        278,
+        378,
+        179
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

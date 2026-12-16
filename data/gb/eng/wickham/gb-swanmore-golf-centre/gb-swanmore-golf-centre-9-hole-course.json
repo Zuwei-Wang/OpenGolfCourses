@@ -1,0 +1,85 @@
+{
+  "id": "gb-swanmore-golf-centre-9-hole-course",
+  "name": "9 Hole Course",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        169,
+        169,
+        100,
+        282,
+        127,
+        250,
+        147,
+        249,
+        135
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.0,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        124,
+        144,
+        92,
+        271,
+        117,
+        242,
+        137,
+        241,
+        126
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.7,
+          "slopeRating": 90
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        116,
+        139,
+        86,
+        260,
+        107,
+        230,
+        130,
+        227,
+        109
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.0,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

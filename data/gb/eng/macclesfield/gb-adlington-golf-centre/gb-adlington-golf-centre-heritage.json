@@ -1,0 +1,63 @@
+{
+  "id": "gb-adlington-golf-centre-heritage",
+  "name": "Heritage",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        156,
+        138,
+        131,
+        179,
+        166,
+        147,
+        157,
+        224,
+        185
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        139,
+        106,
+        109,
+        150,
+        135,
+        129,
+        126,
+        197,
+        159
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

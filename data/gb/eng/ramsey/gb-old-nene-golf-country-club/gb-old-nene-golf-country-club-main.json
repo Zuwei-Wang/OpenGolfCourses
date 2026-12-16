@@ -1,0 +1,235 @@
+{
+  "id": "gb-old-nene-golf-country-club-main",
+  "name": "The Old Nene Golf & Country Club",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    11,
+    1,
+    5,
+    7,
+    15,
+    13,
+    9,
+    8,
+    12,
+    18,
+    2,
+    6,
+    4,
+    14,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        144,
+        429,
+        178,
+        461,
+        411,
+        369,
+        172,
+        296,
+        297,
+        169,
+        451,
+        144,
+        445,
+        386,
+        396,
+        168,
+        266,
+        275
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        137,
+        423,
+        173,
+        442,
+        402,
+        363,
+        165,
+        289,
+        287,
+        164,
+        451,
+        134,
+        443,
+        379,
+        389,
+        168,
+        259,
+        265
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        128,
+        418,
+        167,
+        426,
+        394,
+        358,
+        154,
+        284,
+        235,
+        159,
+        445,
+        123,
+        441,
+        363,
+        348,
+        166,
+        254,
+        254
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        144,
+        429,
+        178,
+        461,
+        411,
+        369,
+        172,
+        296,
+        297,
+        169,
+        451,
+        144,
+        445,
+        386,
+        396,
+        168,
+        266,
+        275
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        137,
+        423,
+        173,
+        442,
+        402,
+        363,
+        165,
+        289,
+        287,
+        164,
+        451,
+        134,
+        443,
+        379,
+        389,
+        168,
+        259,
+        265
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        128,
+        418,
+        167,
+        426,
+        394,
+        358,
+        154,
+        284,
+        235,
+        159,
+        445,
+        123,
+        441,
+        363,
+        348,
+        166,
+        254,
+        254
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

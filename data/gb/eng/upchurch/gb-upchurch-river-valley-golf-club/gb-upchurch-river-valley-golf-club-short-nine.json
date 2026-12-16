@@ -1,0 +1,163 @@
+{
+  "id": "gb-upchurch-river-valley-golf-club-short-nine",
+  "name": "Short Nine",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    4,
+    2,
+    8,
+    7,
+    3,
+    6,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        287,
+        256,
+        250,
+        240,
+        244,
+        159,
+        113,
+        106,
+        207
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.9,
+          "slopeRating": 97
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red (Ladies)",
+      "color": "red",
+      "yards": [
+        287,
+        256,
+        250,
+        240,
+        244,
+        159,
+        113,
+        106,
+        207
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 30.8,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        303,
+        264,
+        270,
+        248,
+        258,
+        164,
+        118,
+        112,
+        216
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.3,
+          "slopeRating": 99
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White (Ladies)",
+      "color": "white",
+      "yards": [
+        303,
+        264,
+        270,
+        248,
+        258,
+        164,
+        118,
+        112,
+        216
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 31.3,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        297,
+        260,
+        261,
+        244,
+        254,
+        164,
+        118,
+        112,
+        211
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.2,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow (Ladies)",
+      "color": "yellow",
+      "yards": [
+        297,
+        260,
+        261,
+        244,
+        254,
+        164,
+        118,
+        112,
+        211
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 31.2,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

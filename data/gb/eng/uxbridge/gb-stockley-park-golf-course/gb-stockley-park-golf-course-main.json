@@ -1,0 +1,197 @@
+{
+  "id": "gb-stockley-park-golf-course-main",
+  "name": "Stockley Park Golf Course",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    5,
+    1,
+    15,
+    3,
+    7,
+    17,
+    11,
+    10,
+    4,
+    18,
+    6,
+    16,
+    2,
+    8,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        454,
+        198,
+        376,
+        573,
+        261,
+        379,
+        354,
+        139,
+        380,
+        352,
+        411,
+        329,
+        218,
+        485,
+        394,
+        402,
+        208,
+        480
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        441,
+        159,
+        346,
+        533,
+        250,
+        325,
+        308,
+        130,
+        339,
+        342,
+        382,
+        299,
+        183,
+        468,
+        371,
+        371,
+        180,
+        431
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        420,
+        144,
+        330,
+        495,
+        238,
+        308,
+        286,
+        119,
+        318,
+        337,
+        359,
+        270,
+        172,
+        400,
+        355,
+        327,
+        158,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        420,
+        144,
+        330,
+        495,
+        238,
+        308,
+        286,
+        119,
+        318,
+        337,
+        359,
+        270,
+        172,
+        400,
+        355,
+        327,
+        158,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

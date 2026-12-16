@@ -1,0 +1,211 @@
+{
+  "id": "gb-south-winchester-golf-club-south-winchester-course",
+  "name": "South Winchester Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    11,
+    5,
+    9,
+    15,
+    3,
+    7,
+    1,
+    14,
+    18,
+    4,
+    8,
+    6,
+    2,
+    10,
+    16,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        399,
+        172,
+        504,
+        431,
+        406,
+        187,
+        561,
+        424,
+        443,
+        372,
+        177,
+        568,
+        452,
+        395,
+        477,
+        425,
+        184,
+        509
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        383,
+        164,
+        482,
+        419,
+        391,
+        171,
+        539,
+        393,
+        426,
+        355,
+        159,
+        547,
+        424,
+        384,
+        450,
+        408,
+        159,
+        496
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        367,
+        139,
+        470,
+        404,
+        377,
+        157,
+        530,
+        381,
+        410,
+        342,
+        140,
+        532,
+        413,
+        362,
+        429,
+        394,
+        149,
+        489
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        352,
+        110,
+        445,
+        397,
+        338,
+        136,
+        506,
+        349,
+        395,
+        330,
+        125,
+        451,
+        387,
+        331,
+        392,
+        377,
+        127,
+        460
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        282,
+        110,
+        327,
+        268,
+        281,
+        136,
+        387,
+        235,
+        281,
+        215,
+        125,
+        359,
+        289,
+        225,
+        273,
+        234,
+        127,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.0,
+          "slopeRating": 102
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

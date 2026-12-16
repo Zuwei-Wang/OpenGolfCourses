@@ -1,0 +1,85 @@
+{
+  "id": "gb-manston-golf-centre-greensole-course",
+  "name": "Greensole Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        319,
+        353,
+        178,
+        335,
+        144,
+        300,
+        408,
+        139,
+        301
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        290,
+        131,
+        277,
+        108,
+        257,
+        344,
+        95,
+        272
+      ],
+      "ratings": []
+    },
+    {
+      "id": "snr-jnr",
+      "name": "Snr/Jnr",
+      "yards": [
+        248,
+        264,
+        107,
+        238,
+        91,
+        232,
+        315,
+        89,
+        237
+      ],
+      "ratings": []
+    }
+  ]
+}

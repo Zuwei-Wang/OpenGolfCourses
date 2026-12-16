@@ -1,0 +1,139 @@
+{
+  "id": "gb-donnington-grove-country-club-donnington-grove-course",
+  "name": "Donnington Grove Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    12,
+    2,
+    16,
+    6,
+    18,
+    4,
+    14,
+    5,
+    1,
+    13,
+    7,
+    17,
+    15,
+    3,
+    9,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        583,
+        411,
+        444,
+        198,
+        559,
+        188,
+        463,
+        329,
+        624,
+        423,
+        378,
+        523,
+        368,
+        179,
+        427,
+        210,
+        420
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.6,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        373,
+        511,
+        389,
+        422,
+        168,
+        550,
+        155,
+        441,
+        317,
+        567,
+        382,
+        366,
+        502,
+        310,
+        161,
+        405,
+        186,
+        371
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        487,
+        348,
+        355,
+        141,
+        438,
+        118,
+        391,
+        289,
+        498,
+        333,
+        338,
+        481,
+        270,
+        114,
+        376,
+        165,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "gb-purley-downs-golf-club-purley-downs-course",
+  "name": "Purley Downs Course",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    3,
+    15,
+    17,
+    1,
+    5,
+    11,
+    9,
+    8,
+    4,
+    12,
+    14,
+    2,
+    18,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        160,
+        376,
+        446,
+        133,
+        492,
+        464,
+        445,
+        176,
+        382,
+        375,
+        429,
+        475,
+        325,
+        396,
+        123,
+        282,
+        378,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        161,
+        370,
+        437,
+        127,
+        480,
+        457,
+        427,
+        160,
+        366,
+        364,
+        404,
+        458,
+        307,
+        390,
+        119,
+        252,
+        362,
+        421
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        133,
+        343,
+        375,
+        125,
+        447,
+        411,
+        363,
+        133,
+        357,
+        356,
+        357,
+        445,
+        274,
+        371,
+        112,
+        240,
+        342,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

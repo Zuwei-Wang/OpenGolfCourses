@@ -1,0 +1,120 @@
+{
+  "id": "gb-lydney-golf-club-lydney-course",
+  "name": "Lydney Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        280,
+        350,
+        380,
+        155,
+        289,
+        454,
+        330,
+        388,
+        382,
+        290,
+        350,
+        480,
+        155,
+        187,
+        421,
+        330,
+        472,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        270,
+        325,
+        370,
+        155,
+        285,
+        454,
+        318,
+        376,
+        365,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        270,
+        305,
+        340,
+        155,
+        314,
+        415,
+        318,
+        298,
+        382,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

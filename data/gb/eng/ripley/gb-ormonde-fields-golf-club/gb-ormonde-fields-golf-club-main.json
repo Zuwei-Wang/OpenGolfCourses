@@ -1,0 +1,171 @@
+{
+  "id": "gb-ormonde-fields-golf-club-main",
+  "name": "Ormonde Fields",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    14,
+    16,
+    10,
+    12,
+    18,
+    2,
+    4,
+    1,
+    7,
+    15,
+    17,
+    5,
+    11,
+    13,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        380,
+        359,
+        171,
+        520,
+        182,
+        326,
+        470,
+        396,
+        564,
+        618,
+        397,
+        334,
+        314,
+        371,
+        358,
+        177,
+        426,
+        157
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        350,
+        340,
+        151,
+        486,
+        173,
+        309,
+        443,
+        346,
+        515,
+        538,
+        384,
+        328,
+        306,
+        349,
+        339,
+        167,
+        416,
+        141
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        303,
+        114,
+        421,
+        167,
+        305,
+        410,
+        307,
+        475,
+        472,
+        376,
+        324,
+        302,
+        307,
+        309,
+        160,
+        388,
+        135
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

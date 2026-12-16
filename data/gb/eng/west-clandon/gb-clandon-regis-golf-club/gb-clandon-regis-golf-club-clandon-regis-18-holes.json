@@ -1,0 +1,176 @@
+{
+  "id": "gb-clandon-regis-golf-club-clandon-regis-18-holes",
+  "name": "Clandon Regis 18 holes",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    18,
+    2,
+    8,
+    16,
+    6,
+    4,
+    12,
+    11,
+    7,
+    13,
+    5,
+    1,
+    15,
+    3,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        166,
+        318,
+        430,
+        488,
+        169,
+        477,
+        393,
+        299,
+        336,
+        186,
+        504,
+        412,
+        414,
+        532,
+        422,
+        174,
+        403
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        318,
+        150,
+        302,
+        403,
+        469,
+        156,
+        462,
+        361,
+        280,
+        281,
+        165,
+        481,
+        332,
+        351,
+        510,
+        370,
+        159,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        261,
+        116,
+        285,
+        265,
+        355,
+        102,
+        394,
+        309,
+        220,
+        228,
+        120,
+        343,
+        294,
+        292,
+        380,
+        277,
+        135,
+        269
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.4,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 67.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        311,
+        149,
+        301,
+        324,
+        467,
+        110,
+        450,
+        353,
+        274,
+        278,
+        144,
+        472,
+        326,
+        350,
+        455,
+        334,
+        157,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

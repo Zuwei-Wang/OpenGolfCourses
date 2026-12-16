@@ -1,0 +1,79 @@
+{
+  "id": "gb-billingbear-park-golf-course-new-course",
+  "name": "New Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    3,
+    1,
+    5,
+    4,
+    6,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        113,
+        102,
+        148,
+        131,
+        168,
+        198,
+        145,
+        175,
+        89
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        113,
+        102,
+        96,
+        131,
+        132,
+        140,
+        145,
+        175,
+        89
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        113,
+        102,
+        74,
+        114,
+        132,
+        140,
+        145,
+        175,
+        70
+      ],
+      "ratings": []
+    }
+  ]
+}

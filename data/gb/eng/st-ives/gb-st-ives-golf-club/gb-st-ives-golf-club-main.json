@@ -1,0 +1,232 @@
+{
+  "id": "gb-st-ives-golf-club-main",
+  "name": "St Ives Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    17,
+    15,
+    1,
+    7,
+    13,
+    11,
+    3,
+    12,
+    4,
+    18,
+    16,
+    2,
+    8,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        355,
+        397,
+        179,
+        536,
+        407,
+        386,
+        182,
+        525,
+        436,
+        372,
+        557,
+        147,
+        304,
+        389,
+        390,
+        187,
+        452,
+        557
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        347,
+        386,
+        163,
+        528,
+        396,
+        374,
+        167,
+        513,
+        425,
+        359,
+        544,
+        136,
+        299,
+        384,
+        379,
+        179,
+        440,
+        547
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        329,
+        366,
+        152,
+        496,
+        365,
+        348,
+        162,
+        478,
+        397,
+        335,
+        519,
+        126,
+        280,
+        350,
+        353,
+        159,
+        416,
+        516
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "yards": [
+        303,
+        344,
+        142,
+        457,
+        334,
+        324,
+        147,
+        439,
+        365,
+        312,
+        454,
+        108,
+        257,
+        324,
+        330,
+        144,
+        386,
+        456
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        329,
+        366,
+        152,
+        496,
+        365,
+        348,
+        162,
+        478,
+        397,
+        335,
+        519,
+        126,
+        280,
+        350,
+        353,
+        159,
+        416,
+        516
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "light-blue-ladies",
+      "name": "Light Blue Ladies",
+      "yards": [
+        303,
+        344,
+        142,
+        457,
+        334,
+        324,
+        147,
+        439,
+        365,
+        312,
+        454,
+        108,
+        257,
+        324,
+        330,
+        144,
+        386,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

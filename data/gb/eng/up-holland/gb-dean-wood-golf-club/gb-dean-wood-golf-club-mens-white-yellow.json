@@ -1,0 +1,110 @@
+{
+  "id": "gb-dean-wood-golf-club-mens-white-yellow",
+  "name": "Men's White / Yellow",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    7,
+    15,
+    1,
+    17,
+    13,
+    5,
+    9,
+    12,
+    4,
+    16,
+    8,
+    2,
+    14,
+    6,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        382,
+        330,
+        145,
+        374,
+        331,
+        511,
+        532,
+        327,
+        154,
+        415,
+        338,
+        358,
+        399,
+        203,
+        190,
+        287,
+        501
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 135,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        360,
+        360,
+        323,
+        133,
+        349,
+        313,
+        500,
+        517,
+        311,
+        145,
+        387,
+        335,
+        351,
+        351,
+        183,
+        178,
+        273,
+        488
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 134,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

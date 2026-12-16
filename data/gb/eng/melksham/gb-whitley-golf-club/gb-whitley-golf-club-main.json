@@ -1,0 +1,172 @@
+{
+  "id": "gb-whitley-golf-club-main",
+  "name": "Whitley Golf Club",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    4,
+    14,
+    10,
+    16,
+    12,
+    18,
+    8,
+    6,
+    1,
+    3,
+    17,
+    9,
+    13,
+    7,
+    15,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue-yellow",
+      "name": "Blue/Yellow",
+      "color": "blue",
+      "yards": [
+        530,
+        383,
+        158,
+        284,
+        159,
+        264,
+        138,
+        270,
+        451,
+        530,
+        372,
+        127,
+        317,
+        146,
+        279,
+        141,
+        261,
+        447
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-white",
+      "name": "Red/White",
+      "color": "red",
+      "yards": [
+        443,
+        323,
+        135,
+        267,
+        128,
+        232,
+        121,
+        227,
+        412,
+        443,
+        334,
+        111,
+        279,
+        132,
+        246,
+        128,
+        232,
+        407
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.1,
+          "slopeRating": 101
+        }
+      ]
+    },
+    {
+      "id": "blue-yellow-ladies",
+      "name": "Blue/Yellow Ladies",
+      "color": "blue",
+      "yards": [
+        530,
+        383,
+        158,
+        284,
+        159,
+        264,
+        138,
+        270,
+        451,
+        530,
+        372,
+        127,
+        317,
+        146,
+        279,
+        141,
+        261,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-white-ladies",
+      "name": "Red/White Ladies",
+      "color": "red",
+      "yards": [
+        443,
+        323,
+        135,
+        267,
+        128,
+        232,
+        121,
+        227,
+        412,
+        443,
+        334,
+        111,
+        279,
+        132,
+        246,
+        128,
+        232,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.3,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

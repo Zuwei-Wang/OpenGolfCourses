@@ -1,0 +1,149 @@
+{
+  "id": "gb-tudor-park-golf-club-tudor-park-course",
+  "name": "Tudor Park Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    12,
+    14,
+    18,
+    10,
+    16,
+    6,
+    2,
+    15,
+    7,
+    5,
+    17,
+    1,
+    11,
+    3,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        371,
+        394,
+        365,
+        183,
+        280,
+        342,
+        155,
+        494,
+        392,
+        177,
+        359,
+        385,
+        308,
+        537,
+        350,
+        468,
+        193,
+        332
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        351,
+        385,
+        300,
+        176,
+        273,
+        333,
+        118,
+        485,
+        381,
+        168,
+        351,
+        364,
+        290,
+        513,
+        327,
+        393,
+        183,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        377,
+        275,
+        168,
+        264,
+        251,
+        91,
+        436,
+        367,
+        161,
+        345,
+        350,
+        269,
+        415,
+        312,
+        442,
+        168,
+        254
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

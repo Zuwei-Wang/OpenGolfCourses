@@ -1,0 +1,63 @@
+{
+  "id": "gb-otterbourne-golf-club-otterbourne-golf-course",
+  "name": "Otterbourne Golf Course",
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        138,
+        297,
+        209,
+        105,
+        364,
+        266,
+        205,
+        176,
+        179
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.5,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        131,
+        278,
+        193,
+        90,
+        444,
+        248,
+        205,
+        172,
+        162
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.6,
+          "slopeRating": 94
+        }
+      ]
+    }
+  ]
+}
