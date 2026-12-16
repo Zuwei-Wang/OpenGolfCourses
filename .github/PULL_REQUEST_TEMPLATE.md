@@ -1,7 +1,11 @@
-## Changes / 修改内容
+## Changes
 
-## Sources and review / 来源及复核
+<!-- List affected IDs, old and new values, units and remaining gaps. -->
 
-- [ ] I have the right to contribute this material under the applicable [project terms](https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/CONTRIBUTING.md). 我有权按项目条款贡献这些内容。
-- [ ] For data changes I checked the club, route, group, units and sources. 如涉及数据，已核对球场、路线、组别、单位与来源。
-- [ ] I ran the build and tests. 已执行构建和测试。
+## Sources and review
+
+<!-- Link public sources and explain the review date and permission to reuse the facts. -->
+
+- [ ] I have the right to contribute this material under the [project terms](https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/CONTRIBUTING.md).
+- [ ] For course changes I checked the [data checklist](https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/AGENTS.md) and reconciled the export counts.
+- [ ] I ran the build and tests and included the results below.

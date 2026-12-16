@@ -1,10 +1,22 @@
 import unittest
 from copy import deepcopy
 
-from catalog import VALIDATORS, rated_tees
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from catalog import VALIDATORS, rated_tees, read
 
 
 class ValidationTest(unittest.TestCase):
+    def test_ambiguous_json(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "route.json"
+            for data, message in [('{"tees":[{"id":"red","id":"blue"}]}', "duplicate JSON key id"),
+                                  ('{"courseRating":NaN}', "invalid number NaN")]:
+                path.write_text(data, encoding="utf8")
+                with self.assertRaisesRegex(ValueError, message):
+                    read(path, "route")
+
     def setUp(self):
         self.rating = dict(group="women", courseRating=34.1, slopeRating=111)
         self.tee = dict(id="blue", name="Blue", yards=[150]*9, ratings=[],

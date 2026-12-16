@@ -6,6 +6,8 @@ You may share and adapt the licensed material, including commercially. Give appr
 
 > Course data from [Open Golf Courses contributors](https://github.com/Zuwei-Wang/OpenGolfCourses), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Distances converted to metres.
 
+[简体中文](https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/docs/DATA-LICENSE.zh-Hans.md)
+
 ## Scope
 
 - This license does not create exclusive rights over unprotected individual facts. Rights in third-party scorecards, websites, logos, images and other source materials remain with their respective holders. Links provide provenance. No third-party license is granted by this project.
@@ -13,12 +15,6 @@ You may share and adapt the licensed material, including commercially. Give appr
 - The [MIT license](LICENSE) covers original project software. [Flag icons](flags/LICENSE) retain their own notice. The landscape illustration is outside these grants.
 
 Records can be incomplete or outdated. Consult the listed sources and confirm the current card with the club.
-
-## 中文说明
-
-贡献者对其有权许可的球场资料汇编、原创说明和数据库权利采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。允许分享、修改和商用。请注明 Open Golf Courses 贡献者，保留相关声明，附上项目与许可链接，说明所作修改。
-
-本许可不对不受保护的单项事实主张专有权。来源网站、原始计分卡、图片、标志等第三方材料仍由各自权利人管理。地名数据、旗帜和软件分别遵循上文列明的适用条款。
 
 ## Mapping
 

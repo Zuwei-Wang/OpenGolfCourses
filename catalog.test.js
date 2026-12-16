@@ -2,6 +2,18 @@ const test = require('node:test')
 const assert = require('node:assert/strict')
 const validate = require('./validate')
 const demo = require('./examples/demo.json')
+const { matchLanguage } = require('./locales')
+
+test('match SwingPlus languages, respecting script, region and fallback order', () => {
+  const available = ['en','zh-Hans','zh-Hant','es','fr','de','ja','ko']
+  for (const tag of available) assert.equal(matchLanguage([tag],available),tag)
+  for (const tag of ['zh-HK','zh-MO','zh-TW','zh-Hant-CN'])
+    assert.equal(matchLanguage([tag],available),'zh-Hant')
+  for (const tag of ['zh','zh-SG','zh-CN','zh-Hans-HK'])
+    assert.equal(matchLanguage([tag],available),'zh-Hans')
+  assert.equal(matchLanguage(['sv-SE','invalid_tag','es-MX','fr'],available),'es')
+  assert.equal(matchLanguage(['sv-SE'],available),'en')
+})
 
 test('all demo routes and every tee pass', () => {
   assert.equal(demo.length, 24)

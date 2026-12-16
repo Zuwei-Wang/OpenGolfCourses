@@ -8,6 +8,7 @@ import subprocess
 import shutil
 from catalog import catalog, tee_options
 from swingplus import native_cards
+from languages import bundle_languages
 from bundle import write_bundle
 from datetime import datetime
 from pathlib import Path
@@ -119,8 +120,7 @@ if __name__ == "__main__":
     index.write_text(index.read_text(encoding="utf8").replace('src="dist/','src="'),encoding="utf8")
     shutil.copytree("flags", SITE / "flags")
     shutil.copytree("vendor", SITE/"vendor")
-    labels = json.loads(Path("tee-labels.json").read_text(encoding="utf8"))
-    (SITE/"tee-labels.js").write_text("const teeLabels = "+json.dumps(labels,ensure_ascii=False),encoding="utf8")
+    bundle_languages(SITE)
     native = {}
     for club in records:
         for route in club["routes"]:
