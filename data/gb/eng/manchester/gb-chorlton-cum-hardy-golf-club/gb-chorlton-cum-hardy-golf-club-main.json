@@ -1,0 +1,157 @@
+{
+  "id": "gb-chorlton-cum-hardy-golf-club-main",
+  "name": "Chorlton-cum-Hardy",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    3,
+    9,
+    15,
+    17,
+    1,
+    11,
+    7,
+    14,
+    4,
+    8,
+    12,
+    2,
+    10,
+    6,
+    18,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        431,
+        288,
+        435,
+        188,
+        282,
+        264,
+        472,
+        527,
+        391,
+        163,
+        423,
+        387,
+        161,
+        388,
+        331,
+        519,
+        125,
+        265
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        428,
+        277,
+        414,
+        171,
+        278,
+        259,
+        462,
+        516,
+        386,
+        164,
+        416,
+        333,
+        152,
+        380,
+        324,
+        506,
+        120,
+        257
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        423,
+        255,
+        391,
+        151,
+        255,
+        237,
+        450,
+        415,
+        365,
+        144,
+        402,
+        326,
+        124,
+        331,
+        310,
+        451,
+        113,
+        246
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

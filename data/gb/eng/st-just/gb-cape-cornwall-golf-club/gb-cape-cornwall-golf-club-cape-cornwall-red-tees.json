@@ -1,0 +1,83 @@
+{
+  "id": "gb-cape-cornwall-golf-club-cape-cornwall-red-tees",
+  "name": "Cape Cornwall (Red tees)",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    13,
+    17,
+    9,
+    1,
+    7,
+    15,
+    5,
+    6,
+    12,
+    14,
+    8,
+    4,
+    2,
+    18,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        353,
+        291,
+        194,
+        103,
+        181,
+        278,
+        285,
+        166,
+        478,
+        292,
+        240,
+        167,
+        395,
+        432,
+        365,
+        231,
+        235,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.3,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 106
+        }
+      ]
+    }
+  ]
+}

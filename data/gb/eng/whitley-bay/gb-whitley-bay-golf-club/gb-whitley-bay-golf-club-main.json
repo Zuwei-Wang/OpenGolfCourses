@@ -1,0 +1,152 @@
+{
+  "id": "gb-whitley-bay-golf-club-main",
+  "name": "Whitley Bay",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        470,
+        416,
+        171,
+        372,
+        377,
+        504,
+        367,
+        349,
+        150,
+        352,
+        410,
+        582,
+        156,
+        384,
+        386,
+        403,
+        187,
+        458
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        408
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        370,
+        null,
+        null,
+        309,
+        328,
+        453,
+        353,
+        319,
+        137,
+        314,
+        338,
+        524,
+        null,
+        370,
+        330,
+        369,
+        117,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

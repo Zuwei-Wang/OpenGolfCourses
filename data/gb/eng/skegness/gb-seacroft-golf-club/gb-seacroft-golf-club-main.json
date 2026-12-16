@@ -1,0 +1,298 @@
+{
+  "id": "gb-seacroft-golf-club-main",
+  "name": "Seacroft",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    11,
+    3,
+    17,
+    1,
+    7,
+    13,
+    18,
+    4,
+    12,
+    6,
+    16,
+    2,
+    14,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        409,
+        369,
+        341,
+        184,
+        439,
+        343,
+        422,
+        390,
+        484,
+        153,
+        538,
+        210,
+        499,
+        175,
+        400,
+        313,
+        414,
+        409
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        394,
+        358,
+        328,
+        165,
+        427,
+        327,
+        403,
+        377,
+        459,
+        143,
+        521,
+        201,
+        475,
+        162,
+        390,
+        294,
+        403,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "yards": [
+        392,
+        347,
+        323,
+        155,
+        424,
+        289,
+        383,
+        329,
+        435,
+        117,
+        504,
+        220,
+        449,
+        144,
+        361,
+        280,
+        364,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white-from-14-jul-2026",
+      "name": "White (from 14 Jul 2026)",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 135
+        },
+        {
+          "group": "women",
+          "courseRating": 78.6,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "blue-from-14-jul-2026",
+      "name": "Blue (from 14 Jul 2026)",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.0,
+          "slopeRating": 101
+        },
+        {
+          "group": "women",
+          "courseRating": 61.3,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red-from-14-jul-2026",
+      "name": "Red (from 14 Jul 2026)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow-winter-from-14-jul-2026",
+      "name": "Yellow Winter (from 14 Jul 2026)",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

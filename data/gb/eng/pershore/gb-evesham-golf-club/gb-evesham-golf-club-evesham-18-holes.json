@@ -1,0 +1,139 @@
+{
+  "id": "gb-evesham-golf-club-evesham-18-holes",
+  "name": "Evesham (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    4,
+    10,
+    2,
+    14,
+    16,
+    6,
+    18,
+    15,
+    3,
+    1,
+    9,
+    5,
+    17,
+    13,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        351,
+        496,
+        400,
+        338,
+        442,
+        144,
+        319,
+        545,
+        155,
+        338,
+        431,
+        436,
+        355,
+        498,
+        276,
+        157,
+        492,
+        184
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

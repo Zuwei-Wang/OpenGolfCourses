@@ -1,0 +1,108 @@
+{
+  "id": "gb-ledene-golf-centre-ledene-par-3-course",
+  "name": "Ledene Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    12,
+    14,
+    18,
+    4,
+    16,
+    6,
+    10,
+    5,
+    3,
+    9,
+    7,
+    1,
+    11,
+    17,
+    13,
+    15
+  ],
+  "tees": [
+    {
+      "id": "mens-yellow",
+      "name": "Mens Yellow",
+      "yards": [
+        128,
+        104,
+        80,
+        79,
+        78,
+        104,
+        69,
+        113,
+        92,
+        122,
+        78,
+        107,
+        107,
+        151,
+        118,
+        107,
+        115,
+        122
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 53.4,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "ladies-yellow",
+      "name": "Ladies Yellow",
+      "yards": [
+        128,
+        104,
+        80,
+        79,
+        78,
+        104,
+        69,
+        113,
+        92,
+        122,
+        78,
+        107,
+        107,
+        151,
+        118,
+        107,
+        115,
+        122
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 54.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

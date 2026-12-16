@@ -1,0 +1,149 @@
+{
+  "id": "gb-woldingham-golf-club-main",
+  "name": "Woldingham",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    4,
+    18,
+    14,
+    12,
+    2,
+    6,
+    10,
+    5,
+    13,
+    1,
+    11,
+    3,
+    17,
+    7,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        383,
+        166,
+        392,
+        349,
+        504,
+        389,
+        196,
+        334,
+        546,
+        397,
+        167,
+        410,
+        382,
+        385,
+        164,
+        547,
+        174,
+        491
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        369,
+        150,
+        377,
+        328,
+        486,
+        370,
+        177,
+        317,
+        499,
+        379,
+        167,
+        393,
+        366,
+        369,
+        151,
+        526,
+        156,
+        465
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        331,
+        109,
+        329,
+        284,
+        441,
+        331,
+        125,
+        274,
+        455,
+        346,
+        133,
+        354,
+        326,
+        318,
+        119,
+        490,
+        125,
+        431
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.7,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

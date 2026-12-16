@@ -1,0 +1,266 @@
+{
+  "id": "gb-top-meadow-golf-club-main",
+  "name": "Top Meadow",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    5,
+    15,
+    4,
+    12,
+    18,
+    6,
+    3,
+    17,
+    2,
+    9,
+    8,
+    16,
+    7,
+    1,
+    14,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        183,
+        329,
+        517,
+        356,
+        130,
+        282,
+        385,
+        345,
+        242,
+        565,
+        174,
+        309,
+        365,
+        509,
+        430,
+        392,
+        482,
+        135
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        152,
+        324,
+        509,
+        335,
+        125,
+        270,
+        359,
+        335,
+        234,
+        550,
+        172,
+        303,
+        360,
+        496,
+        423,
+        381,
+        470,
+        127
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        145,
+        310,
+        502,
+        301,
+        120,
+        244,
+        336,
+        315,
+        225,
+        533,
+        161,
+        301,
+        328,
+        486,
+        423,
+        335,
+        460,
+        118
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        133,
+        310,
+        497,
+        301,
+        114,
+        244,
+        336,
+        315,
+        225,
+        533,
+        161,
+        296,
+        328,
+        400,
+        410,
+        322,
+        416,
+        97
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        152,
+        324,
+        509,
+        335,
+        125,
+        270,
+        359,
+        335,
+        234,
+        550,
+        172,
+        303,
+        360,
+        496,
+        423,
+        381,
+        470,
+        127
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        145,
+        310,
+        502,
+        301,
+        120,
+        244,
+        336,
+        315,
+        225,
+        533,
+        161,
+        301,
+        328,
+        486,
+        423,
+        335,
+        460,
+        118
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        133,
+        310,
+        497,
+        301,
+        114,
+        244,
+        336,
+        315,
+        225,
+        533,
+        161,
+        296,
+        328,
+        400,
+        410,
+        322,
+        416,
+        97
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

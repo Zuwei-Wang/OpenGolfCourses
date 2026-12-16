@@ -1,0 +1,120 @@
+{
+  "id": "gb-cape-cornwall-golf-club-cape-cornwall-white-yellow-tees",
+  "name": "Cape Cornwall (White/Yellow tees)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    17,
+    7,
+    15,
+    1,
+    3,
+    9,
+    11,
+    12,
+    16,
+    8,
+    2,
+    6,
+    4,
+    14,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        358,
+        267,
+        143,
+        264,
+        335,
+        367,
+        217,
+        506,
+        174,
+        258,
+        217,
+        447,
+        492,
+        471,
+        155,
+        247,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        359,
+        336,
+        249,
+        141,
+        254,
+        334,
+        364,
+        208,
+        486,
+        166,
+        253,
+        196,
+        421,
+        486,
+        450,
+        150,
+        240,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

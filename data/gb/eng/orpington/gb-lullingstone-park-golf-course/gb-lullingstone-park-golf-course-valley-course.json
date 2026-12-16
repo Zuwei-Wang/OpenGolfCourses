@@ -1,0 +1,171 @@
+{
+  "id": "gb-lullingstone-park-golf-course-valley-course",
+  "name": "Valley Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    1,
+    13,
+    11,
+    15,
+    9,
+    3,
+    17,
+    6,
+    8,
+    2,
+    14,
+    12,
+    16,
+    10,
+    4,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        326,
+        371,
+        388,
+        145,
+        324,
+        195,
+        311,
+        300,
+        143,
+        326,
+        371,
+        388,
+        145,
+        324,
+        195,
+        311,
+        300,
+        143
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        326,
+        371,
+        388,
+        145,
+        285,
+        153,
+        311,
+        300,
+        143,
+        326,
+        371,
+        388,
+        145,
+        285,
+        153,
+        311,
+        300,
+        143
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.6,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        321,
+        354,
+        382,
+        135,
+        285,
+        153,
+        290,
+        293,
+        141,
+        321,
+        354,
+        382,
+        135,
+        285,
+        153,
+        290,
+        293,
+        141
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.2,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        307,
+        335,
+        362,
+        107,
+        267,
+        119,
+        278,
+        275,
+        133,
+        307,
+        335,
+        362,
+        107,
+        267,
+        119,
+        278,
+        275,
+        133
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.6,
+          "slopeRating": 110
+        }
+      ]
+    }
+  ]
+}

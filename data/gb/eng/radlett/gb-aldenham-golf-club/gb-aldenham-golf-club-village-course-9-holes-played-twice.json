@@ -1,0 +1,172 @@
+{
+  "id": "gb-aldenham-golf-club-village-course-9-holes-played-twice",
+  "name": "Village Course (9 holes played twice)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    7,
+    9,
+    1,
+    15,
+    5,
+    17,
+    3,
+    2,
+    6,
+    18,
+    16,
+    12,
+    4,
+    8,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        338,
+        324,
+        125,
+        299,
+        210,
+        272,
+        112,
+        313,
+        357,
+        338,
+        324,
+        125,
+        299,
+        210,
+        272,
+        112,
+        313,
+        357
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.4,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        338,
+        324,
+        125,
+        299,
+        210,
+        272,
+        112,
+        313,
+        357,
+        338,
+        324,
+        125,
+        299,
+        210,
+        272,
+        112,
+        313,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        322,
+        306,
+        112,
+        282,
+        202,
+        268,
+        101,
+        308,
+        299,
+        322,
+        306,
+        112,
+        282,
+        202,
+        268,
+        101,
+        308,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        322,
+        306,
+        112,
+        282,
+        202,
+        268,
+        101,
+        308,
+        299,
+        322,
+        306,
+        112,
+        282,
+        202,
+        268,
+        101,
+        308,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.4,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

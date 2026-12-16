@@ -1,0 +1,140 @@
+{
+  "id": "gb-malton-norton-golf-club-derwent-to-welham",
+  "name": "Derwent to Welham",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    6,
+    12,
+    14,
+    2,
+    16,
+    8,
+    18,
+    3,
+    17,
+    5,
+    11,
+    9,
+    15,
+    13,
+    7,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        170,
+        344,
+        448,
+        150,
+        342,
+        314,
+        357,
+        486,
+        558,
+        151,
+        364,
+        196,
+        538,
+        344,
+        322,
+        362,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        383,
+        154,
+        339,
+        435,
+        147,
+        337,
+        304,
+        349,
+        475,
+        548,
+        140,
+        358,
+        162,
+        504,
+        340,
+        315,
+        350,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        370,
+        136,
+        322,
+        422,
+        138,
+        254,
+        257,
+        335,
+        466,
+        442,
+        132,
+        323,
+        132,
+        439,
+        319,
+        268,
+        341,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

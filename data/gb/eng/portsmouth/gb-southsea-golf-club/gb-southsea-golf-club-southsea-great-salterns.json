@@ -1,0 +1,245 @@
+{
+  "id": "gb-southsea-golf-club-southsea-great-salterns",
+  "name": "Southsea (Great Salterns)",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    7,
+    11,
+    13,
+    1,
+    5,
+    17,
+    2,
+    12,
+    16,
+    18,
+    4,
+    10,
+    6,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        253,
+        425,
+        177,
+        214,
+        463,
+        352,
+        429,
+        375,
+        256,
+        448,
+        319,
+        279,
+        292,
+        323,
+        169,
+        357,
+        327,
+        162
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "winter-m-silver",
+      "name": "Winter (M) Silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        251,
+        413,
+        166,
+        204,
+        420,
+        340,
+        418,
+        354,
+        247,
+        400,
+        268,
+        274,
+        257,
+        311,
+        158,
+        348,
+        316,
+        114
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "winter-m-gold",
+      "name": "Winter (M) Gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 69.6,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "winter-f-pink",
+      "name": "Winter (F) Pink",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

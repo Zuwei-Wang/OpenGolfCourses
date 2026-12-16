@@ -1,0 +1,189 @@
+{
+  "id": "gb-upavon-golf-club-upavon-18-holes",
+  "name": "Upavon (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    3,
+    1,
+    17,
+    5,
+    11,
+    7,
+    15,
+    4,
+    14,
+    18,
+    2,
+    8,
+    16,
+    6,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        303,
+        426,
+        375,
+        457,
+        482,
+        259,
+        510,
+        216,
+        371,
+        388,
+        325,
+        218,
+        647,
+        152,
+        498,
+        491,
+        404,
+        200
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        303,
+        426,
+        390,
+        416,
+        482,
+        229,
+        499,
+        196,
+        354,
+        388,
+        311,
+        185,
+        604,
+        152,
+        498,
+        459,
+        378,
+        167
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 78.6,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        295,
+        354,
+        389,
+        405,
+        480,
+        201,
+        476,
+        188,
+        311,
+        350,
+        304,
+        173,
+        562,
+        138,
+        487,
+        417,
+        350,
+        152
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        286,
+        292,
+        367,
+        391,
+        437,
+        188,
+        439,
+        149,
+        303,
+        350,
+        266,
+        124,
+        494,
+        131,
+        430,
+        375,
+        301,
+        136
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

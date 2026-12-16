@@ -1,0 +1,203 @@
+{
+  "id": "gb-princes-risborough-golf-club-main",
+  "name": "Princes Risborough",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    3,
+    12,
+    6,
+    16,
+    9,
+    1,
+    18,
+    5,
+    15,
+    2,
+    13,
+    8,
+    11,
+    17,
+    4,
+    7,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        334,
+        381,
+        147,
+        280,
+        318,
+        331,
+        389,
+        149,
+        387,
+        329,
+        393,
+        142,
+        270,
+        335,
+        327,
+        359,
+        199,
+        367
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        329,
+        381,
+        133,
+        265,
+        309,
+        323,
+        340,
+        141,
+        352,
+        322,
+        362,
+        132,
+        260,
+        312,
+        318,
+        309,
+        149,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.9,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        353,
+        121,
+        253,
+        303,
+        318,
+        299,
+        129,
+        279,
+        322,
+        349,
+        121,
+        255,
+        289,
+        289,
+        271,
+        141,
+        304
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.2,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        329,
+        381,
+        133,
+        265,
+        309,
+        323,
+        340,
+        141,
+        352,
+        322,
+        362,
+        132,
+        260,
+        312,
+        318,
+        309,
+        149,
+        315
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        303,
+        353,
+        121,
+        253,
+        303,
+        318,
+        299,
+        129,
+        279,
+        322,
+        349,
+        121,
+        255,
+        289,
+        289,
+        271,
+        141,
+        304
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

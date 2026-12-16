@@ -1,0 +1,174 @@
+{
+  "id": "gb-ashton-on-mersey-golf-club-main",
+  "name": "Ashton-on-Mersey",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    1,
+    13,
+    9,
+    5,
+    17,
+    11,
+    18,
+    8,
+    2,
+    14,
+    4,
+    10,
+    6,
+    16,
+    12,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        407,
+        466,
+        187,
+        357,
+        336,
+        312,
+        288,
+        317,
+        361,
+        434,
+        504,
+        215,
+        334,
+        356,
+        320,
+        288,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        343,
+        402,
+        431,
+        170,
+        334,
+        344,
+        309,
+        279,
+        289,
+        343,
+        413,
+        501,
+        200,
+        334,
+        344,
+        309,
+        279,
+        289
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        405,
+        455,
+        138,
+        324,
+        345,
+        314,
+        267,
+        257,
+        313,
+        430,
+        438,
+        166,
+        324,
+        345,
+        314,
+        267,
+        240
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        365,
+        407,
+        466,
+        187,
+        357,
+        336,
+        312,
+        288,
+        317,
+        361,
+        434,
+        504,
+        215,
+        334,
+        356,
+        320,
+        288,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 139
+        }
+      ]
+    }
+  ]
+}

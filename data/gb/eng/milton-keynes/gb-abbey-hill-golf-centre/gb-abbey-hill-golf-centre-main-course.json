@@ -1,0 +1,203 @@
+{
+  "id": "gb-abbey-hill-golf-centre-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    10,
+    6,
+    8,
+    14,
+    2,
+    18,
+    12,
+    7,
+    1,
+    11,
+    3,
+    13,
+    17,
+    9,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        321,
+        385,
+        175,
+        495,
+        355,
+        313,
+        381,
+        141,
+        513,
+        407,
+        395,
+        166,
+        380,
+        446,
+        304,
+        362,
+        135,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        297,
+        375,
+        168,
+        469,
+        344,
+        297,
+        331,
+        126,
+        474,
+        371,
+        370,
+        163,
+        369,
+        439,
+        292,
+        352,
+        124,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        297,
+        375,
+        168,
+        469,
+        344,
+        297,
+        331,
+        126,
+        474,
+        371,
+        370,
+        163,
+        369,
+        439,
+        292,
+        352,
+        124,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        296,
+        364,
+        129,
+        402,
+        328,
+        253,
+        293,
+        111,
+        461,
+        356,
+        335,
+        137,
+        350,
+        412,
+        261,
+        337,
+        105,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "junior-ladies",
+      "name": "Junior Ladies",
+      "yards": [
+        179,
+        261,
+        97,
+        321,
+        202,
+        201,
+        192,
+        104,
+        296,
+        230,
+        224,
+        140,
+        232,
+        252,
+        114,
+        216,
+        93,
+        239
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.1,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

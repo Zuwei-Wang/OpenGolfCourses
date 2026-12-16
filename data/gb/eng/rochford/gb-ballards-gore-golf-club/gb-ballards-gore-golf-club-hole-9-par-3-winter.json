@@ -1,0 +1,139 @@
+{
+  "id": "gb-ballards-gore-golf-club-hole-9-par-3-winter",
+  "name": "Hole 9 Par 3 (Winter)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    3,
+    11,
+    5,
+    7,
+    15,
+    9,
+    13,
+    2,
+    6,
+    14,
+    10,
+    16,
+    18,
+    4,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "winter-mens",
+      "name": "Winter Mens",
+      "yards": [
+        154,
+        336,
+        410,
+        349,
+        342,
+        523,
+        467,
+        312,
+        122,
+        415,
+        373,
+        173,
+        486,
+        118,
+        321,
+        403,
+        475,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "winter-ladies",
+      "name": "Winter Ladies",
+      "yards": [
+        154,
+        336,
+        410,
+        349,
+        342,
+        523,
+        467,
+        312,
+        122,
+        415,
+        373,
+        173,
+        486,
+        118,
+        321,
+        403,
+        475,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

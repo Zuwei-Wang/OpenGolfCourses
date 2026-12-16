@@ -1,0 +1,173 @@
+{
+  "id": "gb-kedleston-park-golf-club-kedleston-park-par-72",
+  "name": "Kedleston Park (Par 72)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    2,
+    8,
+    16,
+    10,
+    6,
+    12,
+    18,
+    4,
+    7,
+    11,
+    1,
+    17,
+    9,
+    3,
+    15,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        494,
+        413,
+        401,
+        161,
+        527,
+        436,
+        157,
+        326,
+        403,
+        375,
+        188,
+        440,
+        484,
+        388,
+        417,
+        185,
+        512,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        488,
+        403,
+        386,
+        151,
+        500,
+        401,
+        147,
+        313,
+        393,
+        345,
+        178,
+        403,
+        478,
+        354,
+        407,
+        175,
+        506,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        435,
+        352,
+        336,
+        133,
+        465,
+        311,
+        132,
+        291,
+        375,
+        337,
+        168,
+        335,
+        401,
+        327,
+        360,
+        124,
+        431,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        435,
+        352,
+        336,
+        133,
+        465,
+        311,
+        132,
+        291,
+        375,
+        337,
+        168,
+        335,
+        401,
+        327,
+        360,
+        124,
+        431,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

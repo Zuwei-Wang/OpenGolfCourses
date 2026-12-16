@@ -1,0 +1,62 @@
+{
+  "id": "gb-trevose-golf-country-club-short-course-main",
+  "name": "Short Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        135,
+        120,
+        166,
+        135,
+        85,
+        165,
+        200,
+        185,
+        169
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        135,
+        120,
+        166,
+        135,
+        85,
+        165,
+        200,
+        185,
+        169
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.4,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

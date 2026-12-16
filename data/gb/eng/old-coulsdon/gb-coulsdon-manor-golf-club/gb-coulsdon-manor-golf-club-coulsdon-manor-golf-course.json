@@ -1,0 +1,140 @@
+{
+  "id": "gb-coulsdon-manor-golf-club-coulsdon-manor-golf-course",
+  "name": "Coulsdon Manor Golf Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    13,
+    7,
+    3,
+    17,
+    5,
+    9,
+    11,
+    8,
+    18,
+    4,
+    12,
+    14,
+    2,
+    6,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        312,
+        447,
+        170,
+        396,
+        538,
+        162,
+        328,
+        370,
+        473,
+        363,
+        137,
+        309,
+        183,
+        355,
+        424,
+        218,
+        513,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

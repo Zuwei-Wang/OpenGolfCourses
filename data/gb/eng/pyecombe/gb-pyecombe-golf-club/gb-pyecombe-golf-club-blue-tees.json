@@ -1,0 +1,64 @@
+{
+  "id": "gb-pyecombe-golf-club-blue-tees",
+  "name": "Blue Tees",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        203,
+        343,
+        357,
+        104,
+        132,
+        352,
+        232,
+        143,
+        387,
+        270,
+        163,
+        280,
+        198,
+        424,
+        307,
+        357,
+        273,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.9,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 64.9,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

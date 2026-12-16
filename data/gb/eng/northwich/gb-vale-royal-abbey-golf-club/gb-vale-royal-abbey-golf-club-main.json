@@ -1,0 +1,153 @@
+{
+  "id": "gb-vale-royal-abbey-golf-club-main",
+  "name": "Vale Royal Abbey",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    18,
+    4,
+    8,
+    16,
+    2,
+    14,
+    6,
+    11,
+    13,
+    1,
+    7,
+    15,
+    5,
+    17,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "yards": [
+        382,
+        507,
+        255,
+        373,
+        390,
+        168,
+        464,
+        328,
+        399,
+        205,
+        297,
+        438,
+        316,
+        316,
+        526,
+        147,
+        425,
+        521
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 78.2,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        373,
+        497,
+        246,
+        365,
+        380,
+        164,
+        450,
+        318,
+        377,
+        190,
+        287,
+        430,
+        296,
+        306,
+        516,
+        147,
+        411,
+        466
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        311,
+        443,
+        236,
+        336,
+        327,
+        139,
+        360,
+        295,
+        335,
+        168,
+        274,
+        400,
+        291,
+        282,
+        442,
+        126,
+        371,
+        449
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 138
+        }
+      ]
+    }
+  ]
+}

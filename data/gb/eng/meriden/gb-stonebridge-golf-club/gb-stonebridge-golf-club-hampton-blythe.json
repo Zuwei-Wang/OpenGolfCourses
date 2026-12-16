@@ -1,0 +1,144 @@
+{
+  "id": "gb-stonebridge-golf-club-hampton-blythe",
+  "name": "Hampton/Blythe",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    1,
+    11,
+    7,
+    15,
+    9,
+    3,
+    5,
+    18,
+    16,
+    10,
+    6,
+    14,
+    8,
+    2,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        183,
+        347,
+        226,
+        379,
+        164,
+        359,
+        375,
+        393,
+        478,
+        318,
+        206,
+        323,
+        363,
+        187,
+        335,
+        186,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        347,
+        146,
+        305,
+        171,
+        337,
+        153,
+        329,
+        338,
+        377,
+        448,
+        306,
+        199,
+        303,
+        335,
+        161,
+        301,
+        156,
+        379
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        334,
+        134,
+        287,
+        145,
+        300,
+        107,
+        285,
+        304,
+        338,
+        435,
+        267,
+        174,
+        273,
+        301,
+        132,
+        284,
+        135,
+        262
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.3,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 67.3,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

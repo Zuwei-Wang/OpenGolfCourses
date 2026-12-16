@@ -1,0 +1,234 @@
+{
+  "id": "gb-stocks-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    9,
+    13,
+    7,
+    1,
+    17,
+    5,
+    15,
+    12,
+    4,
+    14,
+    6,
+    18,
+    2,
+    8,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        382,
+        424,
+        369,
+        519,
+        515,
+        436,
+        161,
+        471,
+        191,
+        288,
+        357,
+        130,
+        369,
+        329,
+        377,
+        489,
+        368,
+        538
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        382,
+        397,
+        331,
+        498,
+        490,
+        416,
+        135,
+        423,
+        166,
+        288,
+        337,
+        128,
+        358,
+        288,
+        351,
+        470,
+        327,
+        471
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        341,
+        343,
+        299,
+        457,
+        418,
+        393,
+        111,
+        369,
+        142,
+        231,
+        282,
+        144,
+        340,
+        277,
+        294,
+        400,
+        266,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow (Ladies)",
+      "color": "yellow",
+      "yards": [
+        382,
+        397,
+        331,
+        498,
+        490,
+        416,
+        135,
+        423,
+        166,
+        288,
+        337,
+        128,
+        358,
+        288,
+        351,
+        470,
+        327,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red (Ladies)",
+      "color": "red",
+      "yards": [
+        341,
+        343,
+        299,
+        457,
+        418,
+        393,
+        111,
+        369,
+        142,
+        231,
+        282,
+        144,
+        340,
+        277,
+        294,
+        400,
+        266,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

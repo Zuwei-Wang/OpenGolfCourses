@@ -1,0 +1,46 @@
+{
+  "id": "gb-stonham-barns-golf-centre-9-hole-course",
+  "name": "9 Hole Course",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        125,
+        120,
+        100,
+        285,
+        125,
+        324,
+        105,
+        115,
+        135
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 28.5,
+          "slopeRating": 68
+        },
+        {
+          "group": "women",
+          "courseRating": 29.0,
+          "slopeRating": 69
+        }
+      ]
+    }
+  ]
+}

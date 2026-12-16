@@ -1,0 +1,62 @@
+{
+  "id": "gb-penrith-golf-hub-penrith-golf-hub-9-holes",
+  "name": "Penrith Golf Hub (9 holes)",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        146,
+        113,
+        131,
+        149,
+        190,
+        203,
+        84,
+        196,
+        114
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.05,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        146,
+        113,
+        131,
+        149,
+        190,
+        203,
+        84,
+        196,
+        114
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 26.65,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-stonelees-golf-centre-par-3",
+  "name": "Par 3",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        110,
+        165,
+        101,
+        112,
+        108,
+        110,
+        165,
+        101,
+        112
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        110,
+        165,
+        101,
+        112,
+        108,
+        110,
+        165,
+        101,
+        112
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

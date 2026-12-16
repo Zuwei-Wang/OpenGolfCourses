@@ -1,0 +1,235 @@
+{
+  "id": "gb-hill-barn-golf-club-main",
+  "name": "Hill Barn",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    8,
+    16,
+    12,
+    2,
+    17,
+    18,
+    6,
+    10,
+    9,
+    15,
+    3,
+    11,
+    1,
+    5,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        322,
+        447,
+        380,
+        305,
+        134,
+        346,
+        294,
+        266,
+        441,
+        353,
+        174,
+        325,
+        423,
+        374,
+        446,
+        466,
+        220,
+        513
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        316,
+        439,
+        373,
+        300,
+        121,
+        338,
+        286,
+        251,
+        437,
+        346,
+        166,
+        325,
+        405,
+        360,
+        423,
+        456,
+        192,
+        497
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        310,
+        433,
+        325,
+        301,
+        115,
+        300,
+        276,
+        245,
+        427,
+        337,
+        154,
+        320,
+        392,
+        326,
+        407,
+        435,
+        146,
+        468
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        316,
+        439,
+        373,
+        300,
+        121,
+        338,
+        286,
+        251,
+        437,
+        346,
+        166,
+        325,
+        405,
+        360,
+        423,
+        456,
+        192,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        310,
+        433,
+        325,
+        301,
+        115,
+        300,
+        276,
+        245,
+        427,
+        337,
+        154,
+        320,
+        392,
+        326,
+        407,
+        435,
+        146,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

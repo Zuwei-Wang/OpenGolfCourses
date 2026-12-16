@@ -1,0 +1,149 @@
+{
+  "id": "gb-mapledurham-golf-club-main",
+  "name": "Mapledurham",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    1,
+    5,
+    15,
+    13,
+    3,
+    17,
+    7,
+    18,
+    16,
+    8,
+    2,
+    6,
+    4,
+    10,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        171,
+        446,
+        370,
+        354,
+        190,
+        397,
+        163,
+        500,
+        257,
+        290,
+        334,
+        373,
+        187,
+        360,
+        340,
+        474,
+        165
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        331,
+        162,
+        435,
+        351,
+        336,
+        175,
+        370,
+        147,
+        491,
+        249,
+        274,
+        323,
+        341,
+        175,
+        351,
+        333,
+        471,
+        154
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        143,
+        431,
+        328,
+        303,
+        150,
+        328,
+        118,
+        456,
+        240,
+        232,
+        304,
+        311,
+        163,
+        325,
+        311,
+        451,
+        132
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.3,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 68.8,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

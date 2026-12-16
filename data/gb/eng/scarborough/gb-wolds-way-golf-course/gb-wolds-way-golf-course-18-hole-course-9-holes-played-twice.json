@@ -1,0 +1,108 @@
+{
+  "id": "gb-wolds-way-golf-course-18-hole-course-9-holes-played-twice",
+  "name": "18-hole course (9 holes played twice)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    13,
+    11,
+    9,
+    1,
+    17,
+    15,
+    3,
+    6,
+    8,
+    14,
+    12,
+    10,
+    2,
+    18,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        364,
+        191,
+        260,
+        235,
+        275,
+        212,
+        230,
+        188,
+        370,
+        364,
+        191,
+        260,
+        235,
+        275,
+        212,
+        230,
+        188,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 54.6,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        364,
+        191,
+        260,
+        235,
+        275,
+        212,
+        230,
+        188,
+        370,
+        364,
+        191,
+        260,
+        235,
+        275,
+        212,
+        230,
+        188,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 56.0,
+          "slopeRating": 106
+        }
+      ]
+    }
+  ]
+}

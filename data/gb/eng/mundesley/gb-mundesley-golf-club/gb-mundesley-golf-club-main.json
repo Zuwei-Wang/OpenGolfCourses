@@ -1,0 +1,177 @@
+{
+  "id": "gb-mundesley-golf-club-main",
+  "name": "Mundesley Golf Club",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    4,
+    14,
+    8,
+    18,
+    16,
+    2,
+    12,
+    11,
+    3,
+    9,
+    7,
+    13,
+    17,
+    1,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        157,
+        362,
+        401,
+        227,
+        490,
+        258,
+        97,
+        382,
+        270,
+        175,
+        362,
+        370,
+        227,
+        478,
+        258,
+        160,
+        369,
+        280
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        156,
+        357,
+        390,
+        210,
+        484,
+        258,
+        97,
+        369,
+        270,
+        173,
+        357,
+        370,
+        210,
+        476,
+        258,
+        152,
+        364,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "pars": [
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "yards": [
+        157,
+        362,
+        370,
+        209,
+        460,
+        253,
+        97,
+        368,
+        267,
+        106,
+        362,
+        346,
+        209,
+        362,
+        256,
+        153,
+        369,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.9,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "gb-seaham-golf-club-summer-white-red-tees",
+  "name": "Summer-White, Red Tees",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    13,
+    9,
+    5,
+    15,
+    1,
+    17,
+    18,
+    16,
+    6,
+    12,
+    2,
+    8,
+    10,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        326,
+        182,
+        410,
+        332,
+        503,
+        184,
+        510,
+        447,
+        268,
+        299,
+        332,
+        330,
+        159,
+        392,
+        183,
+        558,
+        159,
+        460
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        313,
+        158,
+        399,
+        298,
+        446,
+        153,
+        495,
+        396,
+        254,
+        262,
+        294,
+        245,
+        124,
+        334,
+        183,
+        461,
+        153,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

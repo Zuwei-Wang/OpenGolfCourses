@@ -1,0 +1,140 @@
+{
+  "id": "gb-college-pines-golf-club-main",
+  "name": "College Pines Golf Club",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    14,
+    8,
+    16,
+    6,
+    12,
+    18,
+    4,
+    7,
+    17,
+    1,
+    13,
+    5,
+    9,
+    15,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        517,
+        445,
+        509,
+        348,
+        179,
+        350,
+        181,
+        294,
+        383,
+        455,
+        144,
+        436,
+        377,
+        499,
+        211,
+        514,
+        562,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        485,
+        415,
+        480,
+        325,
+        150,
+        340,
+        170,
+        280,
+        375,
+        430,
+        140,
+        390,
+        350,
+        480,
+        175,
+        495,
+        490,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        410,
+        411,
+        409,
+        319,
+        129,
+        338,
+        154,
+        270,
+        356,
+        320,
+        132,
+        377,
+        342,
+        396,
+        160,
+        416,
+        442,
+        284
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

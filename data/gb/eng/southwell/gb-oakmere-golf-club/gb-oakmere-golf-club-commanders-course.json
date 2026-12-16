@@ -1,0 +1,142 @@
+{
+  "id": "gb-oakmere-golf-club-commanders-course",
+  "name": "Commanders Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    4,
+    18,
+    6,
+    2,
+    14,
+    8,
+    12,
+    9,
+    17,
+    1,
+    15,
+    5,
+    3,
+    13,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        167,
+        380,
+        119,
+        324,
+        501,
+        337,
+        140,
+        305,
+        315,
+        118,
+        435,
+        141,
+        359,
+        503,
+        370,
+        195,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        370,
+        157,
+        380,
+        109,
+        314,
+        491,
+        327,
+        135,
+        295,
+        315,
+        118,
+        425,
+        131,
+        349,
+        493,
+        365,
+        195,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        361,
+        153,
+        369,
+        101,
+        304,
+        482,
+        320,
+        125,
+        275,
+        311,
+        107,
+        416,
+        121,
+        340,
+        483,
+        365,
+        190,
+        330
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

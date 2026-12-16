@@ -1,0 +1,142 @@
+{
+  "id": "gb-hilton-puckrup-hall-hotel-golf-club-main",
+  "name": "Puckrup Hall",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    3,
+    13,
+    1,
+    5,
+    15,
+    7,
+    9,
+    12,
+    18,
+    4,
+    16,
+    2,
+    8,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        337,
+        156,
+        486,
+        338,
+        561,
+        332,
+        160,
+        320,
+        446,
+        319,
+        185,
+        457,
+        475,
+        559,
+        389,
+        184,
+        345,
+        200
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        304,
+        126,
+        451,
+        327,
+        525,
+        324,
+        153,
+        262,
+        439,
+        313,
+        177,
+        449,
+        459,
+        537,
+        377,
+        173,
+        334,
+        182
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        224,
+        100,
+        395,
+        286,
+        477,
+        280,
+        137,
+        239,
+        392,
+        274,
+        150,
+        372,
+        428,
+        456,
+        330,
+        152,
+        315,
+        154
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

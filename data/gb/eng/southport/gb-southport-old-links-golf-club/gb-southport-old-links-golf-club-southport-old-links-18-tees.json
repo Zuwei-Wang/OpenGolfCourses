@@ -1,0 +1,140 @@
+{
+  "id": "gb-southport-old-links-golf-club-southport-old-links-18-tees",
+  "name": "Southport Old Links (18 tees)",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    16,
+    10,
+    14,
+    4,
+    8,
+    18,
+    6,
+    2,
+    13,
+    15,
+    9,
+    3,
+    1,
+    7,
+    17,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        498,
+        292,
+        179,
+        502,
+        404,
+        377,
+        153,
+        393,
+        431,
+        508,
+        285,
+        199,
+        413,
+        447,
+        358,
+        145,
+        399,
+        513
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        491,
+        284,
+        167,
+        496,
+        398,
+        374,
+        138,
+        383,
+        427,
+        503,
+        278,
+        192,
+        383,
+        435,
+        354,
+        139,
+        388,
+        509
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        436,
+        267,
+        121,
+        366,
+        393,
+        332,
+        116,
+        325,
+        436,
+        429,
+        242,
+        160,
+        377,
+        411,
+        297,
+        135,
+        382,
+        485
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

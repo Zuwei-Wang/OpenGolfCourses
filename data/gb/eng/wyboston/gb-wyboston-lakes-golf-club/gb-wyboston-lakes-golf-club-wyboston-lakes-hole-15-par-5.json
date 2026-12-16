@@ -1,0 +1,140 @@
+{
+  "id": "gb-wyboston-lakes-golf-club-wyboston-lakes-hole-15-par-5",
+  "name": "Wyboston Lakes (Hole 15 Par 5)",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    14,
+    2,
+    18,
+    10,
+    16,
+    4,
+    12,
+    5,
+    3,
+    7,
+    17,
+    1,
+    9,
+    15,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        484,
+        359,
+        134,
+        402,
+        144,
+        303,
+        169,
+        366,
+        336,
+        431,
+        429,
+        354,
+        155,
+        413,
+        504,
+        189,
+        538,
+        346
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        469,
+        345,
+        119,
+        387,
+        137,
+        273,
+        160,
+        350,
+        321,
+        417,
+        415,
+        334,
+        131,
+        387,
+        479,
+        178,
+        528,
+        326
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        456,
+        325,
+        107,
+        363,
+        132,
+        269,
+        156,
+        343,
+        321,
+        402,
+        418,
+        319,
+        143,
+        409,
+        441,
+        168,
+        513,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

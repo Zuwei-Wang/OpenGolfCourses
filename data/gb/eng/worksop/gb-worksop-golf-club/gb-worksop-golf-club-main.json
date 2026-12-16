@@ -1,0 +1,196 @@
+{
+  "id": "gb-worksop-golf-club-main",
+  "name": "Worksop",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    6,
+    4,
+    12,
+    18,
+    16,
+    10,
+    2,
+    9,
+    17,
+    3,
+    1,
+    7,
+    13,
+    5,
+    11,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        369,
+        393,
+        192,
+        383,
+        322,
+        485,
+        496,
+        207,
+        512,
+        506,
+        153,
+        415,
+        428,
+        377,
+        495,
+        416,
+        382,
+        171
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        393,
+        192,
+        383,
+        322,
+        485,
+        496,
+        207,
+        466,
+        506,
+        153,
+        415,
+        428,
+        377,
+        495,
+        388,
+        382,
+        171
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        352,
+        369,
+        184,
+        373,
+        301,
+        478,
+        472,
+        195,
+        458,
+        487,
+        149,
+        392,
+        412,
+        338,
+        479,
+        371,
+        319,
+        165
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        300,
+        327,
+        114,
+        371,
+        294,
+        471,
+        449,
+        187,
+        453,
+        467,
+        149,
+        374,
+        401,
+        327,
+        433,
+        312,
+        312,
+        135
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "gb-warwickshire-golf-country-club-kings-course",
+  "name": "Kings Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    16,
+    18,
+    2,
+    10,
+    12,
+    6,
+    8,
+    5,
+    13,
+    3,
+    1,
+    11,
+    15,
+    7,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.1,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        431,
+        369,
+        148,
+        449,
+        558,
+        545,
+        192,
+        373,
+        366,
+        401,
+        238,
+        436,
+        369,
+        342,
+        558,
+        137,
+        564
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        362,
+        420,
+        358,
+        130,
+        428,
+        523,
+        536,
+        186,
+        363,
+        355,
+        396,
+        213,
+        401,
+        348,
+        312,
+        551,
+        112,
+        541
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        313,
+        339,
+        291,
+        119,
+        397,
+        446,
+        494,
+        166,
+        337,
+        307,
+        317,
+        154,
+        352,
+        340,
+        295,
+        476,
+        104,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        313,
+        339,
+        291,
+        119,
+        397,
+        446,
+        494,
+        166,
+        337,
+        307,
+        317,
+        154,
+        352,
+        340,
+        295,
+        476,
+        104,
+        464
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

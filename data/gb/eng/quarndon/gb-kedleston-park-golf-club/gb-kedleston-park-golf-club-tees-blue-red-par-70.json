@@ -1,0 +1,110 @@
+{
+  "id": "gb-kedleston-park-golf-club-tees-blue-red-par-70",
+  "name": "Tees Blue & Red (Par 70)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    2,
+    8,
+    16,
+    10,
+    6,
+    12,
+    18,
+    4,
+    7,
+    11,
+    1,
+    17,
+    9,
+    3,
+    15,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        494,
+        432,
+        401,
+        181,
+        566,
+        460,
+        177,
+        326,
+        403,
+        375,
+        202,
+        440,
+        484,
+        388,
+        424,
+        211,
+        576,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        435,
+        352,
+        336,
+        133,
+        465,
+        311,
+        132,
+        291,
+        375,
+        337,
+        168,
+        335,
+        401,
+        327,
+        360,
+        124,
+        431,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

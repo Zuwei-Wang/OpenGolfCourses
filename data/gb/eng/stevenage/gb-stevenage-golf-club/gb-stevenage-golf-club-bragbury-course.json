@@ -1,0 +1,140 @@
+{
+  "id": "gb-stevenage-golf-club-bragbury-course",
+  "name": "Bragbury Course",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    9,
+    4,
+    6,
+    16,
+    1,
+    17,
+    2,
+    18,
+    11,
+    13,
+    7,
+    10,
+    15,
+    3,
+    5,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        494,
+        157,
+        367,
+        217,
+        508,
+        478,
+        431,
+        372,
+        368,
+        159,
+        344,
+        477,
+        395,
+        154,
+        340,
+        358,
+        198,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        486,
+        147,
+        360,
+        205,
+        496,
+        469,
+        420,
+        364,
+        355,
+        151,
+        335,
+        467,
+        384,
+        134,
+        328,
+        349,
+        187,
+        370
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        466,
+        137,
+        348,
+        186,
+        461,
+        433,
+        403,
+        344,
+        323,
+        125,
+        304,
+        439,
+        303,
+        112,
+        298,
+        339,
+        164,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

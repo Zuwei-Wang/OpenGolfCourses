@@ -1,0 +1,134 @@
+{
+  "id": "gb-newbiggin-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    16,
+    2,
+    18,
+    5,
+    15,
+    7,
+    9,
+    13,
+    3,
+    1,
+    11,
+    10,
+    17,
+    14,
+    8,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        354,
+        555,
+        419,
+        276,
+        420,
+        345,
+        364,
+        360,
+        352,
+        427,
+        423,
+        174,
+        333,
+        490,
+        333,
+        353,
+        162,
+        396
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        324,
+        536,
+        407,
+        256,
+        390,
+        327,
+        305,
+        344,
+        341,
+        422,
+        412,
+        166,
+        312,
+        485,
+        320,
+        336,
+        154,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

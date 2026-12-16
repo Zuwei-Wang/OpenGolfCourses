@@ -1,0 +1,123 @@
+{
+  "id": "gb-oakridge-golf-club-oakridge-course",
+  "name": "Oakridge Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        314,
+        177,
+        418,
+        257,
+        516,
+        457,
+        152,
+        582,
+        321,
+        367,
+        317,
+        134,
+        456,
+        145,
+        304,
+        388,
+        422,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        302,
+        167,
+        404,
+        250,
+        506,
+        444,
+        142,
+        568,
+        306,
+        357,
+        303,
+        121,
+        446,
+        135,
+        295,
+        376,
+        410,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        291,
+        164,
+        470,
+        234,
+        451,
+        383,
+        132,
+        482,
+        297,
+        348,
+        280,
+        107,
+        399,
+        139,
+        292,
+        384,
+        405,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

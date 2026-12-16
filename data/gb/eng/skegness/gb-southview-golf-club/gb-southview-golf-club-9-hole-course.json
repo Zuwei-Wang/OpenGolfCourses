@@ -1,0 +1,50 @@
+{
+  "id": "gb-southview-golf-club-9-hole-course",
+  "name": "9-hole Course",
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    7,
+    2,
+    1,
+    8,
+    9,
+    3,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        131,
+        220,
+        380,
+        465,
+        134,
+        285,
+        310,
+        237,
+        153
+      ],
+      "ratings": [
+        {
+          "courseRating": 35.5,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

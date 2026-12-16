@@ -1,0 +1,172 @@
+{
+  "id": "gb-wirral-golf-club-wirral-white-and-yellow-tees",
+  "name": "Wirral (White and Yellow tees)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    3,
+    13,
+    7,
+    1,
+    5,
+    15,
+    11,
+    10,
+    6,
+    14,
+    2,
+    8,
+    4,
+    18,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        123,
+        344,
+        290,
+        336,
+        353,
+        327,
+        129,
+        262,
+        294,
+        320,
+        161,
+        418,
+        340,
+        349,
+        256,
+        160,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        369,
+        116,
+        336,
+        285,
+        326,
+        347,
+        319,
+        122,
+        252,
+        288,
+        296,
+        152,
+        412,
+        334,
+        346,
+        250,
+        150,
+        307
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.4,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        373,
+        123,
+        344,
+        290,
+        336,
+        353,
+        327,
+        129,
+        262,
+        294,
+        320,
+        161,
+        418,
+        340,
+        349,
+        256,
+        160,
+        314
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        369,
+        116,
+        336,
+        285,
+        326,
+        347,
+        319,
+        122,
+        252,
+        288,
+        296,
+        152,
+        412,
+        334,
+        346,
+        250,
+        150,
+        307
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

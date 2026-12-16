@@ -1,0 +1,61 @@
+{
+  "id": "gb-southampton-golf-club-9-hole-course",
+  "name": "9 Hole Course",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    9,
+    2,
+    6,
+    5,
+    7,
+    3,
+    1
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        122,
+        322,
+        117,
+        335,
+        117,
+        312,
+        150,
+        358,
+        440
+      ],
+      "ratings": []
+    },
+    {
+      "id": "junior",
+      "name": "Junior",
+      "yards": [
+        86,
+        322,
+        117,
+        231,
+        79,
+        207,
+        107,
+        296,
+        327
+      ],
+      "ratings": []
+    }
+  ]
+}

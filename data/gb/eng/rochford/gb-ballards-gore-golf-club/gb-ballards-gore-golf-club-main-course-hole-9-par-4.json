@@ -1,0 +1,191 @@
+{
+  "id": "gb-ballards-gore-golf-club-main-course-hole-9-par-4",
+  "name": "Main Course - Hole 9 Par 4",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    3,
+    11,
+    5,
+    7,
+    15,
+    9,
+    13,
+    2,
+    6,
+    14,
+    10,
+    16,
+    18,
+    4,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        147,
+        346,
+        436,
+        389,
+        395,
+        565,
+        515,
+        329,
+        266,
+        421,
+        417,
+        187,
+        512,
+        150,
+        364,
+        439,
+        517,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        140,
+        338,
+        429,
+        383,
+        386,
+        557,
+        509,
+        302,
+        259,
+        413,
+        409,
+        182,
+        504,
+        142,
+        358,
+        417,
+        506,
+        379
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "pars": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        5,
+        4
+      ],
+      "yards": [
+        129,
+        242,
+        372,
+        308,
+        324,
+        452,
+        419,
+        279,
+        249,
+        335,
+        392,
+        167,
+        481,
+        115,
+        337,
+        396,
+        437,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

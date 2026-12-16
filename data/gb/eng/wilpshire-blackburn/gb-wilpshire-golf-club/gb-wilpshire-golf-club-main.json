@@ -1,0 +1,216 @@
+{
+  "id": "gb-wilpshire-golf-club-main",
+  "name": "Wilpshire Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    5,
+    11,
+    7,
+    9,
+    3,
+    17,
+    13,
+    6,
+    4,
+    10,
+    18,
+    14,
+    16,
+    2,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        296,
+        410,
+        367,
+        337,
+        151,
+        305,
+        404,
+        148,
+        467,
+        503,
+        191,
+        362,
+        252,
+        348,
+        189,
+        375,
+        164,
+        348
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4
+      ],
+      "strokeIndex": [
+        8,
+        13,
+        2,
+        6,
+        17,
+        4,
+        9,
+        15,
+        11,
+        1,
+        18,
+        5,
+        16,
+        3,
+        14,
+        10,
+        12,
+        7
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-north-weald-par-3-golf-course-par-3-course",
+  "name": "Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        91,
+        98,
+        102,
+        85,
+        190,
+        101,
+        120,
+        119,
+        101
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.2,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        91,
+        98,
+        102,
+        85,
+        190,
+        101,
+        120,
+        119,
+        101
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 88
+        }
+      ]
+    }
+  ]
+}

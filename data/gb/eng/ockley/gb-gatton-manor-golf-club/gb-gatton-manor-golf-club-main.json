@@ -1,0 +1,298 @@
+{
+  "id": "gb-gatton-manor-golf-club-main",
+  "name": "Gatton Manor",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    7,
+    17,
+    1,
+    13,
+    5,
+    11,
+    12,
+    18,
+    2,
+    16,
+    8,
+    4,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        428,
+        141,
+        407,
+        186,
+        474,
+        369,
+        178,
+        504,
+        436,
+        178,
+        264,
+        365,
+        501,
+        174,
+        550,
+        433,
+        645,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        428,
+        141,
+        407,
+        186,
+        474,
+        369,
+        178,
+        504,
+        436,
+        178,
+        264,
+        365,
+        501,
+        174,
+        550,
+        433,
+        645,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        428,
+        141,
+        407,
+        174,
+        474,
+        369,
+        178,
+        504,
+        436,
+        178,
+        264,
+        365,
+        501,
+        174,
+        550,
+        433,
+        583,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        428,
+        141,
+        407,
+        174,
+        474,
+        369,
+        178,
+        504,
+        436,
+        178,
+        264,
+        365,
+        501,
+        174,
+        550,
+        433,
+        583,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        400,
+        137,
+        386,
+        139,
+        428,
+        351,
+        155,
+        483,
+        427,
+        153,
+        254,
+        346,
+        418,
+        157,
+        518,
+        412,
+        524,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        400,
+        137,
+        386,
+        139,
+        428,
+        351,
+        155,
+        483,
+        427,
+        153,
+        254,
+        346,
+        418,
+        157,
+        518,
+        412,
+        524,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        376,
+        132,
+        346,
+        113,
+        394,
+        316,
+        125,
+        392,
+        363,
+        128,
+        242,
+        294,
+        343,
+        125,
+        456,
+        359,
+        480,
+        316
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        376,
+        132,
+        346,
+        113,
+        394,
+        316,
+        125,
+        392,
+        363,
+        128,
+        242,
+        294,
+        343,
+        125,
+        456,
+        359,
+        480,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

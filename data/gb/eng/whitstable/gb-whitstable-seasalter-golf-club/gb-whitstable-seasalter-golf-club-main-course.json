@@ -1,0 +1,268 @@
+{
+  "id": "gb-whitstable-seasalter-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    5,
+    15,
+    1,
+    17,
+    13,
+    4,
+    9,
+    3,
+    12,
+    8,
+    16,
+    2,
+    18,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        326,
+        323,
+        341,
+        152,
+        446,
+        136,
+        311,
+        381,
+        226,
+        356,
+        321,
+        343,
+        157,
+        424,
+        140,
+        309,
+        380,
+        228
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.5,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        323,
+        321,
+        339,
+        147,
+        440,
+        130,
+        308,
+        379,
+        220,
+        353,
+        319,
+        340,
+        152,
+        421,
+        134,
+        306,
+        377,
+        222
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.7,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        295,
+        322,
+        340,
+        135,
+        438,
+        132,
+        303,
+        381,
+        165,
+        324,
+        276,
+        340,
+        149,
+        422,
+        118,
+        307,
+        341,
+        170
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.1,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.9,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.3,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 68.1,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 58.2,
+          "slopeRating": 90
+        },
+        {
+          "group": "women",
+          "courseRating": 59.9,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

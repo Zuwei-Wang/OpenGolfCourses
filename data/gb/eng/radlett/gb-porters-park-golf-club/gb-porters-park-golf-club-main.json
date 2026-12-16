@@ -1,0 +1,234 @@
+{
+  "id": "gb-porters-park-golf-club-main",
+  "name": "Porters Park Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    3,
+    1,
+    9,
+    13,
+    7,
+    5,
+    15,
+    18,
+    2,
+    8,
+    12,
+    16,
+    6,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        255,
+        365,
+        423,
+        468,
+        384,
+        170,
+        399,
+        450,
+        152,
+        478,
+        440,
+        202,
+        505,
+        171,
+        370,
+        428,
+        384,
+        476
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        255,
+        355,
+        409,
+        455,
+        384,
+        159,
+        398,
+        423,
+        152,
+        476,
+        431,
+        201,
+        505,
+        159,
+        355,
+        414,
+        384,
+        450
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        236,
+        337,
+        405,
+        436,
+        373,
+        136,
+        387,
+        397,
+        134,
+        464,
+        418,
+        176,
+        488,
+        155,
+        320,
+        401,
+        375,
+        428
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        238,
+        289,
+        401,
+        427,
+        345,
+        124,
+        370,
+        351,
+        117,
+        433,
+        361,
+        162,
+        428,
+        131,
+        293,
+        367,
+        343,
+        401
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        236,
+        337,
+        405,
+        436,
+        373,
+        136,
+        387,
+        397,
+        134,
+        464,
+        418,
+        176,
+        488,
+        155,
+        320,
+        401,
+        375,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        238,
+        289,
+        401,
+        427,
+        345,
+        124,
+        370,
+        351,
+        117,
+        433,
+        361,
+        162,
+        428,
+        131,
+        293,
+        367,
+        343,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-adlington-golf-centre-academy",
+  "name": "Academy",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        88,
+        57,
+        77,
+        82,
+        81,
+        56,
+        79,
+        75,
+        65
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.0,
+          "slopeRating": 85
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        88,
+        57,
+        77,
+        82,
+        81,
+        56,
+        79,
+        75,
+        65
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.1,
+          "slopeRating": 88
+        }
+      ]
+    }
+  ]
+}

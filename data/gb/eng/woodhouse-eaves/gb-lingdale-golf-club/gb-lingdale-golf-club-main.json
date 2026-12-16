@@ -1,0 +1,243 @@
+{
+  "id": "gb-lingdale-golf-club-main",
+  "name": "Lingdale Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    7,
+    15,
+    5,
+    9,
+    17,
+    1,
+    11,
+    4,
+    6,
+    16,
+    12,
+    2,
+    8,
+    14,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        399,
+        403,
+        206,
+        481,
+        335,
+        337,
+        157,
+        551,
+        400,
+        428,
+        407,
+        280,
+        371,
+        456,
+        551,
+        195,
+        340,
+        163
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        395,
+        382,
+        191,
+        463,
+        314,
+        328,
+        147,
+        533,
+        378,
+        419,
+        399,
+        271,
+        330,
+        448,
+        543,
+        186,
+        331,
+        148
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3
+      ],
+      "yards": [
+        395,
+        382,
+        191,
+        463,
+        314,
+        328,
+        147,
+        533,
+        378,
+        419,
+        399,
+        271,
+        330,
+        448,
+        543,
+        186,
+        331,
+        148
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.5,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3
+      ],
+      "yards": [
+        389,
+        321,
+        165,
+        425,
+        278,
+        286,
+        142,
+        453,
+        351,
+        327,
+        332,
+        233,
+        312,
+        363,
+        442,
+        167,
+        297,
+        137
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue-winter",
+      "name": "Blue/Winter",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

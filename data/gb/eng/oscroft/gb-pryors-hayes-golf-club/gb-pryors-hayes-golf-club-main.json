@@ -1,0 +1,147 @@
+{
+  "id": "gb-pryors-hayes-golf-club-main",
+  "name": "Pryors Hayes Golf Club",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    11,
+    3,
+    1,
+    15,
+    17,
+    5,
+    13,
+    12,
+    16,
+    2,
+    8,
+    18,
+    6,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        510,
+        492,
+        213,
+        434,
+        438,
+        336,
+        117,
+        383,
+        163,
+        361,
+        339,
+        455,
+        359,
+        164,
+        360,
+        185,
+        499,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        486,
+        475,
+        170,
+        389,
+        410,
+        328,
+        106,
+        379,
+        156,
+        334,
+        284,
+        397,
+        329,
+        160,
+        313,
+        155,
+        470,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        456,
+        403,
+        163,
+        335,
+        372,
+        320,
+        101,
+        369,
+        152,
+        294,
+        277,
+        341,
+        323,
+        141,
+        305,
+        153,
+        445,
+        261
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

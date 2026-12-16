@@ -1,0 +1,140 @@
+{
+  "id": "gb-malton-norton-golf-club-welham-to-park",
+  "name": "Welham to Park",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    5,
+    11,
+    9,
+    15,
+    13,
+    7,
+    1,
+    8,
+    14,
+    12,
+    18,
+    2,
+    10,
+    4,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        558,
+        151,
+        364,
+        196,
+        538,
+        344,
+        322,
+        362,
+        423,
+        482,
+        339,
+        318,
+        163,
+        371,
+        382,
+        415,
+        190,
+        531
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        548,
+        140,
+        358,
+        162,
+        504,
+        340,
+        315,
+        350,
+        399,
+        474,
+        334,
+        308,
+        149,
+        316,
+        351,
+        384,
+        170,
+        500
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        442,
+        132,
+        323,
+        132,
+        439,
+        319,
+        268,
+        341,
+        341,
+        411,
+        330,
+        288,
+        127,
+        305,
+        311,
+        320,
+        140,
+        478
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

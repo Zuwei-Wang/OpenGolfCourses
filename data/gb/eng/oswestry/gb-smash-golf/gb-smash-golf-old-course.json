@@ -1,0 +1,130 @@
+{
+  "id": "gb-smash-golf-old-course",
+  "name": "The Old Course",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        436,
+        432,
+        150,
+        200,
+        456,
+        349,
+        383,
+        282,
+        533
+      ],
+      "ratings": [
+        {
+          "courseRating": 34.35,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        392,
+        404,
+        147,
+        190,
+        434,
+        343,
+        379,
+        272,
+        528
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "orange-w",
+      "name": "Orange (W)",
+      "color": "orange",
+      "yards": [
+        392,
+        404,
+        147,
+        190,
+        434,
+        343,
+        379,
+        272,
+        528
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.85,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        269,
+        112,
+        180,
+        318,
+        335,
+        377,
+        262,
+        439
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.05,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        314,
+        269,
+        112,
+        180,
+        318,
+        335,
+        377,
+        262,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.1,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

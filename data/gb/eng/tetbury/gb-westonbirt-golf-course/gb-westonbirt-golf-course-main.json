@@ -1,0 +1,61 @@
+{
+  "id": "gb-westonbirt-golf-course-main",
+  "name": "Westonbirt Golf Course",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    2,
+    8,
+    6,
+    9,
+    1,
+    4,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        257,
+        193,
+        133,
+        196,
+        112,
+        251,
+        331,
+        231,
+        328
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

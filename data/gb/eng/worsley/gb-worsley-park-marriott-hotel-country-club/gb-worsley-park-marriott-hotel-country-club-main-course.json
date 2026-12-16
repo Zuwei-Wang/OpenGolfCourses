@@ -1,0 +1,205 @@
+{
+  "id": "gb-worsley-park-marriott-hotel-country-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    14,
+    1,
+    17,
+    9,
+    13,
+    8,
+    3,
+    12,
+    6,
+    11,
+    15,
+    2,
+    16,
+    5,
+    7,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        432,
+        371,
+        457,
+        184,
+        551,
+        544,
+        177,
+        422,
+        201,
+        410,
+        200,
+        320,
+        543,
+        162,
+        428,
+        407,
+        287,
+        515
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        409,
+        360,
+        434,
+        166,
+        529,
+        515,
+        169,
+        399,
+        180,
+        389,
+        188,
+        311,
+        522,
+        153,
+        406,
+        389,
+        284,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        370,
+        327,
+        401,
+        152,
+        508,
+        484,
+        146,
+        369,
+        160,
+        377,
+        176,
+        293,
+        497,
+        143,
+        380,
+        379,
+        275,
+        477
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        370,
+        327,
+        401,
+        152,
+        508,
+        484,
+        146,
+        369,
+        160,
+        377,
+        176,
+        293,
+        497,
+        143,
+        380,
+        379,
+        275,
+        477
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        352,
+        279,
+        374,
+        132,
+        465,
+        461,
+        110,
+        337,
+        132,
+        345,
+        164,
+        253,
+        459,
+        116,
+        341,
+        349,
+        238,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-famous-nine-golf-course-main",
+  "name": "The Famous Nine",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        155,
+        126,
+        131,
+        177,
+        170,
+        123,
+        106,
+        121,
+        132
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.4,
+          "slopeRating": 89
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        155,
+        126,
+        131,
+        177,
+        170,
+        123,
+        106,
+        121,
+        132
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.5,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

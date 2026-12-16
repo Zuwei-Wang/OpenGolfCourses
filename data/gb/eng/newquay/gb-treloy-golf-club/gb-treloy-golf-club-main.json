@@ -1,0 +1,62 @@
+{
+  "id": "gb-treloy-golf-club-main",
+  "name": "Treloy",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    6,
+    2,
+    8,
+    3,
+    1,
+    9,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        303,
+        171,
+        302,
+        152,
+        157,
+        339,
+        284,
+        282,
+        153
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

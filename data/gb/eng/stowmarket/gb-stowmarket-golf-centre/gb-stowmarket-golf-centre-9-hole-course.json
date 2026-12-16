@@ -1,0 +1,62 @@
+{
+  "id": "gb-stowmarket-golf-centre-9-hole-course",
+  "name": "9-hole Course",
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        152,
+        226,
+        135,
+        131,
+        164,
+        118,
+        121,
+        104,
+        219
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        152,
+        226,
+        135,
+        131,
+        164,
+        118,
+        121,
+        104,
+        219
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

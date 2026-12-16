@@ -1,0 +1,84 @@
+{
+  "id": "gb-oakleaf-golf-complex-main",
+  "name": "Oakleaf Golf Complex",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        437,
+        421,
+        382,
+        165,
+        484,
+        289,
+        314,
+        328,
+        204,
+        236,
+        184,
+        282,
+        208,
+        317,
+        447,
+        276,
+        352,
+        152
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

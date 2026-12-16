@@ -1,0 +1,174 @@
+{
+  "id": "gb-wiltshire-golf-country-club-lakes-course",
+  "name": "The Lakes Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    1,
+    7,
+    3,
+    11,
+    13,
+    15,
+    17,
+    14,
+    8,
+    6,
+    16,
+    18,
+    2,
+    10,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        364,
+        397,
+        408,
+        390,
+        571,
+        208,
+        385,
+        480,
+        135,
+        323,
+        531,
+        405,
+        334,
+        151,
+        425,
+        200,
+        410,
+        511
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        332,
+        369,
+        401,
+        343,
+        549,
+        191,
+        350,
+        465,
+        127,
+        305,
+        481,
+        330,
+        315,
+        145,
+        395,
+        192,
+        378,
+        500
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        275,
+        332,
+        364,
+        303,
+        489,
+        175,
+        338,
+        436,
+        117,
+        270,
+        391,
+        319,
+        287,
+        135,
+        389,
+        141,
+        308,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        275,
+        332,
+        364,
+        303,
+        489,
+        175,
+        338,
+        436,
+        117,
+        270,
+        391,
+        319,
+        287,
+        135,
+        389,
+        141,
+        308,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

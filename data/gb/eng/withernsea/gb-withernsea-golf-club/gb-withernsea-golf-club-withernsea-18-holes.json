@@ -1,0 +1,147 @@
+{
+  "id": "gb-withernsea-golf-club-withernsea-18-holes",
+  "name": "Withernsea (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    5,
+    7,
+    17,
+    1,
+    15,
+    9,
+    13,
+    10,
+    18,
+    8,
+    2,
+    12,
+    6,
+    16,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        232,
+        406,
+        508,
+        148,
+        409,
+        309,
+        479,
+        368,
+        330,
+        145,
+        522,
+        429,
+        177,
+        475,
+        285,
+        432,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        329,
+        226,
+        400,
+        502,
+        144,
+        404,
+        269,
+        470,
+        314,
+        324,
+        135,
+        509,
+        423,
+        169,
+        465,
+        261,
+        424,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        222,
+        362,
+        465,
+        137,
+        402,
+        227,
+        385,
+        321,
+        246,
+        128,
+        479,
+        350,
+        164,
+        432,
+        224,
+        353,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

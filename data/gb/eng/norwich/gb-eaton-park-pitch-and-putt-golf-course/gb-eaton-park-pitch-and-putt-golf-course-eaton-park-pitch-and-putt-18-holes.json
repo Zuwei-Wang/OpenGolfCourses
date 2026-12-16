@@ -1,0 +1,108 @@
+{
+  "id": "gb-eaton-park-pitch-and-putt-golf-course-eaton-park-pitch-and-putt-18-holes",
+  "name": "Eaton Park Pitch and Putt (18 holes)",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        115,
+        69,
+        74,
+        100,
+        85,
+        81,
+        63,
+        92,
+        74,
+        61,
+        114,
+        58,
+        60,
+        95,
+        69,
+        85,
+        90,
+        86
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 53.4,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        115,
+        69,
+        74,
+        100,
+        85,
+        81,
+        63,
+        92,
+        74,
+        61,
+        114,
+        58,
+        60,
+        95,
+        69,
+        85,
+        90,
+        86
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 54.0,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

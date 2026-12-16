@@ -1,0 +1,140 @@
+{
+  "id": "gb-ashby-decoy-golf-club-main",
+  "name": "Ashby Decoy",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    1,
+    11,
+    3,
+    13,
+    9,
+    17,
+    5,
+    6,
+    12,
+    16,
+    8,
+    2,
+    10,
+    18,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        402,
+        159,
+        392,
+        199,
+        531,
+        165,
+        481,
+        287,
+        406,
+        408,
+        466,
+        154,
+        507,
+        420,
+        364,
+        142,
+        423,
+        331
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "gb-inspiration-club-main",
+  "name": "The Inspiration Club",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    11,
+    3,
+    13,
+    15,
+    5,
+    7,
+    9,
+    18,
+    4,
+    10,
+    16,
+    14,
+    8,
+    6,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        495,
+        450,
+        175,
+        425,
+        365,
+        150,
+        355,
+        160,
+        560,
+        260,
+        530,
+        365,
+        140,
+        335,
+        420,
+        425,
+        465,
+        535
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "black-orange",
+      "name": "Black/Orange",
+      "color": "black",
+      "yards": [
+        495,
+        420,
+        175,
+        400,
+        365,
+        150,
+        355,
+        140,
+        535,
+        260,
+        495,
+        365,
+        140,
+        310,
+        390,
+        365,
+        430,
+        535
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        475,
+        420,
+        160,
+        400,
+        310,
+        135,
+        330,
+        140,
+        535,
+        245,
+        495,
+        340,
+        130,
+        310,
+        390,
+        365,
+        430,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        420,
+        360,
+        145,
+        370,
+        270,
+        125,
+        300,
+        110,
+        495,
+        225,
+        430,
+        305,
+        110,
+        275,
+        340,
+        330,
+        400,
+        430
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        475,
+        420,
+        160,
+        400,
+        310,
+        135,
+        330,
+        140,
+        535,
+        245,
+        495,
+        340,
+        130,
+        310,
+        390,
+        365,
+        430,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        420,
+        360,
+        145,
+        370,
+        270,
+        125,
+        300,
+        110,
+        495,
+        225,
+        430,
+        305,
+        110,
+        275,
+        340,
+        330,
+        400,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

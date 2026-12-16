@@ -1,0 +1,107 @@
+{
+  "id": "gb-hillingdon-golf-club-main",
+  "name": "Hillingdon Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        391,
+        369,
+        266,
+        289,
+        152,
+        170,
+        322,
+        389,
+        368
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.5,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        381,
+        356,
+        249,
+        252,
+        144,
+        145,
+        316,
+        361,
+        355
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        369,
+        326,
+        234,
+        271,
+        126,
+        145,
+        292,
+        350,
+        347
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.45,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.6,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

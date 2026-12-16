@@ -1,0 +1,147 @@
+{
+  "id": "gb-donnington-valley-golf-club-donnington-valley-18-holes",
+  "name": "Donnington Valley (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    8,
+    4,
+    6,
+    2,
+    16,
+    14,
+    18,
+    17,
+    9,
+    7,
+    15,
+    5,
+    1,
+    13,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        495,
+        420,
+        350,
+        362,
+        350,
+        423,
+        345,
+        370,
+        110,
+        267,
+        173,
+        382,
+        325,
+        386,
+        539,
+        176,
+        415,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        483,
+        395,
+        328,
+        328,
+        338,
+        415,
+        326,
+        341,
+        98,
+        248,
+        166,
+        358,
+        308,
+        345,
+        500,
+        153,
+        389,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        424,
+        367,
+        318,
+        302,
+        312,
+        385,
+        317,
+        320,
+        81,
+        243,
+        157,
+        331,
+        288,
+        310,
+        469,
+        137,
+        370,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "gb-overstone-park-golf-club-overstone-park-course",
+  "name": "Overstone Park Course",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    4,
+    8,
+    18,
+    12,
+    2,
+    6,
+    16,
+    7,
+    1,
+    13,
+    15,
+    9,
+    3,
+    17,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        391,
+        169,
+        550,
+        128,
+        268,
+        372,
+        442,
+        390,
+        485,
+        432,
+        603,
+        348,
+        160,
+        364,
+        358,
+        322,
+        177,
+        519
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        374,
+        157,
+        505,
+        120,
+        255,
+        366,
+        402,
+        364,
+        466,
+        415,
+        570,
+        340,
+        149,
+        351,
+        328,
+        306,
+        144,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        346,
+        148,
+        457,
+        100,
+        243,
+        347,
+        383,
+        352,
+        417,
+        367,
+        518,
+        329,
+        141,
+        271,
+        317,
+        298,
+        106,
+        478
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

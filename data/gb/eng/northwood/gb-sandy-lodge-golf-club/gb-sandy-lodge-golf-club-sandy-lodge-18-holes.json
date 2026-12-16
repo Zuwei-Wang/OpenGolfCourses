@@ -1,0 +1,221 @@
+{
+  "id": "gb-sandy-lodge-golf-club-sandy-lodge-18-holes",
+  "name": "Sandy Lodge (18 holes)",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    11,
+    3,
+    1,
+    13,
+    17,
+    7,
+    14,
+    2,
+    6,
+    16,
+    8,
+    12,
+    4,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        470,
+        426,
+        174,
+        506,
+        464,
+        461,
+        196,
+        102,
+        364,
+        193,
+        554,
+        398,
+        329,
+        535,
+        216,
+        439,
+        534,
+        159
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        488,
+        367,
+        171,
+        501,
+        422,
+        456,
+        193,
+        101,
+        352,
+        186,
+        532,
+        395,
+        327,
+        532,
+        213,
+        399,
+        508,
+        154
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        480,
+        363,
+        162,
+        472,
+        416,
+        442,
+        183,
+        95,
+        348,
+        176,
+        525,
+        383,
+        324,
+        524,
+        195,
+        391,
+        489,
+        145
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        470,
+        354,
+        145,
+        414,
+        380,
+        409,
+        176,
+        94,
+        313,
+        163,
+        457,
+        369,
+        318,
+        481,
+        148,
+        365,
+        481,
+        102
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        440,
+        293,
+        144,
+        440,
+        322,
+        410,
+        113,
+        75,
+        262,
+        135,
+        437,
+        279,
+        281,
+        486,
+        126,
+        288,
+        444,
+        128
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.3,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

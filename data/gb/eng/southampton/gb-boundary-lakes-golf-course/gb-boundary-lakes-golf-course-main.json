@@ -1,0 +1,235 @@
+{
+  "id": "gb-boundary-lakes-golf-course-main",
+  "name": "Boundary Lakes",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    16,
+    18,
+    7,
+    11,
+    1,
+    3,
+    5,
+    4,
+    14,
+    10,
+    17,
+    2,
+    13,
+    15,
+    9,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        149,
+        362,
+        305,
+        144,
+        482,
+        370,
+        441,
+        487,
+        339,
+        421,
+        149,
+        474,
+        165,
+        418,
+        179,
+        301,
+        496,
+        174
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        136,
+        349,
+        284,
+        136,
+        471,
+        361,
+        363,
+        480,
+        326,
+        390,
+        147,
+        459,
+        151,
+        354,
+        173,
+        294,
+        474,
+        153
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        112,
+        303,
+        272,
+        128,
+        442,
+        279,
+        355,
+        431,
+        318,
+        377,
+        144,
+        430,
+        139,
+        306,
+        143,
+        233,
+        401,
+        113
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.1,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        149,
+        362,
+        305,
+        144,
+        482,
+        370,
+        441,
+        487,
+        339,
+        421,
+        149,
+        474,
+        165,
+        418,
+        179,
+        301,
+        496,
+        174
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        136,
+        349,
+        284,
+        136,
+        471,
+        361,
+        363,
+        480,
+        326,
+        390,
+        147,
+        459,
+        151,
+        354,
+        173,
+        294,
+        474,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        112,
+        303,
+        272,
+        128,
+        442,
+        279,
+        355,
+        431,
+        318,
+        377,
+        144,
+        430,
+        139,
+        306,
+        143,
+        233,
+        401,
+        113
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

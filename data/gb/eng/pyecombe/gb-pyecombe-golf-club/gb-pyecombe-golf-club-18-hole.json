@@ -1,0 +1,180 @@
+{
+  "id": "gb-pyecombe-golf-club-18-hole",
+  "name": "18 Hole",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    2,
+    18,
+    14,
+    6,
+    10,
+    12,
+    8,
+    5,
+    17,
+    15,
+    3,
+    7,
+    11,
+    1,
+    9,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        395,
+        421,
+        268,
+        156,
+        423,
+        374,
+        174,
+        508,
+        389,
+        314,
+        345,
+        224,
+        537,
+        385,
+        393,
+        364,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        279,
+        381,
+        419,
+        262,
+        147,
+        415,
+        359,
+        140,
+        489,
+        340,
+        301,
+        333,
+        217,
+        532,
+        331,
+        387,
+        359,
+        300
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow-winter",
+      "name": "Yellow-Winter",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        346,
+        361,
+        218,
+        142,
+        383,
+        319,
+        146,
+        451,
+        334,
+        265,
+        331,
+        224,
+        434,
+        325,
+        364,
+        352,
+        288
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

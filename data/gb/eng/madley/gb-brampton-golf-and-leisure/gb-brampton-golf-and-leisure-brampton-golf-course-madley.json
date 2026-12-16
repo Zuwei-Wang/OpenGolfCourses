@@ -1,0 +1,62 @@
+{
+  "id": "gb-brampton-golf-and-leisure-brampton-golf-course-madley",
+  "name": "Brampton Golf Course Madley",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        145,
+        140,
+        165,
+        140,
+        262,
+        190,
+        349,
+        251,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 28.5,
+          "slopeRating": 93
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        145,
+        140,
+        165,
+        140,
+        262,
+        190,
+        349,
+        251,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.6,
+          "slopeRating": 95
+        }
+      ]
+    }
+  ]
+}
