@@ -4,6 +4,19 @@
 
 A community golf course directory available in eight languages. Look up a club, compare rated tees and download scorecards in JSON, CSV, Excel or SQLite. Confirm current conditions and ratings with the club before use.
 
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| [data/](data) | Public place registries, clubs and scorecards |
+| [schema/](schema) | JSON Schema for source records |
+| [web/](web) and [index.html](index.html) | Directory, map, scorecards and download controls |
+| [locales/](locales) and [tee-labels.json](tee-labels.json) | Interface and tee translations |
+| [docs/](docs) | Localized guides |
+| [scripts/](scripts) | Maintenance and CI helpers |
+| [examples/](examples) | Sample data and usage examples |
+| `dist/` | Generated site and downloads, excluded from Git |
+
 ## Languages
 
 [English](README.md) · [简体中文](docs/README.zh-Hans.md) · [繁體中文](docs/README.zh-Hant.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md)
@@ -14,7 +27,7 @@ Edit [locales](locales) for interface text and [tee-labels.json](tee-labels.json
 
 ## Downloads, maps and nearby clubs
 
-Choose all rated data, country, region, city, club, route or tee and rating group. All seven scopes support JSON, CSV, Excel and SQLite. The [developer ZIP](https://opengolfcourses.airelane.com/packages/open-golf-courses-v1.zip) also includes incomplete clubs. See the [offline import and self-hosting guide](DEVELOPERS.md) for SQLite, Swift and GeoJSON.
+Choose all rated data, country, region, city, club, route or tee and rating group. All seven scopes support JSON, CSV, Excel and SQLite. The [developer ZIP](https://opengolfcourses.airelane.com/packages/open-golf-courses-v1.zip) also includes incomplete clubs. See the [offline import and self-hosting guide](DEVELOPERS.md) for JSON, SQLite and GeoJSON.
 
 The directory opens on a map with a searchable list, including clubs without coordinates. Click a point or grant location access, then select a radius in kilometres. Results use local straight-line distance. The site does not store or send your position to a golf service. OpenStreetMap receives tile requests for the visible area. When opened via file URLs, only points and distances are available. Postcode centres are approximate and can be filtered out. The optional maintenance script `python scripts/postcodes.py` refreshes the cached GB postcode table using public postcodes only. It does not run during builds.
 
@@ -35,9 +48,9 @@ The initial import contains 663 clubs and 2,076 routes. The catalog owner confir
 
 Geographic registries were initialized with [pycountry 26.2.16](https://pypi.org/project/pycountry/26.2.16/) (iso-codes) and Node ICU. The 246 top-level entries follow this project's grouping. Taiwan, Hong Kong and Macao use `cn/tw`, `cn/hk` and `cn/mo`. The UK uses ENG, SCT, WLS and NIR. Other registries can include multiple administrative levels. Only populated locations appear online. [places.py](scripts/places.py) regenerates registry files and can overwrite local labels. [import_catalog.py](scripts/import_catalog.py) is a one-time offline importer for the original GB snapshot into an empty staging directory.
 
-## Optional application exports
+## Working with the data
 
-From a scorecard, select the route and rating group, then download the .swingcourse file. Open it in SwingPlus. Partial cards are supported. Never use a missing value for handicapping. Read the [field mapping](DEVELOPERS.md#swingplus-files) before importing a batch.
+Use catalog.json for all clubs and rated.json for complete rated tees. Keep the original route and tee IDs when importing. See the [developer guide](DEVELOPERS.md) for the archive manifest, missing values and local SQLite queries.
 
 ## Build and verify
 

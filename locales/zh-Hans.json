@@ -1,9 +1,4 @@
 {
-  "separateYellow": "本路线的金T和黄T分别保留。",
-  "goldAlias": "SwingPlus 将标准黄T显示为金T。",
-  "nativeHint": "在 SwingPlus 中打开 .swingcourse 文件。包含本路线全部发球台，仅携带所选组别的评级。缺失项按未填写处理。",
-  "noRating": "不含组别评级",
-  "swingFile": "下载到 SwingPlus",
   "shortCourse": "Par 3 / 短球场",
   "pack": "开发者数据包",
   "allIndex": "全部球场（含待补充资料）",
@@ -46,7 +41,7 @@
   "route": "路线",
   "supply": "补充资料",
   "otherTees": "下方通用格式仅含本路线资料完整的发球台，不含当前选择。",
-  "noDownload": "本路线的评级资料尚不完整，仍可导入 SwingPlus。",
+  "noDownload": "本路线暂时没有资料完整且已评级的发球台。",
   "license": "数据许可 · CC BY 4.0",
   "openIssue": "前往 GitHub 提交 ↗",
   "longDraft": "草稿较长，请复制上方内容，粘贴到 GitHub。",
@@ -111,7 +106,6 @@
   "here": "搜索此区域",
   "viewList": "展开列表",
   "viewMap": "查看地图",
-  "formats": "更多格式",
   "reset": "重置",
   "mapInfo": "地图说明"
 }

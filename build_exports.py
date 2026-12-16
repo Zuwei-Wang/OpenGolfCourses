@@ -10,8 +10,7 @@ import sqlite3
 import subprocess
 import shutil
 from concurrent.futures import ProcessPoolExecutor
-from catalog import catalog, tee_options
-from swingplus import native_cards
+from catalog import catalog
 from languages import bundle_languages
 from bundle import write_bundle
 from datetime import datetime
@@ -154,29 +153,21 @@ if __name__ == "__main__":
     if SITE.exists():
         shutil.rmtree(SITE)
     OUT.mkdir(parents=True)
+    (SITE / "web").mkdir()
     for name in ("style.css", "dumbarnie.jpg", "app.js", "contribute.js",
                  "validate.js", "locales.js", "coverage.js", "tees.js", "explore.js", "downloads.js"):
-        shutil.copyfile(name, SITE / name)
+        shutil.copyfile(Path("web") / name, SITE / "web" / name)
     shutil.copytree("flags", SITE / "flags")
     shutil.copytree("vendor", SITE/"vendor")
     bundle_languages(SITE)
-    native = {}
-    for club in records:
-        for route in club["routes"]:
-            for group,card in native_cards(club,route,list(tee_options(route))):
-                name = f"swingplus/{route['id']}/{group}.swingcourse"
-                file = SITE/name
-                file.parent.mkdir(parents=True,exist_ok=True)
-                native[name] = json.dumps(card,ensure_ascii=False,separators=(",",":")).encode("utf8")
-                file.write_bytes(native[name])
-    write_bundle(SITE, records, courses, native)
+    write_bundle(SITE, records, courses)
     listings = json.dumps(directory, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     (SITE/"directory.js").write_text("const directory = "+listings+"\n", encoding="utf8")
     body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     (SITE/"catalog.js").write_text("const courses = "+body+"\n", encoding="utf8")
     publish_index(SITE)
     subprocess.run(["node", "-e",
-        "const fs=require('node:fs');const validate=require('./validate');"
+        "const fs=require('node:fs');const validate=require('./web/validate');"
         "JSON.parse(fs.readFileSync('dist/catalog.js','utf8').split('const courses = ')[1]).forEach(validate)"],
         check=True)
     if not args.web_check:

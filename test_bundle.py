@@ -14,6 +14,11 @@ class BundleTest(unittest.TestCase):
     def test_manifest_and_clubs(self):
         with ZipFile(PACK) as z:
             self.assertIsNone(z.testzip())
+            self.assertCountEqual(z.namelist(), [
+                "catalog.json", "clubs.json", "rated.json", "catalog.sqlite",
+                "locations.geojson", "tee-labels.json", "manifest.json",
+                "LICENSE", "DATA-LICENSE.md", "README.md",
+            ])
             manifest = json.loads(z.read("manifest.json"))
             self.assertEqual(manifest["version"],1)
             self.assertEqual(manifest["revision"],manifest["sha256"]["catalog.json"])

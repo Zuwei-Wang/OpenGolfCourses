@@ -38,6 +38,6 @@ jobs:
       - name: Test JavaScript, translations and developer files
         if: steps.changes.outputs.scope != 'docs'
         run: |
-          for file in *.js; do node --check "$file"; done
+          for file in web/*.js catalog.test.js; do node --check "$file"; done
           python build_exports.py --web-check
           python -m unittest test_assets test_languages test_bundle test_exports.ExportTest.test_web_catalog

@@ -16,8 +16,8 @@ class SiteAssetsTest(unittest.TestCase):
     def test_index_matches_source_bytes(self):
         source = references(Path("index.html").read_text(encoding="utf8"))
         built = references((SITE / "index.html").read_text(encoding="utf8"))
-        self.assertIn("locales.js", source)
-        self.assertLess(source.index("dist/translations.js"), source.index("locales.js"))
+        self.assertIn("web/locales.js", source)
+        self.assertLess(source.index("dist/translations.js"), source.index("web/locales.js"))
         self.assertEqual(len(source), len(built))
         for name, url in zip(source, built):
             with self.subTest(name=name):
@@ -36,8 +36,8 @@ class SiteAssetsTest(unittest.TestCase):
                     "filters", "country", "town", "area", "without", "submit"):
             self.assertIn(key, ids)
         self.assertIn('type="search"', html)
-        self.assertIn('src="dumbarnie.jpg"', html)
-        self.assertTrue((SITE / "dumbarnie.jpg").is_file())
+        self.assertIn('src="web/dumbarnie.jpg"', html)
+        self.assertTrue((SITE / "web/dumbarnie.jpg").is_file())
 
     def test_returning_browser(self):
         with TemporaryDirectory() as tmp:
@@ -46,7 +46,7 @@ class SiteAssetsTest(unittest.TestCase):
                 target = site / ref.removeprefix("dist/")
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(b"unchanged")
-            locale = site / "locales.js"
+            locale = site / "web/locales.js"
             locale.write_bytes(b"const translations = {}")
             publish_index(site)
             cached = set(references((site / "index.html").read_text(encoding="utf8")))

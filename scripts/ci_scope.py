@@ -6,8 +6,6 @@ import sys
 
 # DATA-LICENSE.md and DEVELOPERS.md ship inside the developer archive.
 DOCS = {"README.md", "AGENTS.md", "CONTRIBUTING.md", ".github/PULL_REQUEST_TEMPLATE.md"}
-WEB = {"index.html", "style.css", "dumbarnie.jpg", "app.js", "contribute.js",
-       "coverage.js", "downloads.js", "explore.js", "locales.js", "tees.js"}
 
 
 def site_tree(ref):
@@ -28,7 +26,7 @@ def scope(before, after):
     changed = {p for p in before.keys() | after.keys() if before.get(p) != after.get(p)}
     if not changed:
         return "docs"
-    if all(p in WEB or p.startswith(("locales/", "flags/", "vendor/")) for p in changed):
+    if all(p == "index.html" or p.startswith(("web/", "locales/", "flags/", "vendor/")) for p in changed):
         return "web"
     return "full"
 

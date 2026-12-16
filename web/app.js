@@ -188,7 +188,7 @@ function detail(c,routeIndex=0){
  const data=exportsById.get(route.id)
  popup(c.name,'<p id="location"></p><label id="routeLabel"><select id="route"></select></label>'+
   '<span id="teeDot" aria-hidden="true"></span><select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
-  '<div id="gap"></div><table id="ratings"></table><div class="scroll"></div><button id="fix"></button><small id="scope"></small><details class="native"><summary>'+t('formats')+'</summary><a id="swingFile"></a><small id="swingNote"></small></details>',data)
+  '<div id="gap"></div><table id="ratings"></table><div class="scroll"></div><button id="fix"></button><small id="scope"></small>',data)
  modal.classList.add('card')
  const url='#club/'+c.id+'/'+route.id
  if(location.hash!==url){
@@ -253,7 +253,6 @@ function detail(c,routeIndex=0){
  function update(){
   const dot=$('#teeDot')
   dot.style.backgroundColor=teeColors[tee.color]||'#adb5b2'
-  swingDownload(route,tee)
   const missing=missingText(route,tee)
   $('#gap').textContent=teeName(tee)+' · '+(missing?t('pending')+' · '+missing:t('complete'))
   $('#gap').className=missing?'incomplete':'complete'
@@ -268,10 +267,9 @@ function detail(c,routeIndex=0){
    button.className='extraScope'
    button.textContent=t(key)
    button.onclick=()=>downloadPicker(type,id)
-   article.insertBefore(button,$('.native'))
+   article.append(button)
   }
   $('#scope').textContent=data?(missing?t('otherTees'):''):t('noDownload')
-  article.append($('.native'))
   const par=route.pars
   const si=par.map((_,i)=>(tee.strokeIndex??route.strokeIndex)[i]??'–')
   const d=tee.yards.map(y=>y==null?'–':Math.round(y*($('#unit').selectedIndex?0.9144:1)))

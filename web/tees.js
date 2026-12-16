@@ -55,15 +55,3 @@ function showRatings(options,selected,onChange){
   row.insertCell().textContent=option.slopeRating??'–'
  }
 }
-
-function swingDownload(route,tee){
- const link=$('#swingFile')
- const group=tee.group||'unrated'
- const stem=route.id+'-'+group
- link.download=stem+'.swingcourse'
- link.href=new URL('swingplus/'+route.id+'/'+group+'.swingcourse',$('#catalog').src).href
- link.textContent=t('swingFile')+' · '+(tee.group?t('group')+' · '+t(tee.group):t('noRating'))
- const aliases=route.tees.some(item=>item.id==='yellow'&&item.color==='yellow'&&item.name==='Yellow')
- const separate=route.tees.some(item=>item.color==='gold')
- $('#swingNote').textContent=[t('nativeHint'),aliases?t(separate?'separateYellow':'goldAlias'):''].join(' ')
-}

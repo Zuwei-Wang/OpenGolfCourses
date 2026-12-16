@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open Golf Courses</title>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="web/style.css">
 <header><div class="wrap bar">
 <a href="#" class="brand"><svg width="41" height="42" viewBox="0 0 42 42" fill="currentColor"><path d="M19 3v25h2V16l17-6-17-7z"/><path fill-rule="evenodd" d="M15 21C-9 23-2 40 20 39c28-1 27-17 6-18v3c15 2 11 9-6 9S1 26 15 24z"/></svg>Open Golf Courses</a>
 <form><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input type="search" autocomplete="off"><button id="submit"></button></form>
@@ -27,7 +27,7 @@
 </section>
 <section id="list">
 <div class="sheet"><button id="expand"></button></div>
-<figure><img src="dumbarnie.jpg" alt="Dumbarnie Links, Fife"><figcaption>Dumbarnie Links &nbsp; / &nbsp; Fife</figcaption></figure>
+<figure><img src="web/dumbarnie.jpg" alt="Dumbarnie Links, Fife"><figcaption>Dumbarnie Links &nbsp; / &nbsp; Fife</figcaption></figure>
 <div class="heading"><h1></h1><button id="filterToggle" aria-controls="filters" aria-expanded="false"></button></div>
 <div id="filters" hidden>
 <select id="country"></select><select id="area"></select><select id="town"></select>
@@ -44,18 +44,18 @@
 </main>
 <dialog><button class="close" aria-label="Close">×</button><article></article></dialog>
 <script src="dist/translations.js"></script>
-<script src="locales.js"></script>
-<script src="validate.js"></script>
+<script src="web/locales.js"></script>
+<script src="web/validate.js"></script>
 <script id="catalog" src="dist/catalog.js"></script>
 <script src="dist/directory.js"></script>
-<script src="coverage.js"></script>
+<script src="web/coverage.js"></script>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="explore.js"></script>
+<script src="web/explore.js"></script>
 <script src="dist/tee-labels.js"></script>
-<script src="tees.js"></script>
-<script src="downloads.js"></script>
-<script src="app.js"></script>
-<script src="contribute.js"></script>
+<script src="web/tees.js"></script>
+<script src="web/downloads.js"></script>
+<script src="web/app.js"></script>
+<script src="web/contribute.js"></script>
 <script>
 if (!document.getElementById('items').hasChildNodes()) {
  const notice = document.getElementById('startupError')

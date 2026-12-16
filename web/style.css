@@ -46,9 +46,6 @@ article .extraScope{margin:12px 8px 0 0;font-size:14px}
 #explorer small a{text-decoration:underline}
 article button.showMap{padding:0;background:none;color:var(--green);text-decoration:underline}
 article button.showMap:hover{background:none;color:#093a2b}
-.native{margin:18px 0;padding:15px;background:#edf3e9;border-radius:8px}
-.native a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.native small{line-height:1.6;margin-top:8px}
 #teeDot{display:inline-block;width:14px;height:14px;margin:0 8px 0 1px;border:1px solid #113d3160;border-radius:50%;vertical-align:middle}
 #tee{max-width:calc(100% - 32px)}
 #ratings{min-width:0;margin:14px 0 0;font-size:15px}
@@ -152,9 +149,6 @@ dialog.card{width:min(940px,96vw);padding:clamp(32px,4vw,70px);background:var(--
 #routeLabel select{font-weight:400}
 .card th{background:#e6ede5}
 .card td,.card th{padding:12px 4px}
-.card .native{background:none;border-block:1px solid var(--line);border-radius:0;padding:16px 0}
-.native summary{font-weight:bold}
-.native a{display:inline-block;padding-top:14px}
 .card .extraScope{color:var(--green);background:none;text-decoration:underline;padding:6px 0;margin-right:20px}
 @media(max-width:1050px){nav{gap:12px}.bar{gap:12px}#lang{padding-left:8px}#lang svg{display:none}}
 @media(max-width:800px){
