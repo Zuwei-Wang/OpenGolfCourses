@@ -1,0 +1,235 @@
+{
+  "id": "gb-old-padeswood-golf-club-main",
+  "name": "Old Padeswood Golf Club",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    11,
+    16,
+    18,
+    1,
+    7,
+    14,
+    3,
+    4,
+    13,
+    12,
+    17,
+    2,
+    10,
+    6,
+    15,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        413,
+        490,
+        335,
+        142,
+        293,
+        466,
+        201,
+        497,
+        446,
+        436,
+        176,
+        336,
+        303,
+        416,
+        360,
+        584,
+        505,
+        184
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        388,
+        452,
+        325,
+        132,
+        280,
+        392,
+        180,
+        475,
+        440,
+        385,
+        154,
+        315,
+        262,
+        400,
+        336,
+        534,
+        477,
+        156
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        342,
+        302,
+        126,
+        242,
+        438,
+        165,
+        397,
+        417,
+        330,
+        141,
+        328,
+        243,
+        310,
+        328,
+        462,
+        437,
+        150
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        413,
+        490,
+        335,
+        142,
+        293,
+        466,
+        201,
+        497,
+        446,
+        436,
+        176,
+        336,
+        303,
+        416,
+        360,
+        584,
+        505,
+        184
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        388,
+        452,
+        325,
+        132,
+        280,
+        392,
+        180,
+        475,
+        440,
+        385,
+        154,
+        315,
+        262,
+        400,
+        336,
+        534,
+        477,
+        156
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        338,
+        342,
+        302,
+        126,
+        242,
+        438,
+        165,
+        397,
+        417,
+        330,
+        141,
+        328,
+        243,
+        310,
+        328,
+        462,
+        437,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

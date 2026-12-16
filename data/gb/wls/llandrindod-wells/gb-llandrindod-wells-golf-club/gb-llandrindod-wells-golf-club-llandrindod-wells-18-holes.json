@@ -1,0 +1,83 @@
+{
+  "id": "gb-llandrindod-wells-golf-club-llandrindod-wells-18-holes",
+  "name": "Llandrindod Wells (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    11,
+    5,
+    1,
+    17,
+    7,
+    15,
+    3,
+    2,
+    18,
+    10,
+    16,
+    8,
+    12,
+    6,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        306,
+        119,
+        492,
+        164,
+        469,
+        127,
+        304,
+        328,
+        383,
+        236,
+        148,
+        374,
+        279,
+        496,
+        476,
+        383,
+        188,
+        271
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

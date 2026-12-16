@@ -1,0 +1,157 @@
+{
+  "id": "gb-radyr-golf-club-radyr-18-holes",
+  "name": "Radyr (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    13,
+    5,
+    1,
+    7,
+    11,
+    17,
+    3,
+    10,
+    12,
+    16,
+    2,
+    18,
+    8,
+    4,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        300,
+        311,
+        165,
+        405,
+        502,
+        412,
+        177,
+        480,
+        446,
+        175,
+        376,
+        157,
+        479,
+        133,
+        413,
+        398,
+        430,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        298,
+        301,
+        158,
+        396,
+        494,
+        405,
+        169,
+        472,
+        440,
+        168,
+        369,
+        149,
+        470,
+        129,
+        404,
+        389,
+        418,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        292,
+        292,
+        146,
+        342,
+        426,
+        403,
+        139,
+        439,
+        436,
+        133,
+        326,
+        133,
+        417,
+        132,
+        390,
+        339,
+        397,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

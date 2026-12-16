@@ -1,0 +1,441 @@
+{
+  "id": "gb-royal-st-david-s-golf-club-main",
+  "name": "Royal St David's",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    14,
+    2,
+    16,
+    12,
+    8,
+    4,
+    10,
+    18,
+    1,
+    17,
+    9,
+    5,
+    13,
+    3,
+    11,
+    7,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        439,
+        369,
+        463,
+        184,
+        396,
+        418,
+        514,
+        535,
+        175,
+        456,
+        152,
+        432,
+        465,
+        216,
+        440,
+        376,
+        424,
+        233
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "gold-cross-n",
+      "name": "Gold Cross (N)",
+      "color": "gold",
+      "yards": [
+        439,
+        369,
+        463,
+        184,
+        377,
+        394,
+        514,
+        515,
+        175,
+        456,
+        152,
+        432,
+        465,
+        216,
+        440,
+        376,
+        424,
+        199
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "gold-cross-s",
+      "name": "Gold Cross (S)",
+      "color": "gold",
+      "yards": [
+        439,
+        369,
+        463,
+        184,
+        396,
+        418,
+        483,
+        535,
+        175,
+        415,
+        143,
+        432,
+        445,
+        216,
+        423,
+        376,
+        424,
+        233
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        439,
+        346,
+        463,
+        184,
+        377,
+        394,
+        483,
+        515,
+        170,
+        415,
+        143,
+        432,
+        445,
+        216,
+        423,
+        350,
+        424,
+        199
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        429,
+        341,
+        453,
+        179,
+        371,
+        355,
+        470,
+        488,
+        166,
+        412,
+        131,
+        416,
+        442,
+        210,
+        408,
+        347,
+        413,
+        188
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "winter-yellow",
+      "name": "Winter Yellow",
+      "yards": [
+        429,
+        341,
+        453,
+        179,
+        371,
+        355,
+        470,
+        488,
+        166,
+        412,
+        131,
+        416,
+        442,
+        210,
+        408,
+        202,
+        413,
+        188
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        423,
+        329,
+        390,
+        159,
+        364,
+        331,
+        435,
+        465,
+        156,
+        411,
+        118,
+        384,
+        437,
+        132,
+        394,
+        279,
+        400,
+        163
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "winter-red",
+      "name": "Winter Red",
+      "yards": [
+        423,
+        329,
+        390,
+        159,
+        364,
+        331,
+        435,
+        465,
+        156,
+        411,
+        118,
+        384,
+        437,
+        132,
+        394,
+        202,
+        400,
+        163
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        384,
+        317,
+        390,
+        143,
+        361,
+        331,
+        414,
+        415,
+        153,
+        327,
+        112,
+        382,
+        346,
+        132,
+        333,
+        202,
+        331,
+        157
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        440,
+        372,
+        467,
+        187,
+        397,
+        398,
+        516,
+        518,
+        180,
+        458,
+        152,
+        434,
+        466,
+        221,
+        439,
+        352,
+        431,
+        201
+      ],
+      "ratings": []
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        428,
+        339,
+        424,
+        161,
+        369,
+        338,
+        434,
+        464,
+        164,
+        411,
+        132,
+        384,
+        442,
+        132,
+        499,
+        283,
+        416,
+        167
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-alt-15",
+      "name": "Red (Alt 15)",
+      "color": "red",
+      "yards": [
+        422,
+        327,
+        388,
+        161,
+        363,
+        335,
+        434,
+        464,
+        153,
+        413,
+        117,
+        384,
+        437,
+        132,
+        394,
+        283,
+        404,
+        167
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

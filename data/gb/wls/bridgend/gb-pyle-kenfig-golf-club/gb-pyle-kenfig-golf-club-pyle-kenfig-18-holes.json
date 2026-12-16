@@ -1,0 +1,225 @@
+{
+  "id": "gb-pyle-kenfig-golf-club-pyle-kenfig-18-holes",
+  "name": "Pyle & Kenfig (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    10,
+    16,
+    4,
+    18,
+    12,
+    6,
+    14,
+    1,
+    7,
+    17,
+    13,
+    5,
+    15,
+    11,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        372,
+        439,
+        369,
+        176,
+        502,
+        167,
+        358,
+        412,
+        566,
+        417,
+        525,
+        201,
+        369,
+        412,
+        215,
+        460,
+        442,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        429,
+        354,
+        164,
+        491,
+        158,
+        354,
+        399,
+        520,
+        413,
+        509,
+        190,
+        359,
+        368,
+        204,
+        452,
+        436,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 151
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        351,
+        413,
+        338,
+        153,
+        475,
+        145,
+        343,
+        391,
+        488,
+        357,
+        454,
+        178,
+        349,
+        335,
+        184,
+        405,
+        416,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "yards": [
+        321,
+        413,
+        338,
+        123,
+        475,
+        115,
+        343,
+        391,
+        488,
+        357,
+        454,
+        128,
+        349,
+        335,
+        134,
+        405,
+        416,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        399,
+        288,
+        131,
+        453,
+        107,
+        304,
+        334,
+        449,
+        348,
+        416,
+        132,
+        295,
+        283,
+        129,
+        394,
+        363,
+        292
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "gb-monmouthshire-golf-club-monmouthshire-18-holes-white",
+  "name": "The Monmouthshire (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    12,
+    2,
+    18,
+    6,
+    16,
+    10,
+    4,
+    11,
+    3,
+    7,
+    15,
+    13,
+    1,
+    5,
+    9,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        328,
+        141,
+        356,
+        390,
+        129,
+        489,
+        467,
+        484,
+        413,
+        168,
+        400,
+        228,
+        338,
+        180,
+        379,
+        227,
+        375,
+        470
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        324,
+        136,
+        352,
+        362,
+        122,
+        448,
+        446,
+        469,
+        390,
+        157,
+        397,
+        220,
+        327,
+        160,
+        372,
+        211,
+        375,
+        460
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        124,
+        291,
+        310,
+        115,
+        442,
+        422,
+        435,
+        367,
+        138,
+        351,
+        176,
+        270,
+        141,
+        365,
+        177,
+        354,
+        452
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

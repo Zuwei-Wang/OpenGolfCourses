@@ -1,0 +1,315 @@
+{
+  "id": "gb-machynys-peninsula-golf-club-monk-s-island",
+  "name": "Monk's Island",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    3,
+    5,
+    11,
+    7,
+    17,
+    1,
+    15,
+    8,
+    16,
+    6,
+    14,
+    10,
+    4,
+    2,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        389,
+        190,
+        569,
+        436,
+        392,
+        545,
+        222,
+        443,
+        405,
+        410,
+        197,
+        438,
+        533,
+        369,
+        428,
+        451,
+        188,
+        516
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.5,
+          "slopeRating": 141
+        },
+        {
+          "group": "women",
+          "courseRating": 82.6,
+          "slopeRating": 155
+        }
+      ]
+    },
+    {
+      "id": "championship-short",
+      "name": "Championship Short",
+      "yards": [
+        389,
+        190,
+        569,
+        436,
+        332,
+        545,
+        222,
+        373,
+        360,
+        410,
+        166,
+        438,
+        533,
+        369,
+        428,
+        411,
+        188,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "nicklaus",
+      "name": "Nicklaus",
+      "yards": [
+        369,
+        155,
+        544,
+        411,
+        332,
+        487,
+        179,
+        373,
+        360,
+        377,
+        166,
+        426,
+        488,
+        330,
+        386,
+        411,
+        156,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "club-silver",
+      "name": "Club Silver",
+      "yards": [
+        299,
+        135,
+        469,
+        324,
+        286,
+        480,
+        160,
+        359,
+        317,
+        353,
+        128,
+        373,
+        455,
+        285,
+        340,
+        374,
+        119,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "club-grey",
+      "name": "Club Grey",
+      "yards": [
+        299,
+        135,
+        469,
+        324,
+        286,
+        480,
+        160,
+        359,
+        317,
+        353,
+        128,
+        373,
+        455,
+        285,
+        340,
+        374,
+        119,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "nicklaus-club",
+      "name": "Nicklaus Club",
+      "yards": [
+        299,
+        135,
+        469,
+        292,
+        286,
+        400,
+        160,
+        359,
+        317,
+        353,
+        128,
+        373,
+        455,
+        285,
+        340,
+        374,
+        119,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        263,
+        96,
+        417,
+        292,
+        219,
+        400,
+        115,
+        315,
+        244,
+        253,
+        97,
+        307,
+        408,
+        244,
+        298,
+        328,
+        99,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.1,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 67.8,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "academy",
+      "name": "Academy",
+      "yards": [
+        263,
+        96,
+        417,
+        292,
+        219,
+        400,
+        115,
+        315,
+        244,
+        253,
+        97,
+        307,
+        408,
+        244,
+        298,
+        328,
+        99,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.1,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

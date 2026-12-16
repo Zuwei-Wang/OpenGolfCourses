@@ -1,0 +1,170 @@
+{
+  "id": "gb-west-monmouthshire-golf-club-west-monmouthshire-18-holes",
+  "name": "West Monmouthshire (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    5,
+    17,
+    3,
+    11,
+    1,
+    15,
+    7,
+    4,
+    18,
+    10,
+    6,
+    12,
+    2,
+    8,
+    16,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        163,
+        518,
+        274,
+        409,
+        184,
+        438,
+        299,
+        494,
+        212,
+        502,
+        335,
+        525,
+        385,
+        401,
+        245,
+        168,
+        349
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        288,
+        161,
+        509,
+        268,
+        385,
+        140,
+        412,
+        273,
+        454,
+        211,
+        459,
+        332,
+        438,
+        377,
+        361,
+        244,
+        152,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        252,
+        153,
+        495,
+        254,
+        360,
+        124,
+        394,
+        249,
+        440,
+        177,
+        415,
+        280,
+        424,
+        325,
+        352,
+        184,
+        134,
+        295
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        235,
+        144,
+        409,
+        231,
+        273,
+        123,
+        395,
+        269,
+        446,
+        168,
+        386,
+        273,
+        382,
+        321,
+        357,
+        243,
+        138,
+        255
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

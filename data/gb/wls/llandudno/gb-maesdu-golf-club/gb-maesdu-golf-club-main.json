@@ -1,0 +1,147 @@
+{
+  "id": "gb-maesdu-golf-club-main",
+  "name": "Maesdu Golf Club",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    14,
+    2,
+    12,
+    10,
+    8,
+    4,
+    6,
+    18,
+    3,
+    9,
+    11,
+    5,
+    17,
+    1,
+    7,
+    15,
+    13
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        140,
+        301,
+        405,
+        363,
+        487,
+        170,
+        412,
+        424,
+        329,
+        385,
+        177,
+        516,
+        381,
+        304,
+        450,
+        494,
+        193,
+        517
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 77.8,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        140,
+        291,
+        396,
+        338,
+        467,
+        153,
+        401,
+        384,
+        281,
+        373,
+        159,
+        500,
+        375,
+        277,
+        436,
+        450,
+        169,
+        506
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        130,
+        277,
+        389,
+        289,
+        400,
+        146,
+        383,
+        319,
+        264,
+        314,
+        149,
+        472,
+        329,
+        269,
+        431,
+        410,
+        141,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

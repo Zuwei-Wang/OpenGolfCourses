@@ -1,0 +1,140 @@
+{
+  "id": "gb-st-davids-city-golf-club-st-davids-city-18-holes-9-greens-white-blue",
+  "name": "St Davids City (18 holes, 9 greens)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    2,
+    4,
+    14,
+    12,
+    18,
+    10,
+    8,
+    9,
+    3,
+    1,
+    13,
+    5,
+    17,
+    15,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "color": "white",
+      "yards": [
+        382,
+        335,
+        438,
+        198,
+        454,
+        165,
+        318,
+        172,
+        352,
+        382,
+        390,
+        448,
+        154,
+        462,
+        135,
+        318,
+        147,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow-purple",
+      "name": "Yellow/Purple",
+      "color": "yellow",
+      "yards": [
+        382,
+        329,
+        430,
+        199,
+        454,
+        163,
+        318,
+        160,
+        350,
+        382,
+        390,
+        432,
+        132,
+        462,
+        118,
+        318,
+        145,
+        351
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-green",
+      "name": "Red/Green",
+      "color": "red",
+      "yards": [
+        298,
+        329,
+        430,
+        142,
+        378,
+        135,
+        318,
+        135,
+        347,
+        382,
+        275,
+        338,
+        150,
+        399,
+        114,
+        290,
+        129,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

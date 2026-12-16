@@ -1,0 +1,157 @@
+{
+  "id": "gb-llantrisant-pontyclun-golf-club-main",
+  "name": "Llantrisant & Pontyclun Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    4,
+    11,
+    2,
+    5,
+    16,
+    15,
+    18,
+    1,
+    14,
+    7,
+    10,
+    12,
+    8,
+    3,
+    17,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        350,
+        463,
+        205,
+        143,
+        416,
+        333,
+        149,
+        328,
+        267,
+        346,
+        282,
+        158,
+        327,
+        168,
+        369,
+        369,
+        302,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        338,
+        446,
+        197,
+        138,
+        410,
+        328,
+        145,
+        322,
+        262,
+        340,
+        270,
+        150,
+        324,
+        162,
+        345,
+        365,
+        297,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        381,
+        147,
+        132,
+        296,
+        317,
+        133,
+        291,
+        258,
+        328,
+        260,
+        141,
+        274,
+        141,
+        330,
+        335,
+        273,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.5,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

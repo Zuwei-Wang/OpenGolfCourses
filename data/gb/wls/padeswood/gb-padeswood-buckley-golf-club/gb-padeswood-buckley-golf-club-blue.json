@@ -1,0 +1,110 @@
+{
+  "id": "gb-padeswood-buckley-golf-club-blue",
+  "name": "Blue",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    3,
+    17,
+    1,
+    7,
+    13,
+    9,
+    5,
+    16,
+    4,
+    12,
+    2,
+    18,
+    8,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue-mens",
+      "name": "Blue Mens",
+      "color": "blue",
+      "yards": [
+        370,
+        130,
+        275,
+        283,
+        253,
+        153,
+        279,
+        365,
+        236,
+        116,
+        245,
+        376,
+        389,
+        103,
+        314,
+        359,
+        239,
+        146
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        370,
+        130,
+        275,
+        283,
+        253,
+        153,
+        279,
+        365,
+        236,
+        116,
+        245,
+        376,
+        389,
+        103,
+        314,
+        359,
+        239,
+        146
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 62.4,
+          "slopeRating": 100
+        }
+      ]
+    }
+  ]
+}

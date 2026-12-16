@@ -1,0 +1,235 @@
+{
+  "id": "gb-st-deiniol-golf-club-main",
+  "name": "St Deiniol Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    9,
+    15,
+    1,
+    13,
+    17,
+    5,
+    10,
+    4,
+    8,
+    2,
+    6,
+    16,
+    18,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        352,
+        373,
+        238,
+        376,
+        398,
+        179,
+        199,
+        325,
+        194,
+        364,
+        344,
+        354,
+        530,
+        145,
+        315,
+        127,
+        512
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        322,
+        320,
+        355,
+        226,
+        370,
+        384,
+        172,
+        194,
+        317,
+        188,
+        348,
+        343,
+        335,
+        528,
+        135,
+        302,
+        120,
+        510
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        266,
+        302,
+        341,
+        226,
+        364,
+        336,
+        162,
+        189,
+        306,
+        189,
+        233,
+        285,
+        295,
+        467,
+        125,
+        267,
+        120,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.3,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        327,
+        352,
+        373,
+        238,
+        376,
+        398,
+        179,
+        199,
+        325,
+        194,
+        364,
+        344,
+        354,
+        530,
+        145,
+        315,
+        127,
+        512
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        322,
+        320,
+        355,
+        226,
+        370,
+        384,
+        172,
+        194,
+        317,
+        188,
+        348,
+        343,
+        335,
+        528,
+        135,
+        302,
+        120,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        266,
+        302,
+        341,
+        226,
+        364,
+        336,
+        162,
+        189,
+        306,
+        189,
+        233,
+        285,
+        295,
+        467,
+        125,
+        267,
+        120,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

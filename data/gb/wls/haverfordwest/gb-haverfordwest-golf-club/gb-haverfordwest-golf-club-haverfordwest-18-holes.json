@@ -1,0 +1,142 @@
+{
+  "id": "gb-haverfordwest-golf-club-haverfordwest-18-holes",
+  "name": "Haverfordwest (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    12,
+    2,
+    6,
+    14,
+    18,
+    8,
+    16,
+    9,
+    17,
+    5,
+    1,
+    13,
+    3,
+    15,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        381,
+        325,
+        411,
+        366,
+        160,
+        286,
+        144,
+        493,
+        379,
+        314,
+        422,
+        449,
+        150,
+        421,
+        304,
+        321,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        289,
+        371,
+        314,
+        400,
+        359,
+        150,
+        275,
+        131,
+        482,
+        367,
+        307,
+        413,
+        435,
+        136,
+        407,
+        292,
+        311,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        290,
+        350,
+        305,
+        355,
+        251,
+        142,
+        256,
+        121,
+        434,
+        346,
+        311,
+        412,
+        303,
+        119,
+        399,
+        281,
+        312,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

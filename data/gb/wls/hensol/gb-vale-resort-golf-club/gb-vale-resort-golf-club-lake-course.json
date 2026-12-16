@@ -1,0 +1,157 @@
+{
+  "id": "gb-vale-resort-golf-club-lake-course",
+  "name": "Lake Course",
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    15,
+    1,
+    7,
+    13,
+    11,
+    5,
+    3,
+    8,
+    14,
+    6,
+    18,
+    4,
+    16,
+    2,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        199,
+        491,
+        157,
+        440,
+        403,
+        483,
+        510,
+        210,
+        387,
+        127,
+        341,
+        315,
+        137,
+        608,
+        275,
+        457,
+        275,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 78.7,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        180,
+        445,
+        144,
+        435,
+        362,
+        463,
+        510,
+        207,
+        382,
+        125,
+        335,
+        308,
+        130,
+        558,
+        270,
+        418,
+        271,
+        443
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        160,
+        430,
+        131,
+        430,
+        357,
+        449,
+        475,
+        196,
+        370,
+        122,
+        328,
+        295,
+        129,
+        507,
+        264,
+        404,
+        262,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

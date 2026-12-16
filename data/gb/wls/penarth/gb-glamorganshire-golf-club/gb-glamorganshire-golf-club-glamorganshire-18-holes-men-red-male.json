@@ -1,0 +1,110 @@
+{
+  "id": "gb-glamorganshire-golf-club-glamorganshire-18-holes-men-red-male",
+  "name": "Glamorganshire (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    5,
+    11,
+    13,
+    1,
+    15,
+    7,
+    3,
+    14,
+    8,
+    6,
+    18,
+    12,
+    2,
+    4,
+    10,
+    16
+  ],
+  "tees": [
+    {
+      "id": "red-male",
+      "name": "Red Male",
+      "color": "red",
+      "yards": [
+        384,
+        112,
+        510,
+        458,
+        254,
+        388,
+        146,
+        325,
+        507,
+        163,
+        418,
+        322,
+        138,
+        165,
+        405,
+        406,
+        366,
+        168
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow-winter",
+      "name": "Yellow Winter",
+      "color": "yellow",
+      "yards": [
+        370,
+        125,
+        490,
+        462,
+        263,
+        380,
+        128,
+        280,
+        490,
+        170,
+        410,
+        303,
+        113,
+        160,
+        341,
+        340,
+        365,
+        170
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

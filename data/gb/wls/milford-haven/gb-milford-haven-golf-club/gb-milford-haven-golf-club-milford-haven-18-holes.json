@@ -1,0 +1,203 @@
+{
+  "id": "gb-milford-haven-golf-club-milford-haven-18-holes",
+  "name": "Milford Haven (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    15,
+    5,
+    11,
+    17,
+    3,
+    13,
+    14,
+    4,
+    16,
+    6,
+    8,
+    2,
+    12,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        489,
+        435,
+        359,
+        169,
+        359,
+        148,
+        508,
+        389,
+        378,
+        172,
+        353,
+        146,
+        401,
+        333,
+        392,
+        181,
+        505,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        442,
+        435,
+        345,
+        151,
+        359,
+        138,
+        480,
+        389,
+        313,
+        153,
+        311,
+        144,
+        369,
+        333,
+        338,
+        155,
+        485,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "yards": [
+        443,
+        418,
+        332,
+        130,
+        330,
+        148,
+        433,
+        375,
+        315,
+        153,
+        299,
+        138,
+        369,
+        312,
+        330,
+        131,
+        485,
+        340
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "winter-ladies",
+      "name": "Winter Ladies",
+      "yards": [
+        443,
+        418,
+        332,
+        130,
+        330,
+        148,
+        433,
+        375,
+        315,
+        153,
+        299,
+        138,
+        369,
+        312,
+        330,
+        131,
+        485,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        442,
+        367,
+        294,
+        93,
+        273,
+        105,
+        433,
+        382,
+        313,
+        143,
+        297,
+        119,
+        369,
+        296,
+        338,
+        113,
+        404,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

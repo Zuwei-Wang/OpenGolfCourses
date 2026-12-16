@@ -1,0 +1,110 @@
+{
+  "id": "gb-holyhead-golf-club-holyhead-18-holes-women",
+  "name": "Holyhead (18 holes) (Women)",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    6,
+    10,
+    18,
+    2,
+    14,
+    4,
+    12,
+    8,
+    5,
+    15,
+    7,
+    17,
+    13,
+    1,
+    9,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        275,
+        177,
+        479,
+        130,
+        389,
+        156,
+        374,
+        285,
+        484,
+        468,
+        224,
+        517,
+        174,
+        263,
+        411,
+        442,
+        341,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        263,
+        153,
+        426,
+        121,
+        383,
+        146,
+        367,
+        275,
+        478,
+        431,
+        216,
+        443,
+        164,
+        256,
+        386,
+        432,
+        312,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}
