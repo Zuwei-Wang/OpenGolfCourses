@@ -2,7 +2,7 @@ const test = require('node:test')
 const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const validate = require('./validate')
-const demo = require('./demo')
+const demo = require('./demo.json')
 
 test('all demo routes and every tee pass', () => {
   assert.equal(demo.length, 24)

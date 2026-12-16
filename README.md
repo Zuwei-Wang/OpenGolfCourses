@@ -16,7 +16,38 @@ cd OpenGolfCourses
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [localhost:8000](http://127.0.0.1:8000). Try Kyoto, select a tee, switch between yards and metres, then download the sample JSON. English, Simplified Chinese and Japanese are available.
+Open [localhost:8000](http://127.0.0.1:8000). Try Kyoto, select a tee, switch between yards and metres, then choose a download format. English, Simplified Chinese and Japanese are available.
+
+## Downloads
+
+Use **Download data** for the whole demo or open a scorecard to download that route. Both include all tees and rating groups. Displaying metres leaves the exported yards unchanged.
+
+| Format | Contents |
+| --- | --- |
+| JSON | Nested route → tees → holes. The full download is an array. A single route is one object. |
+| [CSV](downloads/all.csv) | UTF-8 with BOM, header row, one row per hole per rated tee. |
+| [Excel](downloads/all.xlsx) | Filterable `Holes` worksheet with numeric ratings and distances. |
+| [SQLite](downloads/all.sqlite) | `holes` table keyed by `id, tee, ratingGroup, number`. |
+
+The three tabular formats share the same columns. `number` is the hole number, `yards` is distance, and `sample=1` identifies fictional records. For example, query the downloaded SQLite database with
+
+```sql
+SELECT id, tee, ratingGroup, SUM(yards) AS yards, SUM(par) AS par
+FROM holes
+GROUP BY id, tee, ratingGroup;
+```
+
+### Rebuild after editing data
+
+**Edit [demo.json](demo.json) only.** The browser packages JSON from the same records. [build_exports.py](build_exports.py) creates the offline script `demo.js` and three static files per scope in `downloads/`. Commit the generated files together with the source. This preview builder reads only fictional records. If you remove or rename an ID, remove its obsolete exports as well.
+
+With Node.js 22+ and Python 3.11+ with SQLite serialization support, run these commands from the repository root in a Python virtual environment. These tools are only needed to rebuild or test.
+
+```sh
+python -m pip install openpyxl==3.1.5
+python build_exports.py
+python -m unittest test_exports
+```
 
 ## Contribute
 
@@ -28,7 +59,7 @@ Keep submissions free of personal information, player scores and private source 
 
 ## Record format
 
-One record describes one rated 9- or 18-hole routing. A venue with multiple routings needs a stable, unique ID per routing. See [demo.js](demo.js) for the generator and **Download data** for complete JSON examples.
+One record describes one rated 9- or 18-hole routing. A venue with multiple routings needs a stable, unique ID per routing. See [demo.json](demo.json) for the source records and **Download data** for complete JSON examples.
 
 | Level | Required fields | Rules |
 | --- | --- | --- |
@@ -50,6 +81,17 @@ Store separate entries for `men` and `women` when both are rated. Preserve publi
 ## 简体中文
 
 Open Golf Courses 是面向全球球友与开发者的球场目录。下载后用浏览器打开 [index.html](index.html) 即可体验。当前仅包含 12 个国家的 24 家虚构球场，所有评定均为演示值，不能用于实际打球或差点计算。网站尚未部署。
+
+### 四种下载格式
+
+首页「下载数据」可下载完整示例库，计分卡详情页可下载当前路线。两处均包含全部发球台和评定组别，距离固定为码，页面切换成米不影响导出。
+
+- **JSON** 保留路线、发球台、逐洞信息的嵌套结构。全库为数组，单条路线为对象。
+- **CSV** 使用带 BOM 的 UTF-8 编码，便于中文表格软件读取。
+- **Excel** 为真正的 XLSX 文件，工作表 `Holes` 支持筛选。
+- **SQLite** 可直接用于离线查询，表名为 `holes`。
+
+三种表格格式的每一行代表一条路线、一个发球台和评定组别下的一洞。示例库合计 1,296 行。内部只维护 [demo.json](demo.json)。修改后按[构建步骤](#rebuild-after-editing-data)生成并验证网页数据及下载文件，连同 JSON 一起提交。请勿直接编辑生成的文件。
 
 ### 球友如何参与
 

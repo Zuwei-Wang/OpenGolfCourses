@@ -1,0 +1,96 @@
+"""Build offline demo downloads from demo.json. Run from the repository root."""
+import csv
+import io
+import json
+import re
+import sqlite3
+import subprocess
+from datetime import datetime
+from pathlib import Path
+from zipfile import ZipFile, ZIP_DEFLATED
+
+from openpyxl import Workbook
+from openpyxl.styles import Font, PatternFill
+from openpyxl.utils import get_column_letter
+
+OUT = Path("downloads")
+FIELDS = {
+    "id": "TEXT", "name": "TEXT", "route": "TEXT", "code": "TEXT",
+    "country_en": "TEXT", "country_zh": "TEXT", "city_en": "TEXT", "city_zh": "TEXT",
+    "sample": "INTEGER", "holeCount": "INTEGER", "tee": "TEXT", "ratingGroup": "TEXT",
+    "courseRating": "REAL", "slopeRating": "INTEGER", "number": "INTEGER",
+    "yards": "INTEGER", "par": "INTEGER", "strokeIndex": "INTEGER",
+}
+
+
+def rows(courses):
+    for c in courses:
+        for tee in c["tees"]:
+            for h in tee["holes"]:
+                yield (c["id"], c["name"], c["route"], c["code"], c["en"], c["cn"],
+                       c["city"][0], c["city"][1], int(c["sample"]), c["holeCount"],
+                       tee["name"], tee["group"], tee["courseRating"], tee["slopeRating"],
+                       h["number"], h["yards"], h["par"], h["strokeIndex"])
+
+
+def excel(path, data):
+    book = Workbook()
+    sheet = book.active
+    sheet.title = "Holes"
+    sheet.append(list(FIELDS))
+    for row in data:
+        sheet.append(row)
+    for cell in sheet[1]:
+        cell.font = Font(color="FFFFFF", bold=True)
+        cell.fill = PatternFill("solid", fgColor="12543F")
+    for i, key in enumerate(FIELDS, 1):
+        width = max(len(key), max(len(str(r[i-1])) for r in data))
+        sheet.column_dimensions[get_column_letter(i)].width = max(13, width + 5)
+    sheet.freeze_panes = "C2"
+    sheet.auto_filter.ref = sheet.dimensions
+    # Keep timestamps out of version control diffs.
+    stamp = datetime(2000, 1, 1)
+    book.properties.created = stamp
+    buf = io.BytesIO()
+    book.save(buf)
+    with ZipFile(buf) as source, ZipFile(path, "w", ZIP_DEFLATED) as out:
+        for entry in source.infolist():
+            content = source.read(entry)
+            entry.date_time = stamp.timetuple()[:6]
+            if entry.filename == "docProps/core.xml":
+                content = re.sub(rb"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", b"2000-01-01T00:00:00Z", content)
+            out.writestr(entry, content)
+
+
+def export(stem, courses):
+    data = list(rows(courses))
+    for row in data:
+        if any(isinstance(v, str) and v.lstrip().startswith(("=", "+", "-", "@")) for v in row):
+            raise ValueError("Unsafe spreadsheet text")
+    with (OUT / (stem + ".csv")).open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(FIELDS)
+        writer.writerows(data)
+    excel(OUT / (stem + ".xlsx"), data)
+    db = sqlite3.connect(":memory:")
+    columns = ", ".join(f"{k} {v} NOT NULL" for k, v in FIELDS.items())
+    db.execute(f"CREATE TABLE holes ({columns}, PRIMARY KEY (id, tee, ratingGroup, number))")
+    db.executemany("INSERT INTO holes VALUES (" + ",".join("?" * len(FIELDS)) + ")", data)
+    (OUT / (stem + ".sqlite")).write_bytes(db.serialize())
+    db.close()
+
+
+if __name__ == "__main__":
+    subprocess.run(["node", "--test", "catalog.test.js"], check=True)
+    courses = json.loads(Path("demo.json").read_text(encoding="utf-8"))
+    ids = {c["id"] for c in courses}
+    if len(ids) != len(courses) or not all(re.fullmatch("demo-[a-z0-9-]+", key) for key in ids):
+        raise ValueError("Expected unique demo IDs")
+    OUT.mkdir(exist_ok=True)
+    export("all", courses)
+    for course in courses:
+        export(course["id"], [course])
+    # A classic script also works when opening index.html directly over file://.
+    body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"))
+    Path("demo.js").write_text("// Generated from demo.json by build_exports.py\nconst courses = "
+                               + body + "\n", encoding="utf-8", newline="\n")

@@ -2,6 +2,10 @@ const $=s=>document.querySelector(s)
 let expanded=false, country=null
 
 courses.forEach(validateCourse)
+const countries = [...new Set(courses.map(c=>c.code))].map(code=>{
+ const group=courses.filter(c=>c.code===code)
+ return [code,group[0].en,group[0].cn,...group.map(c=>c.city)]
+})
 const field=$('input'), modal=$('dialog'), article=$('article')
 function render(){
  document.documentElement.lang=locale
@@ -57,20 +61,33 @@ field.oninput=()=>{country=null;list()}
 $('form').onsubmit=e=>{e.preventDefault();search()}
 $('.close').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal && (e.offsetX<0||e.offsetY<0||e.offsetX>modal.clientWidth||e.offsetY>modal.clientHeight))modal.close()}
-function save(data,text=false){
+function save(data,text=false,stem='all'){
  const a=document.createElement('a')
  a.href=URL.createObjectURL(new Blob([text?data:JSON.stringify(data,null,2)],{type:text?'text/plain':'application/json'}))
- a.download=text?'suggestion.txt':'open-golf-courses-demo.json'
+ a.download=text?'suggestion.txt':'open-golf-courses-'+stem+'.json'
  a.click()
  setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 }
 function popup(title,body,data){
  modal.scrollTop=0;article.innerHTML='<h2>'+title+'</h2>'+body
  if(data){
- const b=document.createElement('button')
- b.textContent=t('sample')
- b.onclick=()=>save(data)
- article.append(b)
+ const stem=Array.isArray(data)?'all':data.id
+ const group=document.createElement('section')
+ group.className='downloads'
+ const caption=document.createElement('small')
+ caption.textContent=t('sample')
+ group.append(caption)
+ for(const [ext,label] of Object.entries({json:'JSON',csv:'CSV',xlsx:'Excel',sqlite:'SQLite'})){
+  const link=document.createElement(ext==='json'?'button':'a')
+  link.textContent=label
+  if(ext==='json') link.onclick=()=>save(data,false,stem)
+  else {
+   link.href='downloads/'+stem+'.'+ext
+   link.download='open-golf-courses-'+stem+'.'+ext
+  }
+  group.append(link)
+ }
+ article.append(group)
  }
  modal.showModal()
 }
