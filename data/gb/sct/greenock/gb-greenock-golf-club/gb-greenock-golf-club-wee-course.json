@@ -1,0 +1,74 @@
+{
+  "id": "gb-greenock-golf-club-wee-course",
+  "name": "Wee Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        307,
+        180,
+        348,
+        125,
+        290,
+        313,
+        91,
+        218
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 65.6,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        263,
+        281,
+        165,
+        318,
+        114,
+        265,
+        283,
+        83,
+        199
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.8,
+          "slopeRating": 99
+        },
+        {
+          "group": "women",
+          "courseRating": 64.2,
+          "slopeRating": 107
+        }
+      ]
+    }
+  ]
+}

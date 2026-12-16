@@ -1,0 +1,110 @@
+{
+  "id": "gb-gleddoch-golf-club-gleddoch-white-red-tees-women",
+  "name": "Gleddoch (White & Red tees) (Women)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    1,
+    9,
+    5,
+    3,
+    17,
+    13,
+    7,
+    10,
+    4,
+    18,
+    2,
+    14,
+    16,
+    8,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        319,
+        181,
+        517,
+        389,
+        438,
+        408,
+        145,
+        270,
+        341,
+        314,
+        524,
+        172,
+        496,
+        185,
+        372,
+        396,
+        423,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        150,
+        435,
+        369,
+        419,
+        388,
+        114,
+        255,
+        313,
+        294,
+        464,
+        107,
+        385,
+        108,
+        354,
+        379,
+        409,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "gb-williamwood-golf-club-williamwood-18-holes-men-yellow",
+  "name": "Williamwood (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    4,
+    18,
+    8,
+    2,
+    16,
+    12,
+    6,
+    3,
+    15,
+    9,
+    17,
+    1,
+    13,
+    5,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        375,
+        194,
+        340,
+        112,
+        406,
+        428,
+        190,
+        344,
+        385,
+        525,
+        155,
+        325,
+        119,
+        452,
+        344,
+        313,
+        380,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        365,
+        176,
+        335,
+        115,
+        389,
+        388,
+        180,
+        348,
+        370,
+        465,
+        154,
+        323,
+        124,
+        451,
+        304,
+        325,
+        389,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

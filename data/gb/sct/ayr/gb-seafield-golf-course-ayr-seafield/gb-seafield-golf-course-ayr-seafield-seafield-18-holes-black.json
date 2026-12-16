@@ -1,0 +1,120 @@
+{
+  "id": "gb-seafield-golf-course-ayr-seafield-seafield-18-holes-black",
+  "name": "Seafield (18 holes)",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    12,
+    2,
+    18,
+    14,
+    10,
+    6,
+    16,
+    7,
+    3,
+    11,
+    17,
+    15,
+    1,
+    13,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        219,
+        360,
+        184,
+        402,
+        257,
+        299,
+        337,
+        413,
+        212,
+        332,
+        331,
+        354,
+        431,
+        254,
+        150,
+        264,
+        308,
+        315
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        166,
+        349,
+        153,
+        390,
+        248,
+        282,
+        329,
+        405,
+        198,
+        302,
+        328,
+        344,
+        421,
+        245,
+        136,
+        224,
+        296,
+        269
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.6,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

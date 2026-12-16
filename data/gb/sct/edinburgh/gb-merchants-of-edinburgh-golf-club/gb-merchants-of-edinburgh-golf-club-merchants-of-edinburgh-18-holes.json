@@ -1,0 +1,154 @@
+{
+  "id": "gb-merchants-of-edinburgh-golf-club-merchants-of-edinburgh-18-holes",
+  "name": "Merchants of Edinburgh (18 holes)",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    11,
+    1,
+    17,
+    9,
+    15,
+    7,
+    3,
+    10,
+    6,
+    12,
+    8,
+    2,
+    18,
+    4,
+    14,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        236,
+        249,
+        181,
+        395,
+        272,
+        391,
+        115,
+        399,
+        417,
+        280,
+        171,
+        158,
+        207,
+        314,
+        250,
+        368,
+        157,
+        275
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        222,
+        241,
+        176,
+        382,
+        242,
+        385,
+        104,
+        390,
+        416,
+        263,
+        171,
+        155,
+        202,
+        299,
+        242,
+        354,
+        148,
+        271
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        230,
+        237,
+        171,
+        317,
+        272,
+        378,
+        109,
+        399,
+        410,
+        276,
+        121,
+        151,
+        190,
+        307,
+        236,
+        368,
+        154,
+        263
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.7,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 67.5,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

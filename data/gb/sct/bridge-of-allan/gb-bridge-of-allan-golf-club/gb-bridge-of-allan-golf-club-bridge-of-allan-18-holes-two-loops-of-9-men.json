@@ -1,0 +1,142 @@
+{
+  "id": "gb-bridge-of-allan-golf-club-bridge-of-allan-18-holes-two-loops-of-9-men",
+  "name": "Bridge of Allan (18 holes, two loops of 9) (Men)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    1,
+    13,
+    9,
+    5,
+    17,
+    3,
+    11,
+    8,
+    16,
+    2,
+    14,
+    10,
+    6,
+    18,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        223,
+        277,
+        362,
+        314,
+        208,
+        330,
+        289,
+        390,
+        167,
+        223,
+        277,
+        362,
+        314,
+        208,
+        330,
+        289,
+        390,
+        167
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        215,
+        270,
+        345,
+        314,
+        198,
+        305,
+        260,
+        370,
+        154,
+        215,
+        270,
+        345,
+        314,
+        198,
+        305,
+        260,
+        370,
+        154
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        169,
+        264,
+        345,
+        264,
+        201,
+        302,
+        249,
+        315,
+        158,
+        169,
+        264,
+        345,
+        264,
+        201,
+        302,
+        249,
+        315,
+        158
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.8,
+          "slopeRating": 110
+        }
+      ]
+    }
+  ]
+}

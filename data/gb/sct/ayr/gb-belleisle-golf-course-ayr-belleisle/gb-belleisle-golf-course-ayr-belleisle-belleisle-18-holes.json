@@ -1,0 +1,157 @@
+{
+  "id": "gb-belleisle-golf-course-ayr-belleisle-belleisle-18-holes",
+  "name": "Belleisle (18 holes)",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    8,
+    14,
+    2,
+    4,
+    18,
+    16,
+    6,
+    13,
+    5,
+    11,
+    1,
+    7,
+    17,
+    3,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        471,
+        470,
+        176,
+        419,
+        409,
+        429,
+        155,
+        334,
+        348,
+        182,
+        430,
+        422,
+        431,
+        202,
+        480,
+        405,
+        151,
+        532
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        449,
+        455,
+        144,
+        398,
+        388,
+        385,
+        140,
+        324,
+        310,
+        170,
+        408,
+        404,
+        423,
+        184,
+        427,
+        393,
+        142,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        443,
+        441,
+        125,
+        370,
+        344,
+        400,
+        126,
+        313,
+        283,
+        154,
+        406,
+        400,
+        415,
+        154,
+        416,
+        387,
+        130,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "gb-sandyhills-golf-club-main",
+  "name": "Sandyhills",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    9,
+    17,
+    3,
+    7,
+    1,
+    15,
+    13,
+    12,
+    18,
+    6,
+    14,
+    2,
+    8,
+    10,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        508,
+        168,
+        353,
+        331,
+        388,
+        386,
+        425,
+        354,
+        348,
+        333,
+        320,
+        374,
+        153,
+        460,
+        232,
+        496,
+        168,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        496,
+        143,
+        345,
+        316,
+        379,
+        371,
+        420,
+        346,
+        334,
+        318,
+        310,
+        358,
+        142,
+        431,
+        227,
+        490,
+        143,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        496,
+        130,
+        290,
+        309,
+        371,
+        349,
+        404,
+        339,
+        327,
+        260,
+        285,
+        338,
+        136,
+        424,
+        222,
+        468,
+        137,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        496,
+        130,
+        290,
+        309,
+        371,
+        349,
+        404,
+        339,
+        327,
+        260,
+        285,
+        338,
+        136,
+        424,
+        222,
+        468,
+        137,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        496,
+        143,
+        345,
+        316,
+        379,
+        371,
+        420,
+        346,
+        334,
+        318,
+        310,
+        358,
+        142,
+        431,
+        227,
+        490,
+        143,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        508,
+        168,
+        353,
+        331,
+        388,
+        386,
+        425,
+        354,
+        348,
+        333,
+        320,
+        374,
+        153,
+        460,
+        232,
+        496,
+        168,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 139
+        }
+      ]
+    }
+  ]
+}

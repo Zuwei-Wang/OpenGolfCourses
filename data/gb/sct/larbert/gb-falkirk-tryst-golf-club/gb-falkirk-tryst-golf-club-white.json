@@ -1,0 +1,204 @@
+{
+  "id": "gb-falkirk-tryst-golf-club-white",
+  "name": "Falkirk Tryst",
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    7,
+    3,
+    17,
+    1,
+    15,
+    5,
+    11,
+    12,
+    6,
+    16,
+    4,
+    10,
+    2,
+    18,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        202,
+        334,
+        404,
+        537,
+        252,
+        412,
+        484,
+        238,
+        302,
+        157,
+        365,
+        171,
+        498,
+        359,
+        429,
+        322,
+        185,
+        345
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        202,
+        334,
+        404,
+        537,
+        252,
+        412,
+        484,
+        238,
+        302,
+        157,
+        365,
+        171,
+        498,
+        359,
+        429,
+        322,
+        185,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        193,
+        331,
+        377,
+        449,
+        252,
+        405,
+        396,
+        233,
+        276,
+        143,
+        335,
+        166,
+        401,
+        352,
+        419,
+        313,
+        158,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        198,
+        332,
+        362,
+        443,
+        249,
+        404,
+        389,
+        231,
+        284,
+        152,
+        356,
+        162,
+        405,
+        326,
+        417,
+        318,
+        155,
+        337
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        198,
+        332,
+        362,
+        443,
+        249,
+        404,
+        389,
+        231,
+        284,
+        152,
+        356,
+        162,
+        405,
+        326,
+        417,
+        318,
+        155,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

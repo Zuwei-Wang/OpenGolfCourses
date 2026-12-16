@@ -1,0 +1,110 @@
+{
+  "id": "gb-dalmilling-golf-club-dalmilling-18-holes-men",
+  "name": "Dalmilling (18 holes) (Men)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    15,
+    9,
+    5,
+    13,
+    1,
+    17,
+    11,
+    14,
+    8,
+    2,
+    6,
+    16,
+    12,
+    18,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        459,
+        373,
+        314,
+        164,
+        354,
+        118,
+        366,
+        135,
+        288,
+        340,
+        409,
+        388,
+        178,
+        487,
+        173,
+        298,
+        459,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        432,
+        359,
+        307,
+        157,
+        345,
+        109,
+        308,
+        124,
+        267,
+        330,
+        304,
+        368,
+        140,
+        464,
+        165,
+        295,
+        454,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}
