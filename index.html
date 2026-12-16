@@ -12,6 +12,8 @@
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
+<noscript>Enable JavaScript to search Open Golf Courses.</noscript>
+<div id="startupError" role="alert" hidden><button type="button">The directory could not load. Try again.</button></div>
 <h1></h1><p id="intro"></p>
 <form><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input type="search" autocomplete="off"><button id="submit"></button></form>
 <div id="quick"></div>
@@ -54,4 +56,14 @@
 <script src="downloads.js"></script>
 <script src="app.js"></script>
 <script src="contribute.js"></script>
+<script>
+if (!document.getElementById('items').hasChildNodes()) {
+ const notice = document.getElementById('startupError')
+ const retry = notice.querySelector('button')
+ retry.onclick = () => location.reload()
+ notice.hidden = false
+ // The localization scripts themselves may have failed.
+ if (typeof translations !== 'undefined' && typeof t === 'function') retry.textContent = t('retryLoad')
+}
+</script>
 </html>
