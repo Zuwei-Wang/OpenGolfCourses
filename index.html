@@ -5,47 +5,63 @@
 <title>Open Golf Courses</title>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="web/style.css">
-<header><div class="wrap bar">
-<a href="#" class="brand"><svg width="41" height="42" viewBox="0 0 42 42" fill="currentColor"><path d="M19 3v25h2V16l17-6-17-7z"/><path fill-rule="evenodd" d="M15 21C-9 23-2 40 20 39c28-1 27-17 6-18v3c15 2 11 9-6 9S1 26 15 24z"/></svg>Open Golf Courses</a>
-<form><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input type="search" autocomplete="off"><button id="submit"></button></form>
-<nav><button id="download"></button><button id="about"></button><a href="https://github.com/Zuwei-Wang/OpenGolfCourses" id="github" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
-<label id="lang"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg><select id="language" aria-label="Language"></select></label>
+<header><div class="shell bar">
+<a href="#" class="brand"><span class="brandMark" aria-hidden="true"><svg width="41" height="42" viewBox="0 0 42 42" fill="currentColor"><path d="M19 3v25h2V16l17-6-17-7z"/><path fill-rule="evenodd" d="M15 21C-9 23-2 40 20 39c28-1 27-17 6-18v3c15 2 11 9-6 9S1 26 15 24z"/></svg></span>Open Golf Courses</a>
+<nav><button id="download" type="button"></button><button id="about" type="button"></button><a href="https://github.com/Zuwei-Wang/OpenGolfCourses" id="github" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
+<label id="lang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20"/></svg><select id="language" aria-label="Language"></select></label>
 </div></header>
 <noscript>Enable JavaScript to search Open Golf Courses.</noscript>
 <div id="startupError" role="alert" hidden><button type="button">The directory could not load. Try again.</button></div>
-<main>
-<section id="explorer">
-<div id="map"></div>
-<div class="mapTools">
-<button id="locate"></button>
-<label id="range" hidden><select id="radius"><option>10</option><option>25</option><option selected>50</option><option>100</option><option>250</option></select> km</label>
-<button id="clearOrigin" hidden></button>
-<button id="here" hidden></button>
+<main class="dirView">
+<section class="heroBanner">
+<img class="heroImg" src="web/hero-banner.jpg" alt="">
+<div class="shell heroInner">
+<div class="titleBlock"><h1></h1><p id="subtitle"></p></div>
+<div class="viewSwitch" role="tablist">
+<button id="viewList" type="button" role="tab" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="lbl"></span></button>
+<button id="viewMap" type="button" role="tab" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span class="lbl"></span></button>
 </div>
-<div id="feedback" role="status"><span id="geoStatus"></span><span id="mapNotice"></span></div>
-<details id="mapDetails"><summary></summary><p id="mapHelp"></p><p id="legend"></p><a href="https://postcodes.io/docs/licences/">Postcodes.io · © Crown, Royal Mail, National Statistics &amp; NRS 2025</a></details>
+</div>
 </section>
-<section id="list">
-<div class="sheet"><button id="expand"></button></div>
-<figure><img src="web/dumbarnie.jpg" alt="Dumbarnie Links, Fife"><figcaption>Dumbarnie Links &nbsp; / &nbsp; Fife</figcaption></figure>
-<div class="heading"><h1></h1><button id="filterToggle" aria-controls="filters" aria-expanded="false"></button></div>
-<details id="geography">
-<summary><span id="countryTitle"></span><span id="placeName"></span></summary>
+<section class="workbench"><div class="shell">
+<div class="controlRow">
+<form class="searchBox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input type="search" autocomplete="off"><button id="submit" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></form>
+<button id="filterToggle" type="button" aria-controls="filterPanel" aria-expanded="false"><span id="filterLabel"></span><span id="placeName"></span><span id="filterCount" hidden></span></button>
+<button id="locate" type="button"></button>
+</div>
+<div id="filterPanel" hidden>
+<div id="geography">
+<div class="geoHead"><span id="countryTitle"></span><button id="clearPlace" type="button"></button></div>
 <div class="places">
 <select id="country"></select><select id="area"></select><select id="town"></select>
-<button id="clearPlace"></button>
 </div>
-</details>
-<div id="filters" hidden>
+</div>
+<div id="filters">
 <label><input id="pending" type="checkbox"><span></span></label>
 <label><input type="checkbox" id="precise"><span id="preciseLabel"></span></label>
 <label><input type="checkbox" id="without"><span></span></label>
-<button id="reset"></button>
+<button id="reset" type="button"></button>
 </div>
+</div>
+<div class="geoBar">
+<label id="range" hidden><select id="radius"><option>10</option><option>25</option><option selected>50</option><option>100</option><option>250</option></select> km</label>
+<button id="clearOrigin" type="button" hidden></button>
+<span id="geoStatus" role="status"></span>
+</div>
+</div></section>
+<section id="list"><div class="shell">
 <div class="stats"><h2 aria-live="polite"></h2><small id="coverage"></small></div>
 <div id="items"></div>
-<button id="next" hidden></button>
-<footer><span id="note"></span><a id="dev" href="https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/DEVELOPERS.md"></a><a id="license" href="https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/DATA-LICENSE.md"></a><span>© <a href="https://www.geograph.org.uk/photo/6630268">Richard Law / Geograph</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></footer>
+<button id="next" type="button" hidden></button>
+<footer><span id="note"></span><a id="dev" href="https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/DEVELOPERS.md"></a><a id="license" href="https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/DATA-LICENSE.md"></a></footer>
+</div></section>
+<section id="explorer">
+<div id="map"></div>
+<div class="mapTools">
+<button id="here" type="button" hidden></button>
+</div>
+<div id="feedback" role="status"><span id="mapNotice"></span></div>
+<details id="mapDetails"><summary></summary><p id="mapHelp"></p><p id="legend"></p><a href="https://postcodes.io/docs/licences/">Postcodes.io · © Crown, Royal Mail, National Statistics &amp; NRS 2025</a></details>
 </section>
 </main>
 <dialog><button class="close" aria-label="Close">×</button><article></article></dialog>

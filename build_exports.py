@@ -154,7 +154,7 @@ if __name__ == "__main__":
         shutil.rmtree(SITE)
     OUT.mkdir(parents=True)
     (SITE / "web").mkdir()
-    for name in ("style.css", "dumbarnie.jpg", "app.js", "contribute.js",
+    for name in ("style.css", "dumbarnie.jpg", "hero-banner.jpg", "app.js", "contribute.js",
                  "validate.js", "locales.js", "coverage.js", "tees.js", "explore.js", "downloads.js"):
         shutil.copyfile(Path("web") / name, SITE / "web" / name)
     shutil.copytree("flags", SITE / "flags")

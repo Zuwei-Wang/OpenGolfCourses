@@ -52,7 +52,12 @@ function updatePlace(club){
  if($('#town').value)names.push(place(club.city))
  if($('#area').value)names.push(place(club.area))
  if(code)names.push(region(code))
- current.append(names.join(' · ')||t('country'))
+ const text=names.join(' · ')||t('country')
+ const label=document.createElement('span')
+ label.className='placeText'
+ label.textContent=text
+ current.title=text
+ current.append(label)
  $('#clearPlace').hidden=!selected
 }
 function render(){
@@ -62,10 +67,12 @@ function render(){
  for(const id of ['download','reset','here'])$('#'+id).textContent=t(id)
  $('#about').textContent=t('contribute')
  $('h1').textContent=t('directory')
- $('#filterToggle').textContent=t('filters')
+ $('#subtitle').textContent=t('intro')
+ $('#viewList .lbl').textContent=t('courses')
+ $('#viewMap .lbl').textContent=t('viewMap')
+ $('#filterLabel').textContent=t('filters')
  $('#countryTitle').textContent=t('countries')
  $('#clearPlace').textContent=t('reset')
- $('#expand').textContent=t($('#list').classList.contains('expanded')?'viewMap':'viewList')
  $('#mapDetails summary').textContent=t('mapInfo')
  field.placeholder=t('placeholder')
  field.setAttribute('aria-label',field.placeholder)
@@ -95,26 +102,47 @@ function list(refit=true){
  $('h2').textContent=format(visible.length===1?'oneCourse':'manyCourses',visible.length)
  const unmapped=visible.filter(c=>!c.mapPoint).length
  $('#coverage').textContent=unmapped?t('unmapped')+' · '+unmapped:''
- const filtered=pending.checked||$('#precise').checked||$('#without').checked
+ const activeChecks=[pending.checked,$('#precise').checked,$('#without').checked].filter(Boolean).length
+ const filtered=activeChecks>0||!$('#clearPlace').hidden
+ $('#filterCount').hidden=!activeChecks
+ $('#filterCount').textContent=activeChecks?String(activeChecks):''
  $('#filterToggle').classList.toggle('active',filtered)
- $('#list').classList.toggle('focused',!!(q||filtered||origin||areaBounds||!$('#clearPlace').hidden))
+ $('#list').classList.toggle('focused',!!(q||filtered||origin||areaBounds))
  $('#items').replaceChildren()
  if(!visible.length)$('#items').textContent=t('empty')
  for(const c of visible.slice(0,limit)){
   const b=document.createElement('button')
-  const title=document.createElement('span'), sub=document.createElement('small')
+  b.className='courseCard'
+  const top=document.createElement('div')
+  top.className='cardTop'
+  const head=document.createElement('div')
+  head.className='cardHead'
+  const title=document.createElement('span')
+  title.className='cardTitle'
   title.textContent=c.name
+  const arrow=document.createElement('span')
+  arrow.className='cardArrow'
+  arrow.setAttribute('aria-hidden','true')
+  arrow.textContent='↗'
+  head.append(title,arrow)
+  const sub=document.createElement('small')
+  sub.className='cardLoc'
   const km=distances.get(c.id), approx=c.mapPoint?.precision==='postcode'
   const distance=km==null?'':(approx?'≈ ':'')+km.toLocaleString(locale,{maximumFractionDigits:approx?0:1})+' km · '
-  sub.textContent=distance+place(c.city)+' · '+place(c.area)+' · '+format(c.routes.length===1?'oneRoute':'routes',c.routes.length)
-  title.append(sub)
+  sub.textContent=distance+place(c.city)+' · '+place(c.area)
+  top.append(head,sub)
+  const foot=document.createElement('div')
+  foot.className='cardFoot'
   const status=document.createElement('small')
-  status.className=c.missing.length?'incomplete':'complete'
-  status.textContent=[c.missing.length?t('pending'):t('complete'),!c.mapPoint?t('unmapped'):approx?t('approx'):''].filter(Boolean).join(' · ')
+  status.className='cardBadge '+(c.missing.length?'incomplete':'complete')
+  status.textContent=[c.missing.length?t('pending'):t('complete'),!c.mapPoint?t('unmapped'):approx?t('approx'):t('exact')].filter(Boolean).join(' · ')
   status.title=gaps(c.missing)
-  if(c.missing.length)b.setAttribute('aria-label',[c.name,sub.textContent,t('pending'),status.title].join(' · '))
-  title.append(status)
-  b.append(title)
+  const routesEl=document.createElement('span')
+  routesEl.className='cardRoutes'
+  routesEl.textContent=format(c.routes.length===1?'oneRoute':'routes',c.routes.length)
+  foot.append(status,routesEl)
+  if(c.missing.length)b.setAttribute('aria-label',[c.name,sub.textContent,routesEl.textContent,t('pending'),status.title].join(' · '))
+  b.append(top,foot)
   b.onmouseenter=b.onfocus=()=>highlight(c,true)
   b.onmouseleave=b.onblur=()=>highlight(c,false)
   b.onclick=()=>{
@@ -133,20 +161,12 @@ function refresh(){
  $('#list').scrollTop=0
  list()
 }
-$('#geography').ontoggle=()=>{
- $('#list').classList.toggle('browsing',$('#geography').open)
- if($('#geography').open){
-  if(matchMedia('(max-width:800px)').matches)expand(true)
-  $('#list').scrollTop=0
- }
-}
 $('#clearPlace').onclick=()=>{
  for(const id of geography)$('#'+id).value=''
  places()
  refresh()
 }
 function resetFilters(){
- $('#geography').open=false
  for(const id of geography)$('#'+id).value=''
  for(const id of ['precise','pending','without'])$('#'+id).checked=false
  places()
@@ -157,9 +177,9 @@ for(const id of geography)$('#'+id).onchange=()=>{
  refresh()
 }
 $('#filterToggle').onclick=()=>{
- $('#filters').hidden=!$('#filters').hidden
- $('#filterToggle').setAttribute('aria-expanded',String(!$('#filters').hidden))
- if(!$('#filters').hidden&&matchMedia('(max-width:800px)').matches)expand(true)
+ const panel=$('#filterPanel')
+ panel.hidden=!panel.hidden
+ $('#filterToggle').setAttribute('aria-expanded',String(!panel.hidden))
 }
 pending.onchange=refresh
 $('#without').onchange=()=>{
@@ -176,16 +196,25 @@ $('#reset').onclick=$('.brand').onclick=e=>{
  e.preventDefault()
  resetFilters()
  field.value=''
- if(!$('#filters').hidden)$('#filterToggle').click()
- expand(false)
+ if(!$('#filterPanel').hidden)$('#filterToggle').click()
+ setView('directory')
  setOrigin(null)
 }
-function expand(open){
- $('#list').classList.toggle('expanded',open)
- $('#expand').textContent=t(open?'viewMap':'viewList')
- $('#expand').setAttribute('aria-expanded',open)
+function setView(mode){
+ const isMap=mode==='map'
+ $('main').classList.toggle('mapView',isMap)
+ $('main').classList.toggle('dirView',!isMap)
+ $('#viewList').setAttribute('aria-selected',String(!isMap))
+ $('#viewMap').setAttribute('aria-selected',String(isMap))
+ if(isMap){
+  requestAnimationFrame(()=>{
+   if(typeof atlas!=='undefined'&&atlas){atlas.invalidateSize();list(true)}
+  })
+ }
 }
-$('#expand').onclick=()=>expand(!$('#list').classList.contains('expanded'))
+function expand(open){setView(open?'directory':'map')}
+$('#viewList').onclick=()=>setView('directory')
+$('#viewMap').onclick=()=>setView('map')
 $('#language').onchange=e=>{
  locale=e.target.value
  try{localStorage.setItem('ogc-lang',locale)}catch{}

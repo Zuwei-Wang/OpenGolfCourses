@@ -38,8 +38,6 @@ class SiteAssetsTest(unittest.TestCase):
         self.assertRegex(html, r'(?s)<nav>.*?<a href="https://github.com/Zuwei-Wang/OpenGolfCourses" id="github".*?</nav>')
         self.assertLess(html.index('id="geography"'), html.index('id="filters"'))
         self.assertIn('type="search"', html)
-        self.assertIn('src="web/dumbarnie.jpg"', html)
-        self.assertTrue((SITE / "web/dumbarnie.jpg").is_file())
 
     def test_returning_browser(self):
         with TemporaryDirectory() as tmp:
