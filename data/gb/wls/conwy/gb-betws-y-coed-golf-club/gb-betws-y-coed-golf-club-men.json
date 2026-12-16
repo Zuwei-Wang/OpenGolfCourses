@@ -1,0 +1,110 @@
+{
+  "id": "gb-betws-y-coed-golf-club-men",
+  "name": "Men's",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    7,
+    11,
+    5,
+    18,
+    16,
+    3,
+    1,
+    17,
+    12,
+    10,
+    6,
+    9,
+    8,
+    14,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.1,
+          "slopeRating": 100,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.1,
+          "slopeRating": 96,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

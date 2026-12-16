@@ -1,0 +1,646 @@
+{
+  "code": "si",
+  "name": {
+    "en": "Slovenia",
+    "zh": "斯洛文尼亚",
+    "ja": "スロベニア"
+  },
+  "regions": {
+    "001": {
+      "en": "Ajdovščina"
+    },
+    "002": {
+      "en": "Beltinci"
+    },
+    "003": {
+      "en": "Bled"
+    },
+    "004": {
+      "en": "Bohinj"
+    },
+    "005": {
+      "en": "Borovnica"
+    },
+    "006": {
+      "en": "Bovec"
+    },
+    "007": {
+      "en": "Brda"
+    },
+    "008": {
+      "en": "Brezovica"
+    },
+    "009": {
+      "en": "Brežice"
+    },
+    "010": {
+      "en": "Tišina"
+    },
+    "011": {
+      "en": "Celje"
+    },
+    "012": {
+      "en": "Cerklje na Gorenjskem"
+    },
+    "013": {
+      "en": "Cerknica"
+    },
+    "014": {
+      "en": "Cerkno"
+    },
+    "015": {
+      "en": "Črenšovci"
+    },
+    "016": {
+      "en": "Črna na Koroškem"
+    },
+    "017": {
+      "en": "Črnomelj"
+    },
+    "018": {
+      "en": "Destrnik"
+    },
+    "019": {
+      "en": "Divača"
+    },
+    "020": {
+      "en": "Dobrepolje"
+    },
+    "021": {
+      "en": "Dobrova-Polhov Gradec"
+    },
+    "022": {
+      "en": "Dol pri Ljubljani"
+    },
+    "023": {
+      "en": "Domžale"
+    },
+    "024": {
+      "en": "Dornava"
+    },
+    "025": {
+      "en": "Dravograd"
+    },
+    "026": {
+      "en": "Duplek"
+    },
+    "027": {
+      "en": "Gorenja vas-Poljane"
+    },
+    "028": {
+      "en": "Gorišnica"
+    },
+    "029": {
+      "en": "Gornja Radgona"
+    },
+    "030": {
+      "en": "Gornji Grad"
+    },
+    "031": {
+      "en": "Gornji Petrovci"
+    },
+    "032": {
+      "en": "Grosuplje"
+    },
+    "033": {
+      "en": "Šalovci"
+    },
+    "034": {
+      "en": "Hrastnik"
+    },
+    "035": {
+      "en": "Hrpelje-Kozina"
+    },
+    "036": {
+      "en": "Idrija"
+    },
+    "037": {
+      "en": "Ig"
+    },
+    "038": {
+      "en": "Ilirska Bistrica"
+    },
+    "039": {
+      "en": "Ivančna Gorica"
+    },
+    "040": {
+      "en": "Izola"
+    },
+    "041": {
+      "en": "Jesenice"
+    },
+    "042": {
+      "en": "Juršinci"
+    },
+    "043": {
+      "en": "Kamnik"
+    },
+    "044": {
+      "en": "Kanal ob Soči"
+    },
+    "045": {
+      "en": "Kidričevo"
+    },
+    "046": {
+      "en": "Kobarid"
+    },
+    "047": {
+      "en": "Kobilje"
+    },
+    "048": {
+      "en": "Kočevje"
+    },
+    "049": {
+      "en": "Komen"
+    },
+    "050": {
+      "en": "Koper"
+    },
+    "051": {
+      "en": "Kozje"
+    },
+    "052": {
+      "en": "Kranj"
+    },
+    "053": {
+      "en": "Kranjska Gora"
+    },
+    "054": {
+      "en": "Krško"
+    },
+    "055": {
+      "en": "Kungota"
+    },
+    "056": {
+      "en": "Kuzma"
+    },
+    "057": {
+      "en": "Laško"
+    },
+    "058": {
+      "en": "Lenart"
+    },
+    "059": {
+      "en": "Lendava"
+    },
+    "060": {
+      "en": "Litija"
+    },
+    "061": {
+      "en": "Ljubljana"
+    },
+    "062": {
+      "en": "Ljubno"
+    },
+    "063": {
+      "en": "Ljutomer"
+    },
+    "064": {
+      "en": "Logatec"
+    },
+    "065": {
+      "en": "Loška dolina"
+    },
+    "066": {
+      "en": "Loški Potok"
+    },
+    "067": {
+      "en": "Luče"
+    },
+    "068": {
+      "en": "Lukovica"
+    },
+    "069": {
+      "en": "Majšperk"
+    },
+    "070": {
+      "en": "Maribor"
+    },
+    "071": {
+      "en": "Medvode"
+    },
+    "072": {
+      "en": "Mengeš"
+    },
+    "073": {
+      "en": "Metlika"
+    },
+    "074": {
+      "en": "Mežica"
+    },
+    "075": {
+      "en": "Miren-Kostanjevica"
+    },
+    "076": {
+      "en": "Mislinja"
+    },
+    "077": {
+      "en": "Moravče"
+    },
+    "078": {
+      "en": "Moravske Toplice"
+    },
+    "079": {
+      "en": "Mozirje"
+    },
+    "080": {
+      "en": "Murska Sobota"
+    },
+    "081": {
+      "en": "Muta"
+    },
+    "082": {
+      "en": "Naklo"
+    },
+    "083": {
+      "en": "Nazarje"
+    },
+    "084": {
+      "en": "Nova Gorica"
+    },
+    "085": {
+      "en": "Novo Mesto"
+    },
+    "086": {
+      "en": "Odranci"
+    },
+    "087": {
+      "en": "Ormož"
+    },
+    "088": {
+      "en": "Osilnica"
+    },
+    "089": {
+      "en": "Pesnica"
+    },
+    "090": {
+      "en": "Piran"
+    },
+    "091": {
+      "en": "Pivka"
+    },
+    "092": {
+      "en": "Podčetrtek"
+    },
+    "093": {
+      "en": "Podvelka"
+    },
+    "094": {
+      "en": "Postojna"
+    },
+    "095": {
+      "en": "Preddvor"
+    },
+    "096": {
+      "en": "Ptuj"
+    },
+    "097": {
+      "en": "Puconci"
+    },
+    "098": {
+      "en": "Rače-Fram"
+    },
+    "099": {
+      "en": "Radeče"
+    },
+    "100": {
+      "en": "Radenci"
+    },
+    "101": {
+      "en": "Radlje ob Dravi"
+    },
+    "102": {
+      "en": "Radovljica"
+    },
+    "103": {
+      "en": "Ravne na Koroškem"
+    },
+    "104": {
+      "en": "Ribnica"
+    },
+    "105": {
+      "en": "Rogašovci"
+    },
+    "106": {
+      "en": "Rogaška Slatina"
+    },
+    "107": {
+      "en": "Rogatec"
+    },
+    "108": {
+      "en": "Ruše"
+    },
+    "109": {
+      "en": "Semič"
+    },
+    "110": {
+      "en": "Sevnica"
+    },
+    "111": {
+      "en": "Sežana"
+    },
+    "112": {
+      "en": "Slovenj Gradec"
+    },
+    "113": {
+      "en": "Slovenska Bistrica"
+    },
+    "114": {
+      "en": "Slovenske Konjice"
+    },
+    "115": {
+      "en": "Starše"
+    },
+    "116": {
+      "en": "Sveti Jurij ob Ščavnici"
+    },
+    "117": {
+      "en": "Šenčur"
+    },
+    "118": {
+      "en": "Šentilj"
+    },
+    "119": {
+      "en": "Šentjernej"
+    },
+    "120": {
+      "en": "Šentjur"
+    },
+    "121": {
+      "en": "Škocjan"
+    },
+    "122": {
+      "en": "Škofja Loka"
+    },
+    "123": {
+      "en": "Škofljica"
+    },
+    "124": {
+      "en": "Šmarje pri Jelšah"
+    },
+    "125": {
+      "en": "Šmartno ob Paki"
+    },
+    "126": {
+      "en": "Šoštanj"
+    },
+    "127": {
+      "en": "Štore"
+    },
+    "128": {
+      "en": "Tolmin"
+    },
+    "129": {
+      "en": "Trbovlje"
+    },
+    "130": {
+      "en": "Trebnje"
+    },
+    "131": {
+      "en": "Tržič"
+    },
+    "132": {
+      "en": "Turnišče"
+    },
+    "133": {
+      "en": "Velenje"
+    },
+    "134": {
+      "en": "Velike Lašče"
+    },
+    "135": {
+      "en": "Videm"
+    },
+    "136": {
+      "en": "Vipava"
+    },
+    "137": {
+      "en": "Vitanje"
+    },
+    "138": {
+      "en": "Vodice"
+    },
+    "139": {
+      "en": "Vojnik"
+    },
+    "140": {
+      "en": "Vrhnika"
+    },
+    "141": {
+      "en": "Vuzenica"
+    },
+    "142": {
+      "en": "Zagorje ob Savi"
+    },
+    "143": {
+      "en": "Zavrč"
+    },
+    "144": {
+      "en": "Zreče"
+    },
+    "146": {
+      "en": "Železniki"
+    },
+    "147": {
+      "en": "Žiri"
+    },
+    "148": {
+      "en": "Benedikt"
+    },
+    "149": {
+      "en": "Bistrica ob Sotli"
+    },
+    "150": {
+      "en": "Bloke"
+    },
+    "151": {
+      "en": "Braslovče"
+    },
+    "152": {
+      "en": "Cankova"
+    },
+    "153": {
+      "en": "Cerkvenjak"
+    },
+    "154": {
+      "en": "Dobje"
+    },
+    "155": {
+      "en": "Dobrna"
+    },
+    "156": {
+      "en": "Dobrovnik"
+    },
+    "157": {
+      "en": "Dolenjske Toplice"
+    },
+    "158": {
+      "en": "Grad"
+    },
+    "159": {
+      "en": "Hajdina"
+    },
+    "160": {
+      "en": "Hoče-Slivnica"
+    },
+    "161": {
+      "en": "Hodoš"
+    },
+    "162": {
+      "en": "Horjul"
+    },
+    "163": {
+      "en": "Jezersko"
+    },
+    "164": {
+      "en": "Komenda"
+    },
+    "165": {
+      "en": "Kostel"
+    },
+    "166": {
+      "en": "Križevci"
+    },
+    "167": {
+      "en": "Lovrenc na Pohorju"
+    },
+    "168": {
+      "en": "Markovci"
+    },
+    "169": {
+      "en": "Miklavž na Dravskem polju"
+    },
+    "170": {
+      "en": "Mirna Peč"
+    },
+    "171": {
+      "en": "Oplotnica"
+    },
+    "172": {
+      "en": "Podlehnik"
+    },
+    "173": {
+      "en": "Polzela"
+    },
+    "174": {
+      "en": "Prebold"
+    },
+    "175": {
+      "en": "Prevalje"
+    },
+    "176": {
+      "en": "Razkrižje"
+    },
+    "177": {
+      "en": "Ribnica na Pohorju"
+    },
+    "178": {
+      "en": "Selnica ob Dravi"
+    },
+    "179": {
+      "en": "Sodražica"
+    },
+    "180": {
+      "en": "Solčava"
+    },
+    "181": {
+      "en": "Sveta Ana"
+    },
+    "182": {
+      "en": "Sveti Andraž v Slovenskih goricah"
+    },
+    "183": {
+      "en": "Šempeter-Vrtojba"
+    },
+    "184": {
+      "en": "Tabor"
+    },
+    "185": {
+      "en": "Trnovska Vas"
+    },
+    "186": {
+      "en": "Trzin"
+    },
+    "187": {
+      "en": "Velika Polana"
+    },
+    "188": {
+      "en": "Veržej"
+    },
+    "189": {
+      "en": "Vransko"
+    },
+    "190": {
+      "en": "Žalec"
+    },
+    "191": {
+      "en": "Žetale"
+    },
+    "192": {
+      "en": "Žirovnica"
+    },
+    "193": {
+      "en": "Žužemberk"
+    },
+    "194": {
+      "en": "Šmartno pri Litiji"
+    },
+    "195": {
+      "en": "Apače"
+    },
+    "196": {
+      "en": "Cirkulane"
+    },
+    "197": {
+      "en": "Kostanjevica na Krki"
+    },
+    "198": {
+      "en": "Makole"
+    },
+    "199": {
+      "en": "Mokronog-Trebelno"
+    },
+    "200": {
+      "en": "Poljčane"
+    },
+    "201": {
+      "en": "Renče-Vogrsko"
+    },
+    "202": {
+      "en": "Središče ob Dravi"
+    },
+    "203": {
+      "en": "Straža"
+    },
+    "204": {
+      "en": "Sveta Trojica v Slovenskih goricah"
+    },
+    "205": {
+      "en": "Sveti Tomaž"
+    },
+    "206": {
+      "en": "Šmarješke Toplice"
+    },
+    "207": {
+      "en": "Gorje"
+    },
+    "208": {
+      "en": "Log-Dragomer"
+    },
+    "209": {
+      "en": "Rečica ob Savinji"
+    },
+    "210": {
+      "en": "Sveti Jurij v Slovenskih goricah"
+    },
+    "211": {
+      "en": "Šentrupert"
+    },
+    "212": {
+      "en": "Mirna"
+    },
+    "213": {
+      "en": "Ankaran"
+    }
+  }
+}

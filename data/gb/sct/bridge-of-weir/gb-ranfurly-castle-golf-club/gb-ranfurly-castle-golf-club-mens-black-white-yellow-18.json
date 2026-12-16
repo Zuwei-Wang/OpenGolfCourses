@@ -1,0 +1,142 @@
+{
+  "id": "gb-ranfurly-castle-golf-club-mens-black-white-yellow-18",
+  "name": "Ranfurly Castle — Men — Black / White / Yellow — 18 holes",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    9,
+    17,
+    15,
+    5,
+    11,
+    1,
+    7,
+    18,
+    2,
+    10,
+    6,
+    12,
+    4,
+    14,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        319,
+        400,
+        496,
+        270,
+        159,
+        437,
+        178,
+        454,
+        373,
+        303,
+        437,
+        388,
+        388,
+        222,
+        384,
+        342,
+        408,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        319,
+        400,
+        496,
+        270,
+        139,
+        411,
+        178,
+        454,
+        373,
+        289,
+        437,
+        388,
+        366,
+        185,
+        384,
+        342,
+        408,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 122,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        309,
+        382,
+        464,
+        265,
+        114,
+        400,
+        169,
+        411,
+        362,
+        281,
+        402,
+        351,
+        351,
+        178,
+        377,
+        337,
+        402,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

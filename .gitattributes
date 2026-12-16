@@ -1,5 +1,3 @@
-downloads/*.csv -text whitespace=cr-at-eol
-downloads/*.sqlite binary
-downloads/*.xlsx binary
-demo.js linguist-generated=true
-downloads/** linguist-generated=true
+* text=auto eol=lf
+*.png binary
+data/**/*.json text eol=lf

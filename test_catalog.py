@@ -1,0 +1,38 @@
+import unittest
+from copy import deepcopy
+
+from catalog import VALIDATORS, rated_tees
+
+
+class ValidationTest(unittest.TestCase):
+    def setUp(self):
+        self.rating = dict(group="women", courseRating=34.1, slopeRating=111)
+        self.tee = dict(id="blue", name="Blue", yards=[150]*9, ratings=[],
+                        nineHoleRatings=[self.rating])
+        self.route = dict(id="test", name="Nine", pars=[3]*9,
+                          strokeIndex=list(range(1,10)), tees=[self.tee])
+
+    def test_required_fields_and_private_notes(self):
+        VALIDATORS["route"].validate(self.route)
+        for key in self.route:
+            self.assertFalse(VALIDATORS["route"].is_valid(
+                {k:v for k,v in self.route.items() if k != key}))
+        self.assertFalse(VALIDATORS["route"].is_valid(dict(self.route, verification={})))
+
+    def test_no_inferred_ratings(self):
+        self.assertEqual(len(list(rated_tees(self.route))),1)
+        for field, value in [("strokeIndex",[]), ("tees",[dict(self.tee,yards=[None]*9)])]:
+            self.assertFalse(list(rated_tees(dict(self.route, **{field:value}))))
+        self.rating["segment"]="front9"
+        self.assertFalse(list(rated_tees(self.route)))
+        self.rating.pop("segment")
+        self.rating.pop("group")
+        self.assertFalse(list(rated_tees(self.route)))
+
+    def test_invalid_cards(self):
+        for key, value in [("strokeIndex",[1]*9),("tees",[self.tee,deepcopy(self.tee)]),
+                           ("tees",[dict(self.tee,yards=[50])])]:
+            with self.assertRaises(ValueError):
+                list(rated_tees(dict(self.route, **{key:value})))
+        self.rating["slopeRating"]=156
+        self.assertFalse(VALIDATORS["route"].is_valid(self.route))

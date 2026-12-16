@@ -5,9 +5,10 @@ function validateCourse(c) {
   const text = s => typeof s==='string' && s.trim().length>0
   for (const key of ['id','name','route']) check(text(c?.[key]),key)
   check(text(c.code) && /^[a-z]{2}$/.test(c.code),'code')
-  check(Array.isArray(c.city) && c.city.length && c.city.every(text),'city')
+  check(c.sample ? Array.isArray(c.city) && c.city.length && c.city.every(text) : text(c.city?.en),'city')
   check(typeof c.sample==='boolean','sample')
   if (!c.sample) {
+    for(const field of ['clubId','region','cityId']) check(text(c[field]),field)
     check(text(c.source) && URL.canParse(c.source) &&
       ['http:','https:'].includes(new URL(c.source).protocol),'source')
     check(text(c.permission),'permission')

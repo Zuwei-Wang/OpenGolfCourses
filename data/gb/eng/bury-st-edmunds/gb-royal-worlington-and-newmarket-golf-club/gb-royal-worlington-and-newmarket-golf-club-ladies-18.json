@@ -1,0 +1,174 @@
+{
+  "id": "gb-royal-worlington-and-newmarket-golf-club-ladies-18",
+  "name": "Ladies - Blue / White / Orange / Green - 18 holes",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    1,
+    5,
+    11,
+    7,
+    17,
+    3,
+    15,
+    6,
+    14,
+    2,
+    10,
+    12,
+    8,
+    18,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue Tees",
+      "color": "blue",
+      "yards": [
+        482,
+        224,
+        362,
+        489,
+        154,
+        463,
+        161,
+        458,
+        328,
+        482,
+        224,
+        362,
+        489,
+        154,
+        463,
+        161,
+        458,
+        328
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.6,
+          "slopeRating": 132,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White Tees",
+      "color": "white",
+      "yards": [
+        478,
+        209,
+        344,
+        479,
+        146,
+        435,
+        149,
+        442,
+        301,
+        478,
+        209,
+        344,
+        479,
+        146,
+        435,
+        149,
+        442,
+        301
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange Tees",
+      "color": "orange",
+      "yards": [
+        477,
+        171,
+        336,
+        437,
+        140,
+        418,
+        135,
+        451,
+        291,
+        477,
+        171,
+        336,
+        437,
+        140,
+        418,
+        135,
+        451,
+        291
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 125,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green Tees",
+      "color": "green",
+      "yards": [
+        463,
+        167,
+        219,
+        328,
+        138,
+        304,
+        145,
+        328,
+        273,
+        463,
+        167,
+        219,
+        328,
+        138,
+        304,
+        145,
+        328,
+        273
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 112,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

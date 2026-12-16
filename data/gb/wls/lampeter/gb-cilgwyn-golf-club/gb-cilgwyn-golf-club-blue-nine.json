@@ -1,0 +1,57 @@
+{
+  "id": "gb-cilgwyn-golf-club-blue-nine",
+  "name": "Blue Nine",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    1,
+    9,
+    7,
+    6,
+    5,
+    8,
+    3,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 29.6,
+          "slopeRating": 95,
+          "group": "men"
+        },
+        {
+          "courseRating": 31.2,
+          "slopeRating": 102,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

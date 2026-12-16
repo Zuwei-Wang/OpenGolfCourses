@@ -1,0 +1,110 @@
+{
+  "id": "gb-cambuslang-golf-club-white-yellow-18",
+  "name": "Cambuslang — White / Yellow — 18 holes",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    17,
+    3,
+    11,
+    1,
+    15,
+    13,
+    5,
+    2,
+    14,
+    18,
+    4,
+    10,
+    6,
+    16,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        511,
+        324,
+        142,
+        362,
+        233,
+        425,
+        346,
+        178,
+        361,
+        511,
+        324,
+        142,
+        362,
+        322,
+        425,
+        346,
+        178,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        501,
+        306,
+        132,
+        352,
+        317,
+        413,
+        344,
+        168,
+        348,
+        501,
+        306,
+        132,
+        352,
+        317,
+        413,
+        344,
+        168,
+        348
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 120,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

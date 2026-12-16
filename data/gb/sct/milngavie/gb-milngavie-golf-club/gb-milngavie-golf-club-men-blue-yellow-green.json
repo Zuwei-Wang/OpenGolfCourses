@@ -1,0 +1,174 @@
+{
+  "id": "gb-milngavie-golf-club-men-blue-yellow-green",
+  "name": "Milngavie — Men — Blue / Yellow / Green / Blue Winter",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    14,
+    10,
+    2,
+    18,
+    16,
+    4,
+    12,
+    8,
+    1,
+    15,
+    17,
+    3,
+    9,
+    7,
+    11,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        354,
+        154,
+        323,
+        443,
+        287,
+        119,
+        419,
+        325,
+        369,
+        349,
+        296,
+        171,
+        376,
+        338,
+        456,
+        192,
+        383,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        354,
+        154,
+        323,
+        443,
+        287,
+        119,
+        419,
+        325,
+        338,
+        338,
+        296,
+        171,
+        376,
+        338,
+        456,
+        192,
+        383,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        326,
+        154,
+        307,
+        419,
+        278,
+        108,
+        401,
+        317,
+        338,
+        312,
+        264,
+        168,
+        372,
+        319,
+        455,
+        171,
+        371,
+        256
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "blue-winter",
+      "name": "Blue Winter",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "gb-craigmillar-park-golf-club-women-18-holes",
+  "name": "Craigmillar Park – Women",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    15,
+    17,
+    7,
+    9,
+    5,
+    11,
+    1,
+    14,
+    18,
+    8,
+    12,
+    2,
+    16,
+    4,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "ladies-red",
+      "name": "Ladies Red",
+      "color": "red",
+      "yards": [
+        342,
+        247,
+        246,
+        397,
+        305,
+        267,
+        193,
+        286,
+        316,
+        346,
+        120,
+        399,
+        141,
+        469,
+        136,
+        355,
+        397,
+        350
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 128,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "ladies-white",
+      "name": "Ladies White",
+      "color": "white",
+      "yards": [
+        351,
+        269,
+        254,
+        465,
+        424,
+        284,
+        206,
+        297,
+        331,
+        351,
+        128,
+        411,
+        150,
+        505,
+        168,
+        402,
+        493,
+        362
+      ],
+      "ratings": []
+    },
+    {
+      "id": "ladies-yellow",
+      "name": "Ladies Yellow",
+      "color": "yellow",
+      "yards": [
+        348,
+        260,
+        252,
+        405,
+        416,
+        273,
+        200,
+        290,
+        323,
+        334,
+        120,
+        402,
+        140,
+        475,
+        158,
+        389,
+        475,
+        355
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 133,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

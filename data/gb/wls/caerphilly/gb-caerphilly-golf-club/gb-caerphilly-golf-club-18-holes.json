@@ -1,0 +1,157 @@
+{
+  "id": "gb-caerphilly-golf-club-18-holes",
+  "name": "18 Holes",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    4,
+    16,
+    12,
+    2,
+    10,
+    14,
+    18,
+    17,
+    3,
+    11,
+    15,
+    5,
+    9,
+    1,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 127,
+          "group": "men"
+        },
+        {
+          "courseRating": 71.3,
+          "slopeRating": 129,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 123,
+          "group": "men"
+        },
+        {
+          "courseRating": 69.7,
+          "slopeRating": 126,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.2,
+          "slopeRating": 117,
+          "group": "men"
+        },
+        {
+          "courseRating": 66.5,
+          "slopeRating": 117,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

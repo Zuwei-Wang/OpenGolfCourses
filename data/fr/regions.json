@@ -1,0 +1,382 @@
+{
+  "code": "fr",
+  "name": {
+    "en": "France",
+    "zh": "法国",
+    "ja": "フランス"
+  },
+  "regions": {
+    "01": {
+      "en": "Ain"
+    },
+    "02": {
+      "en": "Aisne"
+    },
+    "03": {
+      "en": "Allier"
+    },
+    "04": {
+      "en": "Alpes-de-Haute-Provence"
+    },
+    "05": {
+      "en": "Hautes-Alpes"
+    },
+    "06": {
+      "en": "Alpes-Maritimes"
+    },
+    "07": {
+      "en": "Ardèche"
+    },
+    "08": {
+      "en": "Ardennes"
+    },
+    "09": {
+      "en": "Ariège"
+    },
+    "10": {
+      "en": "Aube"
+    },
+    "11": {
+      "en": "Aude"
+    },
+    "12": {
+      "en": "Aveyron"
+    },
+    "13": {
+      "en": "Bouches-du-Rhône"
+    },
+    "14": {
+      "en": "Calvados"
+    },
+    "15": {
+      "en": "Cantal"
+    },
+    "16": {
+      "en": "Charente"
+    },
+    "17": {
+      "en": "Charente-Maritime"
+    },
+    "18": {
+      "en": "Cher"
+    },
+    "19": {
+      "en": "Corrèze"
+    },
+    "20r": {
+      "en": "Corse"
+    },
+    "21": {
+      "en": "Côte-d'Or"
+    },
+    "22": {
+      "en": "Côtes-d'Armor"
+    },
+    "23": {
+      "en": "Creuse"
+    },
+    "24": {
+      "en": "Dordogne"
+    },
+    "25": {
+      "en": "Doubs"
+    },
+    "26": {
+      "en": "Drôme"
+    },
+    "27": {
+      "en": "Eure"
+    },
+    "28": {
+      "en": "Eure-et-Loir"
+    },
+    "29": {
+      "en": "Finistère"
+    },
+    "2a": {
+      "en": "Corse-du-Sud"
+    },
+    "2b": {
+      "en": "Haute-Corse"
+    },
+    "30": {
+      "en": "Gard"
+    },
+    "31": {
+      "en": "Haute-Garonne"
+    },
+    "32": {
+      "en": "Gers"
+    },
+    "33": {
+      "en": "Gironde"
+    },
+    "34": {
+      "en": "Hérault"
+    },
+    "35": {
+      "en": "Ille-et-Vilaine"
+    },
+    "36": {
+      "en": "Indre"
+    },
+    "37": {
+      "en": "Indre-et-Loire"
+    },
+    "38": {
+      "en": "Isère"
+    },
+    "39": {
+      "en": "Jura"
+    },
+    "40": {
+      "en": "Landes"
+    },
+    "41": {
+      "en": "Loir-et-Cher"
+    },
+    "42": {
+      "en": "Loire"
+    },
+    "43": {
+      "en": "Haute-Loire"
+    },
+    "44": {
+      "en": "Loire-Atlantique"
+    },
+    "45": {
+      "en": "Loiret"
+    },
+    "46": {
+      "en": "Lot"
+    },
+    "47": {
+      "en": "Lot-et-Garonne"
+    },
+    "48": {
+      "en": "Lozère"
+    },
+    "49": {
+      "en": "Maine-et-Loire"
+    },
+    "50": {
+      "en": "Manche"
+    },
+    "51": {
+      "en": "Marne"
+    },
+    "52": {
+      "en": "Haute-Marne"
+    },
+    "53": {
+      "en": "Mayenne"
+    },
+    "54": {
+      "en": "Meurthe-et-Moselle"
+    },
+    "55": {
+      "en": "Meuse"
+    },
+    "56": {
+      "en": "Morbihan"
+    },
+    "57": {
+      "en": "Moselle"
+    },
+    "58": {
+      "en": "Nièvre"
+    },
+    "59": {
+      "en": "Nord"
+    },
+    "60": {
+      "en": "Oise"
+    },
+    "61": {
+      "en": "Orne"
+    },
+    "62": {
+      "en": "Pas-de-Calais"
+    },
+    "63": {
+      "en": "Puy-de-Dôme"
+    },
+    "64": {
+      "en": "Pyrénées-Atlantiques"
+    },
+    "65": {
+      "en": "Hautes-Pyrénées"
+    },
+    "66": {
+      "en": "Pyrénées-Orientales"
+    },
+    "67": {
+      "en": "Bas-Rhin"
+    },
+    "68": {
+      "en": "Haut-Rhin"
+    },
+    "69": {
+      "en": "Rhône"
+    },
+    "69m": {
+      "en": "Métropole de Lyon"
+    },
+    "6ae": {
+      "en": "Alsace"
+    },
+    "70": {
+      "en": "Haute-Saône"
+    },
+    "71": {
+      "en": "Saône-et-Loire"
+    },
+    "72": {
+      "en": "Sarthe"
+    },
+    "73": {
+      "en": "Savoie"
+    },
+    "74": {
+      "en": "Haute-Savoie"
+    },
+    "75c": {
+      "en": "Paris"
+    },
+    "76": {
+      "en": "Seine-Maritime"
+    },
+    "77": {
+      "en": "Seine-et-Marne"
+    },
+    "78": {
+      "en": "Yvelines"
+    },
+    "79": {
+      "en": "Deux-Sèvres"
+    },
+    "80": {
+      "en": "Somme"
+    },
+    "81": {
+      "en": "Tarn"
+    },
+    "82": {
+      "en": "Tarn-et-Garonne"
+    },
+    "83": {
+      "en": "Var"
+    },
+    "84": {
+      "en": "Vaucluse"
+    },
+    "85": {
+      "en": "Vendée"
+    },
+    "86": {
+      "en": "Vienne"
+    },
+    "87": {
+      "en": "Haute-Vienne"
+    },
+    "88": {
+      "en": "Vosges"
+    },
+    "89": {
+      "en": "Yonne"
+    },
+    "90": {
+      "en": "Territoire de Belfort"
+    },
+    "91": {
+      "en": "Essonne"
+    },
+    "92": {
+      "en": "Hauts-de-Seine"
+    },
+    "93": {
+      "en": "Seine-Saint-Denis"
+    },
+    "94": {
+      "en": "Val-de-Marne"
+    },
+    "95": {
+      "en": "Val-d'Oise"
+    },
+    "971": {
+      "en": "Guadeloupe"
+    },
+    "972": {
+      "en": "Martinique"
+    },
+    "973": {
+      "en": "Guyane (française)"
+    },
+    "974": {
+      "en": "La Réunion"
+    },
+    "976": {
+      "en": "Mayotte"
+    },
+    "ara": {
+      "en": "Auvergne-Rhône-Alpes"
+    },
+    "bfc": {
+      "en": "Bourgogne-Franche-Comté"
+    },
+    "bl": {
+      "en": "Saint-Barthélemy"
+    },
+    "bre": {
+      "en": "Bretagne"
+    },
+    "cp": {
+      "en": "Clipperton"
+    },
+    "cvl": {
+      "en": "Centre-Val de Loire"
+    },
+    "ges": {
+      "en": "Grand-Est"
+    },
+    "hdf": {
+      "en": "Hauts-de-France"
+    },
+    "idf": {
+      "en": "Île-de-France"
+    },
+    "mf": {
+      "en": "Saint-Martin"
+    },
+    "naq": {
+      "en": "Nouvelle-Aquitaine"
+    },
+    "nc": {
+      "en": "Nouvelle-Calédonie"
+    },
+    "nor": {
+      "en": "Normandie"
+    },
+    "occ": {
+      "en": "Occitanie"
+    },
+    "pac": {
+      "en": "Provence-Alpes-Côte-d’Azur"
+    },
+    "pdl": {
+      "en": "Pays-de-la-Loire"
+    },
+    "pf": {
+      "en": "Polynésie française"
+    },
+    "pm": {
+      "en": "Saint-Pierre-et-Miquelon"
+    },
+    "tf": {
+      "en": "Terres australes françaises"
+    },
+    "wf": {
+      "en": "Wallis-et-Futuna"
+    }
+  }
+}

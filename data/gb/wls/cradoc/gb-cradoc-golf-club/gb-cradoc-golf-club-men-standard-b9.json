@@ -1,0 +1,99 @@
+{
+  "id": "gb-cradoc-golf-club-men-standard-b9",
+  "name": "Men Standard B9",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    6,
+    2,
+    9,
+    3,
+    1,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35,
+          "slopeRating": 128,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.4,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "winter-b9",
+      "name": "Winter B9",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.3,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

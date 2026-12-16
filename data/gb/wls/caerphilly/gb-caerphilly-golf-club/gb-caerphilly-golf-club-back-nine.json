@@ -1,0 +1,115 @@
+{
+  "id": "gb-caerphilly-golf-club-back-nine",
+  "name": "Back Nine",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    2,
+    6,
+    8,
+    3,
+    5,
+    1,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.2,
+          "slopeRating": 125,
+          "group": "men"
+        },
+        {
+          "courseRating": 36.3,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.7,
+          "slopeRating": 122,
+          "group": "men"
+        },
+        {
+          "courseRating": 35.5,
+          "slopeRating": 124,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red-b9",
+      "name": "Red B9",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.5,
+          "slopeRating": 116,
+          "group": "men"
+        },
+        {
+          "courseRating": 34.3,
+          "slopeRating": 109,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

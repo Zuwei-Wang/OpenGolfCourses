@@ -1,0 +1,57 @@
+{
+  "id": "gb-cardiff-golf-club-blue-front-nine",
+  "name": "Blue Front Nine",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    6,
+    4,
+    1,
+    7,
+    3,
+    9,
+    5,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue-f9",
+      "name": "Blue F9",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 28.7,
+          "slopeRating": 104,
+          "group": "men"
+        },
+        {
+          "courseRating": 29.9,
+          "slopeRating": 102,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

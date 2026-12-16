@@ -1,0 +1,189 @@
+{
+  "id": "gb-wakefield-standard",
+  "name": "gb-wakefield-standard",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    18,
+    16,
+    2,
+    8,
+    14,
+    10,
+    4,
+    6,
+    7,
+    1,
+    17,
+    15,
+    3,
+    5,
+    13,
+    9,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        324,
+        147,
+        332,
+        392,
+        499,
+        350,
+        216,
+        556,
+        418,
+        405,
+        532,
+        302,
+        332,
+        414,
+        372,
+        173,
+        425,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        304,
+        134,
+        320,
+        386,
+        478,
+        329,
+        192,
+        545,
+        411,
+        373,
+        517,
+        293,
+        322,
+        383,
+        343,
+        161,
+        382,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 126,
+          "group": "men"
+        },
+        {
+          "courseRating": 76.5,
+          "slopeRating": 135,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        280,
+        130,
+        277,
+        360,
+        426,
+        281,
+        172,
+        510,
+        328,
+        354,
+        449,
+        278,
+        293,
+        349,
+        284,
+        109,
+        329,
+        351
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 120,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.6,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        294,
+        144,
+        300,
+        373,
+        467,
+        319,
+        179,
+        527,
+        390,
+        355,
+        476,
+        276,
+        311,
+        375,
+        333,
+        148,
+        394,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 125,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.8,
+          "slopeRating": 136,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

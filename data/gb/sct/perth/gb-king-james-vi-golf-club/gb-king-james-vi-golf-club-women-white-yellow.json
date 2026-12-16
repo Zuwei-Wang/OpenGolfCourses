@@ -1,0 +1,110 @@
+{
+  "id": "gb-king-james-vi-golf-club-women-white-yellow",
+  "name": "King James VI – Women – White / Yellow",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    7,
+    3,
+    15,
+    5,
+    17,
+    1,
+    11,
+    4,
+    10,
+    6,
+    14,
+    8,
+    18,
+    2,
+    16,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        348,
+        193,
+        474,
+        177,
+        320,
+        312,
+        529,
+        433,
+        342,
+        368,
+        270,
+        168,
+        360,
+        270,
+        494,
+        173,
+        430
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.8,
+          "slopeRating": 132,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        333,
+        338,
+        184,
+        463,
+        165,
+        307,
+        298,
+        519,
+        420,
+        331,
+        362,
+        266,
+        159,
+        305,
+        238,
+        399,
+        158,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 128,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

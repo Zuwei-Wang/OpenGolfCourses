@@ -1,0 +1,76 @@
+{
+  "id": "gb-cilgwyn-golf-club-white-and-yellow-back-nine",
+  "name": "White and Yellow Back Nine",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    1,
+    9,
+    2,
+    7,
+    5,
+    8,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.1,
+          "slopeRating": 118,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.8,
+          "slopeRating": 118,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

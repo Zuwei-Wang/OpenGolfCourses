@@ -1,0 +1,152 @@
+{
+  "id": "gb-borth-ynyslas-golf-club-white-and-yellow",
+  "name": "White and Yellow",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    5,
+    13,
+    9,
+    7,
+    17,
+    3,
+    15,
+    2,
+    16,
+    10,
+    4,
+    6,
+    18,
+    8,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.7,
+          "slopeRating": 130,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69,
+          "slopeRating": 125,
+          "group": "men"
+        },
+        {
+          "courseRating": 73.6,
+          "slopeRating": 125,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "winter-yellow",
+      "name": "Winter Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 122,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

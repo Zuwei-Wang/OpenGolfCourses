@@ -1,0 +1,100 @@
+{
+  "id": "gb-cwmrhydneuadd-golf-course-back-nine",
+  "name": "Back Nine",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    9,
+    2,
+    8,
+    4,
+    1,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.7,
+          "slopeRating": 113,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.3,
+          "slopeRating": 109,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.3,
+          "slopeRating": 108,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

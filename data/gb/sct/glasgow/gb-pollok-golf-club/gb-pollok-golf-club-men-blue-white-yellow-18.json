@@ -1,0 +1,142 @@
+{
+  "id": "gb-pollok-golf-club-men-blue-white-yellow-18",
+  "name": "Pollok — Men Blue / White / Yellow — 18 holes",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    3,
+    11,
+    5,
+    17,
+    9,
+    13,
+    1,
+    4,
+    12,
+    16,
+    8,
+    2,
+    14,
+    18,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        382,
+        328,
+        375,
+        397,
+        369,
+        167,
+        500,
+        383,
+        427,
+        422,
+        387,
+        190,
+        352,
+        404,
+        506,
+        328,
+        175,
+        428
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 130,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        382,
+        328,
+        375,
+        377,
+        369,
+        167,
+        500,
+        383,
+        427,
+        387,
+        387,
+        163,
+        352,
+        404,
+        491,
+        328,
+        173,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        366,
+        320,
+        346,
+        328,
+        357,
+        136,
+        479,
+        350,
+        421,
+        359,
+        373,
+        150,
+        327,
+        371,
+        475,
+        317,
+        162,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

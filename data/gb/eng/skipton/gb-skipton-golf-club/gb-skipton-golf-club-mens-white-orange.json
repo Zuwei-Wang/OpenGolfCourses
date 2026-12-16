@@ -1,0 +1,110 @@
+{
+  "id": "gb-skipton-golf-club-mens-white-orange",
+  "name": "Men’s White / Orange",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    2,
+    16,
+    6,
+    8,
+    12,
+    10,
+    18,
+    4,
+    13,
+    5,
+    17,
+    15,
+    7,
+    3,
+    11,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        480,
+        407,
+        360,
+        406,
+        437,
+        187,
+        341,
+        501,
+        362,
+        379,
+        428,
+        137,
+        400,
+        369,
+        346,
+        194,
+        433,
+        340
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 135,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        463,
+        382,
+        341,
+        398,
+        422,
+        175,
+        331,
+        488,
+        354,
+        362,
+        411,
+        133,
+        359,
+        363,
+        337,
+        186,
+        396,
+        252
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 127,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

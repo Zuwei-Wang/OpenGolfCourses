@@ -1,0 +1,110 @@
+{
+  "id": "gb-the-manor-drighlington-championship-white-yellow",
+  "name": "Championship · White / Yellow",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    1,
+    7,
+    9,
+    17,
+    13,
+    3,
+    5,
+    10,
+    8,
+    16,
+    12,
+    6,
+    4,
+    14,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        399,
+        374,
+        414,
+        405,
+        213,
+        486,
+        156,
+        429,
+        534,
+        344,
+        217,
+        260,
+        170,
+        391,
+        429,
+        502,
+        398,
+        286
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        377,
+        339,
+        392,
+        384,
+        185,
+        464,
+        141,
+        383,
+        518,
+        327,
+        204,
+        242,
+        156,
+        361,
+        392,
+        483,
+        379,
+        270
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

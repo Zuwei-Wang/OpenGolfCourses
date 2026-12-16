@@ -1,0 +1,142 @@
+{
+  "id": "gb-woodbridge-golf-club-heath-ladies",
+  "name": "Heath - Ladies",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    1,
+    11,
+    7,
+    3,
+    17,
+    5,
+    15,
+    8,
+    2,
+    16,
+    12,
+    14,
+    18,
+    6,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "GREEN",
+      "color": "green",
+      "yards": [
+        339,
+        316,
+        483,
+        305,
+        363,
+        382,
+        144,
+        501,
+        184,
+        419,
+        369,
+        177,
+        304,
+        422,
+        169,
+        438,
+        395,
+        348
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.2,
+          "slopeRating": 138,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "SILVER",
+      "color": "silver",
+      "yards": [
+        321,
+        300,
+        470,
+        275,
+        349,
+        365,
+        127,
+        426,
+        155,
+        410,
+        361,
+        159,
+        287,
+        413,
+        140,
+        424,
+        378,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 135,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "BLUE",
+      "color": "blue",
+      "yards": [
+        316,
+        295,
+        465,
+        231,
+        340,
+        298,
+        120,
+        423,
+        149,
+        352,
+        302,
+        155,
+        258,
+        392,
+        139,
+        416,
+        313,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 124,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

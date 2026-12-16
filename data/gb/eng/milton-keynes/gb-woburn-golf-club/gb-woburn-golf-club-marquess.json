@@ -1,0 +1,142 @@
+{
+  "id": "gb-woburn-golf-club-marquess",
+  "name": "Marquess",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    13,
+    2,
+    10,
+    11,
+    18,
+    14,
+    16,
+    4,
+    9,
+    7,
+    15,
+    1,
+    5,
+    6,
+    3,
+    17,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue Tees",
+      "color": "blue",
+      "yards": [
+        395,
+        506,
+        473,
+        425,
+        415,
+        159,
+        542,
+        188,
+        473,
+        374,
+        579,
+        343,
+        467,
+        219,
+        575,
+        450,
+        176,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 137,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White Tees",
+      "color": "white",
+      "yards": [
+        377,
+        481,
+        449,
+        395,
+        390,
+        156,
+        512,
+        166,
+        441,
+        353,
+        548,
+        303,
+        432,
+        215,
+        558,
+        408,
+        167,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 133,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow Tees",
+      "color": "yellow",
+      "yards": [
+        346,
+        439,
+        420,
+        381,
+        357,
+        143,
+        483,
+        141,
+        427,
+        341,
+        512,
+        270,
+        422,
+        196,
+        532,
+        382,
+        155,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

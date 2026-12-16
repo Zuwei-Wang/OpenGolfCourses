@@ -1,0 +1,142 @@
+{
+  "id": "gb-kemnay-golf-club-championship-men",
+  "name": "Championship – Men",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    17,
+    13,
+    7,
+    15,
+    1,
+    11,
+    3,
+    14,
+    10,
+    4,
+    16,
+    8,
+    18,
+    6,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        347,
+        505,
+        179,
+        377,
+        383,
+        194,
+        477,
+        574,
+        384,
+        161,
+        485,
+        317,
+        339,
+        205,
+        493,
+        428,
+        417,
+        198
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 132,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        505,
+        179,
+        377,
+        383,
+        177,
+        477,
+        532,
+        366,
+        161,
+        475,
+        304,
+        325,
+        205,
+        493,
+        422,
+        417,
+        177
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 131,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        323,
+        500,
+        158,
+        358,
+        373,
+        165,
+        469,
+        493,
+        338,
+        152,
+        465,
+        279,
+        317,
+        188,
+        482,
+        404,
+        351,
+        156
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 128,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gb-lundin-ladies-golf-club-white-men-red-9",
+  "name": "Lundin Ladies — White / Men Red — 9 Holes",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        262,
+        347,
+        271,
+        284,
+        163,
+        185,
+        253,
+        175
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.3,
+          "slopeRating": 114,
+          "group": "women"
+        },
+        {
+          "courseRating": 31.2,
+          "slopeRating": 99,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red Tees",
+      "color": "red",
+      "yards": [
+        333,
+        267,
+        357,
+        291,
+        310,
+        144,
+        239,
+        261,
+        182
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 31.6,
+          "slopeRating": 100,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

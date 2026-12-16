@@ -1,0 +1,94 @@
+{
+  "id": "gb-huddersfield-golf-club-summer-red",
+  "name": "Summer - Red (W)",
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    15,
+    13,
+    1,
+    9,
+    5,
+    17,
+    3,
+    16,
+    14,
+    6,
+    18,
+    2,
+    10,
+    4,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        465,
+        258,
+        488,
+        129,
+        424,
+        289,
+        356,
+        124,
+        403,
+        244,
+        149,
+        404,
+        143,
+        426,
+        282,
+        374,
+        144,
+        469
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 138,
+          "group": "women"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 37.8,
+          "slopeRating": 138,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "front9",
+          "group": "women"
+        },
+        {
+          "courseRating": 35.9,
+          "slopeRating": 137,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "back9",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "gb-anglesey-golf-club-black-white",
+  "name": "Black / White",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    4,
+    14,
+    12,
+    18,
+    16,
+    2,
+    6,
+    7,
+    9,
+    13,
+    11,
+    1,
+    5,
+    17,
+    15,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 120,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 114,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "gb-huddersfield-golf-club-winter-yellow",
+  "name": "Winter - Yellow (M)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    17,
+    13,
+    1,
+    7,
+    15,
+    11,
+    3,
+    16,
+    12,
+    6,
+    8,
+    2,
+    14,
+    4,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        465,
+        321,
+        494,
+        166,
+        512,
+        350,
+        361,
+        132,
+        442,
+        276,
+        160,
+        480,
+        153,
+        323,
+        126,
+        432,
+        178,
+        479
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 135,
+          "group": "men"
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.4,
+          "slopeRating": 140,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "front9",
+          "group": "men"
+        },
+        {
+          "courseRating": 33.1,
+          "slopeRating": 130,
+          "source": "https://www.huddersfield-golf.co.uk/course_card",
+          "segment": "back9",
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "gb-filey-golf-club-academy-9-red",
+  "name": "Academy Course - 9 holes - Red",
+  "pars": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    9,
+    7,
+    3,
+    6,
+    4,
+    5,
+    8,
+    1
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        92,
+        106,
+        254,
+        211,
+        250,
+        113,
+        292,
+        182,
+        149
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 29.7,
+          "slopeRating": 96,
+          "source": "https://www.fileygolfclub.com/wp-content/uploads/2025/04/9-hole-card.pdf"
+        }
+      ]
+    }
+  ]
+}

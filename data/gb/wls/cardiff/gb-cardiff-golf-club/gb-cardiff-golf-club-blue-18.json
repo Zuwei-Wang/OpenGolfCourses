@@ -1,0 +1,83 @@
+{
+  "id": "gb-cardiff-golf-club-blue-18",
+  "name": "Blue 18",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    7,
+    1,
+    13,
+    5,
+    17,
+    9,
+    15,
+    2,
+    10,
+    16,
+    8,
+    12,
+    6,
+    18,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 57.4,
+          "slopeRating": 101,
+          "group": "men"
+        },
+        {
+          "courseRating": 59.6,
+          "slopeRating": 105,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

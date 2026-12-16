@@ -1,0 +1,76 @@
+{
+  "id": "gb-cilgwyn-golf-club-white-and-yellow-front-nine",
+  "name": "White and Yellow Front Nine",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    4,
+    9,
+    2,
+    5,
+    6,
+    8,
+    7,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white-f9",
+      "name": "White F9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.5,
+          "slopeRating": 119,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-f9",
+      "name": "Yellow F9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.9,
+          "slopeRating": 118,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

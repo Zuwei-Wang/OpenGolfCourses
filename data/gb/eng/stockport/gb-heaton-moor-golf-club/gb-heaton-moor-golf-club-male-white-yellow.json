@@ -1,0 +1,110 @@
+{
+  "id": "gb-heaton-moor-golf-club-male-white-yellow",
+  "name": "Heaton Moor Golf Club – Male White / Yellow",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    14,
+    1,
+    10,
+    8,
+    5,
+    17,
+    4,
+    16,
+    18,
+    13,
+    2,
+    9,
+    3,
+    7,
+    11,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        259,
+        160,
+        431,
+        170,
+        344,
+        362,
+        288,
+        406,
+        315,
+        126,
+        320,
+        437,
+        513,
+        418,
+        348,
+        161,
+        502,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        242,
+        153,
+        378,
+        162,
+        326,
+        353,
+        271,
+        386,
+        315,
+        126,
+        320,
+        424,
+        492,
+        411,
+        339,
+        154,
+        466,
+        313
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

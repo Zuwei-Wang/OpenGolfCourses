@@ -1,0 +1,76 @@
+{
+  "id": "gb-baron-hill-golf-club-men-front",
+  "name": "Men's Front Nine",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    2,
+    1,
+    6,
+    5,
+    9,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-9",
+      "name": "White 9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.7,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-9",
+      "name": "Yellow 9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.9,
+          "slopeRating": 113,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

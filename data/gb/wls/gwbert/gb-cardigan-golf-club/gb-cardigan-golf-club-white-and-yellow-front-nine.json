@@ -1,0 +1,86 @@
+{
+  "id": "gb-cardigan-golf-club-white-and-yellow-front-nine",
+  "name": "White and Yellow Front Nine",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    3,
+    8,
+    1,
+    7,
+    9,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white-f9",
+      "name": "White F9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.9,
+          "slopeRating": 123,
+          "group": "men"
+        },
+        {
+          "courseRating": 38.9,
+          "slopeRating": 133,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow-f9",
+      "name": "Yellow F9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.4,
+          "slopeRating": 121,
+          "group": "men"
+        },
+        {
+          "courseRating": 38.3,
+          "slopeRating": 131,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

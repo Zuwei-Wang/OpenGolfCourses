@@ -1,0 +1,110 @@
+{
+  "id": "gb-deeside-golf-club-haughton-women-red-blue",
+  "name": "Haughton – Women Red / Blue",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    7,
+    1,
+    13,
+    11,
+    15,
+    5,
+    9,
+    8,
+    4,
+    14,
+    2,
+    12,
+    10,
+    18,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        136,
+        370,
+        494,
+        364,
+        149,
+        447,
+        402,
+        322,
+        292,
+        344,
+        358,
+        143,
+        485,
+        133,
+        345,
+        128,
+        268,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 129,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        133,
+        344,
+        447,
+        340,
+        128,
+        447,
+        396,
+        299,
+        265,
+        335,
+        330,
+        120,
+        482,
+        129,
+        345,
+        128,
+        262,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 125,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

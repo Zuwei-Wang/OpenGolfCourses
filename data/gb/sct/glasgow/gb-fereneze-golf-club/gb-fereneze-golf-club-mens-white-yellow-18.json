@@ -1,0 +1,110 @@
+{
+  "id": "gb-fereneze-golf-club-mens-white-yellow-18",
+  "name": "Fereneze — Men — White / Yellow — 18 holes",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    1,
+    7,
+    9,
+    3,
+    17,
+    5,
+    15,
+    4,
+    16,
+    8,
+    6,
+    14,
+    2,
+    18,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        276,
+        147,
+        514,
+        168,
+        312,
+        494,
+        151,
+        494,
+        308,
+        376,
+        326,
+        349,
+        370,
+        183,
+        471,
+        295,
+        307,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        270,
+        140,
+        469,
+        157,
+        279,
+        484,
+        148,
+        468,
+        302,
+        373,
+        320,
+        337,
+        346,
+        162,
+        456,
+        281,
+        307,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 123,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}
