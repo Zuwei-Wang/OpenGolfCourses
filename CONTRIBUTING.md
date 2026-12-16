@@ -4,7 +4,7 @@
 
 ## Help complete a scorecard
 
-1. Search by club or city, or select a country, region and city. Select **Needs data only** to find clubs with a gap on any recorded route or tee.
+1. Search by club or city, or use **Filters** to select a country, region and city. Select **Needs data only** to find clubs with a gap on any recorded route or tee.
 2. Select the exact route and tee. **Add missing data** carries the identifiers and missing fields into your draft. Use **Suggest a correction** for a complete card, or **Contribute** to add a club.
 3. State the hole number, old and new values where applicable, units, rating group and date. Include a public club or association link. A single verified fact helps.
 4. Review the draft and continue to GitHub. Check the prefilled text before submitting a public issue. For long drafts, copy the preview into GitHub. You can also save the draft locally. Do not include player information, private links, scans or copied scorecards.

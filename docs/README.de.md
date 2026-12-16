@@ -1,6 +1,6 @@
 # Open Golf Courses · Kurzanleitung
 
-Suche im [Verzeichnis](https://opengolfcourses.airelane.com) nach einem Golfplatz oder einer Stadt. Wähle unter „Karte & Umgebung“ einen Punkt oder gib deinen Standort frei. Entfernungen sind Luftlinien. Positionen anhand der Postleitzahl sind Näherungswerte.
+Suche im [Verzeichnis](https://opengolfcourses.airelane.com) nach einem Golfplatz oder einer Stadt. Wähle auf der Karte einen Punkt oder gib deinen Standort frei. Entfernungen sind Luftlinien. Positionen anhand der Postleitzahl sind Näherungswerte.
 
 Wähle eine Platzvariante und einen Abschlag für die Scorekarte. Für einen Abschlag kann es mehrere Bewertungen geben. Wähle die Gruppe und öffne die .swingcourse-Datei in SwingPlus. Reguläre Downloads enthalten nur vollständig erfasste und bewertete Abschläge. Das [Entwicklerpaket](../DEVELOPERS.md) enthält auch unvollständige Einträge.
 

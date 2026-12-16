@@ -154,7 +154,7 @@ if __name__ == "__main__":
     if SITE.exists():
         shutil.rmtree(SITE)
     OUT.mkdir(parents=True)
-    for name in ("style.css", "links.png", "app.js", "contribute.js",
+    for name in ("style.css", "dumbarnie.jpg", "app.js", "contribute.js",
                  "validate.js", "locales.js", "coverage.js", "tees.js", "explore.js", "downloads.js"):
         shutil.copyfile(name, SITE / name)
     shutil.copytree("flags", SITE / "flags")

@@ -12,7 +12,7 @@ You may share and adapt the licensed material, including commercially. Give appr
 
 - This license does not create exclusive rights over unprotected individual facts. Rights in third-party scorecards, websites, logos, images and other source materials remain with their respective holders. Links provide provenance. No third-party license is granted by this project.
 - The geographic registries (`data/*/regions.json`) and derived geographic labels include [iso-codes](https://salsa.debian.org/iso-codes-team/iso-codes) via [pycountry](https://github.com/pycountry/pycountry) and [ICU/CLDR](https://www.unicode.org/license.txt) display names. Their upstream notices and terms apply separately.
-- The [MIT license](LICENSE) covers original project software. [Flag icons](flags/LICENSE) retain their own notice. The landscape illustration is outside these grants.
+- The [MIT license](LICENSE) covers original project software. [Flag icons](flags/LICENSE) retain their own notice. The landscape illustration is outside these grants. The directory photograph [10th fairway at the Dumbarnie Links course](https://www.geograph.org.uk/photo/6630268) © Richard Law / Geograph is displayed with a responsive crop under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 
 Records can be incomplete or outdated. Consult the listed sources and confirm the current card with the club.
 

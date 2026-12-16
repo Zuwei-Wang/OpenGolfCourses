@@ -1,9 +1,7 @@
 const $=s=>document.querySelector(s)
 const field=$('input'), modal=$('dialog'), article=$('article')
 const pending=$('#pending')
-const flags=new Set('au ca cn de es fr gb ie jp kr nz us'.split(' '))
 const exportsById=new Map(courses.map(c=>[validateCourse(c).id,c]))
-const exportClubs=new Set(courses.map(c=>c.clubId)).size
 const routeCount=directory.reduce((n,c)=>n+c.routes.length,0)
 const cityKey=c=>[c.code,c.region,c.cityId].join('/')
 const local=c=>[place(c.city),place(c.area),region(c.code)].join(' · ')
@@ -14,148 +12,154 @@ for(const c of directory){
  c.search=[c.code,...Object.values(c.country),...Object.values(c.city),...Object.values(c.area),
   c.name,c.address,c.district,...c.routes.flatMap(r=>[r.name,...r.tees.map(tee=>tee.name)])].join(' ').toLowerCase()
 }
-const modes={map:['clubs'],clubs:['clubs'],countries:['countries','areas','cities','clubs']}
-let mode='countries', path=[], limit=24
+let limit=24
+const geography=['country','area','town']
+function places(){
+ let choices=directory
+ const collator=new Intl.Collator(locale)
+ for(const id of geography){
+  const picker=$('#'+id), previous=picker.value
+  const key=c=>id==='country'?c.code:id==='area'?c.code+'/'+c.region:cityKey(c)
+  const label=c=>id==='country'?region(c.code):id==='area'?place(c.area):place(c.city)
+  const entries=new Map(choices.map(c=>[key(c),label(c)]))
+  const sorted=[...entries].sort((a,b)=>collator.compare(a[1],b[1]))
+  picker.replaceChildren(new Option(t(id),''),...sorted.map(([v,name])=>new Option(name,v)))
+  picker.setAttribute('aria-label',t(id))
+  if(entries.has(previous))picker.value=previous
+  if(picker.value)choices=choices.filter(c=>key(c)===picker.value)
+ }
+}
 function render(){
  document.documentElement.lang=locale
  $('#language').value=locale
  $('#language').setAttribute('aria-label',t('language'))
- for(const id of ['browse','download','intro']) $('#'+id).textContent=t(id)
+ for(const id of ['download','reset','here'])$('#'+id).textContent=t(id)
  $('#about').textContent=t('contribute')
- $('h1').innerHTML=t('title')
+ $('h1').textContent=t('directory')
+ $('#filterToggle').textContent=t('filters')
+ $('#expand').textContent=t($('#list').classList.contains('expanded')?'viewMap':'viewList')
+ $('#mapDetails summary').textContent=t('mapInfo')
  field.placeholder=t('placeholder')
  field.setAttribute('aria-label',field.placeholder)
- $('#submit').textContent=t('search')
- $('#quick').textContent=t('try')
- const cities=new Map()
- for(const c of directory){
-  const name=place(c.city)
-  cities.set(name,(cities.get(name)||0)+1)
- }
- for(const [name] of [...cities].sort((a,b)=>b[1]-a[1]).slice(0,3)){
-  const b=document.createElement('button')
-  b.textContent=name
-  b.onclick=()=>{field.value=name;search()}
-  $('#quick').append(b)
- }
+ $('#submit').setAttribute('aria-label',t('search'))
  $('#note').textContent=t('preview').replace('{clubs}',directory.length).replace('{routes}',routeCount)
  $('.close').setAttribute('aria-label',t('close'))
- $('#filters label span').textContent=t('pendingOnly')
- for(const b of document.querySelectorAll('[data-mode]')) b.textContent=t(b.dataset.mode)
+ $('#pending + span').textContent=t('pendingOnly')
+ $('#without + span').textContent=t('unmapped')
  $('#dev').textContent=t('pack')+' ↗'
  $('#license').textContent=t('license')
- list()
+ places()
+ list(false)
 }
-function key(c,level){
- return {countries:c.code,areas:c.region,cities:cityKey(c),clubs:c.id}[level]
-}
-function label(c,level){
- return {countries:region(c.code),areas:place(c.area),cities:place(c.city),clubs:c.name}[level]
-}
-function list(){
+function list(refit=true){
  const q=field.value.trim().toLowerCase()
- const levels=modes[mode], level=levels[path.length]
- const groups=new Map()
  const matching=directory.filter(c=>{
-  if(!path.every((parent,i)=>key(c,levels[i])===key(parent,levels[i]))) return false
-  if(pending.checked&&!c.missing.length) return false
+  if($('#country').value&&c.code!==$('#country').value)return false
+  if($('#area').value&&c.code+'/'+c.region!==$('#area').value)return false
+  if($('#town').value&&cityKey(c)!==$('#town').value)return false
+  if(pending.checked&&!c.missing.length)return false
+  if($('#without').checked&&c.mapPoint)return false
   return !q||c.search.includes(q)||region(c.code).toLowerCase().includes(q)
  })
- for(const c of mapRows(matching)){
-  const id=key(c,level)
-  if(!groups.has(id)) groups.set(id,[])
-  groups.get(id).push(c)
- }
- const heading=path.length?label(path.at(-1),levels[path.length-1]):
-  mode==='map'?t('map'):mode==='clubs'&&!q?t('clubs'):t('courses')
- $('h2').textContent=heading+' ('+(level==='countries'?matching.length:groups.size)+')'
- $('#more').hidden=!q&&!path.length&&mode!=='clubs'
- $('#more').textContent=t('back')
- for(const b of document.querySelectorAll('[data-mode]')) b.setAttribute('aria-pressed',b.dataset.mode===mode)
- $('#items').className=level==='clubs'?'results':''
- $('#items').replaceChildren()
- if(!groups.size) $('#items').textContent=t('empty')
+ const visible=mapRows(matching,refit)
  const collator=new Intl.Collator(locale)
- const visible=[...groups.values()].sort(([a],[b])=>(distances.get(a.id)-distances.get(b.id))||collator.compare(label(a,level),label(b,level)))
- for(const group of visible.slice(0,limit)){
-  const c=group[0], n=group.length
+ visible.sort((a,b)=>(distances.get(a.id)-distances.get(b.id))||collator.compare(a.name,b.name))
+ $('h2').textContent=format(visible.length===1?'oneCourse':'manyCourses',visible.length)
+ const unmapped=visible.filter(c=>!c.mapPoint).length
+ $('#coverage').textContent=unmapped?t('unmapped')+' · '+unmapped:''
+ const filtered=pending.checked||$('#precise').checked||$('#without').checked||geography.some(k=>$('#'+k).value)
+ $('#filterToggle').classList.toggle('active',filtered)
+ $('#list').classList.toggle('focused',!!(q||filtered||origin||areaBounds))
+ $('#items').replaceChildren()
+ if(!visible.length)$('#items').textContent=t('empty')
+ for(const c of visible.slice(0,limit)){
   const b=document.createElement('button')
-  if(level==='countries'&&flags.has(c.code)){
-   const img=document.createElement('img')
-   img.alt=''
-   img.src='flags/'+c.code+'.svg'
-   b.append(img)
-  }
   const title=document.createElement('span'), sub=document.createElement('small')
-  title.textContent=label(c,level)
-  sub.textContent=level==='clubs'?local(c)+' · '+format(c.routes.length===1?'oneRoute':'routes',c.routes.length):
-   (level==='cities'?place(c.area)+' · '+region(c.code)+' · ':'')+format(n===1?'oneCourse':'manyCourses',n)
-  if(mode==='map'){
-   const km=distances.get(c.id)
-   sub.textContent=(km!=null?km.toLocaleString(locale,{minimumFractionDigits:1,maximumFractionDigits:1})+' km · ':'')+t(c.mapPoint.precision==='club'?'exact':'approx')+' · '+place(c.city)
-  }
+  title.textContent=c.name
+  const km=distances.get(c.id), approx=c.mapPoint?.precision==='postcode'
+  const distance=km==null?'':(approx?'≈ ':'')+km.toLocaleString(locale,{maximumFractionDigits:approx?0:1})+' km · '
+  sub.textContent=distance+place(c.city)+' · '+place(c.area)+' · '+format(c.routes.length===1?'oneRoute':'routes',c.routes.length)
   title.append(sub)
   const status=document.createElement('small')
-  const needs=group.filter(item=>item.missing.length).length
-  status.className=needs?'incomplete':'complete'
-  status.textContent=needs?(level==='clubs'?t('pending')+' · '+gaps(c.missing):format('needCount',needs)):t('complete')
+  status.className=c.missing.length?'incomplete':'complete'
+  status.textContent=[c.missing.length?t('pending'):t('complete'),!c.mapPoint?t('unmapped'):approx?t('approx'):''].filter(Boolean).join(' · ')
+  status.title=gaps(c.missing)
+  if(c.missing.length)b.setAttribute('aria-label',[c.name,sub.textContent,t('pending'),status.title].join(' · '))
   title.append(status)
   b.append(title)
+  b.onmouseenter=b.onfocus=()=>highlight(c,true)
+  b.onmouseleave=b.onblur=()=>highlight(c,false)
   b.onclick=()=>{
-   if(level==='clubs'){
-    const match=c.routes.findIndex(r=>q&&r.name.toLowerCase().includes(q))
-    const gap=c.routes.findIndex(r=>coverage([r]).length)
-    return detail(c,match>=0?match:pending.checked&&gap>=0?gap:0)
-   }
-   path.push(c)
-   show()
+   const match=c.routes.findIndex(r=>q&&r.name.toLowerCase().includes(q))
+   const gap=c.routes.findIndex(r=>coverage([r]).length)
+   detail(c,match>=0?match:pending.checked&&gap>=0?gap:0)
   }
   $('#items').append(b)
  }
- $('#next').hidden=groups.size<=limit
- $('#next').textContent=format('loadMore',Math.min(24,groups.size-limit))
+ $('#next').hidden=visible.length<=limit
+ $('#next').textContent=format('loadMore',Math.min(24,visible.length-limit))
 }
-function show(){
+function refresh(){
+ clearTimeout(searchTimer)
  limit=24
+ $('#list').scrollTop=0
  list()
- $('h2').focus({preventScroll:true})
- $('#list').scrollIntoView()
 }
-function search(){if(mode!=='map')mode='clubs';path=[];show()}
-function browse(next){
- mode=next
- path=[]
- if(next!=='map')field.value=''
- show()
+function resetFilters(){
+ for(const id of geography)$('#'+id).value=''
+ for(const id of ['precise','pending','without'])$('#'+id).checked=false
+ places()
 }
-for(const b of document.querySelectorAll('[data-mode]')) b.onclick=()=>browse(b.dataset.mode)
-pending.onchange=()=>{limit=24;list()}
-$('#more').onclick=()=>{
- if(path.length)path.pop()
- else if(mode==='clubs')return browse('countries')
- else field.value=''
- show()
+for(const id of geography)$('#'+id).onchange=()=>{
+ for(const child of geography.slice(geography.indexOf(id)+1))$('#'+child).value=''
+ places()
+ refresh()
+}
+$('#filterToggle').onclick=()=>{
+ $('#filters').hidden=!$('#filters').hidden
+ $('#filterToggle').setAttribute('aria-expanded',String(!$('#filters').hidden))
+ if(!$('#filters').hidden&&matchMedia('(max-width:800px)').matches)expand(true)
+}
+pending.onchange=refresh
+$('#without').onchange=()=>{
+ if($('#without').checked){$('#precise').checked=false;setOrigin(null)}
+ else refresh()
 }
 $('#next').onclick=()=>{
  const previous=limit
  limit+=24
- list()
+ list(false)
  $('#items').children[previous]?.focus()
 }
-$('#browse').onclick=()=>{pending.checked=false;browse('clubs')}
-$('.brand').onclick=()=>{pending.checked=false;browse('countries');window.scrollTo(0,0)}
+$('#reset').onclick=$('.brand').onclick=e=>{
+ e.preventDefault()
+ resetFilters()
+ field.value=''
+ if(!$('#filters').hidden)$('#filterToggle').click()
+ expand(false)
+ setOrigin(null)
+}
+function expand(open){
+ $('#list').classList.toggle('expanded',open)
+ $('#expand').textContent=t(open?'viewMap':'viewList')
+ $('#expand').setAttribute('aria-expanded',open)
+}
+$('#expand').onclick=()=>expand(!$('#list').classList.contains('expanded'))
 $('#language').onchange=e=>{
  locale=e.target.value
  try{localStorage.setItem('ogc-lang',locale)}catch{}
  render()
 }
+let searchTimer
 field.oninput=()=>{
- if(mode!=='map')mode=field.value.trim()?'clubs':'countries'
- path=[]
+ clearTimeout(searchTimer)
  limit=24
- list()
+ $('#list').scrollTop=0
+ list(false)
+ searchTimer=setTimeout(()=>list(),350)
 }
-$('form').onsubmit=e=>{e.preventDefault();search()}
+$('form').onsubmit=e=>{e.preventDefault();field.blur();refresh()}
+
 $('.close').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal && (e.offsetX<0||e.offsetY<0||e.offsetX>modal.clientWidth||e.offsetY>modal.clientHeight))modal.close()}
 function save(data,text=false,stem='all'){
@@ -166,6 +170,7 @@ function save(data,text=false,stem='all'){
  setTimeout(()=>URL.revokeObjectURL(a.href),1000)
 }
 function popup(title,body,data){
+ modal.classList.remove('card')
  modal.scrollTop=0;article.innerHTML='<h2></h2>'+body
  article.querySelector('h2').textContent=title
  if(data) article.append(downloadLinks(data,data.id))
@@ -183,7 +188,22 @@ function detail(c,routeIndex=0){
  const data=exportsById.get(route.id)
  popup(c.name,'<p id="location"></p><label id="routeLabel"><select id="route"></select></label>'+
   '<span id="teeDot" aria-hidden="true"></span><select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
-  '<div id="gap"></div><table id="ratings"></table><div class="scroll"></div><button id="fix"></button><small id="scope"></small><div class="native"><a id="swingFile"></a><small id="swingNote"></small></div>',data)
+  '<div id="gap"></div><table id="ratings"></table><div class="scroll"></div><button id="fix"></button><small id="scope"></small><details class="native"><summary>'+t('formats')+'</summary><a id="swingFile"></a><small id="swingNote"></small></details>',data)
+ modal.classList.add('card')
+ const url='#club/'+c.id+'/'+route.id
+ if(location.hash!==url){
+  const action=location.hash.startsWith('#club/')?'replaceState':'pushState'
+  history[action]({card:true},'',url)
+ }
+ const back=document.createElement('button')
+ back.className='back'
+ back.textContent=t('back')
+ back.onclick=()=>modal.close()
+ article.prepend(back)
+ const lead=document.createElement('small')
+ lead.className='kicker'
+ lead.textContent=local(c)
+ back.after(lead)
  $('#location').append(c.address+' · ')
  const source=document.createElement('a')
  source.textContent=t('reference')
@@ -202,9 +222,9 @@ function detail(c,routeIndex=0){
   showMap.textContent=t('map')
   showMap.onclick=()=>{
    modal.close()
-   mode='map'
+   expand(false)
    field.value=''
-   path=[]
+   resetFilters()
    pending.checked=false
    $('#precise').checked=false
    setOrigin(c.mapPoint)
@@ -235,9 +255,10 @@ function detail(c,routeIndex=0){
   dot.style.backgroundColor=teeColors[tee.color]||'#adb5b2'
   swingDownload(route,tee)
   const missing=missingText(route,tee)
-  $('#gap').textContent=missing?t('pending')+' · '+missing:t('complete')
+  $('#gap').textContent=teeName(tee)+' · '+(missing?t('pending')+' · '+missing:t('complete'))
   $('#gap').className=missing?'incomplete':'complete'
-  $('#fix').textContent=missing?t('supply'):t('fix')
+  const hole=tee.yards.indexOf(null)
+  $('#fix').textContent=missing?t('supply')+(hole>=0&&tee.yards.lastIndexOf(null)===hole?' · '+t('hole')+' '+(hole+1):''):t('fix')
   $('#fix').onclick=()=>contribute(c,route,tee,missing)
   article.querySelectorAll('.extraScope').forEach(el=>el.remove())
   const stem=['tee',route.id,tee.id,tee.group].join('/')
@@ -247,27 +268,45 @@ function detail(c,routeIndex=0){
    button.className='extraScope'
    button.textContent=t(key)
    button.onclick=()=>downloadPicker(type,id)
-   article.append(button)
+   article.insertBefore(button,$('.native'))
   }
   $('#scope').textContent=data?(missing?t('otherTees'):''):t('noDownload')
+  article.append($('.native'))
   const par=route.pars
   const si=par.map((_,i)=>(tee.strokeIndex??route.strokeIndex)[i]??'–')
   const d=tee.yards.map(y=>y==null?'–':Math.round(y*($('#unit').selectedIndex?0.9144:1)))
   const sum=a=>a.includes('–')?'–':a.reduce((x,y)=>x+y,0)
-  let html='<table>'
+  let html='<table class="wide">'
+  let mobile='<table class="narrow"><tr>'+[t('hole'),t('par'),$('#unit').value,t('si')].map(v=>'<th>'+v+'</th>').join('')+'</tr>'
   const segment=par.length<=9?par.length:Math.ceil(par.length/2)
   for(let start=0;start<par.length;start+=segment){
    const part=a=>a.slice(start,start+segment)
    const title=[9,18].includes(par.length)?(start?t('in'):t('out')):(start+1)+'–'+(start+part(par).length)
+   mobile+=part(par).map((v,j)=>'<tr><td>'+[start+j+1,v,d[start+j],si[start+j]].join('</td><td>')+'</td></tr>').join('')
+   mobile+='<tr><th>'+[title,sum(part(par)),sum(part(d)),'–'].join('</th><th>')+'</th></tr>'
    html+='<tr><th>'+t('hole')+'</th>'+part(par).map((_,i)=>'<th>'+(i+1+start)+'</th>').join('')+'<th>'+title+'</th></tr>'
    for(const [name,a] of [[t('par'),par],[$('#unit').value,d],[t('si'),si]]){
     html+='<tr><td>'+[name,...part(a),a===si?'–':sum(part(a))].join('</td><td>')+'</td></tr>'
    }
   }
-  $('.scroll').innerHTML=html+'</table><p>'+t('total')+' · '+sum(d)+' '+$('#unit').value+' · '+t('totalPar')+sum(par)+'</p>'
+  $('.scroll').innerHTML=html+'</table>'+mobile+'</table><p>'+t('total')+' · '+sum(d)+' '+$('#unit').value+' · '+t('totalPar')+sum(par)+'</p>'
  }
  picker.onchange=selectTee
  $('#unit').onchange=update
  selectTee()
 }
+function restoreClub(){
+ const [,id,route]=location.hash.split('/')
+ const club=location.hash.startsWith('#club/')&&directory.find(c=>c.id===id)
+ if(club)detail(club,Math.max(0,club.routes.findIndex(r=>r.id===route)))
+ else if(modal.open)modal.close()
+}
+modal.addEventListener('close',()=>{
+ if(location.hash.startsWith('#club/')){
+  if(history.state?.card)history.back()
+  else history.replaceState(null,'',location.pathname+location.search)
+ }
+})
+window.addEventListener('popstate',restoreClub)
 render()
+restoreClub()
