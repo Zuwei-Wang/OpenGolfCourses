@@ -1,0 +1,184 @@
+{
+  "id": "gb-ingestre-park-golf-club-new-course",
+  "name": "New Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    7,
+    13,
+    1,
+    17,
+    9,
+    11,
+    3,
+    12,
+    10,
+    18,
+    14,
+    2,
+    8,
+    16,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        311,
+        191,
+        558,
+        352,
+        412,
+        495,
+        410,
+        180,
+        383,
+        339,
+        374,
+        346,
+        186,
+        367,
+        357,
+        329,
+        556,
+        189
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        305,
+        188,
+        530,
+        352,
+        386,
+        495,
+        385,
+        161,
+        383,
+        339,
+        374,
+        326,
+        186,
+        367,
+        357,
+        300,
+        531,
+        187
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        283,
+        163,
+        524,
+        341,
+        376,
+        465,
+        374,
+        141,
+        374,
+        335,
+        339,
+        315,
+        163,
+        358,
+        346,
+        292,
+        523,
+        163
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        283,
+        152,
+        524,
+        330,
+        376,
+        457,
+        374,
+        141,
+        371,
+        325,
+        331,
+        315,
+        152,
+        331,
+        325,
+        292,
+        481,
+        163
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

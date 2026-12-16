@@ -1,0 +1,194 @@
+{
+  "id": "gb-lee-on-the-solent-golf-club-lee-on-the-solent-course",
+  "name": "Lee-on-the-Solent Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    16,
+    18,
+    6,
+    10,
+    8,
+    14,
+    2,
+    12,
+    17,
+    7,
+    5,
+    13,
+    9,
+    1,
+    11,
+    15,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        282,
+        295,
+        347,
+        525,
+        510,
+        176,
+        378,
+        141,
+        292,
+        390,
+        410,
+        177,
+        214,
+        429,
+        381,
+        160,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        381,
+        279,
+        278,
+        334,
+        510,
+        509,
+        173,
+        372,
+        133,
+        282,
+        370,
+        400,
+        172,
+        209,
+        417,
+        377,
+        148,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        370,
+        274,
+        289,
+        285,
+        496,
+        499,
+        162,
+        353,
+        112,
+        280,
+        349,
+        387,
+        130,
+        205,
+        409,
+        375,
+        129,
+        367
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        381,
+        279,
+        278,
+        334,
+        510,
+        509,
+        173,
+        327,
+        122,
+        282,
+        349,
+        304,
+        130,
+        209,
+        417,
+        284,
+        140,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.7,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

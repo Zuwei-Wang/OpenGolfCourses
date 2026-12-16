@@ -1,0 +1,179 @@
+{
+  "id": "gb-alsager-golf-country-club-main",
+  "name": "Alsager",
+  "pars": [
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    10,
+    6,
+    16,
+    2,
+    4,
+    8,
+    12,
+    18,
+    7,
+    15,
+    1,
+    5,
+    17,
+    3,
+    9,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        190,
+        332,
+        503,
+        165,
+        422,
+        452,
+        394,
+        362,
+        163,
+        369,
+        321,
+        431,
+        347,
+        357,
+        112,
+        421,
+        496,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        180,
+        305,
+        495,
+        158,
+        372,
+        430,
+        383,
+        349,
+        151,
+        357,
+        300,
+        418,
+        330,
+        330,
+        104,
+        401,
+        478,
+        294
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        175,
+        305,
+        477,
+        100,
+        304,
+        362,
+        327,
+        339,
+        151,
+        322,
+        246,
+        422,
+        325,
+        268,
+        96,
+        401,
+        457,
+        248
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "gb-girton-golf-club-white-yellow",
+  "name": "White & Yellow",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    2,
+    14,
+    6,
+    18,
+    4,
+    16,
+    10,
+    3,
+    9,
+    11,
+    15,
+    1,
+    13,
+    5,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        490,
+        426,
+        133,
+        393,
+        184,
+        418,
+        165,
+        327,
+        400,
+        405,
+        185,
+        296,
+        455,
+        378,
+        395,
+        138,
+        568
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        283,
+        474,
+        398,
+        124,
+        383,
+        171,
+        406,
+        153,
+        311,
+        390,
+        395,
+        175,
+        283,
+        445,
+        368,
+        375,
+        124,
+        554
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

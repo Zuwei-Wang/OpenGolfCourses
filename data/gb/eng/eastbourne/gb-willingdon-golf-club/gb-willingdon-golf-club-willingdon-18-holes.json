@@ -1,0 +1,226 @@
+{
+  "id": "gb-willingdon-golf-club-willingdon-18-holes",
+  "name": "Willingdon (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    5,
+    11,
+    7,
+    1,
+    13,
+    17,
+    9,
+    12,
+    10,
+    6,
+    4,
+    16,
+    2,
+    18,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        423,
+        338,
+        355,
+        217,
+        161,
+        416,
+        178,
+        539,
+        372,
+        175,
+        370,
+        492,
+        247,
+        515,
+        387,
+        304,
+        182,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        414,
+        325,
+        348,
+        215,
+        135,
+        412,
+        171,
+        522,
+        366,
+        156,
+        359,
+        466,
+        222,
+        512,
+        383,
+        296,
+        170,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        377,
+        325,
+        343,
+        217,
+        135,
+        399,
+        171,
+        493,
+        363,
+        147,
+        339,
+        466,
+        230,
+        479,
+        376,
+        296,
+        170,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        397,
+        296,
+        343,
+        207,
+        123,
+        408,
+        167,
+        512,
+        363,
+        147,
+        357,
+        332,
+        230,
+        479,
+        376,
+        268,
+        164,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        377,
+        296,
+        343,
+        217,
+        123,
+        399,
+        171,
+        493,
+        363,
+        147,
+        339,
+        332,
+        230,
+        479,
+        376,
+        268,
+        170,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

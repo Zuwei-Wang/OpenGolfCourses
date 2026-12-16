@@ -1,0 +1,151 @@
+{
+  "id": "gb-dereham-golf-club-dereham-18-holes",
+  "name": "Dereham (18 holes)",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    17,
+    13,
+    1,
+    7,
+    11,
+    9,
+    5,
+    18,
+    8,
+    16,
+    2,
+    6,
+    12,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        550,
+        132,
+        334,
+        438,
+        383,
+        362,
+        186,
+        387,
+        301,
+        504,
+        142,
+        440,
+        520,
+        342,
+        379,
+        157,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        295,
+        537,
+        120,
+        327,
+        429,
+        361,
+        352,
+        178,
+        382,
+        295,
+        494,
+        130,
+        426,
+        514,
+        333,
+        371,
+        153,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        289,
+        460,
+        109,
+        321,
+        433,
+        290,
+        341,
+        169,
+        338,
+        289,
+        481,
+        99,
+        418,
+        354,
+        324,
+        314,
+        149,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}
