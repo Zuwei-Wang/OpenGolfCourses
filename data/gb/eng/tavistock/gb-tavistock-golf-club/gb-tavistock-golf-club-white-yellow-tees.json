@@ -1,0 +1,120 @@
+{
+  "id": "gb-tavistock-golf-club-white-yellow-tees",
+  "name": "White & Yellow tees",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    8,
+    16,
+    12,
+    6,
+    18,
+    2,
+    10,
+    11,
+    1,
+    17,
+    7,
+    5,
+    15,
+    3,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        345,
+        442,
+        390,
+        163,
+        555,
+        362,
+        138,
+        414,
+        356,
+        153,
+        397,
+        499,
+        410,
+        204,
+        531,
+        448,
+        342,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 77.5,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        324,
+        434,
+        344,
+        155,
+        517,
+        350,
+        135,
+        408,
+        342,
+        153,
+        359,
+        446,
+        407,
+        196,
+        487,
+        425,
+        333,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

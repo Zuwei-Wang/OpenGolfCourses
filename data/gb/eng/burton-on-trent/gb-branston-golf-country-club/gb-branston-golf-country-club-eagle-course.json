@@ -1,0 +1,109 @@
+{
+  "id": "gb-branston-golf-country-club-eagle-course",
+  "name": "Eagle Course",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    14,
+    6,
+    2,
+    12,
+    16,
+    4,
+    18,
+    10,
+    11,
+    13,
+    9,
+    7,
+    3,
+    17,
+    1,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        155,
+        225,
+        251,
+        362,
+        148,
+        114,
+        181,
+        104,
+        240,
+        136,
+        243,
+        270,
+        276,
+        197,
+        81,
+        203,
+        88,
+        276
+      ],
+      "ratings": [
+        {
+          "courseRating": 59.2,
+          "slopeRating": 93
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        117,
+        220,
+        239,
+        358,
+        136,
+        91,
+        110,
+        100,
+        233,
+        76,
+        239,
+        265,
+        252,
+        194,
+        66,
+        190,
+        80,
+        270
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 58.9,
+          "slopeRating": 93
+        }
+      ]
+    }
+  ]
+}

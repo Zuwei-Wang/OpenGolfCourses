@@ -1,0 +1,174 @@
+{
+  "id": "gb-sprowston-manor-hotel-country-club-manor-course",
+  "name": "Manor Course",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    16,
+    2,
+    12,
+    6,
+    8,
+    18,
+    14,
+    11,
+    1,
+    13,
+    5,
+    17,
+    9,
+    3,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        397,
+        490,
+        172,
+        545,
+        348,
+        202,
+        362,
+        264,
+        325,
+        215,
+        475,
+        390,
+        508,
+        160,
+        412,
+        452,
+        189,
+        558
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        368,
+        480,
+        165,
+        518,
+        326,
+        192,
+        337,
+        256,
+        310,
+        185,
+        416,
+        358,
+        479,
+        154,
+        386,
+        419,
+        181,
+        524
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

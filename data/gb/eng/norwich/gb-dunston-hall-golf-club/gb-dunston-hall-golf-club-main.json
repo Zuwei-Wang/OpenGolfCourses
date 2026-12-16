@@ -1,0 +1,189 @@
+{
+  "id": "gb-dunston-hall-golf-club-main",
+  "name": "Dunston Hall",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    6,
+    12,
+    18,
+    4,
+    2,
+    16,
+    8,
+    15,
+    13,
+    7,
+    3,
+    17,
+    5,
+    1,
+    9,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        335,
+        507,
+        359,
+        203,
+        317,
+        395,
+        385,
+        268,
+        208,
+        327,
+        306,
+        370,
+        337,
+        132,
+        584,
+        422,
+        543,
+        181
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        325,
+        470,
+        342,
+        177,
+        284,
+        385,
+        332,
+        243,
+        166,
+        318,
+        298,
+        332,
+        300,
+        110,
+        547,
+        385,
+        503,
+        146
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        308,
+        459,
+        319,
+        146,
+        257,
+        376,
+        329,
+        207,
+        160,
+        300,
+        242,
+        323,
+        257,
+        105,
+        481,
+        335,
+        472,
+        118
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.5,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

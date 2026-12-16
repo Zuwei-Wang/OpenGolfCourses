@@ -1,0 +1,204 @@
+{
+  "id": "gb-chippenham-golf-club-main",
+  "name": "Chippenham Golf Club",
+  "pars": [
+    5,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    14,
+    10,
+    2,
+    18,
+    6,
+    16,
+    12,
+    3,
+    11,
+    15,
+    17,
+    7,
+    1,
+    9,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        554,
+        185,
+        467,
+        163,
+        358,
+        134,
+        370,
+        320,
+        519,
+        389,
+        184,
+        377,
+        189,
+        478,
+        346,
+        390,
+        414,
+        549
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "yards": [
+        543,
+        173,
+        457,
+        147,
+        353,
+        121,
+        363,
+        310,
+        480,
+        384,
+        178,
+        363,
+        170,
+        457,
+        322,
+        380,
+        404,
+        506
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        455,
+        166,
+        449,
+        143,
+        353,
+        114,
+        356,
+        296,
+        458,
+        381,
+        136,
+        346,
+        149,
+        465,
+        309,
+        362,
+        401,
+        419
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "navy-ladies",
+      "name": "Navy Ladies",
+      "yards": [
+        543,
+        173,
+        457,
+        147,
+        353,
+        121,
+        363,
+        310,
+        480,
+        384,
+        178,
+        363,
+        170,
+        457,
+        322,
+        380,
+        404,
+        506
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        455,
+        166,
+        449,
+        143,
+        353,
+        114,
+        356,
+        296,
+        458,
+        381,
+        136,
+        346,
+        149,
+        465,
+        309,
+        362,
+        401,
+        419
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

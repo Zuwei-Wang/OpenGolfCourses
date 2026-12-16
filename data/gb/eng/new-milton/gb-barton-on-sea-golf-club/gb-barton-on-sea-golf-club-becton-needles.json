@@ -1,0 +1,144 @@
+{
+  "id": "gb-barton-on-sea-golf-club-becton-needles",
+  "name": "Becton/Needles",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    7,
+    17,
+    5,
+    15,
+    1,
+    11,
+    13,
+    14,
+    4,
+    8,
+    10,
+    2,
+    18,
+    6,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        400,
+        363,
+        165,
+        244,
+        401,
+        482,
+        575,
+        141,
+        369,
+        364,
+        223,
+        414,
+        515,
+        401,
+        518,
+        225,
+        513,
+        130
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        385,
+        353,
+        154,
+        232,
+        392,
+        474,
+        519,
+        118,
+        358,
+        344,
+        192,
+        404,
+        480,
+        393,
+        490,
+        184,
+        489,
+        100
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        370,
+        296,
+        151,
+        221,
+        383,
+        431,
+        440,
+        107,
+        352,
+        303,
+        163,
+        395,
+        424,
+        334,
+        443,
+        152,
+        427,
+        91
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

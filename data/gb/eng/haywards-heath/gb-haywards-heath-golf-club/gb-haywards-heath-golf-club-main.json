@@ -1,0 +1,142 @@
+{
+  "id": "gb-haywards-heath-golf-club-main",
+  "name": "Haywards Heath Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    4,
+    14,
+    16,
+    2,
+    18,
+    6,
+    10,
+    11,
+    3,
+    13,
+    1,
+    17,
+    7,
+    5,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        325,
+        317,
+        408,
+        328,
+        295,
+        400,
+        128,
+        499,
+        172,
+        197,
+        460,
+        501,
+        448,
+        343,
+        382,
+        470,
+        214,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

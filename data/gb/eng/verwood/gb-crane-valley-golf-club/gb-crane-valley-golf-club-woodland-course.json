@@ -1,0 +1,64 @@
+{
+  "id": "gb-crane-valley-golf-club-woodland-course",
+  "name": "Woodland Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        308,
+        276,
+        167,
+        259,
+        308,
+        97,
+        88,
+        173,
+        110
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.0,
+          "slopeRating": 100
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        308,
+        276,
+        167,
+        259,
+        308,
+        97,
+        88,
+        173,
+        110
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 60.4,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

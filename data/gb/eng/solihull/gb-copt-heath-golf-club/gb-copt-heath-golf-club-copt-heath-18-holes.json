@@ -1,0 +1,147 @@
+{
+  "id": "gb-copt-heath-golf-club-copt-heath-18-holes",
+  "name": "Copt Heath (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    9,
+    11,
+    17,
+    1,
+    13,
+    15,
+    5,
+    14,
+    6,
+    2,
+    12,
+    16,
+    8,
+    4,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        440,
+        454,
+        193,
+        358,
+        145,
+        411,
+        483,
+        336,
+        396,
+        369,
+        383,
+        409,
+        167,
+        321,
+        540,
+        442,
+        362,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        409,
+        432,
+        186,
+        322,
+        136,
+        380,
+        473,
+        323,
+        384,
+        369,
+        371,
+        400,
+        149,
+        306,
+        519,
+        427,
+        326,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        400,
+        414,
+        160,
+        280,
+        119,
+        364,
+        456,
+        291,
+        327,
+        338,
+        315,
+        348,
+        114,
+        299,
+        440,
+        388,
+        311,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

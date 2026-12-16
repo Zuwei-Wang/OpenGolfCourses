@@ -1,0 +1,145 @@
+{
+  "id": "gb-essex-golf-country-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    1,
+    13,
+    17,
+    5,
+    15,
+    7,
+    3,
+    10,
+    18,
+    6,
+    2,
+    16,
+    14,
+    4,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        556,
+        385,
+        470,
+        346,
+        141,
+        437,
+        191,
+        523,
+        384,
+        511,
+        154,
+        406,
+        435,
+        188,
+        363,
+        415,
+        563,
+        497
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        535,
+        355,
+        452,
+        325,
+        125,
+        420,
+        156,
+        511,
+        364,
+        492,
+        154,
+        406,
+        389,
+        175,
+        349,
+        394,
+        541,
+        486
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        527,
+        314,
+        353,
+        315,
+        113,
+        408,
+        150,
+        435,
+        344,
+        481,
+        122,
+        386,
+        363,
+        148,
+        331,
+        373,
+        460,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}
