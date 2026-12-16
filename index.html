@@ -26,21 +26,22 @@
 <section class="workbench"><div class="shell">
 <div class="controlRow">
 <form class="searchBox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></svg><input type="search" autocomplete="off"><button id="submit" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></form>
-<details id="geography">
-<summary><span id="countryTitle"></span><span id="placeName"></span></summary>
-<div class="places">
-<select id="country"></select><select id="area"></select><select id="town"></select>
-<button id="clearPlace" type="button"></button>
-</div>
-</details>
-<button id="filterToggle" type="button" aria-controls="filters" aria-expanded="false"></button>
+<button id="filterToggle" type="button" aria-controls="filterPanel" aria-expanded="false"><span id="filterLabel"></span><span id="placeName"></span><span id="filterCount" hidden></span></button>
 <button id="locate" type="button"></button>
 </div>
-<div id="filters" hidden>
+<div id="filterPanel" hidden>
+<div id="geography">
+<div class="geoHead"><span id="countryTitle"></span><button id="clearPlace" type="button"></button></div>
+<div class="places">
+<select id="country"></select><select id="area"></select><select id="town"></select>
+</div>
+</div>
+<div id="filters">
 <label><input id="pending" type="checkbox"><span></span></label>
 <label><input type="checkbox" id="precise"><span id="preciseLabel"></span></label>
 <label><input type="checkbox" id="without"><span></span></label>
 <button id="reset" type="button"></button>
+</div>
 </div>
 <div class="geoBar">
 <label id="range" hidden><select id="radius"><option>10</option><option>25</option><option selected>50</option><option>100</option><option>250</option></select> km</label>

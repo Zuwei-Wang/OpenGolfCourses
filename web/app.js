@@ -52,7 +52,12 @@ function updatePlace(club){
  if($('#town').value)names.push(place(club.city))
  if($('#area').value)names.push(place(club.area))
  if(code)names.push(region(code))
- current.append(names.join(' · ')||t('country'))
+ const text=names.join(' · ')||t('country')
+ const label=document.createElement('span')
+ label.className='placeText'
+ label.textContent=text
+ current.title=text
+ current.append(label)
  $('#clearPlace').hidden=!selected
 }
 function render(){
@@ -65,7 +70,7 @@ function render(){
  $('#subtitle').textContent=t('intro')
  $('#viewList .lbl').textContent=t('courses')
  $('#viewMap .lbl').textContent=t('viewMap')
- $('#filterToggle').textContent=t('filters')
+ $('#filterLabel').textContent=t('filters')
  $('#countryTitle').textContent=t('countries')
  $('#clearPlace').textContent=t('reset')
  $('#mapDetails summary').textContent=t('mapInfo')
@@ -97,9 +102,12 @@ function list(refit=true){
  $('h2').textContent=format(visible.length===1?'oneCourse':'manyCourses',visible.length)
  const unmapped=visible.filter(c=>!c.mapPoint).length
  $('#coverage').textContent=unmapped?t('unmapped')+' · '+unmapped:''
- const filtered=pending.checked||$('#precise').checked||$('#without').checked
+ const activeChecks=[pending.checked,$('#precise').checked,$('#without').checked].filter(Boolean).length
+ const filtered=activeChecks>0||!$('#clearPlace').hidden
+ $('#filterCount').hidden=!activeChecks
+ $('#filterCount').textContent=activeChecks?String(activeChecks):''
  $('#filterToggle').classList.toggle('active',filtered)
- $('#list').classList.toggle('focused',!!(q||filtered||origin||areaBounds||!$('#clearPlace').hidden))
+ $('#list').classList.toggle('focused',!!(q||filtered||origin||areaBounds))
  $('#items').replaceChildren()
  if(!visible.length)$('#items').textContent=t('empty')
  for(const c of visible.slice(0,limit)){
@@ -153,20 +161,12 @@ function refresh(){
  $('#list').scrollTop=0
  list()
 }
-$('#geography').ontoggle=()=>{
- $('#list').classList.toggle('browsing',$('#geography').open)
-}
-document.addEventListener('click',e=>{
- const geo=$('#geography')
- if(geo.open&&!geo.contains(e.target))geo.open=false
-})
 $('#clearPlace').onclick=()=>{
  for(const id of geography)$('#'+id).value=''
  places()
  refresh()
 }
 function resetFilters(){
- $('#geography').open=false
  for(const id of geography)$('#'+id).value=''
  for(const id of ['precise','pending','without'])$('#'+id).checked=false
  places()
@@ -177,8 +177,9 @@ for(const id of geography)$('#'+id).onchange=()=>{
  refresh()
 }
 $('#filterToggle').onclick=()=>{
- $('#filters').hidden=!$('#filters').hidden
- $('#filterToggle').setAttribute('aria-expanded',String(!$('#filters').hidden))
+ const panel=$('#filterPanel')
+ panel.hidden=!panel.hidden
+ $('#filterToggle').setAttribute('aria-expanded',String(!panel.hidden))
 }
 pending.onchange=refresh
 $('#without').onchange=()=>{
@@ -195,7 +196,7 @@ $('#reset').onclick=$('.brand').onclick=e=>{
  e.preventDefault()
  resetFilters()
  field.value=''
- if(!$('#filters').hidden)$('#filterToggle').click()
+ if(!$('#filterPanel').hidden)$('#filterToggle').click()
  setView('directory')
  setOrigin(null)
 }
