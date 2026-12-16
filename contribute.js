@@ -22,7 +22,8 @@ function contribute(course,route,tee,missing){
  $('#guide').textContent=t('guide')+' ↗'
  const context=course?[
   course.id,route.name+' ('+route.id+')',
-  t('tee')+' · '+tee.name+' ('+tee.id+')'+(tee.group?' · '+t(tee.group):''),
+  t('tee')+' · '+tee.name+' ('+tee.id+')',
+  tee.group?t('group')+' · '+t(tee.group):'',
   missing?t('pending')+' · '+missing:''
  ].filter(Boolean).join('\n'):''
  if(course){

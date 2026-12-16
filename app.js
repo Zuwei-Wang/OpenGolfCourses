@@ -182,7 +182,7 @@ function detail(c,routeIndex=0){
  const data=exportsById.get(route.id)
  popup(c.name,'<p id="location"></p><label id="routeLabel"><select id="route"></select></label>'+
   '<span id="teeDot" aria-hidden="true"></span><select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
-  '<div id="gap"></div><div class="scroll"></div><button id="fix"></button><small id="scope"></small><div class="native"><a id="swingFile"></a><small id="swingNote"></small></div>',data)
+  '<div id="gap"></div><table id="ratings"></table><div class="scroll"></div><button id="fix"></button><small id="scope"></small><div class="native"><a id="swingFile"></a><small id="swingNote"></small></div>',data)
  $('#location').append(c.address+' · ')
  const source=document.createElement('a')
  source.textContent=t('reference')
@@ -218,14 +218,18 @@ function detail(c,routeIndex=0){
  routes.selectedIndex=routeIndex
  routes.onchange=()=>{detail(c,routes.selectedIndex);$('#route').focus()}
  const picker=$('#tee')
- picker.replaceChildren(...route.tees.map(tee=>new Option([teeName(tee),tee.group?t(tee.group):'',
-  missingFields(route,tee).length?t('pending'):''].filter(Boolean).join(' · '),tee.id)))
- if(pending.checked){
-  const gap=route.tees.findIndex(tee=>missingFields(route,tee).length)
-  if(gap>=0) picker.selectedIndex=gap
+ const tees=groupTees(route.tees)
+ picker.replaceChildren(...tees.map(([tee])=>new Option(teeName(tee),tee.id)))
+ const firstGap=pending.checked&&route.tees.find(tee=>missingFields(route,tee).length)
+ if(firstGap) picker.value=firstGap.id
+ let tee=firstGap||tees[0][0]
+ function selectTee(){
+  const options=tees[picker.selectedIndex]
+  tee=options.find(option=>option.group===tee.group)||options[0]
+  showRatings(options,tee,selected=>{tee=selected;update()})
+  update()
  }
  function update(){
-  const tee=route.tees[picker.selectedIndex]
   const dot=$('#teeDot')
   dot.style.backgroundColor=teeColors[tee.color]||'#adb5b2'
   swingDownload(route,tee)
@@ -259,9 +263,10 @@ function detail(c,routeIndex=0){
     html+='<tr><td>'+[name,...part(a),a===si?'–':sum(part(a))].join('</td><td>')+'</td></tr>'
    }
   }
-  $('.scroll').innerHTML='<p class="rating">'+t('cr')+' '+(tee.courseRating??'–')+' · '+t('sr')+' '+(tee.slopeRating??'–')+'</p>'+html+'</table><p>'+t('total')+' · '+sum(d)+' '+$('#unit').value+' · '+t('totalPar')+sum(par)+'</p>'
+  $('.scroll').innerHTML=html+'</table><p>'+t('total')+' · '+sum(d)+' '+$('#unit').value+' · '+t('totalPar')+sum(par)+'</p>'
  }
- picker.onchange=$('#unit').onchange=update
- update()
+ picker.onchange=selectTee
+ $('#unit').onchange=update
+ selectTee()
 }
 render()

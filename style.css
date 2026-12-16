@@ -139,3 +139,12 @@ article button.showMap:hover{background:none;color:#093a2b}
 .native small{line-height:1.6;margin-top:8px}
 #teeDot{display:inline-block;width:14px;height:14px;margin:0 8px 0 1px;border:1px solid #113d3160;border-radius:50%;vertical-align:middle}
 #tee{max-width:calc(100% - 32px)}
+#ratings{min-width:0;margin:14px 0 0;font-size:15px}
+#ratings th{font-weight:600}
+#ratings label{display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+#ratings input{height:17px;width:17px;accent-color:var(--green);margin:0}
+#ratings input:focus-visible{outline:2px solid var(--green)!important}
+#ratings tr:has(:checked){background:#f0f5e9}
+#ratingChoice{align-self:center}
+#ratingChoice select{margin-left:7px}
+@media(max-width:480px){#ratings{font-size:13px}#ratings label{gap:4px}}
