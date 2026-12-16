@@ -1,0 +1,226 @@
+{
+  "id": "gb-north-berwick-golf-club-west-links",
+  "name": "West Links",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    1,
+    15,
+    5,
+    17,
+    3,
+    13,
+    7,
+    18,
+    2,
+    8,
+    12,
+    6,
+    14,
+    4,
+    10,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        342,
+        433,
+        474,
+        177,
+        372,
+        181,
+        366,
+        532,
+        522,
+        172,
+        549,
+        426,
+        400,
+        375,
+        189,
+        378,
+        426,
+        277
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        433,
+        459,
+        177,
+        372,
+        161,
+        366,
+        509,
+        522,
+        172,
+        549,
+        402,
+        400,
+        375,
+        189,
+        378,
+        426,
+        277
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 78.4,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        322,
+        419,
+        444,
+        168,
+        360,
+        139,
+        345,
+        489,
+        504,
+        153,
+        526,
+        366,
+        363,
+        359,
+        178,
+        359,
+        405,
+        269
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        302,
+        406,
+        430,
+        163,
+        316,
+        125,
+        326,
+        427,
+        424,
+        145,
+        478,
+        352,
+        333,
+        344,
+        173,
+        370,
+        417,
+        244
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        286,
+        324,
+        366,
+        127,
+        258,
+        112,
+        228,
+        337,
+        326,
+        136,
+        375,
+        285,
+        269,
+        225,
+        112,
+        334,
+        344,
+        195
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 68.8,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "gb-braid-hills-golf-course-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    5,
+    15,
+    3,
+    1,
+    7,
+    11,
+    9,
+    4,
+    10,
+    16,
+    6,
+    2,
+    14,
+    8,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        132,
+        307,
+        257,
+        448,
+        427,
+        337,
+        295,
+        180,
+        545,
+        510,
+        288,
+        202,
+        373,
+        342,
+        301,
+        158,
+        258
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        332,
+        132,
+        307,
+        257,
+        448,
+        427,
+        337,
+        295,
+        180,
+        545,
+        510,
+        288,
+        202,
+        373,
+        342,
+        301,
+        158,
+        258
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        280,
+        114,
+        287,
+        243,
+        444,
+        419,
+        330,
+        269,
+        172,
+        524,
+        464,
+        281,
+        173,
+        354,
+        311,
+        291,
+        135,
+        254
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        280,
+        114,
+        287,
+        243,
+        444,
+        419,
+        330,
+        269,
+        172,
+        524,
+        464,
+        281,
+        173,
+        354,
+        311,
+        291,
+        135,
+        254
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        255,
+        109,
+        274,
+        239,
+        434,
+        412,
+        323,
+        250,
+        142,
+        513,
+        454,
+        272,
+        160,
+        347,
+        299,
+        280,
+        127,
+        250
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        255,
+        109,
+        274,
+        239,
+        434,
+        412,
+        323,
+        250,
+        142,
+        513,
+        454,
+        272,
+        160,
+        347,
+        299,
+        280,
+        127,
+        250
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "gb-trump-international-golf-links-scotland-old-course",
+  "name": "Old Course",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    13,
+    1,
+    9,
+    15,
+    17,
+    3,
+    5,
+    12,
+    6,
+    16,
+    8,
+    2,
+    18,
+    14,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        541,
+        443,
+        205,
+        563,
+        386,
+        183,
+        281,
+        500,
+        470,
+        573,
+        470,
+        435,
+        229,
+        445,
+        392,
+        195,
+        466,
+        651
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 78.3,
+          "slopeRating": 153
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        519,
+        419,
+        188,
+        529,
+        371,
+        183,
+        273,
+        487,
+        447,
+        536,
+        451,
+        404,
+        197,
+        410,
+        376,
+        187,
+        421,
+        627
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.3,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        491,
+        412,
+        165,
+        513,
+        353,
+        170,
+        246,
+        463,
+        427,
+        495,
+        453,
+        367,
+        178,
+        376,
+        323,
+        180,
+        404,
+        586
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        478,
+        381,
+        147,
+        460,
+        349,
+        165,
+        230,
+        422,
+        427,
+        495,
+        392,
+        367,
+        178,
+        372,
+        319,
+        157,
+        404,
+        586
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 140
+        },
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        443,
+        360,
+        143,
+        441,
+        317,
+        140,
+        201,
+        422,
+        394,
+        458,
+        361,
+        328,
+        148,
+        307,
+        319,
+        142,
+        364,
+        557
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        401,
+        319,
+        108,
+        421,
+        236,
+        128,
+        173,
+        399,
+        362,
+        413,
+        319,
+        314,
+        120,
+        255,
+        282,
+        110,
+        337,
+        518
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

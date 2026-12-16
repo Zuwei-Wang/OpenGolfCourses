@@ -1,0 +1,157 @@
+{
+  "id": "gb-st-andrews-links-strathtyrum-course",
+  "name": "Strathtyrum Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    15,
+    13,
+    1,
+    17,
+    9,
+    11,
+    4,
+    14,
+    2,
+    10,
+    16,
+    6,
+    12,
+    18,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        332,
+        350,
+        154,
+        298,
+        497,
+        125,
+        331,
+        183,
+        366,
+        338,
+        512,
+        389,
+        168,
+        350,
+        300,
+        137,
+        376,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        327,
+        319,
+        149,
+        256,
+        451,
+        120,
+        290,
+        160,
+        340,
+        292,
+        442,
+        312,
+        143,
+        312,
+        265,
+        120,
+        321,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.4,
+          "slopeRating": 101
+        },
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        315,
+        312,
+        140,
+        248,
+        384,
+        110,
+        284,
+        154,
+        334,
+        288,
+        401,
+        308,
+        133,
+        264,
+        257,
+        114,
+        314,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 99
+        },
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

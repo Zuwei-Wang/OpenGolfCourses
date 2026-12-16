@@ -1,0 +1,179 @@
+{
+  "id": "gb-schloss-roxburghe-golf-course-roxburghe-championship-course",
+  "name": "Roxburghe Championship Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    18,
+    12,
+    2,
+    8,
+    14,
+    16,
+    4,
+    1,
+    7,
+    9,
+    11,
+    15,
+    17,
+    3,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        421,
+        396,
+        364,
+        188,
+        581,
+        382,
+        520,
+        203,
+        403,
+        469,
+        526,
+        399,
+        216,
+        571,
+        177,
+        460,
+        398,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        421,
+        396,
+        364,
+        188,
+        546,
+        382,
+        520,
+        181,
+        403,
+        469,
+        526,
+        399,
+        216,
+        523,
+        177,
+        394,
+        398,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        385,
+        373,
+        352,
+        177,
+        537,
+        360,
+        486,
+        171,
+        384,
+        439,
+        504,
+        385,
+        183,
+        511,
+        159,
+        385,
+        355,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        347,
+        316,
+        318,
+        158,
+        468,
+        336,
+        467,
+        148,
+        287,
+        338,
+        408,
+        323,
+        164,
+        475,
+        134,
+        352,
+        329,
+        292
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

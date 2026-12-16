@@ -1,0 +1,115 @@
+{
+  "id": "gb-gleneagles-queen-s-course-white",
+  "name": "Queen's Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    3,
+    9,
+    11,
+    1,
+    15,
+    13,
+    5,
+    8,
+    16,
+    2,
+    14,
+    6,
+    18,
+    10,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        409,
+        138,
+        409,
+        350,
+        176,
+        436,
+        488,
+        339,
+        408,
+        424,
+        334,
+        435,
+        136,
+        177,
+        261,
+        376,
+        198,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        383,
+        124,
+        398,
+        346,
+        153,
+        407,
+        467,
+        308,
+        405,
+        400,
+        323,
+        407,
+        122,
+        173,
+        250,
+        369,
+        176,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

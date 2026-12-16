@@ -1,0 +1,83 @@
+{
+  "id": "gb-baberton-golf-club-purple-tees",
+  "name": "Purple tees",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    16,
+    18,
+    4,
+    12,
+    2,
+    8,
+    10,
+    11,
+    7,
+    1,
+    3,
+    13,
+    17,
+    5,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        269,
+        500,
+        361,
+        262,
+        219,
+        362,
+        377,
+        177,
+        303,
+        341,
+        195,
+        467,
+        384,
+        109,
+        454,
+        447,
+        137,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "gb-ladybank-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    5,
+    13,
+    17,
+    9,
+    3,
+    15,
+    1,
+    18,
+    4,
+    14,
+    10,
+    2,
+    12,
+    8,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        373,
+        587,
+        390,
+        164,
+        344,
+        388,
+        576,
+        178,
+        401,
+        172,
+        412,
+        211,
+        528,
+        462,
+        390,
+        392,
+        417,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        545,
+        390,
+        164,
+        344,
+        388,
+        546,
+        156,
+        401,
+        172,
+        412,
+        200,
+        528,
+        417,
+        390,
+        392,
+        391,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 79.9,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        352,
+        528,
+        372,
+        147,
+        334,
+        374,
+        527,
+        137,
+        387,
+        151,
+        400,
+        186,
+        515,
+        408,
+        372,
+        372,
+        367,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        331,
+        450,
+        350,
+        134,
+        320,
+        349,
+        521,
+        139,
+        377,
+        134,
+        397,
+        155,
+        493,
+        353,
+        369,
+        329,
+        347,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

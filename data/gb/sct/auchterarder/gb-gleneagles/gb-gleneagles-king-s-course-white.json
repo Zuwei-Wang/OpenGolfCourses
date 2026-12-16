@@ -1,0 +1,115 @@
+{
+  "id": "gb-gleneagles-king-s-course-white",
+  "name": "King's Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    5,
+    1,
+    13,
+    17,
+    3,
+    15,
+    11,
+    4,
+    10,
+    12,
+    8,
+    18,
+    2,
+    16,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        362,
+        405,
+        374,
+        466,
+        161,
+        476,
+        439,
+        158,
+        354,
+        447,
+        230,
+        395,
+        448,
+        309,
+        459,
+        135,
+        377,
+        525
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        352,
+        386,
+        360,
+        443,
+        149,
+        455,
+        430,
+        155,
+        335,
+        429,
+        162,
+        352,
+        423,
+        249,
+        438,
+        128,
+        367,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 139
+        }
+      ]
+    }
+  ]
+}
