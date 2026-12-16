@@ -1,6 +1,6 @@
 {
   "id": "gb-builth-wells-golf-club-front-nine",
-  "name": "Front Nine",
+  "name": "Red Front Nine",
   "pars": [
     4,
     4,
@@ -118,6 +118,52 @@
           "slopeRating": 106,
           "group": "women"
         }
+      ]
+    },
+    {
+      "id": "red-f9",
+      "name": "Red F9",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.2,
+          "slopeRating": 125,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3
+      ],
+      "strokeIndex": [
+        6,
+        7,
+        3,
+        2,
+        8,
+        4,
+        9,
+        1,
+        5
       ]
     }
   ]

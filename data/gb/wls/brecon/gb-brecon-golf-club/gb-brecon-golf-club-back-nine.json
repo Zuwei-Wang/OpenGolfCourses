@@ -1,0 +1,111 @@
+{
+  "id": "gb-brecon-golf-club-back-nine",
+  "name": "Women Back Nine",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    3,
+    4,
+    9,
+    1,
+    7,
+    2,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.1,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.8,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red-b9",
+      "name": "Red B9",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.1,
+          "slopeRating": 121,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5
+      ]
+    }
+  ]
+}

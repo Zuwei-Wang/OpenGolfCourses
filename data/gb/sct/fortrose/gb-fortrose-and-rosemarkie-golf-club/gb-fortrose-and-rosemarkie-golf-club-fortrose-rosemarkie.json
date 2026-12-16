@@ -1,0 +1,234 @@
+{
+  "id": "gb-fortrose-and-rosemarkie-golf-club-fortrose-rosemarkie",
+  "name": "Fortrose & Rosemarkie – Black / White",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    7,
+    1,
+    17,
+    15,
+    13,
+    5,
+    9,
+    12,
+    6,
+    2,
+    8,
+    18,
+    16,
+    14,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        329,
+        442,
+        342,
+        497,
+        133,
+        469,
+        331,
+        404,
+        204,
+        319,
+        415,
+        431,
+        309,
+        265,
+        292,
+        335,
+        357,
+        211
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 121,
+          "group": "men"
+        },
+        {
+          "courseRating": 76.2,
+          "slopeRating": 132,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        414,
+        313,
+        465,
+        133,
+        469,
+        323,
+        383,
+        204,
+        319,
+        378,
+        394,
+        309,
+        265,
+        292,
+        335,
+        357,
+        211
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 119,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.1,
+          "slopeRating": 129,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        320,
+        401,
+        298,
+        456,
+        122,
+        416,
+        270,
+        376,
+        191,
+        313,
+        347,
+        380,
+        300,
+        249,
+        285,
+        329,
+        347,
+        194
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 118,
+          "group": "men"
+        },
+        {
+          "courseRating": 73.4,
+          "slopeRating": 126,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        390,
+        283,
+        448,
+        107,
+        411,
+        241,
+        364,
+        181,
+        309,
+        326,
+        365,
+        249,
+        237,
+        277,
+        322,
+        333,
+        190
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 115,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.0,
+          "slopeRating": 123,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ]
+    }
+  ]
+}

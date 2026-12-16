@@ -1,6 +1,6 @@
 {
   "id": "gb-salisbury-south-wilts-golf-club-cathedral-course",
-  "name": "Cathedral Course",
+  "name": "Cathedral Course (Orange tees)",
   "pars": [
     4,
     4,
@@ -8,7 +8,7 @@
     4,
     4,
     3,
-    5,
+    4,
     3,
     4,
     5,
@@ -43,6 +43,68 @@
   ],
   "tees": [
     {
+      "id": "mens-orange",
+      "name": "Mens Orange",
+      "yards": [
+        414,
+        415,
+        320,
+        360,
+        341,
+        143,
+        472,
+        150,
+        391,
+        473,
+        370,
+        302,
+        145,
+        301,
+        348,
+        473,
+        295,
+        143
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "ladies-orange",
+      "name": "Ladies Orange",
+      "yards": [
+        414,
+        415,
+        320,
+        360,
+        341,
+        143,
+        472,
+        150,
+        391,
+        473,
+        370,
+        302,
+        145,
+        301,
+        348,
+        473,
+        295,
+        143
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
       "id": "white",
       "name": "White",
       "color": "white",
@@ -72,6 +134,26 @@
           "courseRating": 71.6,
           "slopeRating": 129
         }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3
       ]
     },
     {
@@ -104,6 +186,26 @@
           "courseRating": 70.2,
           "slopeRating": 125
         }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3
       ]
     },
     {
@@ -136,6 +238,26 @@
           "courseRating": 74.4,
           "slopeRating": 129
         }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3
       ]
     }
   ]

@@ -1,0 +1,184 @@
+{
+  "id": "gb-effingham-golf-club-course",
+  "name": "Effingham Golf Club",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    4,
+    14,
+    2,
+    6,
+    16,
+    12,
+    8,
+    1,
+    11,
+    5,
+    17,
+    9,
+    3,
+    13,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "gb-effingham-golf-club-men-black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        506,
+        315,
+        326,
+        166,
+        456,
+        396,
+        178,
+        601,
+        422,
+        421,
+        355,
+        416,
+        143,
+        399,
+        470,
+        194,
+        571,
+        447
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 132,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "gb-effingham-golf-club-men-white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        496,
+        308,
+        326,
+        166,
+        456,
+        396,
+        169,
+        551,
+        383,
+        417,
+        355,
+        377,
+        143,
+        399,
+        465,
+        170,
+        546,
+        428
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 133,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "gb-effingham-golf-club-men-blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        445,
+        283,
+        317,
+        164,
+        445,
+        377,
+        160,
+        516,
+        375,
+        399,
+        348,
+        364,
+        137,
+        378,
+        451,
+        159,
+        490,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 129,
+          "group": "men"
+        },
+        {
+          "courseRating": 76.8,
+          "slopeRating": 139,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "gb-effingham-golf-club-men-green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        427,
+        274,
+        313,
+        148,
+        435,
+        375,
+        141,
+        476,
+        372,
+        409,
+        299,
+        355,
+        128,
+        284,
+        375,
+        132,
+        476,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 125,
+          "group": "men"
+        },
+        {
+          "courseRating": 74.5,
+          "slopeRating": 135,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

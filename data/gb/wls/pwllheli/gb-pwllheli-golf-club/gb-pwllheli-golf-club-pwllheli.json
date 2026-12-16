@@ -1,0 +1,197 @@
+{
+  "id": "gb-pwllheli-golf-club-pwllheli",
+  "name": "Pwllheli (18 holes) (Women)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    18,
+    10,
+    16,
+    14,
+    2,
+    8,
+    6,
+    11,
+    15,
+    17,
+    3,
+    7,
+    1,
+    9,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        372,
+        321,
+        125,
+        311,
+        261,
+        326,
+        420,
+        310,
+        345,
+        139,
+        242,
+        116,
+        386,
+        265,
+        307,
+        313,
+        329,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        382,
+        423,
+        154,
+        377,
+        317,
+        339,
+        441,
+        350,
+        400,
+        215,
+        291,
+        176,
+        422,
+        342,
+        455,
+        347,
+        374,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 131
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        371,
+        399,
+        139,
+        366,
+        308,
+        339,
+        431,
+        350,
+        374,
+        173,
+        291,
+        133,
+        407,
+        331,
+        445,
+        336,
+        346,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 133
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

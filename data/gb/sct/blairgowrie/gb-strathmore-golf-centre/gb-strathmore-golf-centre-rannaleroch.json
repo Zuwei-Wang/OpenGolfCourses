@@ -1,0 +1,229 @@
+{
+  "id": "gb-strathmore-golf-centre-rannaleroch",
+  "name": "Rannaleroch",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    15,
+    5,
+    1,
+    17,
+    13,
+    3,
+    9,
+    12,
+    8,
+    4,
+    18,
+    2,
+    16,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        514,
+        361,
+        337,
+        188,
+        523,
+        147,
+        434,
+        450,
+        444,
+        286,
+        313,
+        547,
+        185,
+        469,
+        337,
+        351,
+        224,
+        525
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 130,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        514,
+        361,
+        337,
+        188,
+        468,
+        135,
+        399,
+        450,
+        414,
+        286,
+        313,
+        547,
+        159,
+        469,
+        337,
+        341,
+        224,
+        525
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "group": "men"
+        },
+        {
+          "courseRating": 77.8,
+          "slopeRating": 140,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        463,
+        307,
+        279,
+        156,
+        386,
+        98,
+        347,
+        380,
+        360,
+        257,
+        259,
+        475,
+        130,
+        409,
+        307,
+        314,
+        189,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 118,
+          "group": "men"
+        },
+        {
+          "courseRating": 73.0,
+          "slopeRating": 128,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        484,
+        326,
+        301,
+        173,
+        400,
+        111,
+        367,
+        394,
+        379,
+        272,
+        280,
+        496,
+        145,
+        433,
+        323,
+        326,
+        198,
+        440
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 120,
+          "group": "men"
+        },
+        {
+          "courseRating": 74.5,
+          "slopeRating": 131,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "gb-dawn-til-dusk-golf-club-front-nine",
+  "name": "Women Front Nine",
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    7,
+    1,
+    2,
+    8,
+    9,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.1,
+          "slopeRating": 122,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.4,
+          "slopeRating": 119,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.9,
+          "slopeRating": 120,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        3
+      ],
+      "strokeIndex": [
+        2,
+        4,
+        6,
+        1,
+        7,
+        8,
+        9,
+        3,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "gb-cradoc-golf-club-standard",
+  "name": "Women Standard 18",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    14,
+    18,
+    4,
+    13,
+    1,
+    16,
+    11,
+    5,
+    15,
+    8,
+    10,
+    3,
+    17,
+    6,
+    2,
+    12,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 127,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.4,
+          "slopeRating": 134,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 124,
+          "group": "men"
+        },
+        {
+          "courseRating": 74,
+          "slopeRating": 130,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

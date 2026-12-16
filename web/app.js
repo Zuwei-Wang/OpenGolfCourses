@@ -340,7 +340,7 @@ function detail(c,routeIndex=0){
    article.append(button)
   }
   $('#scope').textContent=data?(missing?t('otherTees'):''):t('noDownload')
-  const par=route.pars
+  const par=tee.pars??route.pars
   const si=par.map((_,i)=>(tee.strokeIndex??route.strokeIndex)[i]??'–')
   const d=tee.yards.map(y=>y==null?'–':Math.round(y*($('#unit').selectedIndex?0.9144:1)))
   const sum=a=>a.includes('–')?'–':a.reduce((x,y)=>x+y,0)

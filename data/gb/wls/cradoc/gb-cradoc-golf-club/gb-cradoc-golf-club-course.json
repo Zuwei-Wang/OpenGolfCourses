@@ -1,0 +1,83 @@
+{
+  "id": "gb-cradoc-golf-club-course",
+  "name": "Cradoc Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    18,
+    4,
+    10,
+    2,
+    16,
+    14,
+    6,
+    15,
+    9,
+    17,
+    11,
+    1,
+    5,
+    3,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 119,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.3,
+          "slopeRating": 125,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

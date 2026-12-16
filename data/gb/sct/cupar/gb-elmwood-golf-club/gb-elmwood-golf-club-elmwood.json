@@ -1,0 +1,177 @@
+{
+  "id": "gb-elmwood-golf-club-elmwood",
+  "name": "Elmwood (18 holes) (Women)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    2,
+    16,
+    6,
+    10,
+    14,
+    4,
+    18,
+    5,
+    11,
+    17,
+    1,
+    7,
+    13,
+    15,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        402,
+        476,
+        146,
+        383,
+        313,
+        329,
+        475,
+        128,
+        387,
+        316,
+        163,
+        553,
+        201,
+        305,
+        332,
+        447,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 75.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        341,
+        347,
+        383,
+        111,
+        338,
+        286,
+        291,
+        410,
+        116,
+        341,
+        261,
+        138,
+        503,
+        146,
+        232,
+        250,
+        408,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        353,
+        367,
+        434,
+        127,
+        352,
+        293,
+        302,
+        447,
+        121,
+        363,
+        290,
+        152,
+        528,
+        174,
+        287,
+        313,
+        430,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 127
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

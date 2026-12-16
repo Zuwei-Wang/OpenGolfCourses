@@ -1,0 +1,1425 @@
+{
+  "id": "gb-tenby-golf-club-tenby",
+  "name": "Tenby (Men)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    1,
+    7,
+    13,
+    17,
+    3,
+    5,
+    11,
+    2,
+    6,
+    12,
+    14,
+    16,
+    4,
+    8,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        466,
+        425,
+        393,
+        439,
+        362,
+        121,
+        417,
+        411,
+        370,
+        449,
+        408,
+        197,
+        306,
+        479,
+        379,
+        440,
+        171,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white-br",
+      "name": "White BR",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 79.3,
+          "slopeRating": 140
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        466,
+        425,
+        379,
+        417,
+        362,
+        121,
+        417,
+        411,
+        370,
+        420,
+        408,
+        192,
+        294,
+        479,
+        379,
+        440,
+        171,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 140
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white-summer-short-hole1",
+      "name": "White Summer Short Hole1",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 127
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white-winter-new",
+      "name": "White Winter New",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 127
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white-winter",
+      "name": "White Winter",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 125
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white-winter-ex12",
+      "name": "White Winter Ex12",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white-winter-s-new",
+      "name": "White Winter S New",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 136
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "winter-white-short",
+      "name": "Winter White Short",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 124
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white-winter-s-ex12",
+      "name": "White Winter S Ex12",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 123
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        451,
+        360,
+        378,
+        407,
+        318,
+        121,
+        401,
+        355,
+        337,
+        413,
+        403,
+        151,
+        285,
+        432,
+        349,
+        380,
+        133,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 135
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yellow-winter-new",
+      "name": "Yellow Winter New",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 120
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yellow-winter",
+      "name": "Yellow Winter",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 120
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "winter-yellow-ex-12",
+      "name": "Winter Yellow Ex 12",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 120
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yellow-winter-new-s",
+      "name": "Yellow Winter New S",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yellow-winter-short",
+      "name": "Yellow Winter Short",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 117
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "winter-yellow-s-ex12",
+      "name": "Winter Yellow S Ex12",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 116
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red-x12-s18",
+      "name": "Red X12 S18",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 130
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red-new-hole",
+      "name": "Red New Hole",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 130
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red-ex12",
+      "name": "Red Ex12",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 130
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        327,
+        343,
+        356,
+        274,
+        118,
+        395,
+        409,
+        289,
+        381,
+        402,
+        126,
+        283,
+        364,
+        334,
+        380,
+        133,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 130
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red-s-new",
+      "name": "Red S New",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 125
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red-s-ex12",
+      "name": "Red S Ex12",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 126
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red-short",
+      "name": "Red Short",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 125
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "black-new-hole",
+      "name": "Black New Hole",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.7,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 119
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.3,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 117
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ]
+    }
+  ]
+}

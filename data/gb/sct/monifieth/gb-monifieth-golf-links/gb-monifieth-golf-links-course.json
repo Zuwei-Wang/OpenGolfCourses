@@ -1,0 +1,147 @@
+{
+  "id": "gb-monifieth-golf-links-course",
+  "name": "Medal Course (Women)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    5,
+    1,
+    15,
+    11,
+    3,
+    17,
+    9,
+    10,
+    16,
+    4,
+    2,
+    18,
+    8,
+    14,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        338,
+        414,
+        429,
+        456,
+        191,
+        382,
+        417,
+        284,
+        547,
+        369,
+        183,
+        374,
+        432,
+        158,
+        376,
+        340,
+        435,
+        530
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        312,
+        405,
+        417,
+        445,
+        182,
+        370,
+        406,
+        273,
+        532,
+        354,
+        173,
+        364,
+        412,
+        145,
+        366,
+        330,
+        415,
+        519
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        305,
+        396,
+        381,
+        405,
+        168,
+        340,
+        362,
+        267,
+        478,
+        346,
+        164,
+        354,
+        378,
+        139,
+        316,
+        328,
+        349,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

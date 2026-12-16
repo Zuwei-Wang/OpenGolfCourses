@@ -1,0 +1,83 @@
+{
+  "id": "gb-milngavie-golf-club-milngavie-junior-course",
+  "name": "Milngavie — Women — Red Junior Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    14,
+    10,
+    2,
+    18,
+    16,
+    4,
+    12,
+    8,
+    1,
+    15,
+    17,
+    3,
+    9,
+    7,
+    11,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        218,
+        84,
+        236,
+        331,
+        143,
+        90,
+        269,
+        181,
+        248,
+        218,
+        84,
+        236,
+        331,
+        143,
+        90,
+        269,
+        181,
+        248
+      ],
+      "ratings": [
+        {
+          "courseRating": 59.8,
+          "slopeRating": 107,
+          "group": "men"
+        },
+        {
+          "courseRating": 61.8,
+          "slopeRating": 109,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

@@ -24,7 +24,7 @@ These instructions apply to the entire repository. Read [CONTRIBUTING.md](CONTRI
 | Field | What to record |
 | --- | --- |
 | Route | One file per independent layout with its own ID, published name and one or more tees. Preserve short and nonstandard layouts. Use a verified `isShortCourse` override when needed. The fallback tests for all par 3s. |
-| `pars` | One integer from 3 to 5 per hole in playing order. The length defines the hole count N from 1 to 18. Do not pad a nine to eighteen. |
+| `pars` | One integer from 3 to 6 per hole in playing order. The length defines the hole count N from 1 to 18. Do not pad a nine to eighteen. When pars differ by tee (e.g. a hole is par 5 from White, par 4 from Yellow), keep one route and put the differing pars on the tee as a `pars` override; omit it to inherit the route pars. Never split one layout into per-tee routes just because pars or stroke index differ. |
 | `strokeIndex` | A permutation of 1 through N, or `[]` on the route if unknown. A tee may override the route with a complete permutation. Omit the override to inherit. |
 | Tee | Keep one entry per physical tee with stable ID, original name and optional sourced color. Preserve Yellow and Gold separately. Keep display translations separate from the original tee name. |
 | `yards` | Exactly N entries. Use integer yards from 1 to 999 and `null` at each unknown position. Never enter zero or divide the total by N. For confirmed metres divide each hole by 0.9144 and round once to the nearest yard. Document the conversion. |
