@@ -1,0 +1,189 @@
+{
+  "id": "gb-haggs-castle-golf-club-main",
+  "name": "Haggs Castle",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    6,
+    10,
+    4,
+    12,
+    8,
+    16,
+    2,
+    7,
+    17,
+    3,
+    15,
+    1,
+    5,
+    9,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        470,
+        171,
+        358,
+        496,
+        402,
+        321,
+        188,
+        320,
+        406,
+        451,
+        158,
+        432,
+        323,
+        426,
+        336,
+        353,
+        343,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        463,
+        167,
+        354,
+        467,
+        371,
+        299,
+        178,
+        307,
+        370,
+        436,
+        154,
+        424,
+        299,
+        416,
+        331,
+        350,
+        338,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        447,
+        123,
+        278,
+        427,
+        354,
+        243,
+        137,
+        302,
+        324,
+        381,
+        141,
+        395,
+        279,
+        412,
+        264,
+        339,
+        320,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        447,
+        150,
+        278,
+        427,
+        354,
+        295,
+        137,
+        302,
+        324,
+        381,
+        141,
+        395,
+        279,
+        412,
+        275,
+        339,
+        306,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "gb-royal-aberdeen-golf-club-balgownie-links-blue",
+  "name": "Balgownie Links",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    13,
+    1,
+    15,
+    7,
+    3,
+    17,
+    5,
+    8,
+    16,
+    4,
+    12,
+    2,
+    14,
+    6,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        409,
+        595,
+        236,
+        464,
+        347,
+        491,
+        428,
+        147,
+        465,
+        354,
+        165,
+        534,
+        436,
+        441,
+        374,
+        411,
+        181,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.8,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        409,
+        567,
+        207,
+        430,
+        324,
+        491,
+        374,
+        147,
+        454,
+        344,
+        165,
+        494,
+        397,
+        391,
+        345,
+        379,
+        175,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 141
+        },
+        {
+          "group": "women",
+          "courseRating": 79.3,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        399,
+        549,
+        202,
+        377,
+        291,
+        473,
+        367,
+        139,
+        436,
+        338,
+        159,
+        474,
+        366,
+        382,
+        331,
+        371,
+        165,
+        426
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 77.7,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        386,
+        544,
+        188,
+        375,
+        285,
+        455,
+        355,
+        133,
+        431,
+        300,
+        153,
+        468,
+        360,
+        381,
+        282,
+        362,
+        135,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "composite-black",
+      "name": "Composite (Black)",
+      "yards": [
+        386,
+        544,
+        150,
+        375,
+        285,
+        407,
+        355,
+        139,
+        373,
+        241,
+        153,
+        468,
+        260,
+        381,
+        282,
+        291,
+        135,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        386,
+        427,
+        150,
+        375,
+        219,
+        407,
+        294,
+        133,
+        373,
+        241,
+        153,
+        411,
+        260,
+        320,
+        282,
+        291,
+        135,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

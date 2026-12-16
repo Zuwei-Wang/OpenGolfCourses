@@ -1,0 +1,110 @@
+{
+  "id": "gb-machrihanish-golf-club-championship-course-men",
+  "name": "Championship Course (Men)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    11,
+    18,
+    5,
+    13,
+    2,
+    9,
+    15,
+    10,
+    8,
+    6,
+    12,
+    1,
+    16,
+    4,
+    14,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        424,
+        393,
+        373,
+        131,
+        388,
+        311,
+        429,
+        341,
+        344,
+        502,
+        198,
+        510,
+        366,
+        437,
+        166,
+        232,
+        367,
+        314
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        424,
+        377,
+        361,
+        121,
+        328,
+        292,
+        420,
+        334,
+        342,
+        467,
+        195,
+        494,
+        353,
+        411,
+        156,
+        221,
+        357,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

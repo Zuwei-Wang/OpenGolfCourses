@@ -1,0 +1,157 @@
+{
+  "id": "gb-cathkin-braes-golf-club-main",
+  "name": "Cathkin Braes",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    11,
+    1,
+    15,
+    7,
+    5,
+    9,
+    17,
+    8,
+    16,
+    2,
+    14,
+    18,
+    4,
+    12,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        274,
+        306,
+        417,
+        118,
+        506,
+        364,
+        364,
+        456,
+        372,
+        164,
+        390,
+        157,
+        501,
+        382,
+        210,
+        444,
+        419
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        364,
+        261,
+        303,
+        405,
+        109,
+        458,
+        338,
+        351,
+        452,
+        361,
+        155,
+        381,
+        150,
+        485,
+        365,
+        205,
+        395,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        254,
+        234,
+        395,
+        103,
+        417,
+        334,
+        359,
+        449,
+        300,
+        139,
+        379,
+        141,
+        444,
+        341,
+        163,
+        330,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

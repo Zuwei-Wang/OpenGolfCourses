@@ -1,0 +1,189 @@
+{
+  "id": "gb-fairmont-st-andrews-kittocks-course",
+  "name": "Kittocks Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    17,
+    1,
+    8,
+    18,
+    7,
+    12,
+    5,
+    14,
+    3,
+    10,
+    16,
+    6,
+    4,
+    15,
+    2,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        548,
+        390,
+        163,
+        477,
+        556,
+        159,
+        430,
+        386,
+        468,
+        334,
+        586,
+        425,
+        212,
+        450,
+        462,
+        185,
+        502,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        520,
+        366,
+        145,
+        447,
+        529,
+        142,
+        403,
+        372,
+        440,
+        320,
+        556,
+        413,
+        187,
+        428,
+        428,
+        171,
+        445,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        504,
+        345,
+        125,
+        423,
+        504,
+        119,
+        381,
+        351,
+        414,
+        292,
+        524,
+        393,
+        167,
+        400,
+        406,
+        150,
+        409,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        476,
+        317,
+        112,
+        388,
+        487,
+        100,
+        358,
+        327,
+        381,
+        268,
+        502,
+        376,
+        141,
+        367,
+        387,
+        141,
+        383,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

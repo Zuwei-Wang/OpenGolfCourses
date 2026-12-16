@@ -1,0 +1,235 @@
+{
+  "id": "gb-duddingston-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    2,
+    18,
+    8,
+    14,
+    4,
+    6,
+    12,
+    11,
+    1,
+    7,
+    3,
+    17,
+    15,
+    5,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        494,
+        166,
+        409,
+        486,
+        335,
+        202,
+        376,
+        539,
+        316,
+        181,
+        437,
+        407,
+        412,
+        149,
+        314,
+        382,
+        511,
+        350
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        494,
+        166,
+        409,
+        486,
+        335,
+        202,
+        376,
+        539,
+        316,
+        181,
+        437,
+        407,
+        412,
+        149,
+        314,
+        382,
+        511,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        486,
+        152,
+        374,
+        457,
+        319,
+        187,
+        364,
+        525,
+        300,
+        172,
+        416,
+        398,
+        401,
+        139,
+        302,
+        374,
+        499,
+        343
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        486,
+        152,
+        374,
+        457,
+        319,
+        187,
+        364,
+        525,
+        300,
+        172,
+        416,
+        398,
+        401,
+        139,
+        302,
+        374,
+        499,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        476,
+        135,
+        363,
+        437,
+        304,
+        173,
+        355,
+        447,
+        282,
+        135,
+        396,
+        300,
+        387,
+        132,
+        281,
+        292,
+        470,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        476,
+        135,
+        363,
+        437,
+        304,
+        173,
+        355,
+        447,
+        282,
+        135,
+        396,
+        300,
+        387,
+        132,
+        281,
+        292,
+        470,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}
