@@ -1,0 +1,113 @@
+{
+  "id": "gb-greenmeadow-golf-country-club-greenmeadow-18-holes-white",
+  "name": "Greenmeadow (18 holes)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    2,
+    18,
+    10,
+    4,
+    16,
+    12,
+    6,
+    7,
+    17,
+    1,
+    9,
+    15,
+    3,
+    13,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        135,
+        533,
+        411,
+        337,
+        221,
+        542,
+        135,
+        331,
+        389,
+        414,
+        150,
+        523,
+        229,
+        309,
+        384,
+        322,
+        344,
+        403
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        135,
+        497,
+        393,
+        287,
+        198,
+        437,
+        135,
+        292,
+        359,
+        382,
+        134,
+        436,
+        208,
+        292,
+        359,
+        272,
+        299,
+        386
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

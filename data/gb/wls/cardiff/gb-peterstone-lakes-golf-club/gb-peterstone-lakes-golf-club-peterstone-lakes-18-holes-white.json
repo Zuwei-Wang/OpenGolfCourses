@@ -1,0 +1,109 @@
+{
+  "id": "gb-peterstone-lakes-golf-club-peterstone-lakes-18-holes-white",
+  "name": "Peterstone Lakes (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    6,
+    18,
+    10,
+    14,
+    2,
+    16,
+    4,
+    3,
+    15,
+    13,
+    17,
+    7,
+    1,
+    9,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        183,
+        535,
+        153,
+        331,
+        342,
+        540,
+        165,
+        420,
+        353,
+        179,
+        544,
+        335,
+        209,
+        592,
+        515,
+        422,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "winter-female",
+      "name": "Winter Female",
+      "yards": [
+        340,
+        158,
+        514,
+        119,
+        293,
+        329,
+        515,
+        119,
+        394,
+        374,
+        134,
+        489,
+        289,
+        177,
+        521,
+        452,
+        377,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

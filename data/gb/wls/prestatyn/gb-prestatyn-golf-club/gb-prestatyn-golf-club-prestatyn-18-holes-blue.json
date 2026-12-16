@@ -1,0 +1,184 @@
+{
+  "id": "gb-prestatyn-golf-club-prestatyn-18-holes-blue",
+  "name": "Prestatyn (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    8,
+    4,
+    2,
+    10,
+    12,
+    18,
+    14,
+    6,
+    1,
+    17,
+    11,
+    7,
+    3,
+    9,
+    5,
+    15,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        310,
+        395,
+        549,
+        472,
+        435,
+        193,
+        502,
+        419,
+        351,
+        453,
+        167,
+        577,
+        187,
+        437,
+        349,
+        442,
+        153,
+        499
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        310,
+        386,
+        516,
+        469,
+        426,
+        185,
+        502,
+        410,
+        313,
+        453,
+        141,
+        506,
+        175,
+        435,
+        335,
+        416,
+        153,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        298,
+        369,
+        478,
+        446,
+        380,
+        170,
+        489,
+        356,
+        295,
+        438,
+        125,
+        506,
+        163,
+        428,
+        322,
+        388,
+        137,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        259,
+        326,
+        457,
+        440,
+        361,
+        169,
+        428,
+        344,
+        257,
+        420,
+        134,
+        488,
+        125,
+        321,
+        244,
+        388,
+        135,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 107
+        }
+      ]
+    }
+  ]
+}

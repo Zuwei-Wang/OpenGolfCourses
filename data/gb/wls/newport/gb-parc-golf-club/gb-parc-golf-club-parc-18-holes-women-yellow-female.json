@@ -1,0 +1,91 @@
+{
+  "id": "gb-parc-golf-club-parc-18-holes-women-yellow-female",
+  "name": "Parc (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow-female",
+      "name": "Yellow Female",
+      "color": "yellow",
+      "yards": [
+        319,
+        410,
+        262,
+        230,
+        313,
+        338,
+        257,
+        125,
+        430,
+        348,
+        263,
+        296,
+        485,
+        257,
+        258,
+        104,
+        372,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        405,
+        264,
+        226,
+        307,
+        333,
+        255,
+        130,
+        422,
+        334,
+        265,
+        298,
+        481,
+        256,
+        252,
+        106,
+        370,
+        136
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

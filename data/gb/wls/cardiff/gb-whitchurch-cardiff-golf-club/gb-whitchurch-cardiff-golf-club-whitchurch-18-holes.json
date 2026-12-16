@@ -1,0 +1,157 @@
+{
+  "id": "gb-whitchurch-cardiff-golf-club-whitchurch-18-holes",
+  "name": "Whitchurch (18 holes)",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    16,
+    6,
+    1,
+    3,
+    8,
+    13,
+    15,
+    17,
+    2,
+    9,
+    18,
+    5,
+    7,
+    11,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        173,
+        283,
+        496,
+        314,
+        432,
+        437,
+        170,
+        506,
+        331,
+        484,
+        409,
+        340,
+        138,
+        433,
+        198,
+        339,
+        364,
+        421
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        145,
+        276,
+        489,
+        291,
+        432,
+        414,
+        155,
+        480,
+        308,
+        466,
+        400,
+        317,
+        110,
+        423,
+        188,
+        330,
+        325,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        104,
+        276,
+        398,
+        291,
+        432,
+        351,
+        130,
+        417,
+        308,
+        402,
+        361,
+        288,
+        107,
+        396,
+        135,
+        320,
+        307,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

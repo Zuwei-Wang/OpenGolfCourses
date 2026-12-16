@@ -1,0 +1,147 @@
+{
+  "id": "gb-nefyn-district-golf-club-new-old",
+  "name": "New + Old",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    14,
+    10,
+    18,
+    4,
+    2,
+    8,
+    12,
+    16,
+    11,
+    15,
+    5,
+    1,
+    13,
+    7,
+    3,
+    9,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        407,
+        180,
+        352,
+        344,
+        401,
+        407,
+        372,
+        514,
+        379,
+        327,
+        129,
+        157,
+        411,
+        158,
+        320,
+        180,
+        502,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        397,
+        176,
+        326,
+        332,
+        393,
+        396,
+        363,
+        435,
+        374,
+        307,
+        129,
+        150,
+        405,
+        155,
+        317,
+        149,
+        477,
+        274
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        348,
+        165,
+        318,
+        316,
+        398,
+        323,
+        362,
+        420,
+        361,
+        274,
+        125,
+        143,
+        392,
+        142,
+        284,
+        138,
+        428,
+        248
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

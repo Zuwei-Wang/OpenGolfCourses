@@ -1,0 +1,194 @@
+{
+  "id": "gb-vale-resort-golf-club-wales-national-course",
+  "name": "Wales National Course",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    17,
+    5,
+    13,
+    15,
+    9,
+    7,
+    11,
+    6,
+    16,
+    18,
+    2,
+    12,
+    14,
+    8,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        485,
+        607,
+        247,
+        563,
+        423,
+        322,
+        486,
+        188,
+        468,
+        570,
+        346,
+        177,
+        447,
+        200,
+        514,
+        495,
+        491,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.3,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 83.9,
+          "slopeRating": 154
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        456,
+        571,
+        219,
+        534,
+        394,
+        284,
+        466,
+        177,
+        453,
+        538,
+        335,
+        168,
+        441,
+        155,
+        477,
+        484,
+        466,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 81.5,
+          "slopeRating": 151
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        414,
+        566,
+        175,
+        527,
+        386,
+        260,
+        455,
+        168,
+        437,
+        519,
+        318,
+        152,
+        419,
+        131,
+        455,
+        434,
+        449,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        404,
+        545,
+        144,
+        436,
+        355,
+        236,
+        383,
+        118,
+        313,
+        440,
+        305,
+        139,
+        374,
+        103,
+        440,
+        407,
+        415,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

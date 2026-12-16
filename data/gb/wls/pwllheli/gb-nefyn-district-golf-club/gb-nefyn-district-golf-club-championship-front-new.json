@@ -1,0 +1,174 @@
+{
+  "id": "gb-nefyn-district-golf-club-championship-front-new",
+  "name": "Championship (Front + New)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    8,
+    12,
+    18,
+    2,
+    6,
+    16,
+    14,
+    5,
+    13,
+    9,
+    17,
+    3,
+    1,
+    7,
+    11,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        459,
+        366,
+        385,
+        472,
+        152,
+        441,
+        404,
+        325,
+        160,
+        407,
+        180,
+        352,
+        344,
+        401,
+        407,
+        372,
+        514,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        446,
+        349,
+        367,
+        464,
+        125,
+        431,
+        313,
+        277,
+        153,
+        397,
+        176,
+        326,
+        332,
+        393,
+        396,
+        363,
+        435,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        436,
+        292,
+        362,
+        452,
+        120,
+        408,
+        347,
+        266,
+        156,
+        348,
+        165,
+        318,
+        316,
+        398,
+        323,
+        362,
+        420,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

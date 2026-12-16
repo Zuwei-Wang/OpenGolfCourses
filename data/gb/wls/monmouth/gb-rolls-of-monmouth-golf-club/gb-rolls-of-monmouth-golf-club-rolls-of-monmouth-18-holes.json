@@ -1,0 +1,147 @@
+{
+  "id": "gb-rolls-of-monmouth-golf-club-rolls-of-monmouth-18-holes",
+  "name": "Rolls of Monmouth (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    4,
+    18,
+    12,
+    2,
+    8,
+    16,
+    6,
+    9,
+    17,
+    3,
+    7,
+    15,
+    1,
+    13,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        401,
+        353,
+        382,
+        167,
+        516,
+        437,
+        536,
+        164,
+        343,
+        411,
+        331,
+        534,
+        190,
+        360,
+        443,
+        385,
+        556,
+        224
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 77.7,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        376,
+        339,
+        371,
+        156,
+        467,
+        407,
+        510,
+        163,
+        308,
+        340,
+        304,
+        509,
+        169,
+        349,
+        407,
+        365,
+        544,
+        199
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        357,
+        294,
+        324,
+        142,
+        453,
+        388,
+        456,
+        135,
+        265,
+        337,
+        303,
+        445,
+        143,
+        304,
+        397,
+        344,
+        502,
+        141
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}
