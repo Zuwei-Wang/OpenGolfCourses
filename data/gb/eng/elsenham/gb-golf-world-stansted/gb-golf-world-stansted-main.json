@@ -1,0 +1,108 @@
+{
+  "id": "gb-golf-world-stansted-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        325,
+        376,
+        289,
+        155,
+        476,
+        346,
+        145,
+        378,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        315,
+        366,
+        283,
+        145,
+        466,
+        336,
+        133,
+        364,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        361,
+        273,
+        132,
+        451,
+        322,
+        122,
+        354,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.9,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-l",
+      "name": "Red (L)",
+      "color": "red",
+      "yards": [
+        309,
+        361,
+        273,
+        132,
+        451,
+        322,
+        122,
+        354,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 36.1,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

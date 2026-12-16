@@ -1,0 +1,140 @@
+{
+  "id": "gb-chartham-park-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    18,
+    8,
+    14,
+    2,
+    10,
+    4,
+    12,
+    7,
+    15,
+    1,
+    5,
+    11,
+    13,
+    3,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        331,
+        158,
+        533,
+        338,
+        394,
+        517,
+        413,
+        196,
+        415,
+        490,
+        400,
+        235,
+        392,
+        395,
+        405,
+        180,
+        528
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        335,
+        311,
+        138,
+        507,
+        310,
+        367,
+        471,
+        392,
+        170,
+        395,
+        465,
+        374,
+        199,
+        368,
+        380,
+        371,
+        141,
+        498
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        281,
+        118,
+        478,
+        277,
+        342,
+        410,
+        363,
+        153,
+        369,
+        438,
+        348,
+        161,
+        336,
+        360,
+        331,
+        104,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

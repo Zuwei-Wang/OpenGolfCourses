@@ -1,0 +1,110 @@
+{
+  "id": "gb-woodside-golf-club-woodside-orange-tees",
+  "name": "Woodside Orange Tees",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    7,
+    11,
+    13,
+    9,
+    17,
+    5,
+    3,
+    10,
+    14,
+    12,
+    6,
+    18,
+    8,
+    16,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "orange-m",
+      "name": "Orange M",
+      "color": "orange",
+      "yards": [
+        434,
+        145,
+        353,
+        269,
+        199,
+        341,
+        244,
+        388,
+        377,
+        355,
+        210,
+        353,
+        304,
+        247,
+        328,
+        162,
+        337,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "orange-l-ladies",
+      "name": "Orange L Ladies",
+      "color": "orange",
+      "yards": [
+        434,
+        145,
+        353,
+        269,
+        199,
+        341,
+        244,
+        388,
+        377,
+        355,
+        210,
+        353,
+        304,
+        247,
+        328,
+        162,
+        337,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

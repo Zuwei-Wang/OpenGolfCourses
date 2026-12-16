@@ -1,0 +1,72 @@
+{
+  "id": "gb-knutsford-golf-club-9-hole-composite-holes-2-6-11-14",
+  "name": "9-hole composite (holes 2-6, 11-14)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    1,
+    8,
+    5,
+    4,
+    7,
+    2,
+    9
+  ],
+  "tees": [
+    {
+      "id": "yellow-9-composite",
+      "name": "Yellow 9 Composite",
+      "color": "yellow",
+      "yards": [
+        398,
+        185,
+        364,
+        130,
+        480,
+        398,
+        171,
+        364,
+        130
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.8,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-9-composite",
+      "name": "Red 9 Composite",
+      "color": "red",
+      "yards": [
+        352,
+        167,
+        345,
+        108,
+        427,
+        353,
+        130,
+        345,
+        101
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.5,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

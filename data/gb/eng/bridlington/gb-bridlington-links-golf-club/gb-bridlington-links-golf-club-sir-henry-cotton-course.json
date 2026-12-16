@@ -1,0 +1,62 @@
+{
+  "id": "gb-bridlington-links-golf-club-sir-henry-cotton-course",
+  "name": "Sir Henry Cotton Course",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        142,
+        131,
+        150,
+        305,
+        104,
+        197,
+        134,
+        132,
+        215
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 29.3,
+          "slopeRating": 96
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        142,
+        131,
+        150,
+        305,
+        104,
+        197,
+        134,
+        132,
+        215
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 30.6,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

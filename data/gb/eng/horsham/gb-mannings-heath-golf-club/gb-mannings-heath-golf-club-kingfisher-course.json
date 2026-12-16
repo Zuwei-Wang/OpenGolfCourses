@@ -1,0 +1,130 @@
+{
+  "id": "gb-mannings-heath-golf-club-kingfisher-course",
+  "name": "Kingfisher Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        376,
+        495,
+        174,
+        438,
+        398,
+        519,
+        187,
+        340,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 36.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        359,
+        485,
+        162,
+        418,
+        384,
+        499,
+        177,
+        329,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 35.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        475,
+        133,
+        385,
+        371,
+        466,
+        167,
+        301,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 34.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        359,
+        485,
+        162,
+        418,
+        384,
+        499,
+        177,
+        329,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 38.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        336,
+        475,
+        133,
+        385,
+        371,
+        466,
+        167,
+        301,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 37.6,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

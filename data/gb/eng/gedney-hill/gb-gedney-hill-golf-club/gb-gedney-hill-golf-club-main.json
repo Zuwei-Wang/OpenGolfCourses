@@ -1,0 +1,129 @@
+{
+  "id": "gb-gedney-hill-golf-club-main",
+  "name": "Gedney Hill",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    12,
+    14,
+    16,
+    10,
+    18,
+    2,
+    6,
+    15,
+    11,
+    9,
+    7,
+    3,
+    1,
+    17,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        344,
+        366,
+        105,
+        157,
+        264,
+        287,
+        223,
+        345,
+        240,
+        237,
+        130,
+        148,
+        226,
+        412,
+        668,
+        285,
+        515,
+        335
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

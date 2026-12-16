@@ -1,0 +1,149 @@
+{
+  "id": "gb-nizels-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    1,
+    17,
+    15,
+    9,
+    3,
+    13,
+    7,
+    6,
+    16,
+    14,
+    2,
+    10,
+    8,
+    18,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        359,
+        559,
+        357,
+        489,
+        159,
+        529,
+        348,
+        165,
+        346,
+        539,
+        160,
+        318,
+        404,
+        196,
+        511,
+        157,
+        343,
+        422
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        342,
+        542,
+        355,
+        459,
+        151,
+        512,
+        326,
+        153,
+        326,
+        522,
+        147,
+        308,
+        386,
+        176,
+        481,
+        140,
+        331,
+        358
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        288,
+        478,
+        304,
+        428,
+        129,
+        473,
+        290,
+        112,
+        277,
+        465,
+        110,
+        278,
+        354,
+        145,
+        436,
+        106,
+        296,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

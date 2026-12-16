@@ -1,0 +1,140 @@
+{
+  "id": "gb-hellidon-lakes-golf-country-club-lakes-valley",
+  "name": "Lakes/Valley",
+  "pars": [
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    14,
+    4,
+    18,
+    6,
+    10,
+    2,
+    8,
+    12,
+    17,
+    5,
+    15,
+    13,
+    11,
+    7,
+    9,
+    1,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        152,
+        491,
+        469,
+        142,
+        382,
+        398,
+        414,
+        296,
+        151,
+        132,
+        178,
+        251,
+        190,
+        343,
+        329,
+        448,
+        354,
+        281
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        145,
+        486,
+        465,
+        91,
+        377,
+        361,
+        409,
+        291,
+        144,
+        124,
+        170,
+        242,
+        183,
+        343,
+        316,
+        431,
+        346,
+        271
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        145,
+        486,
+        376,
+        91,
+        377,
+        353,
+        409,
+        264,
+        121,
+        118,
+        120,
+        242,
+        174,
+        337,
+        266,
+        431,
+        347,
+        271
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.1,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

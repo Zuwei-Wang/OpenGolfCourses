@@ -1,0 +1,140 @@
+{
+  "id": "gb-abbey-moor-golf-club-abbey-moor-course",
+  "name": "Abbey Moor Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    11,
+    3,
+    15,
+    1,
+    5,
+    13,
+    9,
+    8,
+    18,
+    12,
+    4,
+    16,
+    2,
+    6,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        343,
+        281,
+        181,
+        360,
+        132,
+        360,
+        320,
+        150,
+        487,
+        330,
+        248,
+        181,
+        360,
+        132,
+        381,
+        295,
+        150,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.6,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        313,
+        248,
+        181,
+        340,
+        132,
+        360,
+        265,
+        150,
+        464,
+        313,
+        248,
+        181,
+        340,
+        132,
+        360,
+        265,
+        150,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.2,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        273,
+        206,
+        172,
+        292,
+        98,
+        332,
+        265,
+        128,
+        455,
+        313,
+        248,
+        167,
+        340,
+        106,
+        302,
+        218,
+        133,
+        464
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.3,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

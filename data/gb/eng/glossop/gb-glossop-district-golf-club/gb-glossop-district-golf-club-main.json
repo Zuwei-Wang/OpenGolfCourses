@@ -1,0 +1,142 @@
+{
+  "id": "gb-glossop-district-golf-club-main",
+  "name": "Glossop & District Golf Club",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    18,
+    14,
+    2,
+    8,
+    13,
+    6,
+    10,
+    17,
+    11,
+    15,
+    3,
+    16,
+    1,
+    7,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        184,
+        367,
+        151,
+        366,
+        345,
+        306,
+        394,
+        538,
+        179,
+        161,
+        359,
+        165,
+        386,
+        300,
+        447,
+        398,
+        532,
+        181
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        178,
+        358,
+        145,
+        352,
+        332,
+        289,
+        394,
+        538,
+        174,
+        151,
+        358,
+        159,
+        363,
+        285,
+        374,
+        394,
+        530,
+        174
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        158,
+        344,
+        133,
+        310,
+        316,
+        310,
+        394,
+        472,
+        175,
+        168,
+        304,
+        136,
+        348,
+        270,
+        378,
+        373,
+        530,
+        175
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

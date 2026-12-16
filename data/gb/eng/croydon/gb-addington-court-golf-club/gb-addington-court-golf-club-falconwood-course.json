@@ -1,0 +1,140 @@
+{
+  "id": "gb-addington-court-golf-club-falconwood-course",
+  "name": "Falconwood Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    10,
+    12,
+    16,
+    18,
+    15,
+    1,
+    4,
+    6,
+    9,
+    11,
+    3,
+    13,
+    14,
+    2,
+    17,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        328,
+        347,
+        262,
+        127,
+        268,
+        167,
+        431,
+        407,
+        183,
+        507,
+        162,
+        361,
+        322,
+        346,
+        396,
+        145,
+        379,
+        334
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.3,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

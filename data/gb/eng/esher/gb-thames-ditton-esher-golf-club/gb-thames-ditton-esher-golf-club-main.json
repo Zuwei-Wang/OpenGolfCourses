@@ -1,0 +1,172 @@
+{
+  "id": "gb-thames-ditton-esher-golf-club-main",
+  "name": "Thames Ditton & Esher",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    12,
+    2,
+    10,
+    18,
+    14,
+    4,
+    8,
+    5,
+    15,
+    9,
+    1,
+    11,
+    17,
+    13,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        188,
+        305,
+        165,
+        378,
+        357,
+        258,
+        136,
+        374,
+        379,
+        199,
+        305,
+        185,
+        380,
+        356,
+        262,
+        160,
+        387,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        173,
+        293,
+        147,
+        362,
+        334,
+        254,
+        119,
+        359,
+        371,
+        190,
+        296,
+        170,
+        369,
+        343,
+        247,
+        140,
+        379,
+        366
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.3,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        188,
+        305,
+        165,
+        378,
+        357,
+        258,
+        136,
+        374,
+        379,
+        199,
+        305,
+        185,
+        380,
+        356,
+        262,
+        160,
+        387,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        173,
+        293,
+        147,
+        362,
+        334,
+        254,
+        119,
+        359,
+        371,
+        190,
+        296,
+        170,
+        369,
+        343,
+        247,
+        140,
+        379,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

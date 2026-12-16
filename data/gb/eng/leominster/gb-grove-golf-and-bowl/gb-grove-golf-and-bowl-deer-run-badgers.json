@@ -1,0 +1,140 @@
+{
+  "id": "gb-grove-golf-and-bowl-deer-run-badgers",
+  "name": "Deer Run & Badgers",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    7,
+    9,
+    2,
+    3,
+    1,
+    13,
+    16,
+    8,
+    14,
+    10,
+    17,
+    6,
+    4,
+    18,
+    11,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        362,
+        174,
+        377,
+        329,
+        512,
+        195,
+        571,
+        444,
+        117,
+        312,
+        190,
+        256,
+        148,
+        168,
+        325,
+        196,
+        134,
+        281
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        357,
+        156,
+        345,
+        323,
+        506,
+        180,
+        563,
+        431,
+        107,
+        262,
+        190,
+        196,
+        148,
+        168,
+        325,
+        136,
+        134,
+        251
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.1,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        303,
+        138,
+        246,
+        299,
+        495,
+        126,
+        440,
+        418,
+        104,
+        255,
+        188,
+        142,
+        120,
+        163,
+        321,
+        134,
+        133,
+        248
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

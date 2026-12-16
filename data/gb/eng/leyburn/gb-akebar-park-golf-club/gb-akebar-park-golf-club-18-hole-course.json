@@ -1,0 +1,139 @@
+{
+  "id": "gb-akebar-park-golf-club-18-hole-course",
+  "name": "18-hole course",
+  "pars": [
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    16,
+    14,
+    12,
+    8,
+    4,
+    18,
+    10,
+    6,
+    1,
+    9,
+    3,
+    11,
+    5,
+    15,
+    17,
+    2,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

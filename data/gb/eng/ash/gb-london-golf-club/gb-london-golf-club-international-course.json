@@ -1,0 +1,173 @@
+{
+  "id": "gb-london-golf-club-international-course",
+  "name": "The International Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    1,
+    15,
+    5,
+    13,
+    17,
+    7,
+    3,
+    14,
+    18,
+    8,
+    2,
+    12,
+    6,
+    16,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        568,
+        373,
+        449,
+        197,
+        406,
+        592,
+        387,
+        201,
+        463,
+        373,
+        552,
+        190,
+        555,
+        198,
+        368,
+        405,
+        229,
+        542
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        547,
+        349,
+        430,
+        197,
+        378,
+        555,
+        345,
+        186,
+        440,
+        357,
+        527,
+        177,
+        501,
+        173,
+        340,
+        376,
+        207,
+        509
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        524,
+        326,
+        399,
+        177,
+        346,
+        518,
+        325,
+        173,
+        409,
+        333,
+        495,
+        161,
+        475,
+        155,
+        309,
+        350,
+        184,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "yards": [
+        453,
+        283,
+        359,
+        148,
+        320,
+        492,
+        292,
+        159,
+        367,
+        297,
+        446,
+        136,
+        423,
+        132,
+        273,
+        327,
+        159,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

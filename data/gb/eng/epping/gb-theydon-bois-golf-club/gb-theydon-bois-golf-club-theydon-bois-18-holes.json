@@ -1,0 +1,145 @@
+{
+  "id": "gb-theydon-bois-golf-club-theydon-bois-18-holes",
+  "name": "Theydon Bois (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    15,
+    1,
+    17,
+    7,
+    3,
+    11,
+    9,
+    2,
+    14,
+    16,
+    4,
+    8,
+    18,
+    12,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        292,
+        398,
+        142,
+        436,
+        285,
+        355,
+        366,
+        175,
+        332,
+        404,
+        320,
+        292,
+        375,
+        322,
+        131,
+        260,
+        350,
+        197
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        280,
+        368,
+        134,
+        426,
+        276,
+        349,
+        353,
+        157,
+        317,
+        394,
+        311,
+        279,
+        386,
+        310,
+        119,
+        247,
+        341,
+        177
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        261,
+        351,
+        123,
+        437,
+        271,
+        328,
+        362,
+        159,
+        318,
+        399,
+        316,
+        268,
+        352,
+        321,
+        128,
+        250,
+        309,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

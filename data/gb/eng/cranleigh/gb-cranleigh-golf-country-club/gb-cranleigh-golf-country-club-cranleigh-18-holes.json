@@ -1,0 +1,203 @@
+{
+  "id": "gb-cranleigh-golf-country-club-cranleigh-18-holes",
+  "name": "Cranleigh (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    16,
+    2,
+    14,
+    12,
+    4,
+    18,
+    6,
+    1,
+    11,
+    3,
+    7,
+    17,
+    5,
+    13,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        166,
+        339,
+        287,
+        571,
+        307,
+        201,
+        381,
+        173,
+        522,
+        417,
+        214,
+        370,
+        326,
+        116,
+        347,
+        344,
+        149,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        152,
+        309,
+        263,
+        546,
+        284,
+        179,
+        369,
+        162,
+        509,
+        334,
+        202,
+        334,
+        300,
+        103,
+        294,
+        332,
+        132,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        121,
+        296,
+        259,
+        528,
+        284,
+        184,
+        352,
+        151,
+        418,
+        400,
+        183,
+        319,
+        290,
+        92,
+        281,
+        318,
+        116,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        152,
+        309,
+        263,
+        546,
+        284,
+        179,
+        369,
+        162,
+        509,
+        334,
+        202,
+        334,
+        300,
+        103,
+        294,
+        332,
+        132,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        121,
+        296,
+        259,
+        528,
+        284,
+        184,
+        352,
+        151,
+        418,
+        400,
+        183,
+        319,
+        290,
+        92,
+        281,
+        318,
+        116,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

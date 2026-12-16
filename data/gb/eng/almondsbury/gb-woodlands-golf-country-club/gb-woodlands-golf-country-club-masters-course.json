@@ -1,0 +1,140 @@
+{
+  "id": "gb-woodlands-golf-country-club-masters-course",
+  "name": "Masters Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    14,
+    4,
+    16,
+    12,
+    18,
+    8,
+    6,
+    3,
+    17,
+    5,
+    13,
+    7,
+    11,
+    15,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        494,
+        212,
+        397,
+        390,
+        164,
+        327,
+        435,
+        346,
+        371,
+        419,
+        168,
+        260,
+        370,
+        362,
+        189,
+        320,
+        140,
+        545
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        487,
+        184,
+        370,
+        365,
+        146,
+        320,
+        412,
+        330,
+        357,
+        389,
+        145,
+        255,
+        347,
+        344,
+        178,
+        302,
+        133,
+        519
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        468,
+        160,
+        345,
+        340,
+        139,
+        306,
+        390,
+        321,
+        334,
+        333,
+        119,
+        245,
+        310,
+        335,
+        169,
+        285,
+        122,
+        493
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

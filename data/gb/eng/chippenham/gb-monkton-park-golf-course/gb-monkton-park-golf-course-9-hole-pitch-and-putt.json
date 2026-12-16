@@ -1,0 +1,62 @@
+{
+  "id": "gb-monkton-park-golf-course-9-hole-pitch-and-putt",
+  "name": "9-hole pitch and putt",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        80,
+        130,
+        140,
+        112,
+        163,
+        97,
+        116,
+        81,
+        60
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        80,
+        130,
+        140,
+        112,
+        163,
+        97,
+        116,
+        81,
+        60
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

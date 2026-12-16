@@ -1,0 +1,203 @@
+{
+  "id": "gb-hartsbourne-golf-club-willows",
+  "name": "The Willows",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    1,
+    7,
+    11,
+    17,
+    9,
+    3,
+    5,
+    18,
+    2,
+    12,
+    10,
+    8,
+    14,
+    16,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        481,
+        189,
+        445,
+        328,
+        180,
+        292,
+        523,
+        411,
+        425,
+        253,
+        424,
+        385,
+        496,
+        216,
+        153,
+        318,
+        413,
+        433
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        465,
+        168,
+        405,
+        315,
+        170,
+        285,
+        501,
+        386,
+        406,
+        245,
+        413,
+        361,
+        482,
+        208,
+        135,
+        313,
+        400,
+        424
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        417,
+        147,
+        357,
+        287,
+        123,
+        277,
+        440,
+        366,
+        391,
+        244,
+        397,
+        316,
+        416,
+        121,
+        120,
+        312,
+        392,
+        418
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        465,
+        168,
+        405,
+        315,
+        170,
+        285,
+        501,
+        386,
+        406,
+        245,
+        413,
+        361,
+        482,
+        208,
+        135,
+        313,
+        400,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        417,
+        147,
+        357,
+        287,
+        123,
+        277,
+        440,
+        366,
+        391,
+        244,
+        397,
+        316,
+        416,
+        121,
+        120,
+        312,
+        392,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

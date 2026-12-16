@@ -1,0 +1,170 @@
+{
+  "id": "gb-chesterton-valley-golf-club-chesterton-valley-course",
+  "name": "Chesterton Valley course",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    10,
+    2,
+    6,
+    12,
+    8,
+    14,
+    4,
+    18,
+    3,
+    15,
+    7,
+    11,
+    5,
+    1,
+    13,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        168,
+        256,
+        450,
+        431,
+        386,
+        324,
+        463,
+        455,
+        183,
+        332,
+        456,
+        165,
+        338,
+        428,
+        523,
+        155,
+        150,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

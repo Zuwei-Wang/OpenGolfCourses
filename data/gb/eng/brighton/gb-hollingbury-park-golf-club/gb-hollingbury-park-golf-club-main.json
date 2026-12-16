@@ -1,0 +1,142 @@
+{
+  "id": "gb-hollingbury-park-golf-club-main",
+  "name": "Hollingbury Park",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    1,
+    15,
+    3,
+    13,
+    5,
+    11,
+    9,
+    16,
+    2,
+    18,
+    10,
+    6,
+    14,
+    12,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        424,
+        250,
+        395,
+        149,
+        455,
+        463,
+        422,
+        225,
+        393,
+        487,
+        432,
+        288,
+        157,
+        334,
+        393,
+        475,
+        334,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        410,
+        247,
+        327,
+        138,
+        445,
+        417,
+        409,
+        215,
+        355,
+        453,
+        393,
+        274,
+        144,
+        267,
+        373,
+        463,
+        299,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        399,
+        247,
+        308,
+        132,
+        390,
+        361,
+        390,
+        167,
+        306,
+        423,
+        300,
+        226,
+        130,
+        260,
+        312,
+        452,
+        274,
+        308
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

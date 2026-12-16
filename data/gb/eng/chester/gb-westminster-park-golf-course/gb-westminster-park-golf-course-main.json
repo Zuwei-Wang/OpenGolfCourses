@@ -1,0 +1,62 @@
+{
+  "id": "gb-westminster-park-golf-course-main",
+  "name": "Westminster Park",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        73,
+        74,
+        135,
+        108,
+        87,
+        167,
+        133,
+        124,
+        63
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        73,
+        74,
+        135,
+        108,
+        87,
+        167,
+        133,
+        124,
+        63
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

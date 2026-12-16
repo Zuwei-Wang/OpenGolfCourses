@@ -1,0 +1,82 @@
+{
+  "id": "gb-enmore-park-golf-club-green-tees",
+  "name": "Green Tees",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    10,
+    2,
+    8,
+    12,
+    4,
+    16,
+    6,
+    3,
+    17,
+    11,
+    7,
+    1,
+    13,
+    5,
+    9,
+    15
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        364,
+        122,
+        348,
+        292,
+        337,
+        452,
+        157,
+        263,
+        357,
+        414,
+        401,
+        179,
+        340,
+        327,
+        140,
+        436,
+        298,
+        416
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

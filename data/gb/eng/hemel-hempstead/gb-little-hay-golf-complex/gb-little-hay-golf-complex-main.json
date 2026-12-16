@@ -1,0 +1,304 @@
+{
+  "id": "gb-little-hay-golf-complex-main",
+  "name": "Little Hay Golf Complex",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    1,
+    11,
+    10,
+    17,
+    3,
+    15,
+    9,
+    14,
+    12,
+    8,
+    6,
+    18,
+    4,
+    2,
+    13,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        502,
+        399,
+        434,
+        220,
+        350,
+        385,
+        390,
+        191,
+        559,
+        318,
+        358,
+        471,
+        362,
+        168,
+        396,
+        465,
+        189,
+        465
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        497,
+        394,
+        431,
+        198,
+        306,
+        329,
+        384,
+        184,
+        505,
+        313,
+        352,
+        464,
+        355,
+        163,
+        391,
+        406,
+        185,
+        458
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        484,
+        384,
+        414,
+        182,
+        305,
+        316,
+        351,
+        172,
+        496,
+        300,
+        339,
+        423,
+        340,
+        149,
+        374,
+        396,
+        166,
+        439
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "pars": [
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4
+      ],
+      "yards": [
+        484,
+        384,
+        414,
+        182,
+        305,
+        316,
+        351,
+        172,
+        496,
+        300,
+        339,
+        423,
+        340,
+        149,
+        374,
+        396,
+        166,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        406,
+        311,
+        399,
+        174,
+        257,
+        304,
+        328,
+        155,
+        431,
+        286,
+        325,
+        402,
+        316,
+        134,
+        362,
+        388,
+        150,
+        356
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "pars": [
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4
+      ],
+      "yards": [
+        406,
+        311,
+        399,
+        174,
+        257,
+        304,
+        328,
+        155,
+        431,
+        286,
+        325,
+        402,
+        316,
+        134,
+        362,
+        388,
+        150,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

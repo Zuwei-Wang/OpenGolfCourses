@@ -1,0 +1,206 @@
+{
+  "id": "gb-kirton-holme-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    2,
+    16,
+    10,
+    12,
+    8,
+    4,
+    14,
+    6,
+    17,
+    1,
+    15,
+    9,
+    11,
+    7,
+    3,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        274,
+        386,
+        175,
+        324,
+        302,
+        206,
+        544,
+        353,
+        320,
+        274,
+        386,
+        175,
+        334,
+        302,
+        206,
+        544,
+        353,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        269,
+        374,
+        154,
+        314,
+        289,
+        185,
+        535,
+        341,
+        313,
+        269,
+        374,
+        154,
+        314,
+        289,
+        185,
+        535,
+        341,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        274,
+        386,
+        175,
+        324,
+        302,
+        206,
+        544,
+        353,
+        320,
+        274,
+        386,
+        175,
+        334,
+        302,
+        206,
+        544,
+        353,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        269,
+        374,
+        154,
+        314,
+        289,
+        185,
+        535,
+        341,
+        313,
+        269,
+        374,
+        154,
+        314,
+        289,
+        185,
+        535,
+        341,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        253,
+        334,
+        139,
+        266,
+        260,
+        146,
+        484,
+        309,
+        291,
+        253,
+        334,
+        139,
+        266,
+        260,
+        146,
+        484,
+        309,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gb-harborne-church-farm-golf-course-9-hole-course",
+  "name": "9-hole course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    9,
+    6,
+    8,
+    4,
+    3,
+    7,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        282,
+        348,
+        164,
+        294,
+        157,
+        276,
+        327,
+        201,
+        392
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        258,
+        317,
+        136,
+        235,
+        136,
+        240,
+        261,
+        176,
+        372
+      ],
+      "ratings": []
+    }
+  ]
+}

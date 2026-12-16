@@ -1,0 +1,363 @@
+{
+  "id": "gb-fulwell-golf-club-main",
+  "name": "Fulwell",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    9,
+    17,
+    15,
+    13,
+    5,
+    1,
+    11,
+    10,
+    16,
+    6,
+    12,
+    2,
+    14,
+    18,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "claret",
+      "name": "Claret",
+      "yards": [
+        372,
+        419,
+        401,
+        289,
+        510,
+        149,
+        397,
+        452,
+        162,
+        362,
+        505,
+        416,
+        198,
+        424,
+        344,
+        177,
+        574,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        372,
+        414,
+        382,
+        289,
+        490,
+        149,
+        397,
+        452,
+        162,
+        351,
+        490,
+        416,
+        198,
+        424,
+        334,
+        168,
+        562,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        386,
+        358,
+        281,
+        453,
+        130,
+        384,
+        441,
+        152,
+        335,
+        473,
+        412,
+        165,
+        422,
+        298,
+        155,
+        551,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "color": "grey",
+      "yards": [
+        325,
+        386,
+        358,
+        281,
+        453,
+        130,
+        384,
+        374,
+        152,
+        335,
+        473,
+        412,
+        165,
+        351,
+        298,
+        155,
+        475,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        325,
+        324,
+        321,
+        276,
+        430,
+        123,
+        346,
+        374,
+        135,
+        303,
+        439,
+        391,
+        161,
+        351,
+        269,
+        140,
+        475,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "regal",
+      "name": "Regal",
+      "yards": [
+        251,
+        253,
+        224,
+        157,
+        296,
+        123,
+        253,
+        308,
+        130,
+        214,
+        370,
+        286,
+        144,
+        275,
+        183,
+        135,
+        425,
+        268
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.4,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        365,
+        386,
+        358,
+        281,
+        453,
+        130,
+        384,
+        441,
+        152,
+        335,
+        473,
+        412,
+        165,
+        422,
+        298,
+        155,
+        551,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "grey-ladies",
+      "name": "Grey Ladies",
+      "color": "grey",
+      "yards": [
+        325,
+        386,
+        358,
+        281,
+        453,
+        130,
+        384,
+        374,
+        152,
+        335,
+        473,
+        412,
+        165,
+        351,
+        298,
+        155,
+        475,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        325,
+        324,
+        321,
+        276,
+        430,
+        123,
+        346,
+        374,
+        135,
+        303,
+        439,
+        391,
+        161,
+        351,
+        269,
+        140,
+        475,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "regal-ladies",
+      "name": "Regal Ladies",
+      "yards": [
+        251,
+        253,
+        224,
+        157,
+        296,
+        123,
+        253,
+        308,
+        130,
+        214,
+        370,
+        286,
+        144,
+        275,
+        183,
+        135,
+        425,
+        268
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.2,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

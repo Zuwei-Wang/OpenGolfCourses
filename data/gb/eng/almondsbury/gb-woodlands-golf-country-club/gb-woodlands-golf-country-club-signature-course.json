@@ -1,0 +1,140 @@
+{
+  "id": "gb-woodlands-golf-country-club-signature-course",
+  "name": "Signature Course",
+  "pars": [
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    3,
+    13,
+    5,
+    15,
+    1,
+    11,
+    9,
+    12,
+    6,
+    2,
+    18,
+    16,
+    4,
+    8,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        510,
+        155,
+        498,
+        172,
+        337,
+        306,
+        388,
+        359,
+        175,
+        275,
+        314,
+        341,
+        309,
+        291,
+        191,
+        449,
+        156,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        501,
+        133,
+        484,
+        145,
+        273,
+        285,
+        379,
+        353,
+        167,
+        258,
+        297,
+        335,
+        289,
+        260,
+        179,
+        440,
+        135,
+        300
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        472,
+        109,
+        467,
+        109,
+        258,
+        266,
+        361,
+        338,
+        130,
+        256,
+        285,
+        320,
+        267,
+        249,
+        149,
+        379,
+        115,
+        230
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

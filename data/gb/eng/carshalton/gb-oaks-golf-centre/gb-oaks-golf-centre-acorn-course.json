@@ -1,0 +1,62 @@
+{
+  "id": "gb-oaks-golf-centre-acorn-course",
+  "name": "Acorn Course",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        80,
+        156,
+        243,
+        148,
+        110,
+        164,
+        217,
+        126,
+        179
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.1,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        80,
+        156,
+        243,
+        148,
+        110,
+        164,
+        217,
+        126,
+        179
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.0,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

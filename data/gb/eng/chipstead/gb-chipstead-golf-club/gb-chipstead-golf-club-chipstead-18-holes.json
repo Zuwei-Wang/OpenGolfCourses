@@ -1,0 +1,144 @@
+{
+  "id": "gb-chipstead-golf-club-chipstead-18-holes",
+  "name": "Chipstead (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    15,
+    5,
+    13,
+    7,
+    1,
+    9,
+    17,
+    12,
+    6,
+    16,
+    2,
+    18,
+    8,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        415,
+        136,
+        522,
+        182,
+        265,
+        409,
+        356,
+        170,
+        304,
+        221,
+        194,
+        223,
+        329,
+        178,
+        449,
+        287,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.9,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

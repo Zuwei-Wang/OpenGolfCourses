@@ -1,0 +1,203 @@
+{
+  "id": "gb-rushmere-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    3,
+    11,
+    1,
+    15,
+    7,
+    17,
+    9,
+    2,
+    12,
+    10,
+    4,
+    14,
+    18,
+    16,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        433,
+        324,
+        378,
+        200,
+        419,
+        181,
+        412,
+        145,
+        519,
+        413,
+        480,
+        409,
+        214,
+        169,
+        278,
+        498,
+        409,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        413,
+        307,
+        354,
+        192,
+        405,
+        164,
+        399,
+        134,
+        500,
+        405,
+        476,
+        386,
+        204,
+        161,
+        260,
+        482,
+        390,
+        370
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        406,
+        293,
+        325,
+        186,
+        370,
+        129,
+        304,
+        111,
+        476,
+        364,
+        454,
+        345,
+        176,
+        134,
+        244,
+        445,
+        374,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        413,
+        307,
+        354,
+        192,
+        405,
+        164,
+        399,
+        134,
+        500,
+        405,
+        476,
+        386,
+        204,
+        161,
+        260,
+        482,
+        390,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        406,
+        293,
+        325,
+        186,
+        370,
+        129,
+        304,
+        111,
+        476,
+        364,
+        454,
+        345,
+        176,
+        134,
+        244,
+        445,
+        374,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

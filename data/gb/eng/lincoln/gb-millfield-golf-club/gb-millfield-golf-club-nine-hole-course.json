@@ -1,0 +1,62 @@
+{
+  "id": "gb-millfield-golf-club-nine-hole-course",
+  "name": "Nine Hole Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        188,
+        118,
+        129,
+        107,
+        154,
+        117,
+        203,
+        170,
+        103
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        188,
+        118,
+        129,
+        107,
+        154,
+        117,
+        203,
+        170,
+        103
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

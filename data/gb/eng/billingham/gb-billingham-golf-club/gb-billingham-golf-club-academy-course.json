@@ -1,0 +1,108 @@
+{
+  "id": "gb-billingham-golf-club-academy-course",
+  "name": "Academy Course",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    10,
+    9,
+    18,
+    11,
+    7,
+    15,
+    3,
+    2,
+    12,
+    6,
+    5,
+    8,
+    16,
+    17,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "academy-men",
+      "name": "Academy Men",
+      "yards": [
+        174,
+        304,
+        174,
+        269,
+        102,
+        211,
+        179,
+        133,
+        288,
+        279,
+        101,
+        205,
+        202,
+        127,
+        182,
+        136,
+        169,
+        181
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 58.7,
+          "slopeRating": 97
+        }
+      ]
+    },
+    {
+      "id": "academy-ladies",
+      "name": "Academy Ladies",
+      "yards": [
+        174,
+        304,
+        174,
+        269,
+        102,
+        211,
+        179,
+        133,
+        288,
+        279,
+        101,
+        205,
+        202,
+        127,
+        182,
+        136,
+        169,
+        181
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 60.4,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

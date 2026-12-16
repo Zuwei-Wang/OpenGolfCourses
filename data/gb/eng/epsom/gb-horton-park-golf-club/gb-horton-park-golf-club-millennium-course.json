@@ -1,0 +1,172 @@
+{
+  "id": "gb-horton-park-golf-club-millennium-course",
+  "name": "Millennium Course",
+  "pars": [
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    2,
+    6,
+    8,
+    16,
+    18,
+    4,
+    10,
+    9,
+    7,
+    1,
+    15,
+    13,
+    3,
+    17,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        144,
+        300,
+        525,
+        162,
+        459,
+        343,
+        254,
+        588,
+        229,
+        181,
+        538,
+        383,
+        355,
+        354,
+        386,
+        137,
+        454,
+        218
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        137,
+        271,
+        469,
+        158,
+        444,
+        332,
+        236,
+        548,
+        219,
+        150,
+        519,
+        377,
+        344,
+        305,
+        375,
+        127,
+        433,
+        195
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        144,
+        300,
+        525,
+        162,
+        459,
+        343,
+        254,
+        588,
+        229,
+        181,
+        538,
+        383,
+        355,
+        354,
+        386,
+        137,
+        454,
+        218
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        130,
+        271,
+        469,
+        153,
+        433,
+        288,
+        228,
+        468,
+        200,
+        120,
+        450,
+        330,
+        327,
+        294,
+        362,
+        117,
+        424,
+        167
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

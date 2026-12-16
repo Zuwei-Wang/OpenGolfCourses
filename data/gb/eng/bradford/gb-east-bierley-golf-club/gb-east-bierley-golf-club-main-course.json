@@ -1,0 +1,203 @@
+{
+  "id": "gb-east-bierley-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    15,
+    17,
+    3,
+    1,
+    13,
+    7,
+    9,
+    12,
+    6,
+    16,
+    18,
+    4,
+    2,
+    14,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        345,
+        298,
+        280,
+        118,
+        223,
+        404,
+        136,
+        286,
+        515,
+        345,
+        298,
+        280,
+        111,
+        213,
+        404,
+        136,
+        286,
+        515
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.3,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        335,
+        290,
+        273,
+        115,
+        210,
+        395,
+        132,
+        278,
+        502,
+        335,
+        295,
+        276,
+        111,
+        210,
+        395,
+        132,
+        278,
+        502
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        293,
+        276,
+        256,
+        111,
+        202,
+        380,
+        123,
+        270,
+        419,
+        297,
+        276,
+        256,
+        103,
+        202,
+        380,
+        123,
+        270,
+        419
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.6,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        297,
+        295,
+        256,
+        115,
+        209,
+        389,
+        130,
+        275,
+        475,
+        310,
+        290,
+        273,
+        107,
+        209,
+        389,
+        130,
+        275,
+        475
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        293,
+        276,
+        256,
+        111,
+        202,
+        380,
+        123,
+        270,
+        419,
+        297,
+        276,
+        256,
+        103,
+        202,
+        380,
+        123,
+        270,
+        419
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.3,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

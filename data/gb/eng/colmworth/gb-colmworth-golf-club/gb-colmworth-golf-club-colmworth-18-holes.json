@@ -1,0 +1,149 @@
+{
+  "id": "gb-colmworth-golf-club-colmworth-18-holes",
+  "name": "Colmworth (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    6,
+    10,
+    16,
+    8,
+    2,
+    14,
+    18,
+    5,
+    9,
+    3,
+    15,
+    1,
+    17,
+    11,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        370,
+        396,
+        399,
+        160,
+        482,
+        360,
+        351,
+        159,
+        576,
+        194,
+        453,
+        376,
+        420,
+        283,
+        362,
+        198,
+        547
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        340,
+        331,
+        375,
+        387,
+        149,
+        474,
+        344,
+        343,
+        151,
+        524,
+        164,
+        441,
+        364,
+        407,
+        257,
+        339,
+        186,
+        510
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        340,
+        323,
+        318,
+        340,
+        149,
+        436,
+        325,
+        322,
+        137,
+        448,
+        150,
+        400,
+        343,
+        384,
+        228,
+        307,
+        160,
+        421
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

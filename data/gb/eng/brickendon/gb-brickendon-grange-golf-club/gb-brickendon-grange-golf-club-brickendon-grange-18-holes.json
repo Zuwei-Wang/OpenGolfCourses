@@ -1,0 +1,144 @@
+{
+  "id": "gb-brickendon-grange-golf-club-brickendon-grange-18-holes",
+  "name": "Brickendon Grange (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    18,
+    2,
+    8,
+    14,
+    4,
+    16,
+    12,
+    9,
+    15,
+    3,
+    13,
+    5,
+    17,
+    1,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        538,
+        339,
+        337,
+        452,
+        366,
+        175,
+        373,
+        358,
+        179,
+        328,
+        199,
+        427,
+        523,
+        381,
+        497,
+        420,
+        417,
+        174
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        495,
+        328,
+        305,
+        396,
+        355,
+        147,
+        363,
+        303,
+        163,
+        323,
+        190,
+        378,
+        513,
+        371,
+        447,
+        408,
+        407,
+        161
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        495,
+        297,
+        295,
+        385,
+        346,
+        128,
+        353,
+        289,
+        151,
+        317,
+        129,
+        370,
+        502,
+        359,
+        422,
+        352,
+        400,
+        145
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gb-howley-hall-golf-club-blue-tees",
+  "name": "Blue Tees",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    6,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    10,
+    16,
+    4,
+    12,
+    2,
+    18,
+    14,
+    3,
+    5,
+    1,
+    11,
+    15,
+    9,
+    13,
+    7,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        190,
+        205,
+        217,
+        78,
+        330,
+        330,
+        283,
+        142,
+        303,
+        265,
+        275,
+        230,
+        317,
+        116,
+        336,
+        410,
+        264,
+        90
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 139
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "gb-burstwick-country-golf-main",
+  "name": "Burstwick Country Golf",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    4,
+    12,
+    2,
+    16,
+    9,
+    7,
+    10,
+    1,
+    18,
+    8,
+    5,
+    17,
+    13,
+    11,
+    3,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        319,
+        411,
+        333,
+        430,
+        125,
+        566,
+        416,
+        233,
+        419,
+        290,
+        323,
+        557,
+        278,
+        163,
+        352,
+        409,
+        141,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

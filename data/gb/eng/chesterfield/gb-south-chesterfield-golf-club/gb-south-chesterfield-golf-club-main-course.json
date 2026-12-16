@@ -1,0 +1,139 @@
+{
+  "id": "gb-south-chesterfield-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    6,
+    12,
+    2,
+    18,
+    4,
+    14,
+    8,
+    3,
+    9,
+    1,
+    13,
+    5,
+    15,
+    17,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        339,
+        326,
+        180,
+        329,
+        538,
+        128,
+        366,
+        356,
+        451,
+        406,
+        163,
+        430,
+        169,
+        391,
+        330,
+        323,
+        172,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        317,
+        306,
+        153,
+        320,
+        509,
+        122,
+        358,
+        355,
+        444,
+        400,
+        156,
+        401,
+        141,
+        383,
+        303,
+        316,
+        154,
+        500
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

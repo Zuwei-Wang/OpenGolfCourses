@@ -1,0 +1,177 @@
+{
+  "id": "gb-kirby-muxloe-golf-club-kirby-muxloe-18-holes",
+  "name": "Kirby Muxloe (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    9,
+    3,
+    17,
+    1,
+    7,
+    15,
+    11,
+    10,
+    2,
+    18,
+    4,
+    8,
+    16,
+    14,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        404,
+        184,
+        375,
+        472,
+        284,
+        465,
+        375,
+        303,
+        385,
+        488,
+        440,
+        175,
+        382,
+        354,
+        500,
+        178,
+        504,
+        160
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

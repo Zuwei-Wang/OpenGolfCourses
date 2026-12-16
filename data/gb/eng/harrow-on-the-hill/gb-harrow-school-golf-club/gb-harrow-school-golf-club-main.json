@@ -1,0 +1,238 @@
+{
+  "id": "gb-harrow-school-golf-club-main",
+  "name": "Harrow School",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    17,
+    4,
+    16,
+    12,
+    5,
+    1,
+    9,
+    13,
+    7,
+    18,
+    3,
+    15,
+    11,
+    6,
+    2,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        250,
+        137,
+        292,
+        136,
+        184,
+        233,
+        211,
+        258,
+        136,
+        250,
+        137,
+        292,
+        136,
+        184,
+        233,
+        211,
+        258,
+        136
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 93
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        250,
+        137,
+        254,
+        136,
+        184,
+        233,
+        211,
+        258,
+        95,
+        250,
+        137,
+        254,
+        136,
+        184,
+        233,
+        211,
+        258,
+        95
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.8,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        239,
+        125,
+        247,
+        126,
+        174,
+        208,
+        200,
+        253,
+        130,
+        239,
+        125,
+        247,
+        126,
+        174,
+        208,
+        200,
+        253,
+        130
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.6,
+          "slopeRating": 95
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        250,
+        137,
+        292,
+        136,
+        184,
+        233,
+        211,
+        258,
+        136,
+        250,
+        137,
+        292,
+        136,
+        184,
+        233,
+        211,
+        258,
+        136
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.8,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        250,
+        137,
+        254,
+        136,
+        184,
+        233,
+        211,
+        258,
+        95,
+        250,
+        137,
+        254,
+        136,
+        184,
+        233,
+        211,
+        258,
+        95
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.0,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        239,
+        125,
+        247,
+        126,
+        174,
+        208,
+        200,
+        253,
+        130,
+        239,
+        125,
+        247,
+        126,
+        174,
+        208,
+        200,
+        253,
+        130
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 60.8,
+          "slopeRating": 102
+        }
+      ]
+    }
+  ]
+}

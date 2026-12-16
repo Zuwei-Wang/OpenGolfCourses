@@ -1,0 +1,144 @@
+{
+  "id": "gb-avisford-park-golf-club-main",
+  "name": "Avisford Park Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    1,
+    7,
+    9,
+    15,
+    11,
+    5,
+    17,
+    2,
+    12,
+    14,
+    16,
+    8,
+    18,
+    6,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        420,
+        138,
+        349,
+        335,
+        462,
+        284,
+        296,
+        487,
+        296,
+        526,
+        331,
+        316,
+        156,
+        180,
+        310,
+        369,
+        381,
+        178
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        401,
+        124,
+        328,
+        324,
+        423,
+        278,
+        282,
+        476,
+        288,
+        497,
+        306,
+        302,
+        132,
+        157,
+        286,
+        318,
+        362,
+        137
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        393,
+        110,
+        318,
+        316,
+        412,
+        267,
+        273,
+        468,
+        223,
+        485,
+        291,
+        289,
+        117,
+        130,
+        262,
+        305,
+        347,
+        133
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

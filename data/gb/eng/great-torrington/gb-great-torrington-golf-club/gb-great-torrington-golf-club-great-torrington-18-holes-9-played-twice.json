@@ -1,0 +1,204 @@
+{
+  "id": "gb-great-torrington-golf-club-great-torrington-18-holes-9-played-twice",
+  "name": "Great Torrington (18 holes, 9 played twice)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    2,
+    8,
+    18,
+    4,
+    16,
+    6,
+    14,
+    11,
+    9,
+    1,
+    7,
+    17,
+    3,
+    15,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        298,
+        344,
+        375,
+        218,
+        105,
+        308,
+        113,
+        254,
+        175,
+        302,
+        347,
+        390,
+        233,
+        126,
+        322,
+        119,
+        254,
+        175
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.8,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        285,
+        299,
+        372,
+        210,
+        95,
+        275,
+        103,
+        247,
+        115,
+        291,
+        299,
+        386,
+        231,
+        100,
+        319,
+        109,
+        247,
+        174
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.9,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        261,
+        282,
+        387,
+        218,
+        101,
+        247,
+        102,
+        251,
+        164,
+        261,
+        282,
+        387,
+        218,
+        118,
+        247,
+        102,
+        251,
+        164
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.1,
+          "slopeRating": 100
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        235,
+        292,
+        355,
+        169,
+        95,
+        266,
+        96,
+        242,
+        129,
+        295,
+        298,
+        370,
+        169,
+        100,
+        273,
+        100,
+        207,
+        169
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        261,
+        282,
+        347,
+        162,
+        101,
+        256,
+        102,
+        216,
+        118,
+        261,
+        282,
+        347,
+        162,
+        101,
+        256,
+        102,
+        216,
+        164
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.7,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

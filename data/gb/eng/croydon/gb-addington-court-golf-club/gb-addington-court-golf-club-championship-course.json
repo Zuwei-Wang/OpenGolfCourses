@@ -1,0 +1,140 @@
+{
+  "id": "gb-addington-court-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    2,
+    16,
+    12,
+    11,
+    13,
+    3,
+    14,
+    7,
+    17,
+    1,
+    15,
+    5,
+    18,
+    4,
+    8,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        499,
+        394,
+        124,
+        320,
+        359,
+        353,
+        315,
+        158,
+        353,
+        142,
+        389,
+        165,
+        412,
+        133,
+        389,
+        356,
+        422,
+        316
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        491,
+        341,
+        116,
+        315,
+        348,
+        341,
+        242,
+        150,
+        343,
+        135,
+        383,
+        157,
+        406,
+        123,
+        341,
+        345,
+        409,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.2,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        470,
+        323,
+        112,
+        303,
+        303,
+        330,
+        227,
+        134,
+        328,
+        129,
+        372,
+        140,
+        368,
+        112,
+        330,
+        276,
+        405,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

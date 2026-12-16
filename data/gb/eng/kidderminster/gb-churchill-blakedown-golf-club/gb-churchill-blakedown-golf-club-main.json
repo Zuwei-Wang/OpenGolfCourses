@@ -1,0 +1,140 @@
+{
+  "id": "gb-churchill-blakedown-golf-club-main",
+  "name": "Churchill & Blakedown",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    17,
+    1,
+    7,
+    9,
+    3,
+    13,
+    16,
+    12,
+    6,
+    18,
+    8,
+    2,
+    10,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        311,
+        216,
+        358,
+        110,
+        439,
+        368,
+        559,
+        426,
+        487,
+        311,
+        198,
+        372,
+        103,
+        360,
+        420,
+        559,
+        426,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        306,
+        212,
+        346,
+        100,
+        430,
+        368,
+        535,
+        408,
+        454,
+        282,
+        169,
+        358,
+        102,
+        355,
+        398,
+        535,
+        408,
+        454
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        256,
+        204,
+        342,
+        102,
+        415,
+        356,
+        491,
+        315,
+        434,
+        262,
+        195,
+        341,
+        102,
+        331,
+        356,
+        491,
+        310,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

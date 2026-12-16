@@ -1,0 +1,62 @@
+{
+  "id": "gb-lichfield-golf-and-country-club-spire-course",
+  "name": "The Spire Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        169,
+        129,
+        133,
+        132,
+        140,
+        94,
+        163,
+        100,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        169,
+        129,
+        133,
+        132,
+        140,
+        94,
+        163,
+        100,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

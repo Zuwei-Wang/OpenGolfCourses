@@ -1,0 +1,108 @@
+{
+  "id": "gb-stargolf-ullenwood-manor-golf-course-main",
+  "name": "Ullenwood Manor Golf Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    2,
+    4,
+    14,
+    8,
+    18,
+    16,
+    12,
+    9,
+    7,
+    1,
+    3,
+    13,
+    5,
+    15,
+    17,
+    11
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        185,
+        160,
+        195,
+        185,
+        145,
+        170,
+        93,
+        105,
+        125,
+        177,
+        185,
+        215,
+        205,
+        150,
+        205,
+        110,
+        80,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 53.2,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        185,
+        160,
+        195,
+        185,
+        145,
+        170,
+        93,
+        105,
+        125,
+        177,
+        185,
+        215,
+        205,
+        150,
+        205,
+        110,
+        80,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 54.5,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

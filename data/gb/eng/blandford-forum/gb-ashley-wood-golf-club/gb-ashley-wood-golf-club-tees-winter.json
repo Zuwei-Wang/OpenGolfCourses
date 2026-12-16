@@ -1,0 +1,108 @@
+{
+  "id": "gb-ashley-wood-golf-club-tees-winter",
+  "name": "Tees Winter",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    16,
+    2,
+    8,
+    12,
+    6,
+    4,
+    18,
+    14,
+    10,
+    1,
+    15,
+    17,
+    9,
+    5,
+    13,
+    3,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "winter-mens",
+      "name": "Winter Mens",
+      "yards": [
+        506,
+        365,
+        329,
+        123,
+        385,
+        335,
+        109,
+        353,
+        141,
+        396,
+        299,
+        292,
+        305,
+        399,
+        335,
+        422,
+        346,
+        178
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "winter-ladies",
+      "name": "Winter Ladies",
+      "yards": [
+        506,
+        365,
+        329,
+        123,
+        385,
+        335,
+        109,
+        353,
+        141,
+        396,
+        299,
+        292,
+        305,
+        399,
+        335,
+        422,
+        346,
+        178
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

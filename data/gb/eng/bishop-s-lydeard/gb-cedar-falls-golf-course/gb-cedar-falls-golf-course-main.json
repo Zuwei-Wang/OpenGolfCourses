@@ -1,0 +1,108 @@
+{
+  "id": "gb-cedar-falls-golf-course-main",
+  "name": "Cedar Falls Golf Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    18,
+    10,
+    15,
+    14,
+    9,
+    7,
+    1,
+    12,
+    4,
+    17,
+    8,
+    16,
+    13,
+    3,
+    6,
+    2,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        110,
+        170,
+        162,
+        80,
+        119,
+        90,
+        202,
+        82,
+        137,
+        114,
+        182,
+        132,
+        105,
+        167,
+        114,
+        148,
+        98,
+        100
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 52.3,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "ladies-ladies",
+      "name": "Ladies Ladies",
+      "yards": [
+        110,
+        170,
+        162,
+        80,
+        119,
+        90,
+        202,
+        82,
+        137,
+        114,
+        182,
+        132,
+        105,
+        167,
+        114,
+        148,
+        98,
+        100
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 53.5,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

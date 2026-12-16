@@ -1,0 +1,129 @@
+{
+  "id": "gb-alresford-golf-club-main",
+  "name": "Alresford Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    17,
+    1,
+    15,
+    5,
+    13,
+    9,
+    18,
+    2,
+    4,
+    16,
+    10,
+    14,
+    6,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        202,
+        425,
+        334,
+        440,
+        184,
+        495,
+        322,
+        340,
+        130,
+        460,
+        437,
+        156,
+        308,
+        321,
+        195,
+        523,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

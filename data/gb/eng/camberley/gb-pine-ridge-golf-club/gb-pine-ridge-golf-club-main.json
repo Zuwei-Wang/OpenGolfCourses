@@ -1,0 +1,139 @@
+{
+  "id": "gb-pine-ridge-golf-club-main",
+  "name": "Pine Ridge",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    6,
+    14,
+    2,
+    8,
+    18,
+    10,
+    4,
+    12,
+    1,
+    15,
+    9,
+    5,
+    11,
+    3,
+    13,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        335,
+        404,
+        167,
+        437,
+        497,
+        184,
+        379,
+        394,
+        511,
+        408,
+        316,
+        231,
+        368,
+        496,
+        422,
+        295,
+        132,
+        482
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        311,
+        376,
+        141,
+        416,
+        480,
+        164,
+        354,
+        375,
+        487,
+        379,
+        294,
+        202,
+        346,
+        476,
+        351,
+        275,
+        124,
+        461
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

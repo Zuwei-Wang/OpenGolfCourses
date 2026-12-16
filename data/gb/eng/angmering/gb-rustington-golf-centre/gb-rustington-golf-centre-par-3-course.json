@@ -1,0 +1,62 @@
+{
+  "id": "gb-rustington-golf-centre-par-3-course",
+  "name": "Par-3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        75,
+        90,
+        45,
+        85,
+        75,
+        70,
+        100,
+        110,
+        90
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.3,
+          "slopeRating": 85
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        75,
+        90,
+        45,
+        85,
+        75,
+        70,
+        100,
+        110,
+        90
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.0,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "gb-thorpe-park-golf-course-main",
+  "name": "Thorpe Park Golf Course",
+  "pars": [
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    15,
+    5,
+    11,
+    3,
+    17,
+    9,
+    13,
+    8,
+    2,
+    16,
+    6,
+    12,
+    4,
+    18,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        145,
+        418,
+        147,
+        412,
+        308,
+        350,
+        141,
+        336,
+        341,
+        124,
+        386,
+        90,
+        412,
+        282,
+        350,
+        118,
+        332,
+        312
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.1,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        120,
+        412,
+        113,
+        406,
+        294,
+        345,
+        135,
+        333,
+        332,
+        109,
+        380,
+        85,
+        406,
+        270,
+        342,
+        112,
+        324,
+        308
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.9,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

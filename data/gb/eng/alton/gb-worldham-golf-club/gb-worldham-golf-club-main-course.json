@@ -1,0 +1,129 @@
+{
+  "id": "gb-worldham-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    3,
+    7,
+    13,
+    1,
+    17,
+    11,
+    10,
+    14,
+    2,
+    8,
+    16,
+    18,
+    6,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        396,
+        154,
+        527,
+        195,
+        373,
+        420,
+        275,
+        475,
+        528,
+        357,
+        342,
+        308,
+        289,
+        293,
+        193,
+        395,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

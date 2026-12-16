@@ -1,0 +1,189 @@
+{
+  "id": "gb-east-brighton-golf-club-east-brighton-18-holes",
+  "name": "East Brighton (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    11,
+    17,
+    13,
+    3,
+    15,
+    5,
+    1,
+    8,
+    6,
+    12,
+    16,
+    2,
+    10,
+    14,
+    4,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        362,
+        206,
+        345,
+        159,
+        543,
+        521,
+        168,
+        372,
+        422,
+        194,
+        480,
+        415,
+        262,
+        378,
+        516,
+        154,
+        375,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        357,
+        197,
+        338,
+        151,
+        530,
+        516,
+        153,
+        362,
+        413,
+        185,
+        474,
+        402,
+        246,
+        371,
+        492,
+        143,
+        350,
+        476
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 77.5,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        295,
+        165,
+        314,
+        119,
+        504,
+        417,
+        143,
+        354,
+        380,
+        164,
+        403,
+        339,
+        245,
+        321,
+        411,
+        141,
+        313,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        254,
+        107,
+        261,
+        117,
+        348,
+        269,
+        139,
+        285,
+        253,
+        60,
+        270,
+        264,
+        124,
+        253,
+        278,
+        137,
+        303,
+        151
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.8,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 63.8,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

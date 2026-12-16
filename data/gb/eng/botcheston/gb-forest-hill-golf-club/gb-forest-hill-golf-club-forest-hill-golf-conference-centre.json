@@ -1,0 +1,147 @@
+{
+  "id": "gb-forest-hill-golf-club-forest-hill-golf-conference-centre",
+  "name": "Forest Hill Golf & Conference Centre",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    4,
+    14,
+    6,
+    2,
+    16,
+    18,
+    10,
+    11,
+    3,
+    7,
+    15,
+    1,
+    13,
+    5,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        434,
+        369,
+        389,
+        159,
+        488,
+        416,
+        360,
+        148,
+        476,
+        360,
+        580,
+        396,
+        302,
+        206,
+        301,
+        497,
+        154,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        390,
+        361,
+        344,
+        137,
+        477,
+        362,
+        351,
+        137,
+        469,
+        347,
+        561,
+        387,
+        294,
+        199,
+        293,
+        488,
+        145,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        352,
+        331,
+        108,
+        410,
+        321,
+        332,
+        134,
+        412,
+        304,
+        462,
+        335,
+        265,
+        115,
+        286,
+        433,
+        138,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 140
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "gb-settle-giggleswick-golf-club-18-holes-9-played-twice",
+  "name": "18 holes (9 played twice)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    7,
+    13,
+    5,
+    3,
+    1,
+    17,
+    9,
+    12,
+    16,
+    8,
+    14,
+    6,
+    4,
+    2,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        112,
+        397,
+        288,
+        324,
+        280,
+        339,
+        273,
+        100,
+        385,
+        112,
+        397,
+        288,
+        315,
+        280,
+        339,
+        273,
+        100,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "gb-alfreton-golf-club-alfreton-18-holes-alternate-tees",
+  "name": "Alfreton (18 holes, alternate tees)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    10,
+    12,
+    14,
+    2,
+    18,
+    16,
+    8,
+    15,
+    1,
+    5,
+    9,
+    11,
+    13,
+    3,
+    7,
+    17
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        398,
+        404,
+        499,
+        226,
+        177,
+        420,
+        105,
+        266,
+        398,
+        263,
+        411,
+        396,
+        508,
+        224,
+        166,
+        411,
+        389,
+        263
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        360,
+        365,
+        446,
+        217,
+        167,
+        401,
+        127,
+        264,
+        379,
+        254,
+        384,
+        387,
+        484,
+        212,
+        155,
+        375,
+        373,
+        244
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        350,
+        357,
+        436,
+        199,
+        152,
+        366,
+        101,
+        215,
+        363,
+        244,
+        374,
+        371,
+        475,
+        202,
+        146,
+        345,
+        352,
+        241
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "bronze-ladies-hole19",
+      "name": "Bronze (Ladies, Hole19)",
+      "color": "bronze",
+      "yards": [
+        334,
+        339,
+        407,
+        184,
+        141,
+        336,
+        99,
+        208,
+        335,
+        227,
+        341,
+        352,
+        428,
+        185,
+        142,
+        316,
+        323,
+        223
+      ],
+      "ratings": []
+    }
+  ]
+}

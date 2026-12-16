@@ -1,0 +1,63 @@
+{
+  "id": "gb-horton-park-golf-club-academy-course",
+  "name": "Academy Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        119,
+        147,
+        208,
+        147,
+        151,
+        140,
+        168,
+        94,
+        120
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        119,
+        147,
+        208,
+        147,
+        151,
+        140,
+        168,
+        94,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

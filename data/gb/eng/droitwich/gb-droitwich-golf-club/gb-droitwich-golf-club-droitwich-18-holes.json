@@ -1,0 +1,193 @@
+{
+  "id": "gb-droitwich-golf-club-droitwich-18-holes",
+  "name": "Droitwich (18 holes)",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    7,
+    1,
+    5,
+    3,
+    11,
+    13,
+    17,
+    16,
+    12,
+    6,
+    10,
+    2,
+    8,
+    18,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        303,
+        471,
+        175,
+        437,
+        561,
+        361,
+        347,
+        295,
+        328,
+        318,
+        136,
+        378,
+        365,
+        408,
+        191,
+        295,
+        433,
+        154
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        290,
+        462,
+        170,
+        429,
+        547,
+        361,
+        340,
+        282,
+        320,
+        306,
+        131,
+        371,
+        360,
+        399,
+        182,
+        282,
+        428,
+        141
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        283,
+        447,
+        164,
+        373,
+        445,
+        367,
+        334,
+        256,
+        313,
+        289,
+        95,
+        366,
+        327,
+        392,
+        162,
+        249,
+        423,
+        137
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        278,
+        444,
+        151,
+        413,
+        470,
+        318,
+        323,
+        240,
+        306,
+        284,
+        125,
+        361,
+        336,
+        385,
+        139,
+        266,
+        414,
+        147
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

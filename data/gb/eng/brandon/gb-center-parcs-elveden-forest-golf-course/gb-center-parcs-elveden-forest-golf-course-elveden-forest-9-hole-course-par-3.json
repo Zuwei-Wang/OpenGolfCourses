@@ -1,0 +1,62 @@
+{
+  "id": "gb-center-parcs-elveden-forest-golf-course-elveden-forest-9-hole-course-par-3",
+  "name": "Elveden Forest 9 Hole Course (Par 3)",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        92,
+        112,
+        146,
+        108,
+        108,
+        130,
+        162,
+        114,
+        114
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.5,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        92,
+        112,
+        146,
+        108,
+        108,
+        130,
+        162,
+        114,
+        114
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

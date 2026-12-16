@@ -1,0 +1,24 @@
+{
+  "id": "gb-fakenham-golf-club",
+  "name": "Fakenham Golf Club",
+  "address": "Hempton Road, Fakenham, Norfolk, NR21 7NY",
+  "reviewed": "2026-12-16",
+  "sources": [
+    "https://www.fakenhamgolfclub.co.uk/course",
+    "https://www.fakenhamgolfclub.co.uk/how-to-find-us",
+    "https://www.thestimp.co.uk/data/uk-golf-courses.csv"
+  ],
+  "code": "gb",
+  "region": "eng",
+  "district": "norfolk",
+  "city": {
+    "en": "Fakenham"
+  },
+  "cityId": "fakenham",
+  "permission": "Factual data compiled from public club sources; redistribution confirmed by catalog owner, 2026-12-16",
+  "location": {
+    "latitude": 52.82405,
+    "longitude": 0.85379
+  },
+  "locationSource": "https://www.fakenhamgolfclub.co.uk/course"
+}

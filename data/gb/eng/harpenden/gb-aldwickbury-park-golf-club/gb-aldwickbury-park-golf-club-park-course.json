@@ -1,0 +1,152 @@
+{
+  "id": "gb-aldwickbury-park-golf-club-park-course",
+  "name": "Park Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    17,
+    11,
+    3,
+    1,
+    13,
+    5,
+    15,
+    6,
+    12,
+    16,
+    2,
+    10,
+    4,
+    8,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        421,
+        328,
+        142,
+        384,
+        552,
+        402,
+        201,
+        508,
+        326,
+        375,
+        363,
+        440,
+        382,
+        177,
+        448,
+        463,
+        152,
+        304
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        412,
+        308,
+        139,
+        373,
+        489,
+        377,
+        180,
+        488,
+        298,
+        363,
+        342,
+        422,
+        355,
+        168,
+        439,
+        453,
+        141,
+        283
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        384,
+        265,
+        120,
+        326,
+        439,
+        325,
+        151,
+        407,
+        269,
+        329,
+        316,
+        418,
+        325,
+        144,
+        396,
+        417,
+        129,
+        272
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

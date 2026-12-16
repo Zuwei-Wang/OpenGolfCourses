@@ -1,0 +1,140 @@
+{
+  "id": "gb-aldersey-green-golf-club-aldersey-green-18-holes",
+  "name": "Aldersey Green (18 holes)",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    5,
+    11,
+    1,
+    15,
+    7,
+    9,
+    13,
+    18,
+    10,
+    2,
+    14,
+    4,
+    6,
+    16,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        422,
+        170,
+        228,
+        360,
+        521,
+        298,
+        349,
+        371,
+        494,
+        282,
+        205,
+        561,
+        242,
+        405,
+        329,
+        175,
+        389,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.1,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

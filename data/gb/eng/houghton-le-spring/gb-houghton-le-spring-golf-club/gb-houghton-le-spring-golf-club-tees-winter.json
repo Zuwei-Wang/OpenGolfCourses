@@ -1,0 +1,109 @@
+{
+  "id": "gb-houghton-le-spring-golf-club-tees-winter",
+  "name": "Tees Winter",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    13,
+    3,
+    5,
+    15,
+    1,
+    17,
+    9,
+    8,
+    6,
+    10,
+    4,
+    12,
+    18,
+    14,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        304,
+        263,
+        118,
+        386,
+        339,
+        287,
+        350,
+        133,
+        457,
+        469,
+        178,
+        321,
+        547,
+        288,
+        124,
+        359,
+        126,
+        355
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.1,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        304,
+        263,
+        118,
+        337,
+        301,
+        287,
+        283,
+        133,
+        416,
+        426,
+        206,
+        260,
+        458,
+        288,
+        124,
+        312,
+        126,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.9,
+          "slopeRating": 107
+        }
+      ]
+    }
+  ]
+}

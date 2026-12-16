@@ -1,0 +1,85 @@
+{
+  "id": "gb-harwich-dovercourt-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        259,
+        489,
+        544,
+        439,
+        171,
+        354,
+        118,
+        359,
+        242
+      ],
+      "ratings": [
+        {
+          "courseRating": 34.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        245,
+        476,
+        525,
+        430,
+        148,
+        333,
+        119,
+        345,
+        234
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.8,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-l",
+      "name": "Red (L)",
+      "color": "red",
+      "yards": [
+        323,
+        447,
+        513,
+        386,
+        139,
+        331,
+        118,
+        334,
+        195
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 35.6,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

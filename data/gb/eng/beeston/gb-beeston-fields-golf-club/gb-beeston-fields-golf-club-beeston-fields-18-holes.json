@@ -1,0 +1,184 @@
+{
+  "id": "gb-beeston-fields-golf-club-beeston-fields-18-holes",
+  "name": "Beeston Fields (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    15,
+    5,
+    7,
+    9,
+    1,
+    17,
+    3,
+    10,
+    14,
+    4,
+    12,
+    16,
+    6,
+    8,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        299,
+        384,
+        153,
+        360,
+        392,
+        398,
+        456,
+        124,
+        409,
+        516,
+        183,
+        394,
+        339,
+        134,
+        517,
+        520,
+        467,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        291,
+        372,
+        139,
+        348,
+        383,
+        390,
+        450,
+        117,
+        391,
+        485,
+        164,
+        387,
+        331,
+        124,
+        508,
+        499,
+        447,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        282,
+        359,
+        123,
+        272,
+        353,
+        375,
+        429,
+        113,
+        382,
+        428,
+        142,
+        338,
+        312,
+        116,
+        430,
+        462,
+        429,
+        238
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        295,
+        296,
+        116,
+        322,
+        333,
+        350,
+        412,
+        106,
+        383,
+        402,
+        149,
+        371,
+        303,
+        98,
+        468,
+        475,
+        394,
+        242
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

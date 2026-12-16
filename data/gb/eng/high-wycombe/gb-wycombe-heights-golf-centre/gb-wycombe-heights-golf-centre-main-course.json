@@ -1,0 +1,157 @@
+{
+  "id": "gb-wycombe-heights-golf-centre-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    7,
+    13,
+    11,
+    1,
+    17,
+    3,
+    10,
+    18,
+    8,
+    2,
+    12,
+    4,
+    14,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        404,
+        167,
+        391,
+        389,
+        505,
+        160,
+        458,
+        136,
+        422,
+        158,
+        315,
+        364,
+        438,
+        384,
+        333,
+        180,
+        514,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        364,
+        155,
+        370,
+        379,
+        499,
+        150,
+        447,
+        129,
+        414,
+        148,
+        294,
+        337,
+        427,
+        355,
+        306,
+        178,
+        487,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        352,
+        141,
+        352,
+        355,
+        488,
+        135,
+        418,
+        122,
+        376,
+        136,
+        283,
+        316,
+        399,
+        314,
+        266,
+        151,
+        466,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

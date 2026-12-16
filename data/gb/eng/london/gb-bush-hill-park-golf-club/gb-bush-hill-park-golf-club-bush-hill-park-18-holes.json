@@ -1,0 +1,147 @@
+{
+  "id": "gb-bush-hill-park-golf-club-bush-hill-park-18-holes",
+  "name": "Bush Hill Park (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    17,
+    3,
+    1,
+    11,
+    7,
+    15,
+    4,
+    14,
+    2,
+    8,
+    16,
+    6,
+    18,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        180,
+        394,
+        368,
+        286,
+        216,
+        540,
+        177,
+        389,
+        357,
+        533,
+        326,
+        519,
+        176,
+        284,
+        182,
+        128,
+        302,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        166,
+        382,
+        359,
+        283,
+        184,
+        523,
+        172,
+        380,
+        348,
+        525,
+        318,
+        514,
+        163,
+        272,
+        173,
+        116,
+        293,
+        477
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        133,
+        371,
+        347,
+        276,
+        147,
+        451,
+        141,
+        366,
+        322,
+        480,
+        309,
+        504,
+        98,
+        256,
+        154,
+        107,
+        277,
+        450
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

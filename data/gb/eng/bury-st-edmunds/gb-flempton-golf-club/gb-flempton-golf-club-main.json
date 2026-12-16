@@ -1,0 +1,96 @@
+{
+  "id": "gb-flempton-golf-club-main",
+  "name": "Flempton Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    7,
+    1,
+    8,
+    2,
+    9,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        395,
+        489,
+        439,
+        166,
+        418,
+        302,
+        360,
+        190
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        346,
+        359,
+        474,
+        432,
+        142,
+        407,
+        299,
+        335,
+        173
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        323,
+        424,
+        414,
+        122,
+        389,
+        292,
+        288,
+        159
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        258,
+        252,
+        374,
+        338,
+        89,
+        339,
+        205,
+        218,
+        105
+      ],
+      "ratings": []
+    }
+  ]
+}

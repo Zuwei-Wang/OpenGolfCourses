@@ -1,0 +1,171 @@
+{
+  "id": "gb-dorset-golf-country-club-parkland-woodland",
+  "name": "Parkland / Woodland",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    3,
+    1,
+    7,
+    11,
+    5,
+    15,
+    13,
+    8,
+    2,
+    4,
+    16,
+    6,
+    18,
+    10,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        478,
+        427,
+        422,
+        388,
+        201,
+        516,
+        184,
+        366,
+        384,
+        401,
+        368,
+        162,
+        315,
+        145,
+        298,
+        187,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        294,
+        454,
+        399,
+        407,
+        363,
+        176,
+        486,
+        157,
+        329,
+        378,
+        394,
+        352,
+        157,
+        309,
+        133,
+        286,
+        175,
+        328
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        427,
+        354,
+        357,
+        313,
+        142,
+        433,
+        136,
+        316,
+        336,
+        341,
+        333,
+        141,
+        273,
+        109,
+        260,
+        141,
+        310
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.1,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        270,
+        427,
+        354,
+        357,
+        313,
+        142,
+        433,
+        136,
+        316,
+        336,
+        341,
+        333,
+        141,
+        273,
+        109,
+        260,
+        141,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

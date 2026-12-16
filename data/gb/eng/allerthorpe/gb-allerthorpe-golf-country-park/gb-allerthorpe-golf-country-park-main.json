@@ -1,0 +1,90 @@
+{
+  "id": "gb-allerthorpe-golf-country-park-main",
+  "name": "Allerthorpe Golf & Country Park",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    4,
+    6,
+    1,
+    2,
+    8,
+    5,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        333,
+        365,
+        389,
+        568,
+        399,
+        139,
+        314,
+        136,
+        141
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 35.3,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "gb-ellesmere-port-golf-club-hooton",
+  "name": "Hooton",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    4,
+    6,
+    14,
+    16,
+    18,
+    2,
+    10,
+    3,
+    13,
+    15,
+    17,
+    9,
+    5,
+    1,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        422,
+        486,
+        383,
+        358,
+        187,
+        171,
+        271,
+        407,
+        512,
+        394,
+        501,
+        194,
+        299,
+        190,
+        413,
+        434,
+        189,
+        485
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

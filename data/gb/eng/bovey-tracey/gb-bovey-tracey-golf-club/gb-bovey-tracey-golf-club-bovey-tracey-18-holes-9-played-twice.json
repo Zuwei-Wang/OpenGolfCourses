@@ -1,0 +1,109 @@
+{
+  "id": "gb-bovey-tracey-golf-club-bovey-tracey-18-holes-9-played-twice",
+  "name": "Bovey Tracey (18 holes, 9 played twice)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    18,
+    2,
+    14,
+    6,
+    10,
+    4,
+    8,
+    16,
+    11,
+    17,
+    1,
+    13,
+    5,
+    9,
+    3,
+    7,
+    15
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        232,
+        189,
+        562,
+        215,
+        498,
+        199,
+        376,
+        338,
+        161,
+        240,
+        195,
+        572,
+        215,
+        525,
+        209,
+        386,
+        344,
+        175
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        210,
+        157,
+        512,
+        195,
+        455,
+        189,
+        351,
+        324,
+        145,
+        232,
+        189,
+        562,
+        215,
+        498,
+        199,
+        376,
+        338,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

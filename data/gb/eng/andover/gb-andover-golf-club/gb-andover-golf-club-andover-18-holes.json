@@ -1,0 +1,129 @@
+{
+  "id": "gb-andover-golf-club-andover-18-holes",
+  "name": "Andover 18 holes",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    16,
+    8,
+    2,
+    18,
+    10,
+    4,
+    14,
+    6,
+    5,
+    17,
+    7,
+    1,
+    15,
+    3,
+    13,
+    11,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        290,
+        280,
+        376,
+        440,
+        308,
+        172,
+        442,
+        358,
+        225,
+        502,
+        280,
+        376,
+        440,
+        308,
+        435,
+        320,
+        203,
+        350
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        252,
+        244,
+        325,
+        390,
+        270,
+        109,
+        384,
+        290,
+        168,
+        389,
+        244,
+        325,
+        390,
+        270,
+        384,
+        290,
+        174,
+        256
+      ],
+      "ratings": []
+    }
+  ]
+}

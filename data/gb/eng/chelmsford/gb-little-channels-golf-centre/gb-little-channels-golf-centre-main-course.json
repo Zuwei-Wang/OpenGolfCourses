@@ -1,0 +1,118 @@
+{
+  "id": "gb-little-channels-golf-centre-main-course",
+  "name": "Main Course",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    2,
+    1,
+    6,
+    7,
+    8,
+    5,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        109,
+        404,
+        440,
+        289,
+        148,
+        322,
+        145,
+        192,
+        358
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.2,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "white-l",
+      "name": "White (L)",
+      "color": "white",
+      "yards": [
+        109,
+        404,
+        440,
+        289,
+        148,
+        322,
+        145,
+        192,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.4,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        109,
+        390,
+        350,
+        280,
+        148,
+        306,
+        135,
+        174,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.8,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "red-l",
+      "name": "Red (L)",
+      "color": "red",
+      "yards": [
+        109,
+        390,
+        350,
+        280,
+        148,
+        306,
+        135,
+        174,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.2,
+          "slopeRating": 108
+        }
+      ]
+    }
+  ]
+}

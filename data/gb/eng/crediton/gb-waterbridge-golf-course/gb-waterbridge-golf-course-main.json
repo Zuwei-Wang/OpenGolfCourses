@@ -1,0 +1,63 @@
+{
+  "id": "gb-waterbridge-golf-course-main",
+  "name": "Waterbridge Golf Course",
+  "pars": [
+    3,
+    3,
+    3,
+    5,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        142,
+        127,
+        126,
+        429,
+        259,
+        188,
+        149,
+        214,
+        249
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.5,
+          "slopeRating": 97
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        142,
+        127,
+        126,
+        429,
+        259,
+        188,
+        149,
+        214,
+        249
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 31.8,
+          "slopeRating": 99
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "gb-pike-fold-golf-club-main",
+  "name": "Pike Fold Golf Club",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    1,
+    5,
+    13,
+    17,
+    9,
+    11,
+    3,
+    8,
+    2,
+    12,
+    6,
+    18,
+    16,
+    14,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        542,
+        276,
+        432,
+        398,
+        360,
+        315,
+        174,
+        364,
+        536,
+        196,
+        398,
+        344,
+        478,
+        148,
+        297,
+        168,
+        446,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

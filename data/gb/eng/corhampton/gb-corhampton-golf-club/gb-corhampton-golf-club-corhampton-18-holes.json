@@ -1,0 +1,235 @@
+{
+  "id": "gb-corhampton-golf-club-corhampton-18-holes",
+  "name": "Corhampton (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    15,
+    7,
+    1,
+    13,
+    11,
+    3,
+    17,
+    18,
+    16,
+    6,
+    12,
+    10,
+    2,
+    8,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        374,
+        378,
+        339,
+        194,
+        416,
+        161,
+        485,
+        412,
+        323,
+        477,
+        152,
+        389,
+        172,
+        361,
+        418,
+        400,
+        404,
+        508
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        365,
+        384,
+        335,
+        180,
+        408,
+        148,
+        397,
+        404,
+        315,
+        468,
+        142,
+        358,
+        152,
+        340,
+        406,
+        398,
+        375,
+        498
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        355,
+        337,
+        325,
+        162,
+        400,
+        117,
+        409,
+        393,
+        305,
+        461,
+        127,
+        375,
+        146,
+        304,
+        413,
+        359,
+        367,
+        422
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        374,
+        378,
+        339,
+        194,
+        416,
+        161,
+        485,
+        412,
+        323,
+        477,
+        152,
+        389,
+        172,
+        361,
+        418,
+        400,
+        404,
+        508
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        365,
+        384,
+        335,
+        180,
+        408,
+        148,
+        397,
+        404,
+        315,
+        468,
+        142,
+        358,
+        152,
+        340,
+        406,
+        398,
+        375,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        355,
+        337,
+        325,
+        162,
+        400,
+        117,
+        409,
+        393,
+        305,
+        461,
+        127,
+        375,
+        146,
+        304,
+        413,
+        359,
+        367,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-owston-park-golf-course-9-hole-course",
+  "name": "9-hole Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        310,
+        283,
+        153,
+        302,
+        519,
+        235,
+        374,
+        424,
+        266
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 33.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        310,
+        283,
+        153,
+        302,
+        519,
+        235,
+        374,
+        424,
+        266
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.1,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}
