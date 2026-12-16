@@ -1,0 +1,171 @@
+{
+  "id": "gb-bridlington-links-golf-club-heritage-course",
+  "name": "Heritage Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    2,
+    12,
+    14,
+    8,
+    18,
+    10,
+    4,
+    5,
+    11,
+    1,
+    15,
+    13,
+    9,
+    7,
+    17,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        336,
+        525,
+        169,
+        375,
+        535,
+        163,
+        376,
+        370,
+        425,
+        573,
+        459,
+        516,
+        152,
+        408,
+        421,
+        145,
+        405
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        361,
+        309,
+        508,
+        153,
+        345,
+        501,
+        153,
+        365,
+        356,
+        395,
+        558,
+        432,
+        494,
+        140,
+        367,
+        390,
+        131,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        332,
+        291,
+        420,
+        136,
+        323,
+        482,
+        147,
+        333,
+        323,
+        388,
+        513,
+        408,
+        461,
+        129,
+        341,
+        373,
+        127,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        311,
+        275,
+        420,
+        136,
+        311,
+        463,
+        149,
+        333,
+        323,
+        370,
+        513,
+        380,
+        462,
+        111,
+        319,
+        352,
+        121,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

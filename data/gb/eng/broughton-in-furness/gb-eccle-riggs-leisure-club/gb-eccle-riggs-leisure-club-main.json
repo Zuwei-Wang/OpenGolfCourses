@@ -1,0 +1,62 @@
+{
+  "id": "gb-eccle-riggs-leisure-club-main",
+  "name": "Eccle Riggs Leisure Club",
+  "pars": [
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        165,
+        175,
+        217,
+        229,
+        101,
+        290,
+        171,
+        184,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 30.5,
+          "slopeRating": 89
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        165,
+        175,
+        217,
+        229,
+        101,
+        290,
+        171,
+        184,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.6,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

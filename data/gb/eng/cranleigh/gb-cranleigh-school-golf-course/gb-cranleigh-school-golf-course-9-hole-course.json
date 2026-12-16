@@ -1,0 +1,62 @@
+{
+  "id": "gb-cranleigh-school-golf-course-9-hole-course",
+  "name": "9-hole course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        188,
+        199,
+        154,
+        144,
+        108,
+        184,
+        164,
+        219,
+        176
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        188,
+        199,
+        154,
+        144,
+        108,
+        184,
+        164,
+        219,
+        176
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

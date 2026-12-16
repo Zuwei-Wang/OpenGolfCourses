@@ -1,0 +1,174 @@
+{
+  "id": "gb-sandford-springs-golf-club-woods-lakes",
+  "name": "Woods/Lakes",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    3,
+    15,
+    1,
+    7,
+    17,
+    11,
+    10,
+    8,
+    14,
+    6,
+    2,
+    18,
+    16,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        432,
+        468,
+        355,
+        160,
+        355,
+        355,
+        288,
+        360,
+        444,
+        515,
+        205,
+        403,
+        392,
+        293,
+        140,
+        369,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        367,
+        423,
+        457,
+        330,
+        140,
+        348,
+        350,
+        280,
+        349,
+        402,
+        507,
+        179,
+        393,
+        373,
+        284,
+        127,
+        364,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        357,
+        371,
+        409,
+        320,
+        132,
+        301,
+        273,
+        258,
+        330,
+        376,
+        422,
+        166,
+        308,
+        307,
+        262,
+        115,
+        350,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        357,
+        371,
+        409,
+        320,
+        132,
+        301,
+        273,
+        258,
+        330,
+        376,
+        422,
+        166,
+        308,
+        307,
+        262,
+        115,
+        350,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

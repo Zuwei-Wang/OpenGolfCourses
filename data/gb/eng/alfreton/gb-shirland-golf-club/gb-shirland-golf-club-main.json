@@ -1,0 +1,139 @@
+{
+  "id": "gb-shirland-golf-club-main",
+  "name": "Shirland",
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    9,
+    1,
+    17,
+    7,
+    13,
+    3,
+    5,
+    6,
+    16,
+    18,
+    2,
+    10,
+    4,
+    12,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        313,
+        190,
+        530,
+        584,
+        144,
+        546,
+        347,
+        240,
+        405,
+        183,
+        301,
+        144,
+        362,
+        326,
+        495,
+        339,
+        165,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

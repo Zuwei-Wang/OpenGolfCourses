@@ -1,0 +1,63 @@
+{
+  "id": "gb-pennington-golf-club-pennington-golf-course",
+  "name": "Pennington Golf Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        285,
+        301,
+        317,
+        188,
+        410,
+        266,
+        213,
+        253,
+        504
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.9,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        271,
+        288,
+        314,
+        160,
+        305,
+        263,
+        201,
+        244,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 35.3,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

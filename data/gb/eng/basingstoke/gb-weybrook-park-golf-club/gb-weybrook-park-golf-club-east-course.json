@@ -1,0 +1,107 @@
+{
+  "id": "gb-weybrook-park-golf-club-east-course",
+  "name": "East Course",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        173,
+        422,
+        184,
+        354,
+        494,
+        122,
+        326,
+        302,
+        479
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        153,
+        411,
+        152,
+        332,
+        482,
+        115,
+        317,
+        284,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.8,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        125,
+        390,
+        146,
+        314,
+        468,
+        106,
+        300,
+        271,
+        413
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.6,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        125,
+        390,
+        146,
+        314,
+        468,
+        106,
+        300,
+        271,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.8,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

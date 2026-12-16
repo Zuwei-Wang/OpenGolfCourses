@@ -1,0 +1,68 @@
+{
+  "id": "gb-brayton-park-golf-club-main",
+  "name": "Brayton Park Golf Club",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    3,
+    4,
+    6,
+    9,
+    1,
+    7,
+    5,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        248,
+        222,
+        203,
+        321,
+        323,
+        397,
+        175,
+        373,
+        297
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.8,
+          "slopeRating": 110
+        }
+      ]
+    }
+  ]
+}

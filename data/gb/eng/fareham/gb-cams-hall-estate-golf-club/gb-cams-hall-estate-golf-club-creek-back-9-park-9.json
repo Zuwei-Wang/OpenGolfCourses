@@ -1,0 +1,139 @@
+{
+  "id": "gb-cams-hall-estate-golf-club-creek-back-9-park-9",
+  "name": "Creek Back 9 + Park 9",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    13,
+    17,
+    1,
+    11,
+    3,
+    15,
+    9,
+    12,
+    6,
+    18,
+    8,
+    2,
+    14,
+    16,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white-b9-park",
+      "name": "White B9 & Park",
+      "color": "white",
+      "yards": [
+        362,
+        162,
+        361,
+        323,
+        390,
+        469,
+        560,
+        190,
+        358,
+        324,
+        518,
+        133,
+        477,
+        439,
+        325,
+        117,
+        400,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9-park",
+      "name": "Yellow B9 & Park",
+      "color": "yellow",
+      "yards": [
+        352,
+        153,
+        352,
+        314,
+        346,
+        463,
+        521,
+        182,
+        347,
+        319,
+        495,
+        97,
+        467,
+        400,
+        306,
+        112,
+        394,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red-b9-park",
+      "name": "Red B9 & Park",
+      "color": "red",
+      "yards": [
+        308,
+        112,
+        332,
+        299,
+        322,
+        409,
+        475,
+        140,
+        308,
+        306,
+        447,
+        97,
+        440,
+        387,
+        280,
+        105,
+        281,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-east-horton-golf-club-marwell-course",
+  "name": "Marwell Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    1,
+    6,
+    3,
+    9,
+    7,
+    2,
+    8,
+    5
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        96,
+        128,
+        92,
+        98,
+        78,
+        86,
+        100,
+        81,
+        92
+      ],
+      "ratings": []
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

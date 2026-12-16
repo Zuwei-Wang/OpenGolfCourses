@@ -1,0 +1,326 @@
+{
+  "id": "gb-rockliffe-hall-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    17,
+    3,
+    11,
+    15,
+    7,
+    1,
+    9,
+    2,
+    6,
+    12,
+    16,
+    18,
+    4,
+    14,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        494,
+        205,
+        538,
+        492,
+        181,
+        449,
+        664,
+        479,
+        466,
+        481,
+        503,
+        222,
+        615,
+        425,
+        242,
+        613,
+        406,
+        402
+      ],
+      "ratings": [
+        {
+          "courseRating": 79.3,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        445,
+        185,
+        520,
+        431,
+        165,
+        409,
+        601,
+        446,
+        433,
+        460,
+        449,
+        182,
+        556,
+        398,
+        204,
+        575,
+        384,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.3,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "black-white",
+      "name": "Black/White",
+      "color": "black",
+      "yards": [
+        415,
+        177,
+        520,
+        431,
+        165,
+        409,
+        553,
+        436,
+        414,
+        430,
+        449,
+        182,
+        556,
+        398,
+        194,
+        545,
+        375,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.3,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        415,
+        177,
+        514,
+        393,
+        162,
+        399,
+        553,
+        436,
+        414,
+        430,
+        411,
+        167,
+        513,
+        371,
+        194,
+        545,
+        375,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white-yellow",
+      "name": "White/Yellow",
+      "color": "white",
+      "yards": [
+        384,
+        146,
+        514,
+        393,
+        162,
+        399,
+        538,
+        412,
+        385,
+        418,
+        411,
+        167,
+        513,
+        371,
+        174,
+        506,
+        354,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        384,
+        146,
+        503,
+        383,
+        145,
+        367,
+        538,
+        412,
+        385,
+        418,
+        401,
+        146,
+        491,
+        356,
+        174,
+        506,
+        354,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "yellow-red",
+      "name": "Yellow/Red",
+      "color": "yellow",
+      "yards": [
+        360,
+        124,
+        503,
+        383,
+        145,
+        367,
+        502,
+        335,
+        351,
+        377,
+        401,
+        146,
+        491,
+        356,
+        122,
+        448,
+        325,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        360,
+        124,
+        469,
+        335,
+        129,
+        336,
+        502,
+        335,
+        351,
+        377,
+        379,
+        124,
+        461,
+        307,
+        122,
+        448,
+        325,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        360,
+        124,
+        469,
+        335,
+        129,
+        336,
+        502,
+        335,
+        351,
+        377,
+        379,
+        124,
+        461,
+        307,
+        122,
+        448,
+        325,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

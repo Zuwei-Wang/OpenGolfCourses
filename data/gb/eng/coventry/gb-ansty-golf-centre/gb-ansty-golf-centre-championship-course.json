@@ -1,0 +1,171 @@
+{
+  "id": "gb-ansty-golf-centre-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    13,
+    1,
+    15,
+    5,
+    9,
+    7,
+    17,
+    14,
+    12,
+    2,
+    6,
+    10,
+    4,
+    18,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        278,
+        439,
+        182,
+        511,
+        310,
+        187,
+        378,
+        353,
+        317,
+        147,
+        341,
+        422,
+        538,
+        310,
+        381,
+        152,
+        303,
+        520
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        270,
+        377,
+        175,
+        479,
+        302,
+        181,
+        369,
+        341,
+        313,
+        141,
+        304,
+        415,
+        504,
+        301,
+        358,
+        147,
+        293,
+        506
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow-gold",
+      "name": "Yellow/Gold",
+      "color": "yellow",
+      "yards": [
+        256,
+        371,
+        167,
+        438,
+        298,
+        171,
+        358,
+        332,
+        307,
+        135,
+        291,
+        409,
+        493,
+        263,
+        328,
+        141,
+        287,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        256,
+        371,
+        167,
+        438,
+        298,
+        171,
+        358,
+        332,
+        307,
+        135,
+        291,
+        409,
+        493,
+        263,
+        328,
+        141,
+        287,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

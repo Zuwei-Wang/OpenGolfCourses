@@ -1,0 +1,235 @@
+{
+  "id": "gb-epping-golf-course-epping-golf-course-18-holes",
+  "name": "The Epping Golf Course (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    5,
+    15,
+    1,
+    7,
+    17,
+    3,
+    11,
+    14,
+    18,
+    8,
+    10,
+    2,
+    16,
+    4,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        408,
+        200,
+        325,
+        300,
+        345,
+        349,
+        150,
+        285,
+        370,
+        190,
+        423,
+        168,
+        351,
+        394,
+        305,
+        313,
+        160,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        333,
+        187,
+        310,
+        300,
+        326,
+        333,
+        150,
+        282,
+        361,
+        175,
+        405,
+        136,
+        297,
+        345,
+        294,
+        284,
+        148,
+        366
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        378,
+        180,
+        310,
+        273,
+        242,
+        333,
+        100,
+        282,
+        348,
+        175,
+        405,
+        136,
+        297,
+        345,
+        294,
+        284,
+        140,
+        359
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.8,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        408,
+        200,
+        325,
+        300,
+        345,
+        349,
+        150,
+        285,
+        370,
+        190,
+        423,
+        168,
+        351,
+        394,
+        305,
+        313,
+        160,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        333,
+        187,
+        310,
+        300,
+        326,
+        333,
+        150,
+        282,
+        361,
+        175,
+        405,
+        136,
+        297,
+        345,
+        294,
+        284,
+        148,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        378,
+        180,
+        310,
+        273,
+        242,
+        333,
+        100,
+        282,
+        348,
+        175,
+        405,
+        136,
+        297,
+        345,
+        294,
+        284,
+        140,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "gb-woodcote-park-golf-club-main",
+  "name": "Woodcote Park Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    17,
+    9,
+    1,
+    15,
+    3,
+    11,
+    7,
+    2,
+    14,
+    8,
+    18,
+    10,
+    4,
+    12,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        458,
+        475,
+        152,
+        368,
+        452,
+        361,
+        380,
+        195,
+        380,
+        445,
+        368,
+        372,
+        184,
+        368,
+        405,
+        536,
+        410,
+        478
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        445,
+        467,
+        144,
+        361,
+        443,
+        346,
+        365,
+        185,
+        360,
+        426,
+        346,
+        346,
+        160,
+        349,
+        394,
+        516,
+        379,
+        471
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        435,
+        459,
+        132,
+        356,
+        427,
+        344,
+        324,
+        171,
+        326,
+        411,
+        333,
+        331,
+        149,
+        344,
+        388,
+        498,
+        367,
+        445
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        430,
+        379,
+        123,
+        313,
+        418,
+        323,
+        296,
+        160,
+        316,
+        385,
+        320,
+        308,
+        149,
+        338,
+        382,
+        464,
+        363,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        398,
+        341,
+        114,
+        314,
+        378,
+        323,
+        299,
+        133,
+        304,
+        337,
+        263,
+        283,
+        137,
+        311,
+        342,
+        419,
+        328,
+        414
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        435,
+        459,
+        132,
+        356,
+        427,
+        344,
+        324,
+        171,
+        326,
+        411,
+        333,
+        331,
+        149,
+        344,
+        388,
+        498,
+        367,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        430,
+        379,
+        123,
+        313,
+        418,
+        323,
+        296,
+        160,
+        316,
+        385,
+        320,
+        308,
+        149,
+        338,
+        382,
+        464,
+        363,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        398,
+        341,
+        114,
+        314,
+        378,
+        323,
+        299,
+        133,
+        304,
+        337,
+        263,
+        283,
+        137,
+        311,
+        342,
+        419,
+        328,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

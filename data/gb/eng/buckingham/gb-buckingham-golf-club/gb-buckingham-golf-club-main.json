@@ -1,0 +1,234 @@
+{
+  "id": "gb-buckingham-golf-club-main",
+  "name": "Buckingham Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    9,
+    5,
+    17,
+    15,
+    7,
+    11,
+    3,
+    4,
+    12,
+    18,
+    16,
+    14,
+    6,
+    10,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        463,
+        522,
+        173,
+        252,
+        306,
+        502,
+        183,
+        364,
+        432,
+        527,
+        160,
+        281,
+        330,
+        199,
+        381,
+        465,
+        334
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        273,
+        447,
+        511,
+        160,
+        234,
+        294,
+        484,
+        165,
+        357,
+        413,
+        517,
+        149,
+        270,
+        315,
+        179,
+        361,
+        451,
+        323
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        235,
+        382,
+        433,
+        127,
+        224,
+        273,
+        472,
+        143,
+        334,
+        384,
+        484,
+        141,
+        252,
+        307,
+        163,
+        331,
+        394,
+        302
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        273,
+        447,
+        511,
+        160,
+        234,
+        294,
+        484,
+        165,
+        357,
+        413,
+        517,
+        149,
+        270,
+        315,
+        179,
+        361,
+        451,
+        323
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        235,
+        382,
+        433,
+        127,
+        224,
+        273,
+        472,
+        143,
+        334,
+        384,
+        484,
+        141,
+        252,
+        307,
+        163,
+        331,
+        394,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

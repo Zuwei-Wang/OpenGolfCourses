@@ -1,0 +1,85 @@
+{
+  "id": "gb-charterhouse-golf-club-halford-hewitt-golf-course",
+  "name": "Halford Hewitt Golf Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        305,
+        174,
+        407,
+        265,
+        103,
+        338,
+        358,
+        359,
+        386
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.2,
+          "slopeRating": 103
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        281,
+        149,
+        397,
+        258,
+        95,
+        329,
+        348,
+        348,
+        371
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.2,
+          "slopeRating": 101
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        278,
+        149,
+        350,
+        249,
+        90,
+        318,
+        340,
+        339,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.7,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "gb-stanedge-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    11,
+    14,
+    16,
+    6,
+    18,
+    1,
+    7,
+    12,
+    4,
+    10,
+    15,
+    17,
+    8,
+    13,
+    2,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        195,
+        378,
+        336,
+        148,
+        314,
+        397,
+        96,
+        413,
+        517,
+        167,
+        378,
+        336,
+        132,
+        314,
+        384,
+        259,
+        402,
+        500
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "yards": [
+        191,
+        367,
+        332,
+        148,
+        311,
+        393,
+        92,
+        408,
+        512,
+        164,
+        367,
+        332,
+        127,
+        311,
+        378,
+        249,
+        398,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        188,
+        363,
+        330,
+        148,
+        307,
+        285,
+        87,
+        336,
+        437,
+        156,
+        363,
+        330,
+        124,
+        307,
+        335,
+        209,
+        336,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "black-ladies",
+      "name": "Black Ladies",
+      "color": "black",
+      "yards": [
+        195,
+        378,
+        336,
+        148,
+        314,
+        397,
+        96,
+        413,
+        517,
+        167,
+        378,
+        336,
+        132,
+        314,
+        384,
+        259,
+        402,
+        500
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "burgundy-ladies",
+      "name": "Burgundy Ladies",
+      "yards": [
+        191,
+        367,
+        332,
+        148,
+        311,
+        393,
+        92,
+        408,
+        512,
+        164,
+        367,
+        332,
+        127,
+        311,
+        378,
+        249,
+        398,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        188,
+        363,
+        330,
+        148,
+        307,
+        285,
+        87,
+        336,
+        437,
+        156,
+        363,
+        330,
+        124,
+        307,
+        335,
+        209,
+        336,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

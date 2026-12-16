@@ -1,0 +1,83 @@
+{
+  "id": "gb-mullion-golf-club-black",
+  "name": "Black",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    5,
+    13,
+    9,
+    17,
+    1,
+    15,
+    11,
+    6,
+    16,
+    2,
+    12,
+    10,
+    4,
+    18,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        120,
+        194,
+        230,
+        205,
+        182,
+        169,
+        207,
+        137,
+        126,
+        239,
+        128,
+        187,
+        283,
+        221,
+        268,
+        109,
+        267,
+        239
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.4,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 60.7,
+          "slopeRating": 93
+        }
+      ]
+    }
+  ]
+}

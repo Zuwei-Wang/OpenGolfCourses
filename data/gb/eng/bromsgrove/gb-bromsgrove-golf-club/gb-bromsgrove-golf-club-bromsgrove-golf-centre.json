@@ -1,0 +1,205 @@
+{
+  "id": "gb-bromsgrove-golf-club-bromsgrove-golf-centre",
+  "name": "Bromsgrove Golf Centre",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    13,
+    7,
+    1,
+    15,
+    17,
+    5,
+    9,
+    4,
+    16,
+    6,
+    14,
+    2,
+    8,
+    10,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        423,
+        172,
+        333,
+        423,
+        322,
+        174,
+        419,
+        367,
+        418,
+        172,
+        409,
+        308,
+        399,
+        415,
+        201,
+        184,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        350,
+        414,
+        165,
+        318,
+        411,
+        312,
+        164,
+        407,
+        346,
+        410,
+        162,
+        397,
+        296,
+        370,
+        410,
+        178,
+        175,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        350,
+        414,
+        165,
+        318,
+        411,
+        312,
+        164,
+        407,
+        346,
+        410,
+        162,
+        397,
+        296,
+        370,
+        410,
+        178,
+        175,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        306,
+        383,
+        138,
+        298,
+        365,
+        267,
+        125,
+        378,
+        323,
+        361,
+        128,
+        334,
+        271,
+        329,
+        371,
+        152,
+        137,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.3,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        306,
+        383,
+        138,
+        298,
+        365,
+        267,
+        125,
+        378,
+        323,
+        361,
+        128,
+        334,
+        271,
+        329,
+        371,
+        152,
+        137,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

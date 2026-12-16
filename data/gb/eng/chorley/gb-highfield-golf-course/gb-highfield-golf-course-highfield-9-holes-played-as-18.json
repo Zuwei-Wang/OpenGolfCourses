@@ -1,0 +1,108 @@
+{
+  "id": "gb-highfield-golf-course-highfield-9-holes-played-as-18",
+  "name": "Highfield (9 holes played as 18)",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    9,
+    3,
+    15,
+    13,
+    5,
+    11,
+    7,
+    17,
+    2,
+    10,
+    4,
+    16,
+    14,
+    6,
+    12,
+    8,
+    18
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        320,
+        170,
+        154,
+        99,
+        127,
+        244,
+        132,
+        240,
+        112,
+        320,
+        170,
+        154,
+        99,
+        127,
+        244,
+        132,
+        240,
+        112
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.0,
+          "slopeRating": 99
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        320,
+        170,
+        154,
+        99,
+        127,
+        244,
+        132,
+        240,
+        112,
+        320,
+        170,
+        154,
+        99,
+        127,
+        244,
+        132,
+        240,
+        112
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 59.6,
+          "slopeRating": 102
+        }
+      ]
+    }
+  ]
+}

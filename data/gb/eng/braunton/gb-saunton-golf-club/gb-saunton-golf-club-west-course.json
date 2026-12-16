@@ -1,0 +1,190 @@
+{
+  "id": "gb-saunton-golf-club-west-course",
+  "name": "West Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        361,
+        367,
+        475,
+        208,
+        412,
+        404,
+        423,
+        415,
+        152,
+        573,
+        212,
+        551,
+        416,
+        441,
+        303,
+        187,
+        503,
+        193
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        344,
+        356,
+        465,
+        191,
+        394,
+        389,
+        414,
+        381,
+        140,
+        503,
+        199,
+        480,
+        374,
+        422,
+        299,
+        177,
+        489,
+        183
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "pars": [
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3
+      ],
+      "yards": [
+        318,
+        339,
+        455,
+        163,
+        386,
+        374,
+        342,
+        356,
+        128,
+        480,
+        186,
+        465,
+        329,
+        405,
+        294,
+        144,
+        460,
+        177
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        311,
+        287,
+        421,
+        155,
+        335,
+        306,
+        331,
+        334,
+        116,
+        415,
+        172,
+        418,
+        291,
+        394,
+        274,
+        161,
+        429,
+        164
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "gb-appleby-golf-club-appleby-18-holes",
+  "name": "Appleby (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    5,
+    15,
+    9,
+    11,
+    1,
+    17,
+    3,
+    12,
+    2,
+    18,
+    16,
+    6,
+    10,
+    4,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        336,
+        412,
+        367,
+        171,
+        307,
+        419,
+        403,
+        305,
+        413,
+        182,
+        450,
+        255,
+        312,
+        432,
+        176,
+        449,
+        180,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        332,
+        398,
+        341,
+        167,
+        300,
+        411,
+        372,
+        296,
+        398,
+        172,
+        436,
+        249,
+        279,
+        427,
+        158,
+        425,
+        161,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        326,
+        386,
+        328,
+        156,
+        290,
+        404,
+        362,
+        288,
+        343,
+        162,
+        393,
+        249,
+        253,
+        378,
+        150,
+        415,
+        154,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        313,
+        341,
+        292,
+        156,
+        254,
+        397,
+        355,
+        272,
+        320,
+        157,
+        360,
+        240,
+        234,
+        353,
+        149,
+        357,
+        152,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.1,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

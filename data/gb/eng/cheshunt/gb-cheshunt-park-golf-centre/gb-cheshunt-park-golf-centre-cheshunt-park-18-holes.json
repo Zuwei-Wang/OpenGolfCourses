@@ -1,0 +1,147 @@
+{
+  "id": "gb-cheshunt-park-golf-centre-cheshunt-park-18-holes",
+  "name": "Cheshunt Park (18 holes)",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    9,
+    11,
+    1,
+    5,
+    13,
+    17,
+    3,
+    2,
+    12,
+    16,
+    14,
+    10,
+    8,
+    6,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        562,
+        326,
+        212,
+        367,
+        459,
+        435,
+        184,
+        369,
+        427,
+        460,
+        184,
+        487,
+        328,
+        368,
+        411,
+        377,
+        137,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        550,
+        312,
+        202,
+        357,
+        431,
+        412,
+        144,
+        365,
+        414,
+        428,
+        169,
+        467,
+        313,
+        353,
+        371,
+        367,
+        115,
+        494
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        459,
+        302,
+        190,
+        343,
+        364,
+        401,
+        133,
+        350,
+        404,
+        365,
+        157,
+        398,
+        303,
+        341,
+        284,
+        353,
+        95,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

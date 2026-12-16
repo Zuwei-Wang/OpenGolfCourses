@@ -1,0 +1,139 @@
+{
+  "id": "gb-west-derby-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    8,
+    2,
+    14,
+    18,
+    6,
+    16,
+    4,
+    11,
+    1,
+    13,
+    3,
+    17,
+    5,
+    7,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        304,
+        324,
+        341,
+        379,
+        283,
+        118,
+        352,
+        146,
+        516,
+        549,
+        440,
+        187,
+        422,
+        138,
+        501,
+        395,
+        321,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

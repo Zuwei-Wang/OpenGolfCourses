@@ -1,0 +1,108 @@
+{
+  "id": "gb-bedford-county-golf-club-main",
+  "name": "Bedford & County Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    6,
+    2,
+    18,
+    9,
+    4,
+    15,
+    11,
+    7,
+    3,
+    17,
+    8,
+    13,
+    1,
+    12,
+    5,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        343,
+        189,
+        387,
+        454,
+        141,
+        520,
+        411,
+        313,
+        200,
+        551,
+        440,
+        146,
+        387,
+        362,
+        466,
+        180,
+        355,
+        482
+      ],
+      "ratings": [
+        {
+          "courseRating": 71,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-lavender-park-golf-centre-lavender-park-golf-centre-9-holes",
+  "name": "Lavender Park Golf Centre (9 holes)",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        226,
+        135,
+        107,
+        115,
+        104,
+        114,
+        83,
+        79,
+        123
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 30.2,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        226,
+        135,
+        107,
+        115,
+        104,
+        114,
+        83,
+        79,
+        123
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.1,
+          "slopeRating": 96
+        }
+      ]
+    }
+  ]
+}

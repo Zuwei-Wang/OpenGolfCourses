@@ -1,0 +1,62 @@
+{
+  "id": "gb-eastwell-manor-golf-course-main",
+  "name": "Eastwell Manor Golf Course",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        110,
+        347,
+        222,
+        306,
+        104,
+        357,
+        201,
+        142,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.3,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        110,
+        347,
+        222,
+        306,
+        104,
+        357,
+        201,
+        142,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.0,
+          "slopeRating": 100
+        }
+      ]
+    }
+  ]
+}

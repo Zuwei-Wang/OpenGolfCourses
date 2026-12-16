@@ -1,0 +1,139 @@
+{
+  "id": "gb-sandhill-golf-club-main",
+  "name": "Sandhill Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    15,
+    9,
+    17,
+    1,
+    11,
+    7,
+    3,
+    16,
+    2,
+    8,
+    10,
+    6,
+    4,
+    12,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        344,
+        392,
+        160,
+        311,
+        493,
+        402,
+        178,
+        407,
+        431,
+        160,
+        416,
+        374,
+        350,
+        410,
+        387,
+        360,
+        249,
+        485
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

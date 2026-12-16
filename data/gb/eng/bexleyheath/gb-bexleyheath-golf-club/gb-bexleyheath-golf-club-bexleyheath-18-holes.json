@@ -1,0 +1,139 @@
+{
+  "id": "gb-bexleyheath-golf-club-bexleyheath-18-holes",
+  "name": "Bexleyheath (18 holes)",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    13,
+    17,
+    7,
+    9,
+    11,
+    15,
+    1,
+    5,
+    3,
+    14,
+    18,
+    6,
+    10,
+    8,
+    16,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        376,
+        168,
+        151,
+        359,
+        318,
+        315,
+        115,
+        466,
+        390,
+        376,
+        168,
+        151,
+        357,
+        318,
+        315,
+        108,
+        456,
+        325
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

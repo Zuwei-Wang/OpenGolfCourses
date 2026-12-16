@@ -1,0 +1,214 @@
+{
+  "id": "gb-horsley-lodge-golf-club-main",
+  "name": "Horsley Lodge",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        482,
+        331,
+        165,
+        389,
+        412,
+        397,
+        429,
+        308,
+        200,
+        525,
+        363,
+        159,
+        397,
+        535,
+        365,
+        186,
+        459,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        459,
+        308,
+        147,
+        374,
+        370,
+        383,
+        412,
+        291,
+        184,
+        509,
+        352,
+        130,
+        340,
+        512,
+        344,
+        165,
+        417,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        451,
+        316,
+        145,
+        356,
+        329,
+        381,
+        396,
+        315,
+        154,
+        512,
+        358,
+        129,
+        346,
+        464,
+        327,
+        153,
+        396,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red-2018",
+      "name": "Red - 2018",
+      "color": "red",
+      "yards": [
+        414,
+        287,
+        132,
+        341,
+        291,
+        360,
+        369,
+        280,
+        137,
+        449,
+        344,
+        109,
+        327,
+        419,
+        273,
+        126,
+        373,
+        354
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red-men",
+      "name": "Red - Men",
+      "color": "red",
+      "yards": [
+        414,
+        287,
+        132,
+        341,
+        291,
+        360,
+        369,
+        280,
+        137,
+        449,
+        344,
+        109,
+        327,
+        419,
+        273,
+        126,
+        373,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red-alternate",
+      "name": "Red Alternate",
+      "color": "red",
+      "yards": [
+        414,
+        287,
+        132,
+        341,
+        291,
+        295,
+        369,
+        263,
+        137,
+        449,
+        344,
+        109,
+        301,
+        419,
+        273,
+        126,
+        373,
+        354
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

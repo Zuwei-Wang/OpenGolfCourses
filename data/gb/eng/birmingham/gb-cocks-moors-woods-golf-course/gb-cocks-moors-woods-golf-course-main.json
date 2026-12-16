@@ -1,0 +1,140 @@
+{
+  "id": "gb-cocks-moors-woods-golf-course-main",
+  "name": "Cocks Moors Woods Golf Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    15,
+    1,
+    17,
+    5,
+    7,
+    9,
+    13,
+    18,
+    16,
+    2,
+    14,
+    4,
+    8,
+    12,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        368,
+        428,
+        329,
+        409,
+        137,
+        356,
+        201,
+        397,
+        360,
+        156,
+        172,
+        474,
+        314,
+        386,
+        484,
+        200,
+        284,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        352,
+        395,
+        301,
+        400,
+        107,
+        349,
+        164,
+        381,
+        302,
+        150,
+        147,
+        428,
+        276,
+        373,
+        467,
+        167,
+        272,
+        303
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        351,
+        358,
+        263,
+        340,
+        97,
+        324,
+        148,
+        353,
+        341,
+        151,
+        130,
+        416,
+        297,
+        349,
+        434,
+        159,
+        210,
+        258
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

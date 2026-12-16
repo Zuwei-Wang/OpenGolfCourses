@@ -1,0 +1,140 @@
+{
+  "id": "gb-bowring-park-golf-club-bowring-park-golf-course",
+  "name": "Bowring Park Golf Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    4,
+    8,
+    2,
+    10,
+    3,
+    12,
+    6,
+    16,
+    1,
+    18,
+    17,
+    11,
+    13,
+    7,
+    14,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        412,
+        149,
+        438,
+        358,
+        448,
+        373,
+        410,
+        332,
+        473,
+        295,
+        438,
+        278,
+        165,
+        349,
+        306,
+        348,
+        321,
+        348
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        379,
+        124,
+        427,
+        350,
+        421,
+        369,
+        381,
+        320,
+        458,
+        250,
+        423,
+        260,
+        133,
+        331,
+        289,
+        271,
+        316,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        299,
+        111,
+        410,
+        338,
+        417,
+        370,
+        406,
+        308,
+        374,
+        223,
+        412,
+        258,
+        115,
+        311,
+        266,
+        214,
+        308,
+        314
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

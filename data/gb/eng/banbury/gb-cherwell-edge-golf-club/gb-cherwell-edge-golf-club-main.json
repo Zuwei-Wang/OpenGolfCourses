@@ -1,0 +1,234 @@
+{
+  "id": "gb-cherwell-edge-golf-club-main",
+  "name": "Cherwell Edge",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    9,
+    1,
+    11,
+    7,
+    14,
+    16,
+    3,
+    17,
+    2,
+    6,
+    18,
+    8,
+    10,
+    12,
+    15,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-long",
+      "name": "White Long",
+      "color": "white",
+      "yards": [
+        335,
+        397,
+        198,
+        429,
+        199,
+        565,
+        186,
+        481,
+        426,
+        282,
+        233,
+        516,
+        123,
+        347,
+        315,
+        310,
+        251,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "white-short",
+      "name": "White Short",
+      "color": "white",
+      "yards": [
+        335,
+        397,
+        198,
+        429,
+        199,
+        565,
+        186,
+        472,
+        426,
+        282,
+        233,
+        516,
+        123,
+        347,
+        315,
+        310,
+        251,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        320,
+        381,
+        184,
+        415,
+        188,
+        537,
+        167,
+        464,
+        401,
+        267,
+        191,
+        443,
+        120,
+        324,
+        268,
+        278,
+        242,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "yellow-w",
+      "name": "Yellow (W)",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "gb-far-grange-park-golf-club-pitch-and-putt",
+  "name": "Pitch and Putt",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        110,
+        137,
+        125,
+        121,
+        174,
+        91,
+        109,
+        111,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        110,
+        137,
+        125,
+        121,
+        174,
+        91,
+        109,
+        111,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

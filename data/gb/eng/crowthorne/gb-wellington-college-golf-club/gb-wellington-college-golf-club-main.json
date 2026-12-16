@@ -1,0 +1,140 @@
+{
+  "id": "gb-wellington-college-golf-club-main",
+  "name": "Wellington College",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    4,
+    12,
+    2,
+    14,
+    8,
+    16,
+    18,
+    5,
+    9,
+    3,
+    11,
+    1,
+    13,
+    7,
+    15,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        125,
+        279,
+        116,
+        490,
+        397,
+        155,
+        485,
+        301,
+        288,
+        125,
+        279,
+        116,
+        490,
+        397,
+        155,
+        485,
+        295
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        278,
+        117,
+        271,
+        107,
+        481,
+        387,
+        145,
+        476,
+        291,
+        278,
+        117,
+        271,
+        107,
+        481,
+        387,
+        145,
+        476,
+        284
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        256,
+        95,
+        261,
+        95,
+        445,
+        312,
+        138,
+        401,
+        262,
+        256,
+        95,
+        261,
+        95,
+        445,
+        312,
+        138,
+        401,
+        262
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

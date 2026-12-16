@@ -1,0 +1,203 @@
+{
+  "id": "gb-lexden-wood-golf-club-main",
+  "name": "Lexden Wood Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    17,
+    1,
+    7,
+    15,
+    5,
+    13,
+    9,
+    10,
+    14,
+    4,
+    8,
+    16,
+    2,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        407,
+        509,
+        130,
+        374,
+        196,
+        369,
+        326,
+        295,
+        474,
+        350,
+        351,
+        397,
+        349,
+        144,
+        385,
+        138,
+        371,
+        330
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        393,
+        470,
+        120,
+        366,
+        177,
+        357,
+        305,
+        279,
+        462,
+        334,
+        341,
+        392,
+        332,
+        125,
+        375,
+        127,
+        359,
+        312
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        366,
+        454,
+        100,
+        360,
+        164,
+        349,
+        293,
+        262,
+        418,
+        320,
+        335,
+        383,
+        319,
+        110,
+        367,
+        121,
+        352,
+        297
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.2,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        393,
+        470,
+        120,
+        366,
+        177,
+        357,
+        305,
+        279,
+        462,
+        334,
+        341,
+        392,
+        332,
+        125,
+        375,
+        127,
+        359,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        366,
+        454,
+        100,
+        360,
+        164,
+        349,
+        293,
+        262,
+        418,
+        320,
+        335,
+        383,
+        319,
+        110,
+        367,
+        121,
+        352,
+        297
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

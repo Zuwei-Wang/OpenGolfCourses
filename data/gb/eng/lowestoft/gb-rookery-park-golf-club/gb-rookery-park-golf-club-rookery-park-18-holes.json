@@ -1,0 +1,142 @@
+{
+  "id": "gb-rookery-park-golf-club-rookery-park-18-holes",
+  "name": "Rookery Park (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    9,
+    13,
+    7,
+    3,
+    17,
+    1,
+    15,
+    8,
+    10,
+    2,
+    6,
+    18,
+    12,
+    16,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        386,
+        383,
+        382,
+        196,
+        550,
+        441,
+        471,
+        454,
+        138,
+        513,
+        223,
+        422,
+        365,
+        168,
+        386,
+        359,
+        398,
+        479
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        374,
+        376,
+        376,
+        183,
+        531,
+        424,
+        452,
+        434,
+        133,
+        499,
+        208,
+        407,
+        357,
+        159,
+        370,
+        347,
+        385,
+        469
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        359,
+        370,
+        367,
+        166,
+        474,
+        371,
+        401,
+        398,
+        128,
+        460,
+        116,
+        344,
+        347,
+        140,
+        354,
+        329,
+        367,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

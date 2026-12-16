@@ -1,0 +1,234 @@
+{
+  "id": "gb-colne-valley-golf-club-colne-valley-18-holes",
+  "name": "Colne Valley (18 holes)",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    18,
+    14,
+    2,
+    12,
+    16,
+    10,
+    4,
+    1,
+    11,
+    7,
+    13,
+    3,
+    9,
+    5,
+    17,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        533,
+        394,
+        140,
+        465,
+        421,
+        204,
+        312,
+        155,
+        425,
+        462,
+        164,
+        507,
+        208,
+        422,
+        525,
+        386,
+        185,
+        355
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        503,
+        317,
+        135,
+        460,
+        381,
+        179,
+        306,
+        147,
+        360,
+        424,
+        130,
+        500,
+        193,
+        410,
+        469,
+        351,
+        137,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        442,
+        317,
+        128,
+        422,
+        344,
+        153,
+        272,
+        127,
+        355,
+        382,
+        106,
+        436,
+        161,
+        392,
+        429,
+        349,
+        118,
+        284
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        503,
+        317,
+        135,
+        460,
+        381,
+        179,
+        306,
+        147,
+        360,
+        424,
+        130,
+        500,
+        193,
+        410,
+        469,
+        351,
+        137,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        442,
+        317,
+        128,
+        422,
+        344,
+        153,
+        272,
+        127,
+        355,
+        382,
+        106,
+        436,
+        161,
+        392,
+        429,
+        349,
+        118,
+        284
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

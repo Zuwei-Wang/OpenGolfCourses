@@ -1,0 +1,62 @@
+{
+  "id": "gb-ashton-court-golf-course-plateau",
+  "name": "Plateau",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        162,
+        108,
+        131,
+        113,
+        102,
+        150,
+        150,
+        122,
+        107
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        162,
+        108,
+        131,
+        113,
+        102,
+        150,
+        150,
+        122,
+        107
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

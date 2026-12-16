@@ -1,0 +1,202 @@
+{
+  "id": "gb-fairmont-cheshire-the-mere-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    17,
+    7,
+    3,
+    13,
+    9,
+    10,
+    6,
+    18,
+    16,
+    8,
+    2,
+    4,
+    14,
+    12,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        184,
+        478,
+        166,
+        389,
+        432,
+        372,
+        502,
+        382,
+        403,
+        173,
+        364,
+        423,
+        433,
+        431,
+        195,
+        537,
+        426,
+        401
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        180,
+        457,
+        163,
+        384,
+        428,
+        344,
+        488,
+        382,
+        395,
+        168,
+        342,
+        404,
+        428,
+        396,
+        161,
+        500,
+        423,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        168,
+        416,
+        149,
+        371,
+        418,
+        336,
+        474,
+        382,
+        369,
+        160,
+        330,
+        381,
+        415,
+        356,
+        152,
+        481,
+        408,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        145,
+        428,
+        136,
+        351,
+        409,
+        269,
+        440,
+        375,
+        341,
+        150,
+        309,
+        358,
+        342,
+        261,
+        109,
+        446,
+        383,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        145,
+        428,
+        136,
+        351,
+        409,
+        269,
+        440,
+        375,
+        341,
+        150,
+        309,
+        358,
+        342,
+        261,
+        109,
+        446,
+        383,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

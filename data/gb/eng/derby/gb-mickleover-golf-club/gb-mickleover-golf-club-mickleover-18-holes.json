@@ -1,0 +1,215 @@
+{
+  "id": "gb-mickleover-golf-club-mickleover-18-holes",
+  "name": "Mickleover (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    11,
+    5,
+    1,
+    15,
+    3,
+    17,
+    7,
+    14,
+    4,
+    2,
+    10,
+    18,
+    8,
+    6,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        304,
+        185,
+        348,
+        361,
+        501,
+        160,
+        349,
+        323,
+        366,
+        309,
+        488,
+        400,
+        205,
+        247,
+        397,
+        337,
+        174,
+        307
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        304,
+        175,
+        308,
+        343,
+        468,
+        133,
+        349,
+        323,
+        359,
+        309,
+        477,
+        323,
+        205,
+        247,
+        397,
+        337,
+        174,
+        307
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        304,
+        175,
+        308,
+        343,
+        468,
+        133,
+        349,
+        323,
+        359,
+        309,
+        477,
+        323,
+        205,
+        247,
+        397,
+        337,
+        174,
+        307
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        166,
+        294,
+        332,
+        447,
+        125,
+        327,
+        316,
+        353,
+        305,
+        467,
+        315,
+        139,
+        235,
+        392,
+        322,
+        167,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        279,
+        127,
+        312,
+        287,
+        452,
+        129,
+        274,
+        297,
+        339,
+        294,
+        435,
+        307,
+        140,
+        222,
+        383,
+        303,
+        153,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

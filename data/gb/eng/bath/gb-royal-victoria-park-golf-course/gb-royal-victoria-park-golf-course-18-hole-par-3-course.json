@@ -1,0 +1,108 @@
+{
+  "id": "gb-royal-victoria-park-golf-course-18-hole-par-3-course",
+  "name": "18-hole par-3 course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    15,
+    5,
+    17,
+    3,
+    13,
+    11,
+    8,
+    2,
+    6,
+    18,
+    16,
+    10,
+    4,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        80,
+        87,
+        72,
+        72,
+        75,
+        61,
+        83,
+        77,
+        83,
+        85,
+        84,
+        75,
+        72,
+        62,
+        73,
+        81,
+        68,
+        83
+      ],
+      "ratings": [
+        {
+          "courseRating": 56.2,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "white-w",
+      "name": "White (W)",
+      "color": "white",
+      "yards": [
+        80,
+        87,
+        72,
+        72,
+        75,
+        61,
+        83,
+        77,
+        83,
+        85,
+        84,
+        75,
+        72,
+        62,
+        73,
+        81,
+        68,
+        83
+      ],
+      "ratings": [
+        {
+          "courseRating": 58.1,
+          "slopeRating": 108
+        }
+      ]
+    }
+  ]
+}

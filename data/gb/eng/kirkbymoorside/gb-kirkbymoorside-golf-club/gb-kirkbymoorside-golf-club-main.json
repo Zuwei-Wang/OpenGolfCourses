@@ -1,0 +1,170 @@
+{
+  "id": "gb-kirkbymoorside-golf-club-main",
+  "name": "Kirkbymoorside Golf Club",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    12,
+    10,
+    8,
+    16,
+    2,
+    18,
+    6,
+    7,
+    1,
+    15,
+    5,
+    11,
+    17,
+    9,
+    3,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        138,
+        422,
+        193,
+        371,
+        437,
+        160,
+        442,
+        271,
+        445,
+        355,
+        444,
+        265,
+        415,
+        515,
+        179,
+        408,
+        426,
+        321
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

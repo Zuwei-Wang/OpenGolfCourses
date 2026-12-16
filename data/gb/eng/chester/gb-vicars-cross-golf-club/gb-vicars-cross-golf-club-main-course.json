@@ -1,0 +1,226 @@
+{
+  "id": "gb-vicars-cross-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    3,
+    5,
+    11,
+    1,
+    7,
+    15,
+    17,
+    14,
+    4,
+    8,
+    12,
+    2,
+    16,
+    6,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        318,
+        484,
+        398,
+        513,
+        366,
+        443,
+        389,
+        173,
+        257,
+        336,
+        389,
+        354,
+        162,
+        558,
+        198,
+        397,
+        467,
+        147
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        302,
+        483,
+        369,
+        506,
+        354,
+        405,
+        381,
+        162,
+        253,
+        324,
+        381,
+        320,
+        151,
+        528,
+        168,
+        377,
+        457,
+        129
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        294,
+        456,
+        352,
+        492,
+        332,
+        387,
+        370,
+        159,
+        262,
+        218,
+        358,
+        328,
+        137,
+        467,
+        148,
+        369,
+        414,
+        117
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        294,
+        443,
+        341,
+        453,
+        340,
+        405,
+        358,
+        162,
+        235,
+        309,
+        314,
+        307,
+        137,
+        462,
+        159,
+        361,
+        411,
+        119
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        212,
+        399,
+        304,
+        404,
+        272,
+        335,
+        303,
+        110,
+        197,
+        242,
+        273,
+        299,
+        125,
+        330,
+        139,
+        292,
+        323,
+        117
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

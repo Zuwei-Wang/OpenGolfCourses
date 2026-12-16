@@ -1,0 +1,238 @@
+{
+  "id": "gb-alton-golf-club-main-course-18-holes",
+  "name": "Main Course (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    8,
+    14,
+    12,
+    16,
+    6,
+    10,
+    2,
+    7,
+    3,
+    17,
+    1,
+    13,
+    15,
+    9,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        287,
+        374,
+        180,
+        476,
+        181,
+        309,
+        367,
+        374,
+        413,
+        244,
+        353,
+        134,
+        460,
+        179,
+        315,
+        350,
+        371,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        280,
+        360,
+        176,
+        472,
+        177,
+        290,
+        360,
+        370,
+        408,
+        240,
+        350,
+        128,
+        451,
+        175,
+        305,
+        345,
+        360,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        287,
+        295,
+        128,
+        425,
+        175,
+        267,
+        358,
+        360,
+        383,
+        244,
+        295,
+        128,
+        441,
+        175,
+        250,
+        347,
+        360,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        287,
+        374,
+        180,
+        476,
+        181,
+        309,
+        367,
+        374,
+        413,
+        244,
+        353,
+        134,
+        460,
+        179,
+        315,
+        350,
+        371,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        280,
+        360,
+        176,
+        472,
+        177,
+        290,
+        360,
+        370,
+        408,
+        240,
+        350,
+        128,
+        451,
+        175,
+        305,
+        345,
+        360,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        287,
+        295,
+        128,
+        425,
+        175,
+        267,
+        358,
+        360,
+        383,
+        244,
+        295,
+        128,
+        441,
+        175,
+        250,
+        347,
+        360,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

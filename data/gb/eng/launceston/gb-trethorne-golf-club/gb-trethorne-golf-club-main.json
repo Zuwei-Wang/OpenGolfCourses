@@ -1,0 +1,185 @@
+{
+  "id": "gb-trethorne-golf-club-main",
+  "name": "Trethorne Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    18,
+    6,
+    12,
+    14,
+    4,
+    8,
+    2,
+    5,
+    7,
+    11,
+    17,
+    9,
+    1,
+    15,
+    3,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        395,
+        327,
+        493,
+        295,
+        159,
+        500,
+        369,
+        205,
+        376,
+        387,
+        414,
+        371,
+        167,
+        508,
+        460,
+        143,
+        413,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        383,
+        299,
+        463,
+        291,
+        151,
+        479,
+        345,
+        185,
+        349,
+        375,
+        404,
+        359,
+        154,
+        495,
+        429,
+        123,
+        399,
+        309
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        373,
+        293,
+        460,
+        284,
+        144,
+        476,
+        313,
+        135,
+        326,
+        375,
+        396,
+        340,
+        135,
+        475,
+        402,
+        114,
+        396,
+        302
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        342,
+        271,
+        423,
+        238,
+        110,
+        460,
+        196,
+        135,
+        213,
+        357,
+        354,
+        270,
+        103,
+        386,
+        347,
+        107,
+        250,
+        261
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.9,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

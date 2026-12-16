@@ -1,0 +1,238 @@
+{
+  "id": "gb-brean-golf-club-main",
+  "name": "Brean Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    8,
+    4,
+    12,
+    6,
+    2,
+    14,
+    16,
+    18,
+    10,
+    5,
+    1,
+    13,
+    17,
+    7,
+    3,
+    11,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        278,
+        161,
+        410,
+        156,
+        392,
+        421,
+        138,
+        317,
+        290,
+        312,
+        322,
+        583,
+        277,
+        155,
+        374,
+        425,
+        176,
+        465
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        272,
+        155,
+        388,
+        141,
+        336,
+        343,
+        133,
+        309,
+        287,
+        298,
+        316,
+        501,
+        241,
+        150,
+        332,
+        416,
+        173,
+        450
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        267,
+        148,
+        325,
+        101,
+        311,
+        337,
+        109,
+        300,
+        267,
+        279,
+        315,
+        430,
+        212,
+        141,
+        253,
+        360,
+        134,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.6,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        278,
+        161,
+        410,
+        156,
+        392,
+        421,
+        138,
+        317,
+        290,
+        312,
+        322,
+        583,
+        277,
+        155,
+        374,
+        425,
+        176,
+        465
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        272,
+        155,
+        388,
+        141,
+        336,
+        343,
+        133,
+        309,
+        287,
+        298,
+        316,
+        501,
+        241,
+        150,
+        332,
+        416,
+        173,
+        450
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        267,
+        148,
+        325,
+        101,
+        311,
+        337,
+        109,
+        300,
+        267,
+        279,
+        315,
+        430,
+        212,
+        141,
+        253,
+        360,
+        134,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

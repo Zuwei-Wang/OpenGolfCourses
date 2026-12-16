@@ -1,0 +1,73 @@
+{
+  "id": "gb-burgess-hill-golf-centre-nine-hole-short-course",
+  "name": "Nine-Hole Short Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    9,
+    2,
+    4,
+    1,
+    6,
+    8,
+    7
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        148,
+        132,
+        102,
+        146,
+        149,
+        193,
+        149,
+        122,
+        139
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        147,
+        93,
+        88,
+        120,
+        133,
+        181,
+        148,
+        122,
+        123
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

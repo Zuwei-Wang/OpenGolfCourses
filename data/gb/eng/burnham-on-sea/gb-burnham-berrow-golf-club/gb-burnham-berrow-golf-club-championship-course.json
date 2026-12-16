@@ -1,0 +1,258 @@
+{
+  "id": "gb-burnham-berrow-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    13,
+    7,
+    15,
+    5,
+    1,
+    11,
+    17,
+    10,
+    4,
+    12,
+    2,
+    16,
+    6,
+    18,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "burnham-blacks-black",
+      "name": "Burnham Blacks (Black)",
+      "yards": [
+        381,
+        422,
+        369,
+        515,
+        194,
+        434,
+        451,
+        516,
+        182,
+        403,
+        455,
+        417,
+        572,
+        192,
+        479,
+        390,
+        201,
+        450
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.1,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "brassie-gold",
+      "name": "Brassie (Gold)",
+      "yards": [
+        381,
+        395,
+        369,
+        499,
+        157,
+        417,
+        451,
+        479,
+        168,
+        379,
+        419,
+        408,
+        559,
+        181,
+        443,
+        350,
+        201,
+        450
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "spoon-purple",
+      "name": "Spoon (Purple)",
+      "yards": [
+        373,
+        387,
+        354,
+        493,
+        144,
+        396,
+        443,
+        451,
+        156,
+        365,
+        410,
+        392,
+        544,
+        167,
+        436,
+        340,
+        182,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "baffy-green",
+      "name": "Baffy (Green)",
+      "yards": [
+        366,
+        381,
+        333,
+        482,
+        135,
+        390,
+        438,
+        446,
+        141,
+        359,
+        378,
+        334,
+        532,
+        154,
+        365,
+        330,
+        144,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "baffy-w-green",
+      "name": "Baffy (W) (Green)",
+      "yards": [
+        366,
+        381,
+        333,
+        482,
+        135,
+        390,
+        438,
+        446,
+        141,
+        359,
+        378,
+        334,
+        532,
+        154,
+        365,
+        330,
+        144,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "cleek-blue",
+      "name": "Cleek (Blue)",
+      "yards": [
+        360,
+        371,
+        311,
+        423,
+        122,
+        344,
+        418,
+        422,
+        124,
+        324,
+        373,
+        334,
+        476,
+        119,
+        341,
+        320,
+        142,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "cleek-w-blue",
+      "name": "Cleek (W) (Blue)",
+      "yards": [
+        360,
+        371,
+        311,
+        423,
+        122,
+        344,
+        418,
+        422,
+        124,
+        324,
+        373,
+        334,
+        476,
+        119,
+        341,
+        320,
+        142,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

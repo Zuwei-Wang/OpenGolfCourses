@@ -1,0 +1,235 @@
+{
+  "id": "gb-chesham-ley-hill-golf-club-main",
+  "name": "Chesham & Ley Hill Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    16,
+    8,
+    6,
+    12,
+    10,
+    2,
+    14,
+    9,
+    1,
+    17,
+    5,
+    7,
+    13,
+    11,
+    3,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        253,
+        398,
+        117,
+        210,
+        354,
+        309,
+        301,
+        361,
+        317,
+        211,
+        398,
+        113,
+        244,
+        374,
+        309,
+        301,
+        361,
+        317
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White (Ladies)",
+      "color": "white",
+      "yards": [
+        253,
+        398,
+        117,
+        210,
+        354,
+        309,
+        301,
+        361,
+        317,
+        211,
+        398,
+        113,
+        244,
+        374,
+        309,
+        301,
+        361,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        240,
+        398,
+        108,
+        207,
+        340,
+        304,
+        293,
+        344,
+        300,
+        202,
+        398,
+        101,
+        207,
+        369,
+        304,
+        293,
+        344,
+        300
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.2,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow (Ladies)",
+      "color": "yellow",
+      "yards": [
+        240,
+        398,
+        108,
+        207,
+        340,
+        304,
+        293,
+        344,
+        300,
+        202,
+        398,
+        101,
+        207,
+        369,
+        304,
+        293,
+        344,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        235,
+        392,
+        100,
+        202,
+        297,
+        300,
+        269,
+        308,
+        265,
+        199,
+        392,
+        96,
+        203,
+        282,
+        300,
+        269,
+        308,
+        265
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.8,
+          "slopeRating": 101
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red (Ladies)",
+      "color": "red",
+      "yards": [
+        235,
+        392,
+        100,
+        202,
+        297,
+        300,
+        269,
+        308,
+        265,
+        199,
+        392,
+        96,
+        203,
+        282,
+        300,
+        269,
+        308,
+        265
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.5,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

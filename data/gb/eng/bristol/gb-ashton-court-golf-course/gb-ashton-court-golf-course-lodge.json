@@ -1,0 +1,62 @@
+{
+  "id": "gb-ashton-court-golf-course-lodge",
+  "name": "Lodge",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        131,
+        150,
+        150,
+        144,
+        145,
+        91,
+        165,
+        99,
+        188
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.5,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        131,
+        150,
+        150,
+        144,
+        145,
+        91,
+        165,
+        99,
+        188
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

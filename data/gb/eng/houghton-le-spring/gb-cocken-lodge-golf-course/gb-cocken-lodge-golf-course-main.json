@@ -1,0 +1,172 @@
+{
+  "id": "gb-cocken-lodge-golf-course-main",
+  "name": "Cocken Lodge Golf Course",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    7,
+    9,
+    17,
+    15,
+    5,
+    11,
+    1,
+    4,
+    14,
+    8,
+    10,
+    18,
+    16,
+    6,
+    12,
+    2
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        163,
+        151,
+        246,
+        125,
+        122,
+        153,
+        177,
+        273,
+        182,
+        163,
+        151,
+        246,
+        125,
+        122,
+        153,
+        177,
+        273,
+        182
+      ],
+      "ratings": [
+        {
+          "courseRating": 57.0,
+          "slopeRating": 89
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        150,
+        143,
+        233,
+        109,
+        118,
+        150,
+        160,
+        258,
+        152,
+        150,
+        143,
+        233,
+        109,
+        118,
+        150,
+        160,
+        258,
+        152
+      ],
+      "ratings": [
+        {
+          "courseRating": 56.0,
+          "slopeRating": 83
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        163,
+        151,
+        246,
+        125,
+        122,
+        153,
+        177,
+        273,
+        182,
+        163,
+        151,
+        246,
+        125,
+        122,
+        153,
+        177,
+        273,
+        182
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 59.2,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        150,
+        143,
+        233,
+        109,
+        118,
+        150,
+        160,
+        258,
+        152,
+        150,
+        143,
+        233,
+        109,
+        118,
+        150,
+        160,
+        258,
+        152
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 58.2,
+          "slopeRating": 95
+        }
+      ]
+    }
+  ]
+}

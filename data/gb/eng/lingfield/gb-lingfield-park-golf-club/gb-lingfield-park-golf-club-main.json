@@ -1,0 +1,171 @@
+{
+  "id": "gb-lingfield-park-golf-club-main",
+  "name": "Lingfield Park",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    4,
+    14,
+    2,
+    18,
+    8,
+    6,
+    12,
+    15,
+    13,
+    3,
+    7,
+    9,
+    1,
+    17,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        191,
+        494,
+        362,
+        370,
+        392,
+        143,
+        344,
+        427,
+        501,
+        183,
+        325,
+        404,
+        421,
+        189,
+        536,
+        349,
+        339,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        172,
+        485,
+        354,
+        350,
+        351,
+        132,
+        331,
+        409,
+        441,
+        165,
+        299,
+        379,
+        350,
+        186,
+        524,
+        323,
+        330,
+        445
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

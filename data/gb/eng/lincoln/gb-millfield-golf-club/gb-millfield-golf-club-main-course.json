@@ -1,0 +1,134 @@
+{
+  "id": "gb-millfield-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    17,
+    11,
+    5,
+    15,
+    13,
+    3,
+    4,
+    16,
+    14,
+    12,
+    18,
+    8,
+    2,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        172,
+        269,
+        432,
+        123,
+        303,
+        118,
+        271,
+        372,
+        240,
+        283,
+        295,
+        292,
+        130,
+        237,
+        401,
+        266,
+        272,
+        389
+      ],
+      "ratings": []
+    }
+  ]
+}

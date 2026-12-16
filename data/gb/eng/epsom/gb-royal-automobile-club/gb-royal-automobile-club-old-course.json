@@ -1,0 +1,147 @@
+{
+  "id": "gb-royal-automobile-club-old-course",
+  "name": "Old Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    5,
+    15,
+    17,
+    1,
+    13,
+    3,
+    9,
+    12,
+    6,
+    4,
+    18,
+    16,
+    2,
+    8,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        390,
+        390,
+        194,
+        512,
+        303,
+        439,
+        353,
+        466,
+        455,
+        468,
+        390,
+        337,
+        144,
+        337,
+        420,
+        366,
+        163,
+        529
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        375,
+        351,
+        184,
+        463,
+        292,
+        434,
+        351,
+        442,
+        390,
+        451,
+        369,
+        326,
+        130,
+        309,
+        357,
+        363,
+        127,
+        494
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        339,
+        339,
+        150,
+        446,
+        281,
+        421,
+        335,
+        390,
+        385,
+        425,
+        352,
+        269,
+        127,
+        309,
+        317,
+        335,
+        126,
+        478
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

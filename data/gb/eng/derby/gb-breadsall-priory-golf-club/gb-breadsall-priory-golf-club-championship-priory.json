@@ -1,0 +1,203 @@
+{
+  "id": "gb-breadsall-priory-golf-club-championship-priory",
+  "name": "Championship Priory",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    7,
+    11,
+    3,
+    17,
+    1,
+    5,
+    15,
+    8,
+    18,
+    6,
+    12,
+    10,
+    2,
+    4,
+    16,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        325,
+        175,
+        410,
+        493,
+        380,
+        124,
+        437,
+        372,
+        292,
+        295,
+        361,
+        346,
+        335,
+        168,
+        459,
+        420,
+        171,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        320,
+        170,
+        400,
+        425,
+        364,
+        119,
+        437,
+        366,
+        287,
+        291,
+        353,
+        342,
+        309,
+        164,
+        457,
+        415,
+        165,
+        459
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        302,
+        143,
+        315,
+        420,
+        362,
+        113,
+        437,
+        249,
+        257,
+        285,
+        352,
+        265,
+        277,
+        124,
+        457,
+        309,
+        151,
+        433
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        320,
+        170,
+        400,
+        425,
+        364,
+        119,
+        437,
+        366,
+        287,
+        291,
+        353,
+        342,
+        309,
+        164,
+        457,
+        415,
+        165,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        302,
+        143,
+        315,
+        420,
+        362,
+        113,
+        437,
+        249,
+        257,
+        285,
+        352,
+        265,
+        277,
+        124,
+        457,
+        309,
+        151,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

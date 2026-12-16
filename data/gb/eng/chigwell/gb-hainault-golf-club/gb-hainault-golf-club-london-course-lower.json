@@ -1,0 +1,142 @@
+{
+  "id": "gb-hainault-golf-club-london-course-lower",
+  "name": "London Course (Lower)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    5,
+    15,
+    9,
+    3,
+    1,
+    11,
+    13,
+    6,
+    14,
+    4,
+    2,
+    10,
+    8,
+    18,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        397,
+        311,
+        424,
+        469,
+        397,
+        419,
+        437,
+        165,
+        366,
+        368,
+        144,
+        384,
+        425,
+        532,
+        346,
+        284,
+        333,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        380,
+        304,
+        413,
+        463,
+        354,
+        409,
+        429,
+        160,
+        343,
+        348,
+        143,
+        360,
+        411,
+        524,
+        337,
+        277,
+        327,
+        257
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        349,
+        258,
+        359,
+        439,
+        345,
+        315,
+        414,
+        141,
+        309,
+        343,
+        140,
+        353,
+        341,
+        477,
+        289,
+        241,
+        319,
+        248
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

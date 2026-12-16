@@ -1,0 +1,157 @@
+{
+  "id": "gb-chiltern-forest-golf-club-main",
+  "name": "Chiltern Forest",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    10,
+    17,
+    9,
+    16,
+    11,
+    12,
+    1,
+    13,
+    15,
+    7,
+    5,
+    6,
+    14,
+    2,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        250,
+        352,
+        171,
+        470,
+        308,
+        306,
+        341,
+        137,
+        420,
+        375,
+        304,
+        535,
+        336,
+        353,
+        115,
+        370,
+        212,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

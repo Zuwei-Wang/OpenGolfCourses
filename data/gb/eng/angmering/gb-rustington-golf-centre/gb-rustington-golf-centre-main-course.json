@@ -1,0 +1,238 @@
+{
+  "id": "gb-rustington-golf-centre-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    12,
+    6,
+    18,
+    2,
+    8,
+    14,
+    16,
+    10,
+    3,
+    9,
+    13,
+    17,
+    1,
+    11,
+    7,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        400,
+        316,
+        367,
+        135,
+        388,
+        512,
+        159,
+        287,
+        153,
+        407,
+        340,
+        318,
+        120,
+        420,
+        489,
+        195,
+        340,
+        119
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        400,
+        316,
+        367,
+        135,
+        388,
+        512,
+        159,
+        287,
+        153,
+        407,
+        340,
+        318,
+        120,
+        420,
+        489,
+        195,
+        340,
+        119
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        400,
+        311,
+        359,
+        132,
+        382,
+        506,
+        157,
+        282,
+        145,
+        407,
+        334,
+        311,
+        118,
+        415,
+        485,
+        188,
+        334,
+        116
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        400,
+        311,
+        359,
+        132,
+        382,
+        506,
+        157,
+        282,
+        145,
+        407,
+        334,
+        311,
+        118,
+        415,
+        485,
+        188,
+        334,
+        116
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "color": "teal",
+      "yards": [
+        397,
+        265,
+        329,
+        119,
+        341,
+        462,
+        140,
+        269,
+        131,
+        402,
+        283,
+        285,
+        101,
+        358,
+        452,
+        176,
+        302,
+        98
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.1,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "teal-ladies",
+      "name": "Teal Ladies",
+      "color": "teal",
+      "yards": [
+        397,
+        265,
+        329,
+        119,
+        341,
+        462,
+        140,
+        269,
+        131,
+        402,
+        283,
+        285,
+        101,
+        358,
+        452,
+        176,
+        302,
+        98
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.5,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

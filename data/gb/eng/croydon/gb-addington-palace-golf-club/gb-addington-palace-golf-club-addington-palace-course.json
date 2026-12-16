@@ -1,0 +1,172 @@
+{
+  "id": "gb-addington-palace-golf-club-addington-palace-course",
+  "name": "Addington Palace Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    15,
+    9,
+    1,
+    17,
+    13,
+    5,
+    11,
+    10,
+    2,
+    8,
+    18,
+    14,
+    4,
+    12,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        436,
+        441,
+        163,
+        548,
+        388,
+        259,
+        180,
+        369,
+        517,
+        179,
+        438,
+        375,
+        317,
+        305,
+        397,
+        165,
+        423,
+        505
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        423,
+        431,
+        153,
+        500,
+        369,
+        250,
+        170,
+        362,
+        478,
+        174,
+        433,
+        334,
+        307,
+        276,
+        383,
+        147,
+        407,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "yards": [
+        390,
+        406,
+        140,
+        440,
+        357,
+        230,
+        153,
+        311,
+        432,
+        148,
+        356,
+        322,
+        283,
+        218,
+        363,
+        129,
+        407,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

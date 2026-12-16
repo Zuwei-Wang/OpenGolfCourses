@@ -1,0 +1,189 @@
+{
+  "id": "gb-weald-of-kent-golf-club-weald-of-kent-18-holes",
+  "name": "Weald of Kent (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    1,
+    13,
+    15,
+    7,
+    3,
+    17,
+    9,
+    4,
+    18,
+    10,
+    16,
+    2,
+    6,
+    12,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        501,
+        444,
+        433,
+        375,
+        349,
+        203,
+        400,
+        151,
+        501,
+        413,
+        301,
+        366,
+        148,
+        405,
+        325,
+        170,
+        389,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

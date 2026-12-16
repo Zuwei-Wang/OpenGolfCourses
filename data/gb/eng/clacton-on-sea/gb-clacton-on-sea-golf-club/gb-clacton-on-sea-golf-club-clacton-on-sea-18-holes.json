@@ -1,0 +1,226 @@
+{
+  "id": "gb-clacton-on-sea-golf-club-clacton-on-sea-18-holes",
+  "name": "Clacton-on-Sea (18 holes)",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    5,
+    1,
+    15,
+    7,
+    17,
+    3,
+    11,
+    2,
+    18,
+    8,
+    14,
+    4,
+    12,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        513,
+        163,
+        428,
+        442,
+        172,
+        500,
+        161,
+        563,
+        433,
+        433,
+        357,
+        316,
+        326,
+        350,
+        190,
+        493,
+        171,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        508,
+        142,
+        357,
+        428,
+        161,
+        466,
+        144,
+        544,
+        423,
+        407,
+        344,
+        295,
+        318,
+        297,
+        171,
+        478,
+        151,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        422,
+        123,
+        329,
+        421,
+        150,
+        422,
+        121,
+        472,
+        385,
+        349,
+        329,
+        279,
+        301,
+        264,
+        152,
+        470,
+        145,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 129
+        },
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        498,
+        151,
+        351,
+        402,
+        165,
+        456,
+        140,
+        549,
+        412,
+        399,
+        336,
+        276,
+        308,
+        301,
+        171,
+        477,
+        154,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        356,
+        40,
+        260,
+        265,
+        130,
+        363,
+        116,
+        495,
+        277,
+        233,
+        218,
+        160,
+        213,
+        148,
+        73,
+        430,
+        82,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.8,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 63.3,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

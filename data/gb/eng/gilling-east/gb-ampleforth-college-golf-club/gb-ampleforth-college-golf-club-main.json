@@ -1,0 +1,109 @@
+{
+  "id": "gb-ampleforth-college-golf-club-main",
+  "name": "Ampleforth College Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    9,
+    2,
+    5,
+    16,
+    12,
+    8,
+    14,
+    3,
+    15,
+    10,
+    1,
+    6,
+    17,
+    11,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        156,
+        316,
+        497,
+        381,
+        300,
+        165,
+        170,
+        351,
+        387,
+        183,
+        307,
+        503,
+        355,
+        277,
+        165,
+        181,
+        363
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        351,
+        120,
+        293,
+        449,
+        377,
+        287,
+        158,
+        166,
+        326,
+        380,
+        147,
+        293,
+        449,
+        347,
+        269,
+        158,
+        176,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "gb-eltham-warren-golf-club-eltham-warren-course-18-tees-two-loops-of-9",
+  "name": "Eltham Warren Course (18 tees, two loops of 9)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    7,
+    1,
+    15,
+    3,
+    5,
+    9,
+    11,
+    18,
+    12,
+    6,
+    2,
+    16,
+    4,
+    14,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        133,
+        338,
+        352,
+        450,
+        298,
+        406,
+        244,
+        501,
+        193,
+        134,
+        320,
+        360,
+        450,
+        298,
+        382,
+        297,
+        501,
+        193
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        122,
+        314,
+        341,
+        439,
+        287,
+        388,
+        235,
+        488,
+        176,
+        122,
+        308,
+        341,
+        439,
+        287,
+        365,
+        288,
+        488,
+        176
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        93,
+        293,
+        325,
+        428,
+        269,
+        373,
+        256,
+        457,
+        157,
+        92,
+        287,
+        325,
+        428,
+        269,
+        352,
+        256,
+        457,
+        157
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

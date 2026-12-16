@@ -1,0 +1,223 @@
+{
+  "id": "gb-burnham-berrow-golf-club-channel-course",
+  "name": "Channel Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    7,
+    13,
+    1,
+    5,
+    17,
+    11,
+    10,
+    4,
+    8,
+    18,
+    2,
+    16,
+    6,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "purple-gold",
+      "name": "Purple/Gold",
+      "color": "purple",
+      "yards": [
+        343,
+        416,
+        153,
+        473,
+        345,
+        368,
+        334,
+        117,
+        349,
+        382,
+        405,
+        195,
+        458,
+        390,
+        309,
+        359,
+        150,
+        286
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "purple-yellow-ladies",
+      "name": "Purple/Yellow (Ladies)",
+      "color": "purple",
+      "yards": [
+        343,
+        416,
+        153,
+        473,
+        345,
+        368,
+        334,
+        117,
+        349,
+        382,
+        405,
+        195,
+        458,
+        390,
+        309,
+        359,
+        150,
+        286
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "green-blue",
+      "name": "Green/Blue",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "green-blue-ladies",
+      "name": "Green/Blue (Ladies)",
+      "color": "green",
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "yards": [
+        332,
+        399,
+        129,
+        342,
+        318,
+        361,
+        324,
+        90,
+        277,
+        368,
+        392,
+        141,
+        330,
+        340,
+        309,
+        273,
+        112,
+        254
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.2,
+          "slopeRating": 97
+        }
+      ]
+    }
+  ]
+}

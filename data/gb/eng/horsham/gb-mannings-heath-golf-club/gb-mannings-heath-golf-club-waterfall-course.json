@@ -1,0 +1,202 @@
+{
+  "id": "gb-mannings-heath-golf-club-waterfall-course",
+  "name": "Waterfall Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    9,
+    5,
+    11,
+    3,
+    1,
+    15,
+    7,
+    14,
+    2,
+    8,
+    10,
+    16,
+    18,
+    4,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        323,
+        319,
+        408,
+        385,
+        178,
+        366,
+        454,
+        528,
+        371,
+        182,
+        404,
+        366,
+        502,
+        151,
+        287,
+        467,
+        486,
+        409
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        323,
+        288,
+        408,
+        385,
+        178,
+        366,
+        434,
+        517,
+        371,
+        165,
+        365,
+        366,
+        486,
+        151,
+        246,
+        467,
+        486,
+        409
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        305,
+        272,
+        354,
+        377,
+        161,
+        349,
+        423,
+        495,
+        327,
+        137,
+        353,
+        344,
+        479,
+        145,
+        244,
+        427,
+        460,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        266,
+        257,
+        345,
+        366,
+        135,
+        310,
+        397,
+        460,
+        316,
+        102,
+        330,
+        314,
+        375,
+        125,
+        198,
+        380,
+        413,
+        331
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        266,
+        257,
+        345,
+        366,
+        135,
+        310,
+        397,
+        460,
+        316,
+        102,
+        330,
+        314,
+        375,
+        125,
+        198,
+        380,
+        413,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

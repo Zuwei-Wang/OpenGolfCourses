@@ -1,0 +1,72 @@
+{
+  "id": "gb-dukes-meadows-golf-club-main",
+  "name": "Dukes Meadows",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    5,
+    2,
+    6,
+    7,
+    8,
+    9,
+    1,
+    3
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        135,
+        120,
+        132,
+        107,
+        126,
+        164,
+        126,
+        136,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.5,
+          "slopeRating": 86
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        123,
+        110,
+        119,
+        92,
+        97,
+        141,
+        105,
+        109,
+        112
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.8,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

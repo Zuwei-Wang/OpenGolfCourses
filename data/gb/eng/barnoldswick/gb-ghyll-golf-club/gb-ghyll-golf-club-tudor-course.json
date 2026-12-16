@@ -1,0 +1,123 @@
+{
+  "id": "gb-ghyll-golf-club-tudor-course",
+  "name": "Tudor Course",
+  "pars": [
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        141,
+        492,
+        341,
+        175,
+        424,
+        428,
+        568,
+        214,
+        336,
+        188,
+        492,
+        341,
+        178,
+        398,
+        428,
+        530,
+        240,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        141,
+        480,
+        324,
+        152,
+        396,
+        420,
+        514,
+        206,
+        285,
+        179,
+        480,
+        324,
+        152,
+        354,
+        420,
+        514,
+        230,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        141,
+        468,
+        314,
+        124,
+        303,
+        416,
+        507,
+        155,
+        293,
+        172,
+        361,
+        324,
+        150,
+        354,
+        420,
+        400,
+        235,
+        272
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

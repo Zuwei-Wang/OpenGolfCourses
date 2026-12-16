@@ -1,0 +1,109 @@
+{
+  "id": "gb-queens-park-golf-club-queens-park-9-holes-played-as-18",
+  "name": "Queens Park (9 holes played as 18)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    17,
+    7,
+    11,
+    1,
+    5,
+    13,
+    3,
+    10,
+    16,
+    18,
+    8,
+    12,
+    2,
+    6,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        250,
+        257,
+        246,
+        279,
+        139,
+        342,
+        448,
+        144,
+        336,
+        250,
+        257,
+        246,
+        279,
+        139,
+        342,
+        448,
+        144,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        247,
+        254,
+        243,
+        276,
+        136,
+        338,
+        445,
+        140,
+        333,
+        247,
+        254,
+        243,
+        276,
+        136,
+        338,
+        445,
+        140,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

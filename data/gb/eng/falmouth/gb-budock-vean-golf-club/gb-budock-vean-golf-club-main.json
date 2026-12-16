@@ -1,0 +1,235 @@
+{
+  "id": "gb-budock-vean-golf-club-main",
+  "name": "Budock Vean",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    15,
+    5,
+    1,
+    11,
+    3,
+    17,
+    13,
+    14,
+    12,
+    16,
+    8,
+    2,
+    6,
+    4,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        331,
+        194,
+        265,
+        351,
+        456,
+        168,
+        518,
+        271,
+        129,
+        301,
+        155,
+        253,
+        318,
+        435,
+        180,
+        572,
+        256,
+        149
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        298,
+        179,
+        262,
+        348,
+        453,
+        165,
+        495,
+        268,
+        126,
+        281,
+        152,
+        250,
+        315,
+        432,
+        177,
+        515,
+        253,
+        146
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        284,
+        155,
+        253,
+        318,
+        435,
+        168,
+        498,
+        256,
+        129,
+        275,
+        146,
+        253,
+        284,
+        403,
+        145,
+        471,
+        242,
+        115
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.8,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        331,
+        194,
+        265,
+        351,
+        456,
+        168,
+        518,
+        271,
+        129,
+        301,
+        155,
+        253,
+        318,
+        435,
+        180,
+        572,
+        256,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        298,
+        179,
+        262,
+        348,
+        453,
+        165,
+        495,
+        268,
+        126,
+        281,
+        152,
+        250,
+        315,
+        432,
+        177,
+        515,
+        253,
+        146
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        284,
+        155,
+        253,
+        318,
+        435,
+        168,
+        498,
+        256,
+        129,
+        275,
+        146,
+        253,
+        284,
+        403,
+        145,
+        471,
+        242,
+        115
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.8,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "gb-bradfield-college-golf-club-main",
+  "name": "Bradfield College",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    9,
+    1,
+    13,
+    17,
+    11,
+    5,
+    3,
+    2,
+    6,
+    18,
+    8,
+    4,
+    12,
+    10,
+    14,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        247,
+        377,
+        189,
+        358,
+        151,
+        418,
+        164,
+        320,
+        296,
+        247,
+        377,
+        189,
+        358,
+        151,
+        418,
+        164,
+        320,
+        296
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.2,
+          "slopeRating": 103
+        }
+      ]
+    },
+    {
+      "id": "red-blue-ladies",
+      "name": "Red/Blue Ladies",
+      "color": "red",
+      "yards": [
+        242,
+        375,
+        188,
+        325,
+        146,
+        379,
+        156,
+        320,
+        295,
+        231,
+        359,
+        163,
+        325,
+        115,
+        372,
+        144,
+        280,
+        258
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.9,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

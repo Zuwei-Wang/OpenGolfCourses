@@ -1,0 +1,85 @@
+{
+  "id": "gb-ely-on-par-golf-club-main",
+  "name": "Ely On Par Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        289,
+        275,
+        248,
+        353,
+        182,
+        162,
+        155,
+        152,
+        214
+      ],
+      "ratings": [
+        {
+          "courseRating": 29.3,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        247,
+        240,
+        239,
+        346,
+        175,
+        148,
+        132,
+        121,
+        182
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.4,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        231,
+        197,
+        206,
+        292,
+        146,
+        138,
+        115,
+        112,
+        166
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 30.5,
+          "slopeRating": 95
+        }
+      ]
+    }
+  ]
+}

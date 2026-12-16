@@ -1,0 +1,204 @@
+{
+  "id": "gb-links-country-park-hotel-golf-club-main",
+  "name": "Links Country Park Hotel & Golf Club",
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    17,
+    3,
+    5,
+    9,
+    13,
+    11,
+    15,
+    8,
+    2,
+    18,
+    4,
+    6,
+    10,
+    14,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        197,
+        502,
+        105,
+        426,
+        217,
+        320,
+        121,
+        265,
+        268,
+        197,
+        502,
+        105,
+        426,
+        217,
+        320,
+        121,
+        265,
+        268
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.7,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        188,
+        482,
+        100,
+        403,
+        202,
+        307,
+        117,
+        258,
+        253,
+        188,
+        482,
+        100,
+        403,
+        202,
+        307,
+        117,
+        258,
+        253
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.3,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        197,
+        502,
+        105,
+        426,
+        217,
+        320,
+        121,
+        265,
+        268,
+        197,
+        502,
+        105,
+        426,
+        217,
+        320,
+        121,
+        265,
+        268
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        188,
+        482,
+        100,
+        403,
+        202,
+        307,
+        117,
+        258,
+        253,
+        188,
+        482,
+        100,
+        403,
+        202,
+        307,
+        117,
+        258,
+        253
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.1,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        169,
+        468,
+        100,
+        368,
+        167,
+        277,
+        113,
+        221,
+        248,
+        169,
+        468,
+        100,
+        368,
+        167,
+        277,
+        113,
+        221,
+        248
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.9,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

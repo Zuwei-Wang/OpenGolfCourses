@@ -1,0 +1,140 @@
+{
+  "id": "gb-gosport-stokes-bay-golf-club-gosport-stokes-bay-alternate-tees",
+  "name": "Gosport & Stokes Bay (Alternate Tees)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    16,
+    14,
+    2,
+    6,
+    10,
+    18,
+    4,
+    12,
+    8,
+    17,
+    7,
+    3,
+    1,
+    11,
+    9,
+    5,
+    13,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        315,
+        428,
+        515,
+        318,
+        137,
+        357,
+        426,
+        160,
+        297,
+        354,
+        406,
+        441,
+        314,
+        193,
+        357,
+        520,
+        169
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        255,
+        310,
+        423,
+        505,
+        313,
+        134,
+        347,
+        419,
+        137,
+        280,
+        351,
+        396,
+        431,
+        310,
+        185,
+        347,
+        520,
+        162
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        280,
+        297,
+        423,
+        493,
+        313,
+        129,
+        298,
+        410,
+        132,
+        266,
+        332,
+        385,
+        431,
+        310,
+        185,
+        292,
+        500,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

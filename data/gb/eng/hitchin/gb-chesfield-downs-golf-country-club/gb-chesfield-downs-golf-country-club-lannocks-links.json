@@ -1,0 +1,62 @@
+{
+  "id": "gb-chesfield-downs-golf-country-club-lannocks-links",
+  "name": "Lannocks Links",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        119,
+        109,
+        114,
+        102,
+        88,
+        155,
+        58,
+        125,
+        105
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.1,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        119,
+        109,
+        114,
+        102,
+        88,
+        155,
+        58,
+        125,
+        105
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "gb-dorking-golf-club-dorking-18-holes",
+  "name": "Dorking (18 Holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    3,
+    17,
+    11,
+    15,
+    7,
+    9,
+    1,
+    14,
+    6,
+    2,
+    18,
+    12,
+    16,
+    4,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white-yellow",
+      "name": "White/Yellow",
+      "color": "white",
+      "yards": [
+        289,
+        347,
+        441,
+        140,
+        264,
+        166,
+        311,
+        221,
+        393,
+        271,
+        347,
+        437,
+        131,
+        277,
+        178,
+        311,
+        230,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-blue",
+      "name": "Red/Blue",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

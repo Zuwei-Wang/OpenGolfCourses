@@ -1,0 +1,172 @@
+{
+  "id": "gb-shendish-manor-golf-club-white-yellow",
+  "name": "White & Yellow",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    16,
+    18,
+    17,
+    8,
+    14,
+    10,
+    5,
+    2,
+    1,
+    12,
+    15,
+    7,
+    6,
+    9,
+    4,
+    13,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        153,
+        251,
+        271,
+        98,
+        483,
+        324,
+        165,
+        392,
+        429,
+        417,
+        290,
+        298,
+        195,
+        316,
+        342,
+        415,
+        277,
+        493
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        145,
+        243,
+        263,
+        98,
+        475,
+        316,
+        155,
+        382,
+        421,
+        409,
+        282,
+        290,
+        187,
+        306,
+        334,
+        405,
+        267,
+        483
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        153,
+        251,
+        271,
+        98,
+        483,
+        324,
+        165,
+        392,
+        429,
+        417,
+        290,
+        298,
+        195,
+        316,
+        342,
+        415,
+        277,
+        493
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        145,
+        243,
+        263,
+        98,
+        475,
+        316,
+        155,
+        382,
+        421,
+        409,
+        282,
+        290,
+        187,
+        306,
+        334,
+        405,
+        267,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

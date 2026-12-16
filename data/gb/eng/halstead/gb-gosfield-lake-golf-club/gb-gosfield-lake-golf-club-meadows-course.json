@@ -1,0 +1,118 @@
+{
+  "id": "gb-gosfield-lake-golf-club-meadows-course",
+  "name": "Meadows Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    8,
+    1,
+    9,
+    2,
+    5,
+    6,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        351,
+        108,
+        401,
+        258,
+        189,
+        335,
+        339,
+        368,
+        154
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.0,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "blue-l",
+      "name": "Blue (L)",
+      "color": "blue",
+      "yards": [
+        351,
+        108,
+        401,
+        258,
+        189,
+        335,
+        339,
+        368,
+        154
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.5,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        359,
+        100,
+        373,
+        276,
+        174,
+        327,
+        334,
+        362,
+        182
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.8,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "black-l",
+      "name": "Black (L)",
+      "color": "black",
+      "yards": [
+        359,
+        100,
+        373,
+        276,
+        174,
+        327,
+        334,
+        362,
+        182
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.5,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}
