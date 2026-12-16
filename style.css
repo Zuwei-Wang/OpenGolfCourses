@@ -137,3 +137,5 @@ article button.showMap:hover{background:none;color:#093a2b}
 .native{margin:18px 0;padding:15px;background:#edf3e9;border-radius:8px}
 .native a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .native small{line-height:1.6;margin-top:8px}
+#teeDot{display:inline-block;width:14px;height:14px;margin:0 8px 0 1px;border:1px solid #113d3160;border-radius:50%;vertical-align:middle}
+#tee{max-width:calc(100% - 32px)}

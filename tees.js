@@ -1,3 +1,6 @@
+const teeColors={black:'#252826',white:'#fff',yellow:'#f4d232',gold:'#cea336',
+ blue:'#1869bc',red:'#cc3434',green:'#1b845a',orange:'#e78029',silver:'#c6cdd4',
+ purple:'#894aa0',pink:'#f084a6',bronze:'#a65d33',burgundy:'#782342',gray:'#8b9392'}
 function teeName(tee){
  const raw=tee.name
  if(locale==='en')return raw

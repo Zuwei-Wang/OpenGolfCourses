@@ -170,7 +170,7 @@ function detail(c,routeIndex=0){
  const route=c.routes[routeIndex]
  const data=exportsById.get(route.id)
  popup(c.name,'<p id="location"></p><label id="routeLabel"><select id="route"></select></label>'+
-  '<select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
+  '<span id="teeDot" aria-hidden="true"></span><select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
   '<div id="gap"></div><div class="scroll"></div><button id="fix"></button><small id="scope"></small><div class="native"><a id="swingFile"></a><small id="swingNote"></small></div>',data)
  $('#location').append(c.address+' · ')
  const source=document.createElement('a')
@@ -215,6 +215,8 @@ function detail(c,routeIndex=0){
  }
  function update(){
   const tee=route.tees[picker.selectedIndex]
+  const dot=$('#teeDot')
+  dot.style.backgroundColor=teeColors[tee.color]||'#adb5b2'
   swingDownload(route,tee)
   const missing=missingText(route,tee)
   $('#gap').textContent=missing?t('pending')+' · '+missing:t('complete')
