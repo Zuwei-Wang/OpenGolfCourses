@@ -56,4 +56,12 @@ Open [localhost:8000](http://127.0.0.1:8000) or open `dist/index.html` directly 
 
 ## Deployment
 
-[GitHub Actions](.github/workflows/catalog.yml) validates and rebuilds pull requests. Only the current main commit may deploy the tested artifact to the Cloudflare Pages Direct Upload project `opengolfcourses`. Set the repository variable `CLOUDFLARE_ACCOUNT_ID` and Actions secret `CLOUDFLARE_API_TOKEN` (Cloudflare Pages Edit for this account). To retry, run the workflow on main. Revert a bad change through a pull request to republish the previous content. The custom domain is `opengolfcourses.airelane.com`.
+Use a pull request against `main`. Branch protection requires an up-to-date branch, the GitHub Actions `build` check and resolved review threads, including for administrators. A sole maintainer can merge without a second reviewer. Force pushes and deletion are disabled.
+
+[GitHub Actions](.github/workflows/catalog.yml) cancels obsolete PR runs. The required check always reports a result. [Change detection](scripts/ci_scope.py) selects the work.
+
+- Documentation outside the published site and developer archive gets a Git diff check and no deployment. Changes to DEVELOPERS.md and DATA-LICENSE.md rebuild the package.
+- Interface-only PRs validate the website, catalog and developer package without generating individual CSV, Excel or SQLite downloads. Merging builds and reads back every download before publishing.
+- Data, build, contract and unknown changes get full verification including Swift. Manual runs use the full suite. Set `OGC_EXPORT_WORKERS=4` to parallelize generation and readback locally.
+
+The deployment job publishes the tested artifact from a main run only while the site inputs still match main. Artifacts expire after one day. The Cloudflare Pages Direct Upload project is `opengolfcourses`. Set the repository variable `CLOUDFLARE_ACCOUNT_ID` and Actions secret `CLOUDFLARE_API_TOKEN` (Cloudflare Pages Edit for this account). To retry, run the workflow on main. Revert a bad change through a pull request to republish the previous content. The custom domain is `opengolfcourses.airelane.com`.
