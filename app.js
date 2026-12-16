@@ -1,11 +1,21 @@
 const $=s=>document.querySelector(s)
 const field=$('input'), modal=$('dialog'), article=$('article')
-const levels=['code','region','cityId','clubId']
+const pending=$('#pending')
 const flags=new Set('au ca cn de es fr gb ie jp kr nz us'.split(' '))
-let path=[], expanded=false
-courses.forEach(validateCourse)
-const count=rows=>new Set(rows.map(c=>c.clubId)).size
-const totals=key=>t(key).replace('{clubs}',count(courses)).replace('{routes}',courses.length)
+const exportsById=new Map(courses.map(c=>[validateCourse(c).id,c]))
+const exportClubs=new Set(courses.map(c=>c.clubId)).size
+const routeCount=directory.reduce((n,c)=>n+c.routes.length,0)
+const cityKey=c=>[c.code,c.region,c.cityId].join('/')
+const local=c=>[place(c.city),place(c.area),region(c.code)].join(' · ')
+const format=(key,n)=>t(key).replace('{n}',n)
+const gaps=fields=>fields.map(k=>t(k==='yards'?'distance':k)).join(' · ')
+for(const c of directory){
+ c.missing=coverage(c.routes)
+ c.search=[c.code,...Object.values(c.country),...Object.values(c.city),...Object.values(c.area),
+  c.name,c.address,c.district,...c.routes.map(r=>r.name)].join(' ').toLowerCase()
+}
+const modes={clubs:['clubs'],cities:['cities','clubs'],countries:['countries','areas','cities','clubs']}
+let mode='clubs', path=[], limit=24
 function render(){
  document.documentElement.lang=locale
  $('#language').value=locale
@@ -17,83 +27,115 @@ function render(){
  $('#submit').textContent=t('search')
  $('#quick').textContent=t('try')
  const cities=new Map()
- for(const c of courses){
+ for(const c of directory){
   const name=place(c.city)
-  if(!cities.has(name)) cities.set(name,new Set())
-  cities.get(name).add(c.clubId)
+  cities.set(name,(cities.get(name)||0)+1)
  }
- for(const [name] of [...cities].sort((a,b)=>b[1].size-a[1].size).slice(0,3)){
+ for(const [name] of [...cities].sort((a,b)=>b[1]-a[1]).slice(0,3)){
   const b=document.createElement('button')
   b.textContent=name
   b.onclick=()=>{field.value=name;search()}
   $('#quick').append(b)
  }
- $('#note').textContent=totals('preview')
+ $('#note').textContent=t('preview').replace('{clubs}',directory.length).replace('{routes}',routeCount)
  $('.close').setAttribute('aria-label',t('close'))
+ $('#filters label span').textContent=t('pendingOnly')
+ for(const b of document.querySelectorAll('[data-mode]')) b.textContent=t(b.dataset.mode)
+ $('#license').textContent=t('license')
  list()
+}
+function key(c,level){
+ return {countries:c.code,areas:c.region,cities:cityKey(c),clubs:c.id}[level]
+}
+function label(c,level){
+ return {countries:region(c.code),areas:place(c.area),cities:place(c.city),clubs:c.name}[level]
 }
 function list(){
  const q=field.value.trim().toLowerCase()
- const rows=courses.filter(c=>path.every((value,i)=>c[levels[i]]===value) &&
-  (!q || [c.code,c.en,c.cn,region(c.code),...Object.values(c.area),...Object.values(c.city),
-          c.district,c.name,c.route,c.address].join(' ').toLowerCase().includes(q)))
- const depth=q ? 3 : path.length
- const key=levels[depth] || 'id'
+ const levels=modes[mode], level=levels[path.length]
  const groups=new Map()
- for(const c of rows){
-  if(!groups.has(c[key])) groups.set(c[key],[])
-  groups.get(c[key]).push(c)
+ for(const c of directory){
+  if(!path.every((parent,i)=>key(c,levels[i])===key(parent,levels[i]))) continue
+  if(pending.checked&&!c.missing.length) continue
+  if(q&&!c.search.includes(q)) continue
+  const id=key(c,level)
+  if(!groups.has(id)) groups.set(id,[])
+  groups.get(id).push(c)
  }
- const label=c=>[region(c.code),place(c.area),place(c.city),c.name,c.route]
- $('h2').textContent=q?t('courses')+' ('+groups.size+')':depth?label(rows[0])[depth-1]:t('byCountry')
- $('#more').hidden=!q&&!depth&&groups.size<=8
- $('#more').textContent=q||depth?t('back'):expanded?t('less'):t('more')
- $('#items').className=depth>=3?'results':''
+ const heading=path.length?label(path.at(-1),levels[path.length-1]):t(level)
+ $('h2').textContent=heading+' ('+groups.size+')'
+ $('#more').hidden=!q&&!path.length
+ $('#more').textContent=t('back')
+ for(const b of document.querySelectorAll('[data-mode]')) b.setAttribute('aria-pressed',b.dataset.mode===mode)
+ $('#items').className=level==='clubs'?'results':''
  $('#items').replaceChildren()
- if(!rows.length) $('#items').textContent=t('empty')
- const visible=[...groups.values()].sort((a,b)=>label(a[0])[depth].localeCompare(label(b[0])[depth],locale))
- for(const group of !depth&&!expanded?visible.slice(0,8):visible){
-  const c=group[0], n=count(group)
+ if(!groups.size) $('#items').textContent=t('empty')
+ const collator=new Intl.Collator(locale)
+ const visible=[...groups.values()].sort(([a],[b])=>collator.compare(label(a,level),label(b,level)))
+ for(const group of visible.slice(0,limit)){
+  const c=group[0], n=group.length
   const b=document.createElement('button')
-  if(flags.has(c.code)){
+  if(level==='countries'&&flags.has(c.code)){
    const img=document.createElement('img')
    img.alt=''
    img.src='flags/'+c.code+'.svg'
    b.append(img)
   }
   const title=document.createElement('span'), sub=document.createElement('small')
-  title.textContent=label(c)[depth]
-  sub.textContent=depth===4?t('holes').replace('{n}',c.holeCount):
-   depth===3?place(c.city)+' · '+place(c.area)+' · '+t('routes').replace('{n}',group.length):
-   t(n===1?'oneCourse':'manyCourses').replace('{n}',n)
+  title.textContent=label(c,level)
+  sub.textContent=level==='clubs'?local(c)+' · '+format('routes',c.routes.length):
+   (level==='cities'?place(c.area)+' · '+region(c.code)+' · ':'')+format(n===1?'oneCourse':'manyCourses',n)
   title.append(sub)
+  const status=document.createElement('small')
+  const needs=group.filter(item=>item.missing.length).length
+  status.className=needs?'incomplete':'complete'
+  status.textContent=needs?(level==='clubs'?t('pending')+' · '+gaps(c.missing):format('needCount',needs)):t('complete')
+  title.append(status)
   b.append(title)
   b.onclick=()=>{
-   if(depth===4 || (depth===3 && group.length===1)) return detail(c)
-   path=levels.slice(0,depth+1).map(k=>c[k])
-   if(q){field.dataset.previous=field.value;field.value=''}
+   if(level==='clubs'){
+    const match=c.routes.findIndex(r=>q&&r.name.toLowerCase().includes(q))
+    const gap=c.routes.findIndex(r=>coverage([r]).length)
+    return detail(c,match>=0?match:pending.checked&&gap>=0?gap:0)
+   }
+   path.push(c)
    show()
   }
   $('#items').append(b)
  }
+ $('#next').hidden=groups.size<=limit
+ $('#next').textContent=format('loadMore',Math.min(24,groups.size-limit))
 }
-function show(){list();$('h2').focus({preventScroll:true});$('#list').scrollIntoView()}
-function search(){path=[];delete field.dataset.previous;show()}
-function reset(){path=[];field.value='';delete field.dataset.previous;show()}
-$('#more').onclick=()=>{
- if(field.dataset.previous){field.value=field.dataset.previous;search()}
- else if(field.value.trim()) reset()
- else if(path.length){path.pop();show()}
- else {expanded=!expanded;show()}
+function show(){
+ limit=24
+ list()
+ $('h2').focus({preventScroll:true})
+ $('#list').scrollIntoView()
 }
-$('#browse').onclick=()=>{expanded=true;reset()}
-$('.brand').onclick=()=>{field.value='';path=[];delete field.dataset.previous;expanded=false;render();window.scrollTo(0,0)}
+function search(){mode='clubs';path=[];show()}
+function browse(next){
+ mode=next
+ path=[]
+ field.value=''
+ show()
+}
+for(const b of document.querySelectorAll('[data-mode]')) b.onclick=()=>browse(b.dataset.mode)
+pending.onchange=()=>{limit=24;list()}
+$('#more').onclick=()=>{if(path.length)path.pop();else field.value='';show()}
+$('#next').onclick=()=>{
+ const previous=limit
+ limit+=24
+ list()
+ $('#items').children[previous]?.focus()
+}
+$('#browse').onclick=()=>{pending.checked=false;browse('clubs')}
+$('.brand').onclick=()=>{pending.checked=false;browse('clubs');window.scrollTo(0,0)}
 $('#language').onchange=e=>{
  locale=e.target.value
  try{localStorage.setItem('ogc-lang',locale)}catch{}
  render()
 }
-field.oninput=()=>{path=[];delete field.dataset.previous;list()}
+field.oninput=()=>{mode='clubs';path=[];limit=24;list()}
 $('form').onsubmit=e=>{e.preventDefault();search()}
 $('.close').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal && (e.offsetX<0||e.offsetY<0||e.offsetX>modal.clientWidth||e.offsetY>modal.clientHeight))modal.close()}
@@ -126,38 +168,64 @@ function popup(title,body,data){
  }
  article.append(group)
  }
- modal.showModal()
+ if(!modal.open) modal.showModal()
 }
-$('#download').onclick=()=>popup($('#download').textContent,'<p>'+totals('dataset')+'</p>',courses)
-function detail(c){
- popup(c.name,'<p id="location"></p><select aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select><div class="scroll"></div>',c)
+$('#download').onclick=()=>popup(t('download'),'<p>'+t('dataset').replace('{clubs}',exportClubs).replace('{routes}',courses.length)+'</p>',courses)
+function missingText(route,tee){
+ const fields=missingFields(route,tee)
+ const numbers=tee.yards.flatMap((v,i)=>v==null?[i+1]:[])
+ const suffix=numbers.length&&numbers.length<route.pars.length?' ('+t('hole')+' '+numbers.join(', ')+')':''
+ return gaps(fields)+suffix
+}
+function detail(c,routeIndex=0){
+ const route=c.routes[routeIndex]
+ const data=exportsById.get(route.id)
+ popup(c.name,'<p id="location"></p><label id="routeLabel"><select id="route"></select></label>'+
+  '<select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
+  '<div id="gap"></div><div class="scroll"></div><button id="fix"></button><small id="scope"></small>',data)
+ $('#location').append(c.address+' · ')
  const source=document.createElement('a')
  source.textContent=t('reference')
- source.href=c.source
+ source.href=c.sources[0]
  source.target='_blank'
  source.rel='noopener noreferrer'
- $('#location').append([c.route,place(c.city),place(c.area),region(c.code),t('scorecard')].join(' · ')+' · ',source)
- const fix=document.createElement('button')
- fix.textContent=t('fix')
- fix.onclick=()=>contribute(c)
- article.insertBefore(fix,article.lastElementChild)
- const picker=$('article select')
- picker.replaceChildren(...c.tees.map(tee=>new Option(tee.name+' · '+t(tee.group),tee.name)))
+ $('#location').append(source)
+ $('#routeLabel').prepend(t('route')+' ')
+ const routes=$('#route')
+ routes.replaceChildren(...c.routes.map(r=>new Option(r.name+' · '+format('holes',r.pars.length)+
+  (coverage([r]).length?' · '+t('pending'):''),r.id)))
+ routes.selectedIndex=routeIndex
+ routes.onchange=()=>{detail(c,routes.selectedIndex);$('#route').focus()}
+ const picker=$('#tee')
+ picker.replaceChildren(...route.tees.map(tee=>new Option([tee.name,tee.group?t(tee.group):'',
+  missingFields(route,tee).length?t('pending'):''].filter(Boolean).join(' · '),tee.id)))
+ if(pending.checked){
+  const gap=route.tees.findIndex(tee=>missingFields(route,tee).length)
+  if(gap>=0) picker.selectedIndex=gap
+ }
  function update(){
- const tee=c.tees[picker.selectedIndex]
- const par=tee.holes.map(h=>h.par)
- const si=tee.holes.map(h=>h.strokeIndex)
- const d=tee.holes.map(h=>Math.round(h.yards*($('#unit').selectedIndex ? 0.9144 : 1)))
- const sum=a=>a.reduce((x,y)=>x+y,0)
- let html='<table>'
- for(let start=0;start<c.holeCount;start+=9){
- const part=a=>a.slice(start,start+9)
- html+='<tr><th>'+t('hole')+'</th>'+part(par).map((_,i)=>'<th>'+(i+1+start)+'</th>').join('')+'<th>'+ (start?t('in'):t('out'))+'</th></tr>'
- for(const [label,a] of [[t('par'),par],[$('#unit').value,d],[t('si'),si]]) html+='<tr><td>'+[label,...part(a),a===si?'–':sum(part(a))].join('</td><td>')+'</td></tr>'
+  const tee=route.tees[picker.selectedIndex]
+  const missing=missingText(route,tee)
+  $('#gap').textContent=missing?t('pending')+' · '+missing:t('complete')
+  $('#gap').className=missing?'incomplete':'complete'
+  $('#fix').textContent=missing?t('supply'):t('fix')
+  $('#fix').onclick=()=>contribute(c,route,tee,missing)
+  $('#scope').textContent=data?(missing?t('otherTees'):''):t('noDownload')
+  const par=route.pars
+  const si=par.map((_,i)=>route.strokeIndex[i]??'–')
+  const d=tee.yards.map(y=>y==null?'–':Math.round(y*($('#unit').selectedIndex?0.9144:1)))
+  const sum=a=>a.includes('–')?'–':a.reduce((x,y)=>x+y,0)
+  let html='<table>'
+  for(let start=0;start<par.length;start+=9){
+   const part=a=>a.slice(start,start+9)
+   html+='<tr><th>'+t('hole')+'</th>'+part(par).map((_,i)=>'<th>'+(i+1+start)+'</th>').join('')+'<th>'+(start?t('in'):t('out'))+'</th></tr>'
+   for(const [name,a] of [[t('par'),par],[$('#unit').value,d],[t('si'),si]]){
+    html+='<tr><td>'+[name,...part(a),a===si?'–':sum(part(a))].join('</td><td>')+'</td></tr>'
+   }
+  }
+  $('.scroll').innerHTML='<p class="rating">'+t('cr')+' '+(tee.courseRating??'–')+' · '+t('sr')+' '+(tee.slopeRating??'–')+'</p>'+html+'</table><p>'+t('total')+' · '+sum(d)+' '+$('#unit').value+' · '+t('totalPar')+sum(par)+'</p>'
  }
- $('.scroll').innerHTML='<p class="rating">'+t('cr')+' '+tee.courseRating+' · '+t('sr')+' '+tee.slopeRating+'</p>'+html+'</table><p>'+t('total')+' · '+sum(d)+' '+$('#unit').value+' · '+t('totalPar')+sum(par)+'</p>'
- }
- $('article select').onchange=$('#unit').onchange=update
+ picker.onchange=$('#unit').onchange=update
  update()
 }
 render()

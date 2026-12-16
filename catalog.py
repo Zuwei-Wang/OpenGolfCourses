@@ -28,6 +28,17 @@ def read(path, kind):
     return value
 
 
+def tee_options(route):
+    """Keep incomplete tees without inventing groups or ratings."""
+    for tee in route["tees"]:
+        ratings = list(tee["ratings"])
+        if len(route["pars"]) == 9:
+            ratings.extend(tee.get("nineHoleRatings", []))
+        full = [rating for rating in ratings if "segment" not in rating]
+        for rating in full or [{}]:
+            yield dict(id=tee["id"], name=tee["name"], yards=tee["yards"], **rating)
+
+
 def rated_tees(route):
     n = len(route["pars"])
     si = route["strokeIndex"]
@@ -37,22 +48,22 @@ def rated_tees(route):
         require(tee["id"] not in ids, "duplicate tee ID")
         ids.add(tee["id"])
         require(len(tee["yards"]) == n, tee["id"]+" yard count")
-        ratings = tee["ratings"] + (tee.get("nineHoleRatings", []) if n == 9 else [])
-        for rating in ratings:
-            if "segment" in rating or not rating.get("group"):
-                continue
-            pair = (tee["name"].strip().casefold(),rating["group"])
-            require(pair not in pairs, f"duplicate tee/group {pair}")
-            pairs.add(pair)
-            if not si or None in tee["yards"]:
-                continue
-            yield dict(id=tee["id"],name=tee["name"],**rating, holes=[
-                dict(number=i+1,par=par,yards=tee["yards"][i],strokeIndex=si[i])
-                for i,par in enumerate(route["pars"])
-            ])
+    for tee in tee_options(route):
+        if not tee.get("group"):
+            continue
+        pair = (tee["name"].strip().casefold(),tee["group"])
+        require(pair not in pairs, f"duplicate tee/group {pair}")
+        pairs.add(pair)
+        if not si or None in tee["yards"]:
+            continue
+        yards = tee.pop("yards")
+        yield dict(**tee, holes=[
+            dict(number=i+1,par=par,yards=yards[i],strokeIndex=si[i])
+            for i,par in enumerate(route["pars"])
+        ])
 
 
-def catalog(root=ROOT):
+def catalog(root=ROOT, *, directory=None):
     files = set(root.rglob("*.json"))
     places = {}
     for path in sorted(root.glob("*/regions.json")):
@@ -77,6 +88,11 @@ def catalog(root=ROOT):
             require(parts.hostname and not parts.username and not parts.password, path)
         cards = sorted(set(path.parent.glob("*.json"))-{path})
         require(cards, f"no routes at {path}")
+        listing = {k:club[k] for k in ("id","name","code","region","cityId","city","address","reviewed")}
+        listing.update(area=country["regions"].get(region,country["name"]),country=country["name"],
+                       district=club.get("district",""),sources=club["sources"],routes=[])
+        if directory is not None:
+            directory.append(listing)
         for card in cards:
             route = read(card,"route")
             files.remove(card)
@@ -87,6 +103,7 @@ def catalog(root=ROOT):
                 tees = list(rated_tees(route))
             except ValueError as e:
                 raise ValueError(f"{card}: {e}") from e
+            listing["routes"].append({**route,"tees":list(tee_options(route))})
             if tees:
                 published.append({**club,"id":key,"clubId":club["id"],"route":route["name"],
                     "source":club["sources"][0],"sample":False,"holeCount":len(route["pars"]),
@@ -94,7 +111,7 @@ def catalog(root=ROOT):
                     "area":country["regions"].get(region,country["name"]),"tees":tees})
     require(not files, f"unrecognized JSON: {sorted(files)[:3]}")
     require(published, "No complete routes")
-    print(f"{len(clubs)} clubs, {len(routes)} routes. Publishing "
+    print(f"{len(clubs)} clubs, {len(routes)} routes in directory. Exporting "
           f"{len({c['clubId'] for c in published})} clubs, {len(published)} routes, "
           f"{sum(len(c['tees']) for c in published)} rated tees")
     return published

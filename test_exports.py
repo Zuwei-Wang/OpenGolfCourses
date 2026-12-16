@@ -13,7 +13,19 @@ from build_exports import SITE, OUT, FIELDS, rows
 
 class ExportTest(unittest.TestCase):
     def test_downloads(self):
-        courses = catalog()
+        directory = []
+        courses = catalog(directory=directory)
+        listings = (SITE/"directory.js").read_text(encoding="utf8")
+        self.assertEqual(json.loads(listings.split("const directory = ", 1)[1]), directory)
+        self.assertEqual({c["id"] for c in directory},
+                         {p.parent.name for p in Path("data").rglob("club.json")})
+        self.assertEqual({r["id"] for c in directory for r in c["routes"]},
+                         {p.stem for p in Path("data").glob("*/*/*/*/*.json") if p.name!="club.json"})
+        eligible = {(r["id"], tee["id"], tee["group"]) for c in directory for r in c["routes"]
+                    for tee in r["tees"] if r["strokeIndex"] and None not in tee["yards"]
+                    and tee.get("group") and tee.get("courseRating") and tee.get("slopeRating")}
+        self.assertEqual(eligible, {(c["id"], tee["id"], tee["group"])
+                                    for c in courses for tee in c["tees"]})
         script = (SITE/"catalog.js").read_text(encoding="utf-8")
         self.assertEqual(json.loads(script.split("const courses = ", 1)[1]), courses)
         scopes = {"all": courses, **{c["id"]: [c] for c in courses}}

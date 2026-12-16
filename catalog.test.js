@@ -44,3 +44,14 @@ for (const [name,mutate] of Object.entries(invalid)) {
     assert.throws(()=>validate(c),/Invalid or missing/)
   })
 }
+
+const {missingFields,coverage}=require('./coverage')
+test('coverage keeps missing positions and combines all routes and tees',()=>{
+  const tee={group:'men',courseRating:35,slopeRating:99,yards:Array(9).fill(120)}
+  const route={tees:[tee],strokeIndex:[1,2,3,4,5,6,7,8,9]}
+  assert.deepEqual(coverage([route]),[])
+  const incomplete={...tee,group:undefined,yards:[null,...tee.yards.slice(1)]}
+  assert.deepEqual(missingFields(route,incomplete),['group','yards'])
+  assert.deepEqual(coverage([route,{...route,tees:[tee,incomplete]}]),['group','yards'])
+  assert.deepEqual(missingFields({strokeIndex:[]},{yards:[120]}),['group','cr','sr','si'])
+})

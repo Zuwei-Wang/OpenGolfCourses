@@ -87,16 +87,19 @@ def export(stem, courses):
 
 if __name__ == "__main__":
     subprocess.run(["node", "--test", "catalog.test.js"], check=True)
-    courses = catalog()
+    directory = []
+    courses = catalog(directory=directory)
     if SITE.exists():
         shutil.rmtree(SITE)
     OUT.mkdir(parents=True)
     for name in ("index.html", "style.css", "links.png", "app.js", "contribute.js",
-                 "validate.js", "locales.js"):
+                 "validate.js", "locales.js", "coverage.js"):
         shutil.copyfile(name, SITE / name)
     index = SITE/"index.html"
-    index.write_text(index.read_text(encoding="utf8").replace("dist/catalog.js","catalog.js"),encoding="utf8")
+    index.write_text(index.read_text(encoding="utf8").replace('src="dist/','src="'),encoding="utf8")
     shutil.copytree("flags", SITE / "flags")
+    listings = json.dumps(directory, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    (SITE/"directory.js").write_text("const directory = "+listings+"\n", encoding="utf8")
     body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     (SITE/"catalog.js").write_text("const courses = "+body+"\n", encoding="utf8")
     subprocess.run(["node", "-e",
