@@ -1,12 +1,15 @@
 """Build a clean static site from the validated catalog. Run from the repository root."""
+import argparse
 import csv
 import hashlib
 import io
 import json
+import os
 import re
 import sqlite3
 import subprocess
 import shutil
+from concurrent.futures import ProcessPoolExecutor
 from catalog import catalog, tee_options
 from swingplus import native_cards
 from languages import bundle_languages
@@ -87,6 +90,21 @@ def scopes(courses):
     return groups
 
 
+def run_scopes(task, groups):
+    """Keep local runs serial by default. CI can use the runner's spare cores."""
+    workers = int(os.environ.get("OGC_EXPORT_WORKERS", "1"))
+    if workers <= 1:
+        for stem, records in groups.items():
+            task(stem, records)
+        return
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        # Schedule the large country and region files first. Consume every
+        # result so any failed export or readback fails the build.
+        keys = sorted(groups, key=lambda key: len(groups[key]), reverse=True)
+        for _ in pool.map(task, keys, (groups[k] for k in keys)):
+            pass
+
+
 def export(stem, courses):
     (OUT/stem).parent.mkdir(parents=True,exist_ok=True)
     data = list(rows(courses))
@@ -125,6 +143,10 @@ def publish_index(site):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--web-check", action="store_true",
+                        help="Check the web UI without producing a deployable downloads directory")
+    args = parser.parse_args()
     subprocess.run(["node", "--test", "catalog.test.js"], check=True)
     directory = []
     records = []
@@ -157,5 +179,5 @@ if __name__ == "__main__":
         "const fs=require('node:fs');const validate=require('./validate');"
         "JSON.parse(fs.readFileSync('dist/catalog.js','utf8').split('const courses = ')[1]).forEach(validate)"],
         check=True)
-    for stem, records in scopes(courses).items():
-        export(stem, records)
+    if not args.web_check:
+        run_scopes(export, scopes(courses))
