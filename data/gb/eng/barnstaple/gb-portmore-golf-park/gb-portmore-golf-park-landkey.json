@@ -1,0 +1,85 @@
+{
+  "id": "gb-portmore-golf-park-landkey",
+  "name": "Landkey",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        150,
+        175,
+        177,
+        203,
+        195,
+        165,
+        249,
+        137,
+        135
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.0,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        129,
+        135,
+        159,
+        180,
+        166,
+        155,
+        220,
+        123,
+        120
+      ],
+      "ratings": [
+        {
+          "courseRating": 26.0,
+          "slopeRating": 82
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        113,
+        108,
+        139,
+        156,
+        142,
+        131,
+        195,
+        114,
+        111
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

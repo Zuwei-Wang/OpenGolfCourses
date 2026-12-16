@@ -1,0 +1,62 @@
+{
+  "id": "gb-swallow-hall-golf-club-academy",
+  "name": "Academy",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        223,
+        156,
+        87,
+        135,
+        128,
+        195,
+        184,
+        198,
+        185
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        223,
+        156,
+        87,
+        135,
+        128,
+        195,
+        184,
+        198,
+        185
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

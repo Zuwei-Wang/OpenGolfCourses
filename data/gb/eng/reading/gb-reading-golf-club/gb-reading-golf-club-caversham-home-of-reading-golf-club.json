@@ -1,0 +1,390 @@
+{
+  "id": "gb-reading-golf-club-caversham-home-of-reading-golf-club",
+  "name": "The Caversham (Home of Reading Golf Club)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    4,
+    16,
+    18,
+    2,
+    6,
+    8,
+    14,
+    5,
+    9,
+    3,
+    15,
+    13,
+    11,
+    1,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        386,
+        216,
+        434,
+        392,
+        565,
+        405,
+        592,
+        230,
+        367,
+        439,
+        547,
+        414,
+        460,
+        501,
+        250,
+        490,
+        163,
+        414
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        360,
+        201,
+        387,
+        360,
+        519,
+        387,
+        546,
+        194,
+        355,
+        392,
+        533,
+        400,
+        369,
+        491,
+        225,
+        464,
+        145,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "gold-blue",
+      "name": "Gold/Blue",
+      "color": "gold",
+      "yards": [
+        341,
+        201,
+        371,
+        340,
+        519,
+        377,
+        546,
+        177,
+        355,
+        379,
+        533,
+        391,
+        369,
+        487,
+        210,
+        451,
+        145,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        341,
+        181,
+        371,
+        340,
+        492,
+        377,
+        537,
+        177,
+        335,
+        379,
+        515,
+        391,
+        346,
+        487,
+        210,
+        451,
+        138,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue/Green",
+      "color": "blue",
+      "yards": [
+        320,
+        181,
+        360,
+        340,
+        492,
+        364,
+        537,
+        155,
+        335,
+        364,
+        515,
+        359,
+        346,
+        431,
+        187,
+        379,
+        138,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        320,
+        161,
+        360,
+        318,
+        474,
+        364,
+        526,
+        155,
+        323,
+        364,
+        476,
+        359,
+        323,
+        431,
+        187,
+        379,
+        115,
+        368
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green-orange",
+      "name": "Green/Orange",
+      "color": "green",
+      "yards": [
+        293,
+        161,
+        345,
+        304,
+        474,
+        344,
+        526,
+        122,
+        323,
+        324,
+        476,
+        336,
+        323,
+        416,
+        147,
+        360,
+        115,
+        368
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        293,
+        142,
+        345,
+        304,
+        442,
+        344,
+        466,
+        122,
+        310,
+        324,
+        438,
+        336,
+        292,
+        416,
+        147,
+        360,
+        100,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        320,
+        161,
+        360,
+        318,
+        474,
+        364,
+        526,
+        155,
+        323,
+        364,
+        476,
+        359,
+        323,
+        431,
+        187,
+        379,
+        115,
+        368
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "green-orange-ladies",
+      "name": "Green/Orange Ladies",
+      "color": "green",
+      "yards": [
+        293,
+        161,
+        345,
+        304,
+        474,
+        344,
+        526,
+        122,
+        323,
+        324,
+        476,
+        336,
+        323,
+        416,
+        147,
+        360,
+        115,
+        368
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        293,
+        142,
+        345,
+        304,
+        442,
+        344,
+        466,
+        122,
+        310,
+        324,
+        438,
+        336,
+        292,
+        416,
+        147,
+        360,
+        100,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

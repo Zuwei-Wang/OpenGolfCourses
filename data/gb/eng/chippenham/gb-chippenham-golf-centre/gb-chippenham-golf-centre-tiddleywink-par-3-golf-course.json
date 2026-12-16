@@ -1,0 +1,63 @@
+{
+  "id": "gb-chippenham-golf-centre-tiddleywink-par-3-golf-course",
+  "name": "Tiddleywink Par 3 Golf Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        55,
+        40,
+        82,
+        102,
+        75,
+        68,
+        84,
+        74,
+        80
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.2,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        55,
+        40,
+        82,
+        102,
+        75,
+        68,
+        84,
+        74,
+        80
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.0,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

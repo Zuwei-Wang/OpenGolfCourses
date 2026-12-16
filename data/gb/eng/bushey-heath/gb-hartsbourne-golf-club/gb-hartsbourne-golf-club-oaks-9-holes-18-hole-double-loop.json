@@ -1,0 +1,140 @@
+{
+  "id": "gb-hartsbourne-golf-club-oaks-9-holes-18-hole-double-loop",
+  "name": "Oaks 9 Holes (18-hole double loop)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    3,
+    11,
+    9,
+    13,
+    1,
+    17,
+    5,
+    8,
+    16,
+    4,
+    12,
+    10,
+    14,
+    2,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        382,
+        301,
+        364,
+        286,
+        380,
+        185,
+        453,
+        161,
+        417,
+        382,
+        301,
+        364,
+        286,
+        380,
+        185,
+        453,
+        161,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        377,
+        265,
+        346,
+        275,
+        380,
+        180,
+        448,
+        157,
+        397,
+        377,
+        265,
+        346,
+        275,
+        380,
+        180,
+        448,
+        157,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        372,
+        301,
+        335,
+        265,
+        373,
+        171,
+        443,
+        153,
+        389,
+        372,
+        301,
+        335,
+        265,
+        373,
+        171,
+        443,
+        153,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

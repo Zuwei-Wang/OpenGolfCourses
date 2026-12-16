@@ -1,0 +1,139 @@
+{
+  "id": "gb-great-barr-golf-club-main",
+  "name": "Great Barr Golf Club",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    16,
+    6,
+    8,
+    2,
+    18,
+    14,
+    4,
+    10,
+    11,
+    5,
+    7,
+    1,
+    17,
+    15,
+    13,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        464,
+        164,
+        375,
+        340,
+        362,
+        147,
+        497,
+        419,
+        308,
+        348,
+        381,
+        382,
+        466,
+        141,
+        505,
+        546,
+        413,
+        201
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "gb-moor-park-golf-club-west-course",
+  "name": "West Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    5,
+    15,
+    3,
+    17,
+    1,
+    7,
+    13,
+    14,
+    6,
+    12,
+    16,
+    4,
+    2,
+    8,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        195,
+        330,
+        175,
+        398,
+        161,
+        457,
+        398,
+        243,
+        258,
+        343,
+        481,
+        149,
+        512,
+        435,
+        395,
+        267,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        327,
+        186,
+        323,
+        173,
+        393,
+        147,
+        445,
+        388,
+        183,
+        227,
+        329,
+        477,
+        139,
+        472,
+        421,
+        386,
+        237,
+        311
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        194,
+        285,
+        156,
+        385,
+        108,
+        411,
+        331,
+        197,
+        182,
+        283,
+        420,
+        133,
+        428,
+        411,
+        377,
+        230,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

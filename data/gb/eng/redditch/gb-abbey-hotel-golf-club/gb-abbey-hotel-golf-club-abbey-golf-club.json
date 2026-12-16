@@ -1,0 +1,134 @@
+{
+  "id": "gb-abbey-hotel-golf-club-abbey-golf-club",
+  "name": "The Abbey Golf Club",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    9,
+    1,
+    13,
+    15,
+    3,
+    11,
+    7,
+    4,
+    2,
+    12,
+    8,
+    10,
+    16,
+    18,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

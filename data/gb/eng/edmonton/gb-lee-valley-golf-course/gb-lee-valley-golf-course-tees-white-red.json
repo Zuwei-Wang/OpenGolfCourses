@@ -1,0 +1,109 @@
+{
+  "id": "gb-lee-valley-golf-course-tees-white-red",
+  "name": "Tees White & Red",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    8,
+    6,
+    12,
+    4,
+    18,
+    2,
+    14,
+    1,
+    15,
+    5,
+    7,
+    11,
+    3,
+    13,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        324,
+        132,
+        324,
+        351,
+        154,
+        365,
+        105,
+        373,
+        170,
+        385,
+        125,
+        215,
+        366,
+        348,
+        371,
+        300,
+        301,
+        495
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 103
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        269,
+        114,
+        239,
+        328,
+        136,
+        305,
+        90,
+        277,
+        130,
+        351,
+        117,
+        202,
+        331,
+        339,
+        345,
+        225,
+        260,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.9,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

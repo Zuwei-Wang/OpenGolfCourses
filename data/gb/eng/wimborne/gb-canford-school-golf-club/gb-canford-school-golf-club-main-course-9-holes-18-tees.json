@@ -1,0 +1,134 @@
+{
+  "id": "gb-canford-school-golf-club-main-course-9-holes-18-tees",
+  "name": "Main Course (9 holes, 18 tees)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    3,
+    7,
+    11,
+    1,
+    13,
+    17,
+    10,
+    6,
+    16,
+    4,
+    2,
+    12,
+    8,
+    14,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        370,
+        216,
+        386,
+        490,
+        167,
+        430,
+        365,
+        136,
+        374,
+        370,
+        184,
+        408,
+        398,
+        183,
+        445,
+        365,
+        144
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow-blue",
+      "name": "Yellow/Blue",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        275,
+        324,
+        170,
+        278,
+        434,
+        140,
+        397,
+        334,
+        113,
+        330,
+        324,
+        161,
+        278,
+        358,
+        140,
+        384,
+        323,
+        113
+      ],
+      "ratings": []
+    }
+  ]
+}

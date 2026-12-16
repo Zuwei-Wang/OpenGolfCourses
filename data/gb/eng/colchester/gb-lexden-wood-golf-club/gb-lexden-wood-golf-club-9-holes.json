@@ -1,0 +1,62 @@
+{
+  "id": "gb-lexden-wood-golf-club-9-holes",
+  "name": "9 Holes",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        70,
+        55,
+        39,
+        45,
+        51,
+        42,
+        49,
+        58,
+        46
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.2,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        70,
+        55,
+        39,
+        45,
+        51,
+        42,
+        49,
+        58,
+        46
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.4,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

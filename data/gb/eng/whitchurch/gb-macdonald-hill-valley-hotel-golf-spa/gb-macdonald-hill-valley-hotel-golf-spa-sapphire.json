@@ -1,0 +1,140 @@
+{
+  "id": "gb-macdonald-hill-valley-hotel-golf-spa-sapphire",
+  "name": "Sapphire",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    3,
+    17,
+    13,
+    7,
+    11,
+    9,
+    1,
+    18,
+    12,
+    16,
+    2,
+    8,
+    10,
+    14,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        157,
+        360,
+        123,
+        326,
+        166,
+        314,
+        149,
+        323,
+        104,
+        288,
+        301,
+        190,
+        308,
+        477,
+        310,
+        169,
+        348
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        379,
+        150,
+        345,
+        114,
+        262,
+        155,
+        298,
+        136,
+        310,
+        90,
+        250,
+        293,
+        169,
+        302,
+        466,
+        297,
+        132,
+        306
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        288,
+        150,
+        345,
+        114,
+        250,
+        152,
+        298,
+        127,
+        275,
+        90,
+        250,
+        293,
+        105,
+        294,
+        466,
+        297,
+        95,
+        244
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

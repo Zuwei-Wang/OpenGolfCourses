@@ -1,0 +1,191 @@
+{
+  "id": "gb-antrobus-golf-club-main",
+  "name": "Antrobus Golf Club",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    8,
+    14,
+    4,
+    2,
+    6,
+    16,
+    12,
+    1,
+    17,
+    3,
+    5,
+    15,
+    13,
+    9,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        492,
+        164,
+        363,
+        207,
+        522,
+        397,
+        393,
+        122,
+        318,
+        374,
+        167,
+        359,
+        419,
+        198,
+        477,
+        496,
+        368,
+        332
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        476,
+        164,
+        329,
+        191,
+        500,
+        381,
+        379,
+        108,
+        287,
+        357,
+        153,
+        286,
+        387,
+        168,
+        465,
+        486,
+        332,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        5,
+        3,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        5,
+        4,
+        4
+      ],
+      "yards": [
+        421,
+        143,
+        306,
+        145,
+        407,
+        278,
+        379,
+        76,
+        250,
+        307,
+        167,
+        286,
+        411,
+        146,
+        408,
+        404,
+        326,
+        262
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

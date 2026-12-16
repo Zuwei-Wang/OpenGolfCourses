@@ -1,0 +1,206 @@
+{
+  "id": "gb-west-berkshire-golf-club-main",
+  "name": "The West Berkshire",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    17,
+    9,
+    1,
+    13,
+    11,
+    15,
+    3,
+    2,
+    18,
+    8,
+    16,
+    14,
+    12,
+    6,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        579,
+        438,
+        337,
+        398,
+        626,
+        397,
+        197,
+        360,
+        556,
+        425,
+        159,
+        293,
+        492,
+        161,
+        371,
+        589,
+        183,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        557,
+        424,
+        324,
+        375,
+        613,
+        368,
+        179,
+        352,
+        536,
+        407,
+        139,
+        285,
+        481,
+        154,
+        360,
+        575,
+        176,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        506,
+        397,
+        289,
+        337,
+        580,
+        356,
+        157,
+        344,
+        492,
+        371,
+        133,
+        276,
+        472,
+        152,
+        333,
+        518,
+        168,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        485,
+        381,
+        282,
+        315,
+        566,
+        343,
+        136,
+        329,
+        476,
+        356,
+        129,
+        273,
+        452,
+        139,
+        315,
+        512,
+        138,
+        367
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        447,
+        374,
+        226,
+        300,
+        479,
+        333,
+        147,
+        323,
+        447,
+        350,
+        119,
+        267,
+        415,
+        144,
+        324,
+        502,
+        149,
+        438
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

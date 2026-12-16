@@ -1,0 +1,194 @@
+{
+  "id": "gb-burnham-on-crouch-golf-club-main",
+  "name": "Burnham-on-Crouch",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    12,
+    14,
+    16,
+    10,
+    4,
+    8,
+    2,
+    7,
+    17,
+    11,
+    15,
+    3,
+    13,
+    5,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        343,
+        273,
+        340,
+        327,
+        143,
+        371,
+        330,
+        189,
+        413,
+        364,
+        165,
+        371,
+        484,
+        429,
+        178,
+        514,
+        459,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        331,
+        263,
+        333,
+        316,
+        129,
+        345,
+        317,
+        161,
+        403,
+        357,
+        146,
+        339,
+        460,
+        395,
+        156,
+        487,
+        446,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        313,
+        250,
+        317,
+        284,
+        115,
+        324,
+        302,
+        150,
+        409,
+        349,
+        138,
+        306,
+        451,
+        368,
+        140,
+        445,
+        440,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        247,
+        250,
+        253,
+        243,
+        64,
+        246,
+        245,
+        77,
+        343,
+        256,
+        138,
+        249,
+        373,
+        293,
+        90,
+        363,
+        375,
+        235
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.5,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 61.7,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

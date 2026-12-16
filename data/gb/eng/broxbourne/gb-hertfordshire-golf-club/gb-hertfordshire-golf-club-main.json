@@ -1,0 +1,266 @@
+{
+  "id": "gb-hertfordshire-golf-club-main",
+  "name": "The Hertfordshire",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    18,
+    8,
+    14,
+    16,
+    6,
+    2,
+    12,
+    11,
+    15,
+    17,
+    5,
+    3,
+    13,
+    1,
+    7,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        396,
+        392,
+        460,
+        191,
+        506,
+        148,
+        364,
+        440,
+        398,
+        384,
+        189,
+        320,
+        406,
+        395,
+        157,
+        436,
+        502,
+        182
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        374,
+        365,
+        441,
+        166,
+        472,
+        135,
+        323,
+        413,
+        363,
+        331,
+        167,
+        301,
+        377,
+        379,
+        139,
+        417,
+        475,
+        164
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        360,
+        347,
+        424,
+        142,
+        463,
+        115,
+        311,
+        383,
+        354,
+        319,
+        154,
+        289,
+        363,
+        352,
+        101,
+        344,
+        460,
+        114
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        313,
+        315,
+        370,
+        122,
+        427,
+        93,
+        267,
+        383,
+        322,
+        290,
+        127,
+        254,
+        343,
+        334,
+        75,
+        318,
+        423,
+        96
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.0,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        374,
+        365,
+        441,
+        166,
+        472,
+        135,
+        323,
+        413,
+        363,
+        331,
+        167,
+        301,
+        377,
+        379,
+        139,
+        417,
+        475,
+        164
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        360,
+        347,
+        424,
+        142,
+        463,
+        115,
+        311,
+        383,
+        354,
+        319,
+        154,
+        289,
+        363,
+        352,
+        101,
+        344,
+        460,
+        114
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        313,
+        315,
+        370,
+        122,
+        427,
+        93,
+        267,
+        383,
+        322,
+        290,
+        127,
+        254,
+        343,
+        334,
+        75,
+        318,
+        423,
+        96
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

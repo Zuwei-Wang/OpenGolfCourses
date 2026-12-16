@@ -1,0 +1,135 @@
+{
+  "id": "gb-ilford-golf-club-ilford-18-holes",
+  "name": "Ilford (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    2,
+    14,
+    10,
+    6,
+    8,
+    18,
+    4,
+    17,
+    7,
+    15,
+    5,
+    1,
+    11,
+    3,
+    9,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        124,
+        384,
+        251,
+        461,
+        156,
+        314,
+        119,
+        462,
+        245,
+        148,
+        316,
+        211,
+        445,
+        327,
+        191,
+        504,
+        342
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.7,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        241,
+        106,
+        354,
+        244,
+        399,
+        128,
+        285,
+        105,
+        372,
+        233,
+        134,
+        293,
+        171,
+        413,
+        314,
+        177,
+        437,
+        256
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.1,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

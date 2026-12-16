@@ -1,0 +1,108 @@
+{
+  "id": "gb-yarrow-valley-golf-club-yarrow-valley-golf-course",
+  "name": "Yarrow Valley Golf Course",
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        141,
+        285,
+        153,
+        154,
+        160,
+        143,
+        175,
+        180,
+        160
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.0,
+          "slopeRating": 90
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        124,
+        250,
+        131,
+        144,
+        135,
+        143,
+        168,
+        180,
+        160
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.0,
+          "slopeRating": 86
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        141,
+        285,
+        153,
+        154,
+        160,
+        143,
+        175,
+        180,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.2,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        124,
+        250,
+        131,
+        144,
+        135,
+        143,
+        168,
+        180,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.9,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

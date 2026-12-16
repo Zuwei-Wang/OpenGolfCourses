@@ -1,0 +1,176 @@
+{
+  "id": "gb-minehead-west-somerset-golf-club-main",
+  "name": "Minehead",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    5,
+    7,
+    13,
+    15,
+    3,
+    11,
+    1,
+    18,
+    6,
+    2,
+    10,
+    12,
+    16,
+    4,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        247,
+        378,
+        384,
+        184,
+        467,
+        307,
+        529,
+        378,
+        416,
+        159,
+        490,
+        424,
+        355,
+        151,
+        307,
+        515,
+        329,
+        213
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        235,
+        361,
+        370,
+        161,
+        459,
+        301,
+        511,
+        363,
+        396,
+        130,
+        471,
+        408,
+        344,
+        118,
+        302,
+        499,
+        323,
+        196
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        234,
+        348,
+        365,
+        136,
+        456,
+        257,
+        419,
+        328,
+        385,
+        115,
+        381,
+        416,
+        331,
+        128,
+        297,
+        408,
+        316,
+        188
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

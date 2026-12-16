@@ -1,0 +1,154 @@
+{
+  "id": "gb-orton-meadows-golf-course-main",
+  "name": "Orton Meadows",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    1,
+    7,
+    5,
+    13,
+    15,
+    3,
+    9,
+    18,
+    10,
+    16,
+    2,
+    12,
+    14,
+    6,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        366,
+        119,
+        566,
+        422,
+        404,
+        506,
+        151,
+        432,
+        179,
+        282,
+        308,
+        172,
+        219,
+        286,
+        118,
+        167,
+        352,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        310,
+        119,
+        454,
+        386,
+        389,
+        491,
+        136,
+        416,
+        165,
+        260,
+        283,
+        159,
+        203,
+        248,
+        110,
+        153,
+        325,
+        304
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.4,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 68.5,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        296,
+        119,
+        499,
+        318,
+        378,
+        481,
+        118,
+        393,
+        147,
+        235,
+        276,
+        148,
+        185,
+        221,
+        99,
+        147,
+        321,
+        294
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.3,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

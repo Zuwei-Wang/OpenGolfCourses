@@ -1,0 +1,185 @@
+{
+  "id": "gb-basingstoke-golf-club-basingstoke-dummer-18-holes",
+  "name": "Basingstoke (Dummer) 18 holes",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    16,
+    6,
+    14,
+    8,
+    18,
+    10,
+    2,
+    13,
+    9,
+    1,
+    7,
+    15,
+    3,
+    11,
+    17,
+    5
+  ],
+  "tees": [
+    {
+      "id": "tee-68-blue",
+      "name": "Tee 68 Blue",
+      "yards": [
+        375,
+        412,
+        338,
+        495,
+        167,
+        527,
+        280,
+        191,
+        478,
+        359,
+        208,
+        450,
+        432,
+        370,
+        568,
+        231,
+        510,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "tee-63-white",
+      "name": "Tee 63 White",
+      "yards": [
+        363,
+        403,
+        328,
+        486,
+        138,
+        491,
+        266,
+        155,
+        405,
+        354,
+        189,
+        416,
+        404,
+        359,
+        543,
+        177,
+        497,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "tee-60-yellow",
+      "name": "Tee 60 Yellow",
+      "yards": [
+        353,
+        376,
+        309,
+        479,
+        133,
+        479,
+        242,
+        135,
+        389,
+        317,
+        170,
+        412,
+        399,
+        316,
+        517,
+        172,
+        488,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "tee-55-red",
+      "name": "Tee 55 Red",
+      "yards": [
+        309,
+        369,
+        292,
+        451,
+        112,
+        451,
+        237,
+        115,
+        349,
+        283,
+        137,
+        385,
+        357,
+        281,
+        462,
+        145,
+        435,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

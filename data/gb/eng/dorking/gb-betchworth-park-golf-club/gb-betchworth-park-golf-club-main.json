@@ -1,0 +1,121 @@
+{
+  "id": "gb-betchworth-park-golf-club-main",
+  "name": "Betchworth Park Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        433,
+        170,
+        414,
+        439,
+        385,
+        412,
+        365,
+        201,
+        504,
+        152,
+        357,
+        369,
+        149,
+        405,
+        197,
+        411,
+        436,
+        530
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

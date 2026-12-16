@@ -1,0 +1,149 @@
+{
+  "id": "gb-shropshire-golf-centre-silver-gold",
+  "name": "Silver/Gold",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    14,
+    6,
+    10,
+    12,
+    18,
+    2,
+    4,
+    11,
+    13,
+    17,
+    3,
+    1,
+    15,
+    5,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        382,
+        326,
+        473,
+        390,
+        197,
+        377,
+        148,
+        431,
+        540,
+        353,
+        498,
+        153,
+        420,
+        388,
+        368,
+        390,
+        197,
+        506
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        367,
+        321,
+        458,
+        367,
+        188,
+        350,
+        138,
+        398,
+        523,
+        330,
+        478,
+        131,
+        385,
+        363,
+        342,
+        367,
+        188,
+        477
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        297,
+        376,
+        363,
+        158,
+        333,
+        128,
+        353,
+        460,
+        284,
+        425,
+        112,
+        378,
+        323,
+        314,
+        349,
+        157,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "gb-whittlebury-park-golf-club-royal-whittlewood-grand-prix",
+  "name": "Royal Whittlewood/Grand Prix",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    16,
+    6,
+    14,
+    18,
+    4,
+    12,
+    8,
+    10,
+    5,
+    13,
+    3,
+    1,
+    15,
+    7,
+    9,
+    11,
+    17
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        389,
+        491,
+        427,
+        369,
+        164,
+        437,
+        383,
+        199,
+        538,
+        437,
+        144,
+        453,
+        517,
+        367,
+        410,
+        187,
+        534,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        389,
+        469,
+        427,
+        314,
+        164,
+        437,
+        383,
+        199,
+        538,
+        414,
+        144,
+        453,
+        517,
+        367,
+        410,
+        187,
+        534,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        371,
+        430,
+        400,
+        295,
+        148,
+        410,
+        367,
+        188,
+        510,
+        395,
+        132,
+        432,
+        495,
+        353,
+        381,
+        166,
+        513,
+        300
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        354,
+        405,
+        375,
+        279,
+        121,
+        388,
+        342,
+        151,
+        440,
+        358,
+        110,
+        414,
+        465,
+        324,
+        367,
+        140,
+        496,
+        277
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        354,
+        405,
+        375,
+        279,
+        121,
+        388,
+        342,
+        151,
+        440,
+        358,
+        110,
+        414,
+        465,
+        324,
+        367,
+        140,
+        496,
+        277
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

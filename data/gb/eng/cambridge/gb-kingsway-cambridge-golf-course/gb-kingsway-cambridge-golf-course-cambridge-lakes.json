@@ -1,0 +1,108 @@
+{
+  "id": "gb-kingsway-cambridge-golf-course-cambridge-lakes",
+  "name": "Cambridge Lakes",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        94,
+        106,
+        117,
+        121,
+        126,
+        86,
+        117,
+        98,
+        142
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.1,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        82,
+        75,
+        82,
+        73,
+        109,
+        79,
+        101,
+        96,
+        103
+      ],
+      "ratings": [
+        {
+          "courseRating": 26.0,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        94,
+        106,
+        117,
+        121,
+        126,
+        86,
+        117,
+        98,
+        142
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 25.0,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        82,
+        75,
+        82,
+        73,
+        109,
+        79,
+        101,
+        96,
+        103
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 24.1,
+          "slopeRating": 107
+        }
+      ]
+    }
+  ]
+}

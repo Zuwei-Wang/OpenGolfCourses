@@ -1,0 +1,144 @@
+{
+  "id": "gb-chesfield-downs-golf-country-club-chesfield-downs-18-holes",
+  "name": "Chesfield Downs (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    13,
+    7,
+    3,
+    11,
+    17,
+    5,
+    15,
+    12,
+    2,
+    8,
+    14,
+    16,
+    4,
+    6,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        422,
+        419,
+        167,
+        388,
+        582,
+        343,
+        280,
+        405,
+        143,
+        422,
+        439,
+        191,
+        409,
+        504,
+        419,
+        546,
+        213,
+        358
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        412,
+        413,
+        163,
+        369,
+        541,
+        331,
+        262,
+        398,
+        137,
+        412,
+        432,
+        163,
+        388,
+        484,
+        402,
+        525,
+        180,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        329,
+        372,
+        102,
+        339,
+        504,
+        257,
+        241,
+        303,
+        113,
+        324,
+        402,
+        126,
+        357,
+        435,
+        316,
+        396,
+        153,
+        287
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

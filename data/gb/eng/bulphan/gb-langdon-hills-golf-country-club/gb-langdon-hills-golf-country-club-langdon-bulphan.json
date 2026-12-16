@@ -1,0 +1,148 @@
+{
+  "id": "gb-langdon-hills-golf-country-club-langdon-bulphan",
+  "name": "Langdon/Bulphan",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    14,
+    8,
+    18,
+    12,
+    2,
+    10,
+    6,
+    13,
+    3,
+    11,
+    17,
+    7,
+    1,
+    9,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        369,
+        441,
+        340,
+        407,
+        192,
+        482,
+        380,
+        182,
+        362,
+        511,
+        469,
+        553,
+        317,
+        162,
+        425,
+        510,
+        195,
+        454
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        349,
+        420,
+        333,
+        375,
+        173,
+        469,
+        359,
+        174,
+        325,
+        491,
+        400,
+        495,
+        310,
+        144,
+        394,
+        495,
+        168,
+        396
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "yards": [
+        342,
+        417,
+        319,
+        339,
+        136,
+        431,
+        353,
+        164,
+        297,
+        475,
+        387,
+        475,
+        292,
+        120,
+        341,
+        480,
+        168,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

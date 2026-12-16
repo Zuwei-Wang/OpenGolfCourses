@@ -1,0 +1,52 @@
+{
+  "id": "gb-shipton-golf-course-main",
+  "name": "Shipton Golf Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        249,
+        290,
+        137,
+        318,
+        424,
+        349,
+        122,
+        256,
+        342
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

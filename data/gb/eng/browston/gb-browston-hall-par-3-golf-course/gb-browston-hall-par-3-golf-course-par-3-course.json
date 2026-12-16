@@ -1,0 +1,62 @@
+{
+  "id": "gb-browston-hall-par-3-golf-course-par-3-course",
+  "name": "Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        72,
+        103,
+        120,
+        77,
+        93,
+        65,
+        91,
+        52,
+        98
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.5,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        72,
+        103,
+        120,
+        77,
+        93,
+        65,
+        91,
+        52,
+        98
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.6,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

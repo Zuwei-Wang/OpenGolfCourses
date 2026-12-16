@@ -1,0 +1,108 @@
+{
+  "id": "gb-dalston-hall-holiday-park-golf-club-main",
+  "name": "Dalston Hall Holiday Park & Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    14,
+    16,
+    12,
+    4,
+    18,
+    2,
+    8,
+    6,
+    10,
+    17,
+    13,
+    15,
+    1,
+    7,
+    3,
+    11,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        273,
+        131,
+        337,
+        496,
+        110,
+        354,
+        348,
+        263,
+        211,
+        273,
+        162,
+        333,
+        394,
+        182,
+        368,
+        329,
+        284,
+        184
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.1,
+          "slopeRating": 103
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        273,
+        131,
+        337,
+        496,
+        110,
+        354,
+        348,
+        263,
+        211,
+        273,
+        162,
+        333,
+        394,
+        182,
+        368,
+        329,
+        284,
+        184
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 62.1,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

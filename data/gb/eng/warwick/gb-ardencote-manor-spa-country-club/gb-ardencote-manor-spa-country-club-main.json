@@ -1,0 +1,140 @@
+{
+  "id": "gb-ardencote-manor-spa-country-club-main",
+  "name": "Ardencote Manor Spa & Country Club",
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    10,
+    14,
+    1,
+    5,
+    15,
+    17,
+    13,
+    2,
+    8,
+    16,
+    18,
+    11,
+    7,
+    9,
+    3,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        196,
+        411,
+        322,
+        452,
+        359,
+        135,
+        310,
+        179,
+        138,
+        191,
+        330,
+        174,
+        304,
+        352,
+        345,
+        347,
+        404,
+        268
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        192,
+        382,
+        311,
+        444,
+        351,
+        129,
+        290,
+        166,
+        138,
+        186,
+        325,
+        149,
+        299,
+        331,
+        323,
+        342,
+        383,
+        259
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.6,
+          "slopeRating": 103
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        178,
+        345,
+        239,
+        369,
+        304,
+        92,
+        232,
+        155,
+        104,
+        182,
+        320,
+        136,
+        293,
+        318,
+        312,
+        336,
+        341,
+        216
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 102
+        }
+      ]
+    }
+  ]
+}

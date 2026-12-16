@@ -1,0 +1,174 @@
+{
+  "id": "gb-naunton-downs-golf-club-naunton-downs-18-holes-golf-sherpa-card",
+  "name": "Naunton Downs (18 holes, Golf Sherpa card)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    11,
+    13,
+    17,
+    15,
+    9,
+    5,
+    1,
+    6,
+    10,
+    16,
+    2,
+    14,
+    4,
+    12,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        399,
+        365,
+        143,
+        244,
+        150,
+        526,
+        412,
+        452,
+        496,
+        186,
+        366,
+        530,
+        155,
+        385,
+        326,
+        300,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

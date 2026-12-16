@@ -1,0 +1,72 @@
+{
+  "id": "gb-golfbug-wast-hills-golf-centre-wast-hills-par-3",
+  "name": "Wast Hills Par 3",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    7,
+    6,
+    9,
+    8,
+    5,
+    3,
+    1,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        98,
+        67,
+        82,
+        62,
+        74,
+        80,
+        85,
+        102,
+        98
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        98,
+        67,
+        82,
+        62,
+        74,
+        80,
+        85,
+        102,
+        98
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

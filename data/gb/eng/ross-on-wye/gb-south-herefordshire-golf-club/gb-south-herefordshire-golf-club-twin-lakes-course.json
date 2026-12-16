@@ -1,0 +1,139 @@
+{
+  "id": "gb-south-herefordshire-golf-club-twin-lakes-course",
+  "name": "Twin Lakes Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    5,
+    13,
+    1,
+    9,
+    11,
+    3,
+    15,
+    2,
+    4,
+    18,
+    16,
+    14,
+    6,
+    8,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        572,
+        201,
+        376,
+        459,
+        347,
+        167,
+        431,
+        372,
+        543,
+        403,
+        318,
+        346,
+        178,
+        382,
+        551,
+        206,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        292,
+        548,
+        194,
+        368,
+        393,
+        335,
+        162,
+        423,
+        328,
+        531,
+        389,
+        313,
+        340,
+        170,
+        335,
+        515,
+        199,
+        369
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        246,
+        458,
+        160,
+        356,
+        386,
+        320,
+        154,
+        362,
+        271,
+        470,
+        336,
+        303,
+        331,
+        161,
+        249,
+        423,
+        188,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

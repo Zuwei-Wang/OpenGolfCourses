@@ -1,0 +1,191 @@
+{
+  "id": "gb-north-middlesex-golf-club-main",
+  "name": "North Middlesex",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    6,
+    17,
+    11,
+    8,
+    4,
+    1,
+    12,
+    13,
+    9,
+    5,
+    3,
+    16,
+    2,
+    14,
+    18,
+    10,
+    7
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        317,
+        348,
+        159,
+        319,
+        210,
+        514,
+        515,
+        362,
+        153,
+        323,
+        369,
+        402,
+        284,
+        406,
+        320,
+        139,
+        327,
+        224
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        310,
+        348,
+        155,
+        316,
+        208,
+        475,
+        502,
+        347,
+        148,
+        305,
+        367,
+        395,
+        282,
+        360,
+        300,
+        126,
+        311,
+        198
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3
+      ],
+      "yards": [
+        302,
+        338,
+        155,
+        306,
+        167,
+        467,
+        448,
+        332,
+        139,
+        302,
+        331,
+        390,
+        267,
+        355,
+        271,
+        122,
+        271,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

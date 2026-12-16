@@ -1,0 +1,62 @@
+{
+  "id": "gb-tee-time-golf-centre-main",
+  "name": "Tee Time Golf Centre",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        154,
+        120,
+        136,
+        106,
+        138,
+        117,
+        104,
+        125,
+        110
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.1,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        154,
+        120,
+        136,
+        106,
+        138,
+        117,
+        104,
+        125,
+        110
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.2,
+          "slopeRating": 94
+        }
+      ]
+    }
+  ]
+}

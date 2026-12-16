@@ -1,0 +1,166 @@
+{
+  "id": "gb-caldy-golf-club-main",
+  "name": "Caldy",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    5,
+    15,
+    7,
+    1,
+    11,
+    17,
+    3,
+    12,
+    6,
+    2,
+    18,
+    10,
+    14,
+    4,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        181,
+        409,
+        342,
+        544,
+        413,
+        541,
+        154,
+        430,
+        188,
+        520,
+        437,
+        352,
+        400,
+        345,
+        411,
+        156,
+        503
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        318,
+        128,
+        287,
+        282,
+        366,
+        334,
+        429,
+        105,
+        336,
+        156,
+        454,
+        381,
+        293,
+        324,
+        294,
+        354,
+        124,
+        360
+      ],
+      "ratings": []
+    }
+  ]
+}

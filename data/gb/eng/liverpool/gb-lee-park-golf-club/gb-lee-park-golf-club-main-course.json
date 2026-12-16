@@ -1,0 +1,226 @@
+{
+  "id": "gb-lee-park-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    15,
+    1,
+    3,
+    11,
+    7,
+    13,
+    5,
+    18,
+    6,
+    12,
+    16,
+    4,
+    2,
+    10,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        376,
+        137,
+        479,
+        394,
+        201,
+        546,
+        359,
+        162,
+        338,
+        126,
+        373,
+        336,
+        137,
+        463,
+        431,
+        483,
+        317,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        357,
+        130,
+        465,
+        370,
+        187,
+        519,
+        339,
+        154,
+        330,
+        114,
+        351,
+        316,
+        129,
+        410,
+        424,
+        476,
+        300,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        346,
+        125,
+        453,
+        348,
+        170,
+        474,
+        322,
+        149,
+        319,
+        101,
+        334,
+        280,
+        124,
+        395,
+        417,
+        470,
+        290,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "blue-long",
+      "name": "Blue Long",
+      "color": "blue",
+      "yards": [
+        336,
+        107,
+        398,
+        361,
+        161,
+        410,
+        323,
+        162,
+        320,
+        101,
+        344,
+        304,
+        119,
+        393,
+        417,
+        423,
+        274,
+        224
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue-short",
+      "name": "Blue Short",
+      "color": "blue",
+      "yards": [
+        336,
+        107,
+        398,
+        361,
+        161,
+        410,
+        323,
+        162,
+        139,
+        95,
+        344,
+        304,
+        119,
+        393,
+        417,
+        423,
+        133,
+        224
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.4,
+          "slopeRating": 102
+        },
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "gb-woodside-golf-club-woodside-18-holes",
+  "name": "Woodside (18 holes)",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    9,
+    11,
+    13,
+    5,
+    15,
+    3,
+    1,
+    4,
+    14,
+    12,
+    8,
+    18,
+    10,
+    16,
+    6,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        465,
+        143,
+        366,
+        297,
+        207,
+        367,
+        248,
+        396,
+        395,
+        385,
+        219,
+        351,
+        323,
+        268,
+        333,
+        178,
+        355,
+        489
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        456,
+        143,
+        361,
+        290,
+        199,
+        356,
+        245,
+        388,
+        391,
+        373,
+        210,
+        349,
+        316,
+        261,
+        329,
+        167,
+        352,
+        471
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        456,
+        143,
+        361,
+        290,
+        199,
+        356,
+        245,
+        388,
+        391,
+        373,
+        210,
+        349,
+        316,
+        261,
+        329,
+        167,
+        352,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        448,
+        139,
+        351,
+        252,
+        191,
+        314,
+        237,
+        349,
+        386,
+        364,
+        202,
+        308,
+        280,
+        241,
+        324,
+        157,
+        349,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

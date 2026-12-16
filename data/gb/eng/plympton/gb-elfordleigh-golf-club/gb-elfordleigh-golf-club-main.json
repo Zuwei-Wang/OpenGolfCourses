@@ -1,0 +1,149 @@
+{
+  "id": "gb-elfordleigh-golf-club-main",
+  "name": "Elfordleigh",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    11,
+    3,
+    13,
+    17,
+    5,
+    1,
+    9,
+    18,
+    2,
+    14,
+    6,
+    12,
+    16,
+    4,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        134,
+        399,
+        463,
+        278,
+        162,
+        354,
+        431,
+        388,
+        136,
+        199,
+        157,
+        484,
+        496,
+        136,
+        358,
+        382,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        376,
+        127,
+        391,
+        455,
+        274,
+        150,
+        353,
+        410,
+        371,
+        122,
+        177,
+        159,
+        457,
+        479,
+        131,
+        346,
+        376,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        365,
+        107,
+        354,
+        420,
+        246,
+        144,
+        305,
+        360,
+        318,
+        104,
+        171,
+        141,
+        405,
+        464,
+        122,
+        341,
+        331,
+        311
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

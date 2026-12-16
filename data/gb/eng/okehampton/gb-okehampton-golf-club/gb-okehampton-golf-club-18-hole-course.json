@@ -1,0 +1,109 @@
+{
+  "id": "gb-okehampton-golf-club-18-hole-course",
+  "name": "18-hole course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    16,
+    9,
+    4,
+    11,
+    2,
+    13,
+    17,
+    5,
+    12,
+    1,
+    18,
+    14,
+    8,
+    15,
+    6,
+    10,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        352,
+        289,
+        316,
+        171,
+        369,
+        386,
+        133,
+        277,
+        348,
+        512,
+        402,
+        94,
+        278,
+        171,
+        128,
+        317,
+        355,
+        396
+      ],
+      "ratings": [
+        {
+          "courseRating": 67,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

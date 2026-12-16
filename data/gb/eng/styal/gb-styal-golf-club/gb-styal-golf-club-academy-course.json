@@ -1,0 +1,62 @@
+{
+  "id": "gb-styal-golf-club-academy-course",
+  "name": "Academy Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        156,
+        111,
+        168,
+        146,
+        139,
+        124,
+        120,
+        136,
+        103
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        156,
+        111,
+        168,
+        146,
+        139,
+        124,
+        120,
+        136,
+        103
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

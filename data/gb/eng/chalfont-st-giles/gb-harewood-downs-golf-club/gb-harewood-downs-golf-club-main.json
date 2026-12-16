@@ -1,0 +1,130 @@
+{
+  "id": "gb-harewood-downs-golf-club-main",
+  "name": "Harewood Downs",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    17,
+    13,
+    3,
+    7,
+    1,
+    11,
+    9,
+    14,
+    4,
+    6,
+    10,
+    8,
+    16,
+    2,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        338,
+        514,
+        147,
+        314,
+        409,
+        367,
+        465,
+        201,
+        405,
+        383,
+        419,
+        200,
+        459,
+        387,
+        133,
+        410,
+        118,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

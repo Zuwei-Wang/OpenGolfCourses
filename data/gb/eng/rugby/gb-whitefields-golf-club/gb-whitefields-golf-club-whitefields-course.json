@@ -1,0 +1,142 @@
+{
+  "id": "gb-whitefields-golf-club-whitefields-course",
+  "name": "Whitefields Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    17,
+    15,
+    11,
+    3,
+    1,
+    13,
+    7,
+    10,
+    12,
+    6,
+    2,
+    16,
+    18,
+    4,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        349,
+        318,
+        359,
+        194,
+        448,
+        450,
+        476,
+        399,
+        188,
+        351,
+        329,
+        435,
+        483,
+        257,
+        184,
+        324,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        355,
+        339,
+        282,
+        334,
+        175,
+        439,
+        440,
+        460,
+        359,
+        182,
+        340,
+        325,
+        386,
+        465,
+        243,
+        174,
+        309,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        284,
+        334,
+        277,
+        273,
+        154,
+        390,
+        397,
+        427,
+        284,
+        179,
+        335,
+        322,
+        366,
+        455,
+        227,
+        163,
+        232,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "gb-marple-golf-club-marple-18-holes",
+  "name": "Marple (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    12,
+    2,
+    14,
+    18,
+    10,
+    8,
+    16,
+    6,
+    15,
+    11,
+    3,
+    5,
+    13,
+    7,
+    1,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        443,
+        159,
+        415,
+        310,
+        258,
+        151,
+        340,
+        270,
+        345,
+        256,
+        192,
+        371,
+        421,
+        304,
+        235,
+        399,
+        167,
+        520
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        440,
+        151,
+        340,
+        307,
+        253,
+        131,
+        334,
+        266,
+        337,
+        253,
+        187,
+        369,
+        410,
+        296,
+        227,
+        392,
+        161,
+        512
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        434,
+        145,
+        410,
+        303,
+        247,
+        126,
+        328,
+        261,
+        329,
+        247,
+        182,
+        366,
+        399,
+        289,
+        219,
+        306,
+        157,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

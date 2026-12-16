@@ -1,0 +1,170 @@
+{
+  "id": "gb-sandbach-golf-club-sandbach-golf-course",
+  "name": "Sandbach Golf Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    15,
+    3,
+    1,
+    7,
+    17,
+    9,
+    13,
+    6,
+    18,
+    16,
+    4,
+    2,
+    8,
+    12,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        163,
+        301,
+        421,
+        447,
+        320,
+        151,
+        300,
+        305,
+        390,
+        145,
+        297,
+        421,
+        438,
+        320,
+        189,
+        295,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        382,
+        152,
+        293,
+        413,
+        427,
+        309,
+        146,
+        295,
+        289,
+        385,
+        137,
+        289,
+        413,
+        416,
+        309,
+        176,
+        291,
+        301
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "ladies-red",
+      "name": "Ladies Red",
+      "yards": [
+        351,
+        143,
+        275,
+        370,
+        408,
+        292,
+        144,
+        264,
+        291,
+        351,
+        131,
+        275,
+        370,
+        408,
+        292,
+        128,
+        264,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "mens-red",
+      "name": "Mens Red",
+      "yards": [
+        351,
+        143,
+        275,
+        370,
+        408,
+        292,
+        144,
+        264,
+        291,
+        351,
+        131,
+        275,
+        370,
+        408,
+        292,
+        128,
+        264,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.5,
+          "slopeRating": 110
+        }
+      ]
+    }
+  ]
+}

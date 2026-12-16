@@ -1,0 +1,250 @@
+{
+  "id": "gb-lowes-park-golf-club-main",
+  "name": "Lowes Park",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        329,
+        270,
+        524,
+        442,
+        431,
+        130,
+        178,
+        312,
+        346,
+        392,
+        286,
+        517,
+        441,
+        431,
+        136,
+        190,
+        312
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow-men-s",
+      "name": "Yellow (men's)",
+      "color": "yellow",
+      "yards": [
+        339,
+        319,
+        260,
+        512,
+        426,
+        421,
+        138,
+        168,
+        308,
+        339,
+        382,
+        276,
+        512,
+        426,
+        421,
+        124,
+        180,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow-women-s",
+      "name": "Yellow (women's)",
+      "color": "yellow",
+      "yards": [
+        339,
+        319,
+        260,
+        512,
+        426,
+        421,
+        138,
+        168,
+        308,
+        339,
+        382,
+        276,
+        512,
+        426,
+        421,
+        124,
+        180,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue-men-s",
+      "name": "Blue (men's)",
+      "color": "blue",
+      "yards": [
+        328,
+        312,
+        236,
+        494,
+        408,
+        414,
+        137,
+        151,
+        288,
+        325,
+        373,
+        249,
+        494,
+        408,
+        414,
+        106,
+        170,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "blue-women-s",
+      "name": "Blue (women's)",
+      "color": "blue",
+      "yards": [
+        328,
+        312,
+        236,
+        494,
+        408,
+        414,
+        137,
+        151,
+        288,
+        325,
+        373,
+        249,
+        494,
+        408,
+        414,
+        106,
+        170,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red-men-s",
+      "name": "Red (men's)",
+      "color": "red",
+      "yards": [
+        300,
+        268,
+        231,
+        504,
+        420,
+        393,
+        127,
+        145,
+        255,
+        300,
+        329,
+        255,
+        504,
+        413,
+        393,
+        114,
+        161,
+        255
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red-women-s",
+      "name": "Red (women's)",
+      "color": "red",
+      "yards": [
+        300,
+        268,
+        231,
+        504,
+        420,
+        393,
+        127,
+        145,
+        255,
+        300,
+        329,
+        255,
+        504,
+        413,
+        393,
+        114,
+        161,
+        255
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

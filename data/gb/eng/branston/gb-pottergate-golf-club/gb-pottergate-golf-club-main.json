@@ -1,0 +1,205 @@
+{
+  "id": "gb-pottergate-golf-club-main",
+  "name": "Pottergate Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    9,
+    3,
+    7,
+    5,
+    1,
+    17,
+    15,
+    14,
+    12,
+    10,
+    4,
+    8,
+    6,
+    2,
+    18,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        283,
+        295,
+        166,
+        518,
+        326,
+        199,
+        413,
+        158,
+        254,
+        283,
+        295,
+        166,
+        518,
+        326,
+        199,
+        413,
+        158,
+        254
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        276,
+        269,
+        151,
+        481,
+        310,
+        191,
+        399,
+        148,
+        243,
+        276,
+        269,
+        151,
+        481,
+        310,
+        191,
+        399,
+        148,
+        243
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        247,
+        240,
+        138,
+        450,
+        277,
+        148,
+        350,
+        134,
+        234,
+        247,
+        240,
+        138,
+        450,
+        277,
+        148,
+        350,
+        134,
+        234
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.8,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        276,
+        269,
+        151,
+        481,
+        310,
+        191,
+        399,
+        148,
+        243,
+        276,
+        269,
+        151,
+        481,
+        310,
+        191,
+        399,
+        148,
+        243
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        247,
+        240,
+        138,
+        450,
+        277,
+        148,
+        350,
+        134,
+        234,
+        247,
+        240,
+        138,
+        450,
+        277,
+        148,
+        350,
+        134,
+        234
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.4,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

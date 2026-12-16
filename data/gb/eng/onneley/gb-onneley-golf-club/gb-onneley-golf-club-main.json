@@ -1,0 +1,135 @@
+{
+  "id": "gb-onneley-golf-club-main",
+  "name": "Onneley Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    13,
+    7,
+    3,
+    9,
+    17,
+    1,
+    11,
+    14,
+    2,
+    12,
+    18,
+    4,
+    10,
+    16,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        298,
+        466,
+        163,
+        350,
+        365,
+        318,
+        124,
+        469,
+        331,
+        151,
+        366,
+        321,
+        302,
+        338,
+        157,
+        299,
+        442,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

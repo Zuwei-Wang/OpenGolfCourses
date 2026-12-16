@@ -1,0 +1,255 @@
+{
+  "id": "gb-rushden-golf-club-rushden-course",
+  "name": "Rushden Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    4,
+    16,
+    8,
+    10,
+    2,
+    6,
+    18,
+    17,
+    3,
+    7,
+    13,
+    9,
+    1,
+    11,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        335,
+        380,
+        381,
+        171,
+        428,
+        468,
+        414,
+        398,
+        112,
+        481,
+        441,
+        219,
+        372,
+        425,
+        564,
+        373,
+        355,
+        143
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        330,
+        365,
+        362,
+        161,
+        424,
+        440,
+        393,
+        383,
+        112,
+        446,
+        387,
+        196,
+        362,
+        406,
+        531,
+        363,
+        339,
+        137
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        355,
+        371,
+        140,
+        355,
+        386,
+        328,
+        307,
+        104,
+        435,
+        347,
+        191,
+        352,
+        365,
+        432,
+        348,
+        325,
+        131
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red-men",
+      "name": "Red_Men",
+      "color": "red",
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "yards": [
+        325,
+        355,
+        371,
+        140,
+        355,
+        386,
+        328,
+        307,
+        104,
+        435,
+        347,
+        191,
+        352,
+        365,
+        432,
+        348,
+        325,
+        131
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "green-winter-men",
+      "name": "Green_Winter_Men",
+      "color": "green",
+      "yards": [
+        302,
+        301,
+        345,
+        129,
+        345,
+        412,
+        375,
+        360,
+        105,
+        435,
+        345,
+        188,
+        322,
+        385,
+        531,
+        303,
+        322,
+        129
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "green-winter-ladies",
+      "name": "Green_Winter_Ladies",
+      "color": "green",
+      "yards": [
+        302,
+        301,
+        345,
+        129,
+        345,
+        386,
+        328,
+        307,
+        105,
+        435,
+        345,
+        188,
+        322,
+        385,
+        432,
+        303,
+        322,
+        129
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

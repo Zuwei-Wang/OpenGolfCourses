@@ -1,0 +1,145 @@
+{
+  "id": "gb-atherstone-golf-club-atherstone-18-holes",
+  "name": "Atherstone (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    18,
+    8,
+    16,
+    4,
+    14,
+    12,
+    10,
+    6,
+    9,
+    13,
+    1,
+    15,
+    3,
+    7,
+    17,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        310,
+        127,
+        267,
+        253,
+        498,
+        155,
+        319,
+        442,
+        339,
+        223,
+        344,
+        450,
+        523,
+        346,
+        541,
+        140,
+        417,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        302,
+        117,
+        257,
+        247,
+        458,
+        148,
+        313,
+        425,
+        331,
+        212,
+        326,
+        440,
+        517,
+        337,
+        533,
+        121,
+        412,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        283,
+        101,
+        243,
+        243,
+        398,
+        147,
+        246,
+        406,
+        322,
+        149,
+        297,
+        362,
+        418,
+        267,
+        413,
+        103,
+        406,
+        275
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "gb-welwyn-garden-city-golf-club-welwyn-garden-city-18-holes",
+  "name": "Welwyn Garden City (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    17,
+    13,
+    11,
+    5,
+    9,
+    15,
+    1,
+    14,
+    4,
+    8,
+    18,
+    10,
+    6,
+    16,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        466,
+        378,
+        132,
+        341,
+        187,
+        525,
+        361,
+        315,
+        441,
+        490,
+        366,
+        187,
+        280,
+        202,
+        336,
+        305,
+        600,
+        188
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        452,
+        369,
+        125,
+        332,
+        174,
+        486,
+        351,
+        305,
+        431,
+        480,
+        357,
+        177,
+        268,
+        184,
+        328,
+        305,
+        562,
+        168
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        425,
+        358,
+        116,
+        311,
+        163,
+        466,
+        341,
+        296,
+        418,
+        462,
+        309,
+        164,
+        250,
+        141,
+        314,
+        305,
+        540,
+        148
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

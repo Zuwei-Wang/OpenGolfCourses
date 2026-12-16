@@ -1,0 +1,172 @@
+{
+  "id": "gb-downshire-golf-complex-main",
+  "name": "Downshire Golf Complex",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    18,
+    2,
+    6,
+    4,
+    8,
+    16,
+    10,
+    9,
+    3,
+    7,
+    13,
+    17,
+    5,
+    1,
+    15,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        358,
+        521,
+        127,
+        428,
+        357,
+        396,
+        166,
+        347,
+        500,
+        535,
+        462,
+        328,
+        318,
+        137,
+        363,
+        385,
+        157,
+        486
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        344,
+        500,
+        113,
+        358,
+        338,
+        381,
+        133,
+        317,
+        474,
+        507,
+        398,
+        320,
+        306,
+        124,
+        354,
+        370,
+        144,
+        458
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        344,
+        500,
+        113,
+        358,
+        338,
+        381,
+        133,
+        317,
+        474,
+        507,
+        398,
+        320,
+        306,
+        124,
+        354,
+        370,
+        144,
+        458
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        325,
+        479,
+        100,
+        332,
+        307,
+        355,
+        118,
+        297,
+        456,
+        420,
+        437,
+        302,
+        279,
+        115,
+        342,
+        352,
+        127,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

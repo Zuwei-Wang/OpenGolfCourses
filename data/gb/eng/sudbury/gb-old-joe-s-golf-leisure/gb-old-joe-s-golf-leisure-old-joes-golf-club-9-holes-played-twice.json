@@ -1,0 +1,108 @@
+{
+  "id": "gb-old-joe-s-golf-leisure-old-joes-golf-club-9-holes-played-twice",
+  "name": "Old Joes Golf Club (9 holes played twice)",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    13,
+    17,
+    15,
+    7,
+    9,
+    1,
+    5,
+    4,
+    12,
+    14,
+    18,
+    16,
+    8,
+    10,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        74,
+        77,
+        194,
+        96,
+        84,
+        79,
+        189,
+        108,
+        279,
+        74,
+        77,
+        194,
+        96,
+        84,
+        79,
+        189,
+        108,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 54.6,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        74,
+        77,
+        194,
+        96,
+        84,
+        79,
+        189,
+        108,
+        279,
+        74,
+        77,
+        194,
+        96,
+        84,
+        79,
+        189,
+        108,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 56.8,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "gb-breadsall-priory-golf-club-moorland-course",
+  "name": "Moorland Course",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    16,
+    12,
+    6,
+    18,
+    14,
+    4,
+    8,
+    15,
+    9,
+    5,
+    1,
+    17,
+    3,
+    7,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        179,
+        450,
+        295,
+        341,
+        401,
+        120,
+        293,
+        437,
+        479,
+        313,
+        362,
+        408,
+        438,
+        156,
+        419,
+        471,
+        170,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        172,
+        435,
+        288,
+        329,
+        359,
+        115,
+        282,
+        427,
+        469,
+        297,
+        354,
+        385,
+        429,
+        144,
+        387,
+        461,
+        159,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        166,
+        411,
+        284,
+        325,
+        312,
+        115,
+        251,
+        397,
+        424,
+        290,
+        338,
+        368,
+        404,
+        127,
+        382,
+        449,
+        136,
+        318
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        172,
+        435,
+        288,
+        329,
+        359,
+        115,
+        282,
+        427,
+        469,
+        297,
+        354,
+        385,
+        429,
+        144,
+        387,
+        461,
+        159,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        166,
+        411,
+        284,
+        325,
+        312,
+        115,
+        251,
+        397,
+        424,
+        290,
+        338,
+        368,
+        404,
+        127,
+        382,
+        449,
+        136,
+        318
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

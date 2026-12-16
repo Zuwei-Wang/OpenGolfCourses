@@ -1,0 +1,149 @@
+{
+  "id": "gb-rookwood-golf-course-18-hole-course",
+  "name": "18 Hole Course",
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    10,
+    2,
+    16,
+    8,
+    4,
+    18,
+    14,
+    9,
+    13,
+    1,
+    15,
+    3,
+    11,
+    17,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        488,
+        327,
+        304,
+        509,
+        326,
+        342,
+        381,
+        110,
+        288,
+        369,
+        163,
+        542,
+        168,
+        369,
+        564,
+        163,
+        393,
+        455
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        478,
+        289,
+        294,
+        499,
+        316,
+        336,
+        371,
+        98,
+        257,
+        357,
+        151,
+        527,
+        159,
+        359,
+        536,
+        155,
+        383,
+        443
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        433,
+        256,
+        277,
+        445,
+        295,
+        328,
+        343,
+        87,
+        244,
+        350,
+        120,
+        449,
+        133,
+        347,
+        498,
+        141,
+        317,
+        402
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

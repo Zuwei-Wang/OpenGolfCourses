@@ -1,0 +1,154 @@
+{
+  "id": "gb-oakland-park-golf-club-oakland-park-18-holes",
+  "name": "Oakland Park (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    18,
+    2,
+    14,
+    8,
+    12,
+    16,
+    4,
+    1,
+    13,
+    5,
+    9,
+    17,
+    15,
+    3,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        328,
+        133,
+        506,
+        156,
+        162,
+        301,
+        163,
+        310,
+        387,
+        163,
+        194,
+        332,
+        121,
+        264,
+        440,
+        494,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        362,
+        320,
+        123,
+        491,
+        149,
+        144,
+        293,
+        144,
+        265,
+        377,
+        151,
+        179,
+        299,
+        115,
+        239,
+        419,
+        465,
+        351
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.2,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 68.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        286,
+        118,
+        449,
+        116,
+        101,
+        286,
+        131,
+        250,
+        367,
+        126,
+        160,
+        261,
+        108,
+        230,
+        377,
+        440,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 99
+        },
+        {
+          "group": "women",
+          "courseRating": 66.5,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

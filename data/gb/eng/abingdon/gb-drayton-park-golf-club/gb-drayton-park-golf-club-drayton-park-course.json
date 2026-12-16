@@ -1,0 +1,108 @@
+{
+  "id": "gb-drayton-park-golf-club-drayton-park-course",
+  "name": "Drayton Park Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    13,
+    9,
+    3,
+    1,
+    15,
+    5,
+    7,
+    10,
+    4,
+    12,
+    6,
+    14,
+    2,
+    16,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        159,
+        359,
+        201,
+        529,
+        516,
+        192,
+        525,
+        358,
+        171,
+        419,
+        491,
+        392,
+        150,
+        379,
+        307,
+        189,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

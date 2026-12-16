@@ -1,0 +1,139 @@
+{
+  "id": "gb-bacup-golf-club-bacup-alternate-tees",
+  "name": "Bacup (Alternate Tees)",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    12,
+    5,
+    7,
+    1,
+    4,
+    9,
+    18,
+    16,
+    14,
+    15,
+    6,
+    8,
+    2,
+    3,
+    10,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        280,
+        183,
+        354,
+        487,
+        389,
+        391,
+        425,
+        361,
+        140,
+        280,
+        183,
+        354,
+        487,
+        389,
+        395,
+        412,
+        361,
+        147
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

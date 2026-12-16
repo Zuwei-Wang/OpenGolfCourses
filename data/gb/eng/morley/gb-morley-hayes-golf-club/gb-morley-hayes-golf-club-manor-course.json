@@ -1,0 +1,170 @@
+{
+  "id": "gb-morley-hayes-golf-club-manor-course",
+  "name": "Manor Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    9,
+    3,
+    5,
+    15,
+    17,
+    11,
+    13,
+    12,
+    2,
+    6,
+    8,
+    14,
+    16,
+    18,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        379,
+        443,
+        481,
+        438,
+        365,
+        170,
+        363,
+        331,
+        316,
+        405,
+        452,
+        230,
+        549,
+        415,
+        374,
+        196,
+        544,
+        440
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.8,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

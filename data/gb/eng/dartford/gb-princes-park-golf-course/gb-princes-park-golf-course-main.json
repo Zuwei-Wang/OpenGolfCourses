@@ -1,0 +1,62 @@
+{
+  "id": "gb-princes-park-golf-course-main",
+  "name": "Princes Park",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        87,
+        121,
+        89,
+        136,
+        119,
+        131,
+        138,
+        80,
+        94
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        87,
+        121,
+        89,
+        136,
+        119,
+        131,
+        138,
+        80,
+        94
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

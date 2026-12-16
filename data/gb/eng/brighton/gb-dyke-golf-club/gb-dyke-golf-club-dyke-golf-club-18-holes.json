@@ -1,0 +1,208 @@
+{
+  "id": "gb-dyke-golf-club-dyke-golf-club-18-holes",
+  "name": "Dyke Golf Club (18 holes)",
+  "pars": [
+    5,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    18,
+    14,
+    6,
+    10,
+    2,
+    8,
+    12,
+    4,
+    7,
+    15,
+    3,
+    9,
+    13,
+    5,
+    1,
+    11,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        506,
+        510,
+        341,
+        517,
+        192,
+        447,
+        337,
+        157,
+        406,
+        415,
+        539,
+        372,
+        405,
+        159,
+        365,
+        457,
+        208,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        492,
+        493,
+        320,
+        497,
+        180,
+        437,
+        323,
+        138,
+        389,
+        397,
+        519,
+        361,
+        370,
+        150,
+        345,
+        443,
+        192,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        456,
+        481,
+        296,
+        457,
+        177,
+        416,
+        306,
+        134,
+        366,
+        378,
+        518,
+        339,
+        338,
+        135,
+        321,
+        427,
+        177,
+        287
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        452,
+        460,
+        294,
+        376,
+        112,
+        304,
+        280,
+        132,
+        366,
+        377,
+        354,
+        337,
+        290,
+        134,
+        325,
+        367,
+        160,
+        263
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

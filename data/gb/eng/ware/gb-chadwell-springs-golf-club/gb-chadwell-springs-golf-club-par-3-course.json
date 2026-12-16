@@ -1,0 +1,63 @@
+{
+  "id": "gb-chadwell-springs-golf-club-par-3-course",
+  "name": "Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        160,
+        97,
+        105,
+        133,
+        171,
+        167,
+        124,
+        138,
+        136
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        151,
+        87,
+        95,
+        123,
+        161,
+        158,
+        118,
+        124,
+        128
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

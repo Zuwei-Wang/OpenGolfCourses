@@ -1,0 +1,203 @@
+{
+  "id": "gb-castle-royle-golf-club-castle-royle-championship-course",
+  "name": "Castle Royle Championship Course",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    18,
+    16,
+    6,
+    14,
+    2,
+    10,
+    12,
+    11,
+    3,
+    17,
+    7,
+    5,
+    13,
+    1,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        425,
+        408,
+        318,
+        488,
+        382,
+        184,
+        392,
+        516,
+        197,
+        399,
+        436,
+        179,
+        501,
+        437,
+        522,
+        446,
+        176,
+        422
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        398,
+        348,
+        292,
+        480,
+        350,
+        155,
+        355,
+        493,
+        177,
+        377,
+        407,
+        167,
+        480,
+        405,
+        500,
+        411,
+        155,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        365,
+        312,
+        255,
+        418,
+        319,
+        131,
+        301,
+        441,
+        139,
+        344,
+        359,
+        133,
+        432,
+        361,
+        427,
+        364,
+        116,
+        359
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        398,
+        348,
+        292,
+        480,
+        350,
+        155,
+        355,
+        493,
+        177,
+        377,
+        407,
+        167,
+        480,
+        405,
+        500,
+        411,
+        155,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        365,
+        312,
+        255,
+        418,
+        319,
+        131,
+        301,
+        441,
+        139,
+        344,
+        359,
+        133,
+        432,
+        361,
+        427,
+        364,
+        116,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

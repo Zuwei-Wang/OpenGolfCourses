@@ -1,0 +1,140 @@
+{
+  "id": "gb-whittaker-golf-club-whittaker-golf-course",
+  "name": "Whittaker Golf Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    3,
+    17,
+    15,
+    5,
+    13,
+    7,
+    11,
+    10,
+    16,
+    14,
+    8,
+    18,
+    6,
+    4,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        315,
+        259,
+        480,
+        168,
+        150,
+        490,
+        428,
+        354,
+        177,
+        330,
+        251,
+        496,
+        184,
+        136,
+        486,
+        420,
+        342,
+        200
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        298,
+        247,
+        451,
+        150,
+        145,
+        485,
+        420,
+        333,
+        176,
+        315,
+        247,
+        480,
+        179,
+        133,
+        480,
+        410,
+        333,
+        193
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        298,
+        241,
+        388,
+        146,
+        133,
+        409,
+        398,
+        327,
+        176,
+        298,
+        241,
+        451,
+        146,
+        133,
+        409,
+        311,
+        327,
+        176
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

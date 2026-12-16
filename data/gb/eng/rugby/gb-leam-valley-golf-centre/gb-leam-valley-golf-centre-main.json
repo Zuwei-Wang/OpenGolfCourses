@@ -1,0 +1,62 @@
+{
+  "id": "gb-leam-valley-golf-centre-main",
+  "name": "Leam Valley",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        145,
+        85,
+        101,
+        117,
+        68,
+        82,
+        58,
+        127,
+        72
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        145,
+        85,
+        101,
+        117,
+        68,
+        82,
+        58,
+        127,
+        72
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

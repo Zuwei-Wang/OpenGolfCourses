@@ -1,0 +1,123 @@
+{
+  "id": "gb-radnor-golf-and-leisure-radnor-course",
+  "name": "Radnor Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    18,
+    5,
+    16,
+    9,
+    3,
+    7,
+    13,
+    1,
+    11,
+    15,
+    2,
+    17,
+    4,
+    10,
+    8,
+    14,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        122,
+        140,
+        81,
+        144,
+        185,
+        214,
+        113,
+        183,
+        102,
+        147,
+        159,
+        78,
+        144,
+        213,
+        210,
+        118,
+        152,
+        96
+      ],
+      "ratings": [
+        {
+          "courseRating": 55.4,
+          "slopeRating": 86
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "pars": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "gb-trent-lock-golf-and-country-club-canal-side-course",
+  "name": "Canal Side Course",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        481,
+        195,
+        296,
+        119,
+        280,
+        464,
+        372,
+        345,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 34.8,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        476,
+        185,
+        290,
+        116,
+        274,
+        461,
+        365,
+        343,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 33.0,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        455,
+        172,
+        277,
+        109,
+        268,
+        409,
+        352,
+        335,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.5,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "gb-formby-hall-golf-club-woodhey-dunes",
+  "name": "Woodhey Dunes",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        176,
+        123,
+        171,
+        182,
+        170,
+        151,
+        150,
+        142,
+        130
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.0,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        161,
+        102,
+        159,
+        169,
+        160,
+        141,
+        128,
+        120,
+        106
+      ],
+      "ratings": [
+        {
+          "courseRating": 26.1,
+          "slopeRating": 86
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        140,
+        70,
+        139,
+        139,
+        126,
+        120,
+        119,
+        119,
+        87
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.3,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "gb-mottram-hall-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    8,
+    12,
+    6,
+    2,
+    16,
+    14,
+    4,
+    10,
+    7,
+    17,
+    5,
+    1,
+    9,
+    15,
+    11,
+    3,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        502,
+        381,
+        176,
+        394,
+        430,
+        364,
+        209,
+        395,
+        506,
+        561,
+        220,
+        422,
+        470,
+        377,
+        368,
+        229,
+        463,
+        539
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        485,
+        364,
+        158,
+        377,
+        414,
+        347,
+        190,
+        376,
+        490,
+        545,
+        193,
+        405,
+        453,
+        361,
+        343,
+        209,
+        445,
+        520
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        451,
+        313,
+        135,
+        344,
+        388,
+        304,
+        161,
+        347,
+        430,
+        525,
+        165,
+        381,
+        380,
+        320,
+        317,
+        151,
+        345,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        451,
+        313,
+        135,
+        344,
+        388,
+        304,
+        161,
+        347,
+        430,
+        525,
+        165,
+        381,
+        380,
+        320,
+        317,
+        151,
+        345,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.9,
+          "slopeRating": 139
+        }
+      ]
+    }
+  ]
+}

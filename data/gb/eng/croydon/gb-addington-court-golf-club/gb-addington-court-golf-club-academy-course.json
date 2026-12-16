@@ -1,0 +1,62 @@
+{
+  "id": "gb-addington-court-golf-club-academy-course",
+  "name": "Academy Course",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        107,
+        262,
+        125,
+        242,
+        121,
+        352,
+        133,
+        297,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.5,
+          "slopeRating": 95
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        107,
+        262,
+        125,
+        242,
+        121,
+        352,
+        133,
+        297,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 31.8,
+          "slopeRating": 99
+        }
+      ]
+    }
+  ]
+}

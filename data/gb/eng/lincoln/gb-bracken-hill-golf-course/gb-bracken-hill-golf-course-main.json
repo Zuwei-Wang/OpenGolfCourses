@@ -1,0 +1,62 @@
+{
+  "id": "gb-bracken-hill-golf-course-main",
+  "name": "Bracken Hill Golf Course",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        185,
+        360,
+        385,
+        165,
+        378,
+        165,
+        320,
+        409,
+        220
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.7,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        185,
+        360,
+        385,
+        165,
+        378,
+        165,
+        320,
+        409,
+        220
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.1,
+          "slopeRating": 107
+        }
+      ]
+    }
+  ]
+}

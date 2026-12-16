@@ -1,0 +1,165 @@
+{
+  "id": "gb-brinkworth-golf-club-brinkworth-course",
+  "name": "Brinkworth Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    13,
+    15,
+    7,
+    11,
+    9,
+    17,
+    3,
+    8,
+    12,
+    10,
+    4,
+    2,
+    16,
+    6,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white-golf-sherpa-card",
+      "name": "White (Golf Sherpa card)",
+      "color": "white",
+      "yards": [
+        520,
+        422,
+        281,
+        305,
+        517,
+        182,
+        360,
+        144,
+        384,
+        369,
+        186,
+        289,
+        425,
+        415,
+        204,
+        582,
+        149,
+        227
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white-golfshake",
+      "name": "White (Golfshake)",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "gb-shortlands-golf-club-front-tees-holes-1-9",
+  "name": "Front tees (holes 1-9)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white-front",
+      "name": "White - Front",
+      "color": "white",
+      "yards": [
+        457,
+        140,
+        381,
+        135,
+        472,
+        158,
+        191,
+        475,
+        229
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.9,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow-front",
+      "name": "Yellow - Front",
+      "color": "yellow",
+      "yards": [
+        443,
+        133,
+        373,
+        116,
+        460,
+        146,
+        183,
+        467,
+        222
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.5,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

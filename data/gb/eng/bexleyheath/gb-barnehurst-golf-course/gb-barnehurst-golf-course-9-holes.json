@@ -1,0 +1,114 @@
+{
+  "id": "gb-barnehurst-golf-course-9-holes",
+  "name": "9 holes",
+  "pars": [
+    3,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    2,
+    8,
+    7,
+    6,
+    5,
+    3,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.5,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.6,
+          "slopeRating": 100
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        156,
+        401,
+        128,
+        112,
+        209,
+        216,
+        254,
+        371,
+        211
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.8,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

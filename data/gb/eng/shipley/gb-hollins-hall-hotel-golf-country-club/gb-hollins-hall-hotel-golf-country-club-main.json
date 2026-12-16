@@ -1,0 +1,174 @@
+{
+  "id": "gb-hollins-hall-hotel-golf-country-club-main",
+  "name": "Hollins Hall",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    5,
+    11,
+    3,
+    7,
+    17,
+    15,
+    1,
+    10,
+    4,
+    18,
+    16,
+    8,
+    14,
+    2,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        324,
+        375,
+        550,
+        196,
+        422,
+        420,
+        530,
+        182,
+        472,
+        510,
+        451,
+        362,
+        195,
+        359,
+        157,
+        397,
+        346,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        303,
+        364,
+        530,
+        179,
+        409,
+        404,
+        510,
+        161,
+        462,
+        482,
+        428,
+        342,
+        178,
+        351,
+        126,
+        379,
+        330,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        273,
+        341,
+        496,
+        156,
+        377,
+        383,
+        503,
+        154,
+        433,
+        459,
+        406,
+        324,
+        160,
+        325,
+        129,
+        348,
+        324,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        251,
+        306,
+        479,
+        136,
+        348,
+        347,
+        476,
+        129,
+        394,
+        431,
+        387,
+        283,
+        140,
+        306,
+        113,
+        311,
+        291,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

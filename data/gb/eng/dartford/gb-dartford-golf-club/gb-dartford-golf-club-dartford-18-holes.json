@@ -1,0 +1,187 @@
+{
+  "id": "gb-dartford-golf-club-dartford-18-holes",
+  "name": "Dartford (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    1,
+    7,
+    17,
+    3,
+    15,
+    9,
+    8,
+    18,
+    10,
+    2,
+    14,
+    4,
+    6,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        202,
+        365,
+        374,
+        422,
+        394,
+        117,
+        431,
+        487,
+        212,
+        282,
+        141,
+        487,
+        427,
+        362,
+        370,
+        245,
+        321,
+        270
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        185,
+        353,
+        362,
+        410,
+        382,
+        117,
+        419,
+        468,
+        200,
+        270,
+        141,
+        475,
+        412,
+        348,
+        354,
+        245,
+        307,
+        270
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        182,
+        347,
+        344,
+        386,
+        372,
+        117,
+        393,
+        463,
+        193,
+        258,
+        108,
+        463,
+        399,
+        347,
+        342,
+        230,
+        292,
+        252
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        172,
+        340,
+        331,
+        354,
+        362,
+        106,
+        381,
+        425,
+        190,
+        248,
+        126,
+        441,
+        425,
+        320,
+        340,
+        233,
+        281,
+        258
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

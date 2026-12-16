@@ -1,0 +1,203 @@
+{
+  "id": "gb-ruddington-grange-golf-club-par-72",
+  "name": "Par 72",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    14,
+    4,
+    12,
+    8,
+    2,
+    18,
+    16,
+    17,
+    3,
+    15,
+    1,
+    5,
+    13,
+    9,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        344,
+        555,
+        192,
+        375,
+        295,
+        525,
+        400,
+        175,
+        275,
+        480,
+        547,
+        179,
+        448,
+        419,
+        205,
+        392,
+        381,
+        328
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        336,
+        522,
+        180,
+        356,
+        290,
+        507,
+        385,
+        152,
+        265,
+        475,
+        534,
+        172,
+        421,
+        400,
+        185,
+        359,
+        347,
+        303
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        303,
+        455,
+        186,
+        311,
+        285,
+        414,
+        313,
+        131,
+        259,
+        419,
+        421,
+        164,
+        341,
+        290,
+        154,
+        257,
+        305,
+        251
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        336,
+        522,
+        180,
+        356,
+        290,
+        507,
+        385,
+        152,
+        265,
+        475,
+        534,
+        172,
+        421,
+        400,
+        185,
+        359,
+        347,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        303,
+        455,
+        186,
+        311,
+        285,
+        414,
+        313,
+        131,
+        259,
+        419,
+        421,
+        164,
+        341,
+        290,
+        154,
+        257,
+        305,
+        251
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

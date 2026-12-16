@@ -1,0 +1,184 @@
+{
+  "id": "gb-stover-golf-club-stover-course",
+  "name": "Stover Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    3,
+    13,
+    11,
+    1,
+    17,
+    9,
+    5,
+    14,
+    4,
+    8,
+    18,
+    16,
+    10,
+    2,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        550,
+        307,
+        401,
+        148,
+        526,
+        396,
+        130,
+        513,
+        306,
+        325,
+        366,
+        339,
+        159,
+        502,
+        192,
+        407,
+        385,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        540,
+        292,
+        401,
+        141,
+        518,
+        389,
+        126,
+        502,
+        304,
+        319,
+        362,
+        334,
+        159,
+        489,
+        192,
+        379,
+        385,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        533,
+        252,
+        377,
+        141,
+        498,
+        363,
+        115,
+        464,
+        288,
+        319,
+        362,
+        325,
+        138,
+        483,
+        174,
+        352,
+        360,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        496,
+        227,
+        353,
+        124,
+        412,
+        362,
+        110,
+        459,
+        285,
+        314,
+        352,
+        317,
+        129,
+        446,
+        166,
+        327,
+        351,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "gb-horne-park-golf-club-main-course-18-holes",
+  "name": "Main Course (18 holes)",
+  "pars": [
+    4,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    5,
+    11,
+    1,
+    17,
+    13,
+    7,
+    9,
+    16,
+    2,
+    8,
+    10,
+    4,
+    18,
+    12,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        297,
+        468,
+        486,
+        191,
+        394,
+        143,
+        316,
+        195,
+        314,
+        297,
+        435,
+        486,
+        223,
+        394,
+        143,
+        316,
+        172,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        278,
+        458,
+        465,
+        151,
+        351,
+        109,
+        281,
+        168,
+        280,
+        259,
+        416,
+        449,
+        150,
+        352,
+        122,
+        283,
+        154,
+        259
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.3,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        272,
+        435,
+        449,
+        161,
+        343,
+        100,
+        274,
+        163,
+        259,
+        259,
+        404,
+        440,
+        150,
+        352,
+        122,
+        283,
+        154,
+        246
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.5,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "black-ladies",
+      "name": "Black Ladies",
+      "color": "black",
+      "yards": [
+        297,
+        468,
+        486,
+        191,
+        394,
+        143,
+        316,
+        195,
+        314,
+        297,
+        435,
+        486,
+        223,
+        394,
+        143,
+        316,
+        172,
+        314
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        278,
+        458,
+        465,
+        151,
+        351,
+        109,
+        281,
+        168,
+        280,
+        259,
+        416,
+        449,
+        150,
+        352,
+        122,
+        283,
+        154,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        272,
+        435,
+        449,
+        161,
+        343,
+        100,
+        274,
+        163,
+        259,
+        259,
+        404,
+        440,
+        150,
+        352,
+        122,
+        283,
+        154,
+        246
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.4,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

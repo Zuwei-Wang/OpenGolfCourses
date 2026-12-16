@@ -1,0 +1,108 @@
+{
+  "id": "gb-distington-golf-course-driving-range-main",
+  "name": "Distington",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        125,
+        350,
+        340,
+        260,
+        160,
+        285,
+        320,
+        95,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.3,
+          "slopeRating": 99
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        90,
+        260,
+        250,
+        260,
+        160,
+        255,
+        270,
+        95,
+        260
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.5,
+          "slopeRating": 97
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        125,
+        350,
+        340,
+        260,
+        160,
+        285,
+        320,
+        95,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.5,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        90,
+        260,
+        250,
+        260,
+        160,
+        255,
+        270,
+        95,
+        260
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 30.7,
+          "slopeRating": 100
+        }
+      ]
+    }
+  ]
+}

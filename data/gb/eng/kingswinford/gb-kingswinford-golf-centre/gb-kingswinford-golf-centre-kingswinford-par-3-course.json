@@ -1,0 +1,61 @@
+{
+  "id": "gb-kingswinford-golf-centre-kingswinford-par-3-course",
+  "name": "Kingswinford Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "eagle",
+      "name": "Eagle",
+      "yards": [
+        133,
+        114,
+        129,
+        104,
+        107,
+        106,
+        171,
+        142,
+        118
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "birdie-ladies",
+      "name": "Birdie Ladies",
+      "yards": [
+        106,
+        88,
+        101,
+        85,
+        76,
+        91,
+        117,
+        104,
+        96
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.0,
+          "slopeRating": 88
+        }
+      ]
+    }
+  ]
+}

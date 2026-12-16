@@ -1,0 +1,152 @@
+{
+  "id": "gb-cottesmore-hotel-golf-country-club-griffin-course",
+  "name": "Griffin Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    7,
+    1,
+    17,
+    3,
+    15,
+    5,
+    11,
+    10,
+    4,
+    14,
+    2,
+    16,
+    6,
+    18,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        483,
+        426,
+        188,
+        433,
+        296,
+        394,
+        162,
+        408,
+        280,
+        427,
+        398,
+        216,
+        380,
+        468,
+        540,
+        300,
+        170,
+        475
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        465,
+        319,
+        177,
+        422,
+        264,
+        377,
+        149,
+        394,
+        273,
+        399,
+        355,
+        209,
+        341,
+        450,
+        532,
+        287,
+        153,
+        467
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        425,
+        312,
+        162,
+        338,
+        248,
+        326,
+        138,
+        337,
+        265,
+        394,
+        328,
+        221,
+        327,
+        445,
+        496,
+        240,
+        116,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

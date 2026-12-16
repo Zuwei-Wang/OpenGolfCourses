@@ -1,0 +1,62 @@
+{
+  "id": "gb-hobbs-cross-golf-centre-valley",
+  "name": "Valley",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        144,
+        129,
+        109,
+        188,
+        149,
+        150,
+        113,
+        132,
+        109
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.1,
+          "slopeRating": 88
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        144,
+        129,
+        109,
+        188,
+        149,
+        150,
+        113,
+        132,
+        109
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.4,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "gb-bigshots-golf-northwick-park-northwick-park-golf-course",
+  "name": "Northwick Park Golf Course",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        201,
+        338,
+        196,
+        366,
+        160,
+        114,
+        147,
+        131,
+        151
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.1,
+          "slopeRating": 95
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        158,
+        317,
+        152,
+        336,
+        155,
+        109,
+        139,
+        123,
+        146
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.0,
+          "slopeRating": 93
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        95,
+        294,
+        125,
+        314,
+        150,
+        103,
+        112,
+        102,
+        140
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.5,
+          "slopeRating": 97
+        }
+      ]
+    }
+  ]
+}

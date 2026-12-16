@@ -1,0 +1,203 @@
+{
+  "id": "gb-leominster-golf-club-leominster-18-holes",
+  "name": "Leominster (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    2,
+    18,
+    16,
+    12,
+    6,
+    4,
+    10,
+    1,
+    7,
+    9,
+    3,
+    17,
+    15,
+    5,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        311,
+        367,
+        437,
+        477,
+        261,
+        196,
+        343,
+        385,
+        385,
+        470,
+        202,
+        476,
+        384,
+        141,
+        358,
+        370,
+        150,
+        313
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "silver-w",
+      "name": "Silver (W)",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.1,
+          "slopeRating": 107
+        }
+      ]
+    }
+  ]
+}

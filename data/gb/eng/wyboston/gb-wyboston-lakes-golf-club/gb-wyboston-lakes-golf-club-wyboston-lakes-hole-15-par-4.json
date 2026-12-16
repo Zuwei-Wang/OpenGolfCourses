@@ -1,0 +1,171 @@
+{
+  "id": "gb-wyboston-lakes-golf-club-wyboston-lakes-hole-15-par-4",
+  "name": "Wyboston Lakes (Hole 15 Par 4)",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    14,
+    2,
+    18,
+    10,
+    16,
+    4,
+    12,
+    5,
+    3,
+    9,
+    17,
+    1,
+    15,
+    13,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        484,
+        359,
+        134,
+        402,
+        144,
+        303,
+        169,
+        366,
+        336,
+        431,
+        429,
+        354,
+        155,
+        413,
+        333,
+        189,
+        538,
+        346
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        469,
+        345,
+        119,
+        387,
+        137,
+        273,
+        160,
+        350,
+        321,
+        417,
+        415,
+        334,
+        131,
+        387,
+        333,
+        178,
+        528,
+        326
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        456,
+        325,
+        107,
+        363,
+        132,
+        269,
+        156,
+        343,
+        321,
+        402,
+        418,
+        319,
+        143,
+        409,
+        333,
+        168,
+        513,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.4,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

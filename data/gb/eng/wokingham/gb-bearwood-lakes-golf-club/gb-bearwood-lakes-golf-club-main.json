@@ -1,0 +1,264 @@
+{
+  "id": "gb-bearwood-lakes-golf-club-main",
+  "name": "Bearwood Lakes",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    5,
+    3,
+    13,
+    9,
+    1,
+    17,
+    15,
+    6,
+    14,
+    16,
+    4,
+    10,
+    2,
+    12,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        412,
+        527,
+        205,
+        400,
+        527,
+        385,
+        472,
+        304,
+        184,
+        427,
+        520,
+        206,
+        377,
+        176,
+        434,
+        556,
+        331,
+        432
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        362,
+        503,
+        188,
+        377,
+        498,
+        355,
+        416,
+        297,
+        166,
+        407,
+        496,
+        191,
+        355,
+        166,
+        427,
+        527,
+        324,
+        409
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        348,
+        490,
+        188,
+        359,
+        490,
+        348,
+        408,
+        291,
+        141,
+        393,
+        482,
+        170,
+        334,
+        157,
+        419,
+        516,
+        317,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "blue-l",
+      "name": "Blue L",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        330,
+        417,
+        167,
+        343,
+        440,
+        306,
+        357,
+        249,
+        128,
+        347,
+        404,
+        129,
+        289,
+        125,
+        371,
+        453,
+        270,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

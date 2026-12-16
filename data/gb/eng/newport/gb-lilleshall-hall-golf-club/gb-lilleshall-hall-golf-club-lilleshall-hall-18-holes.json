@@ -1,0 +1,197 @@
+{
+  "id": "gb-lilleshall-hall-golf-club-lilleshall-hall-18-holes",
+  "name": "Lilleshall Hall (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        312,
+        519,
+        359,
+        384,
+        411,
+        159,
+        309,
+        205,
+        407,
+        529,
+        418,
+        228,
+        380,
+        320,
+        399,
+        171,
+        319,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        305,
+        510,
+        359,
+        384,
+        411,
+        150,
+        309,
+        198,
+        401,
+        523,
+        408,
+        220,
+        370,
+        311,
+        374,
+        156,
+        312,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        296,
+        505,
+        349,
+        376,
+        399,
+        141,
+        301,
+        189,
+        396,
+        519,
+        393,
+        208,
+        360,
+        292,
+        367,
+        146,
+        291,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        296,
+        505,
+        349,
+        376,
+        399,
+        141,
+        301,
+        189,
+        396,
+        519,
+        393,
+        208,
+        360,
+        292,
+        367,
+        146,
+        291,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        288,
+        403,
+        318,
+        316,
+        381,
+        136,
+        297,
+        183,
+        400,
+        446,
+        407,
+        166,
+        326,
+        291,
+        364,
+        134,
+        291,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

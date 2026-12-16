@@ -1,0 +1,72 @@
+{
+  "id": "gb-brickhampton-court-golf-complex-glevum-course-main",
+  "name": "Glevum Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    8,
+    3,
+    4,
+    6,
+    5,
+    9,
+    1,
+    2
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        120,
+        80,
+        170,
+        156,
+        304,
+        276,
+        82,
+        361,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 30.0,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        120,
+        80,
+        170,
+        156,
+        304,
+        276,
+        82,
+        361,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 31.1,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

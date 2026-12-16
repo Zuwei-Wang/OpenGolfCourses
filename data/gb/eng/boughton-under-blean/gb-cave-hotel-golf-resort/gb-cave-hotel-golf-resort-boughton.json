@@ -1,0 +1,139 @@
+{
+  "id": "gb-cave-hotel-golf-resort-boughton",
+  "name": "Boughton",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    15,
+    1,
+    17,
+    7,
+    13,
+    3,
+    9,
+    12,
+    4,
+    18,
+    8,
+    2,
+    14,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        328,
+        428,
+        229,
+        621,
+        306,
+        320,
+        369,
+        488,
+        222,
+        338,
+        337,
+        144,
+        434,
+        408,
+        352,
+        153,
+        528,
+        586
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

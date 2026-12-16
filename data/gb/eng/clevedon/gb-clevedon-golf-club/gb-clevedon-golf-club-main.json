@@ -1,0 +1,344 @@
+{
+  "id": "gb-clevedon-golf-club-main",
+  "name": "Clevedon",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    16,
+    2,
+    12,
+    6,
+    14,
+    10,
+    18,
+    11,
+    3,
+    17,
+    13,
+    15,
+    1,
+    7,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        450,
+        475,
+        169,
+        571,
+        188,
+        373,
+        271,
+        354,
+        319,
+        335,
+        416,
+        482,
+        297,
+        173,
+        435,
+        404,
+        394,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        435,
+        467,
+        154,
+        563,
+        179,
+        368,
+        266,
+        338,
+        311,
+        329,
+        406,
+        461,
+        280,
+        153,
+        402,
+        392,
+        388,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        435,
+        450,
+        142,
+        553,
+        155,
+        364,
+        266,
+        338,
+        310,
+        317,
+        396,
+        440,
+        256,
+        149,
+        392,
+        385,
+        367,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-green-winter-m-gold",
+      "name": "Red/Green Winter (M) Gold",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red-yellow-comp-m-bronze",
+      "name": "Red/Yellow Comp (M) Bronze",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        433,
+        339,
+        147,
+        465,
+        122,
+        328,
+        224,
+        310,
+        304,
+        319,
+        335,
+        440,
+        264,
+        150,
+        384,
+        380,
+        378,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red-winter-m-orange",
+      "name": "Red Winter (M) Orange",
+      "color": "red",
+      "yards": [
+        433,
+        339,
+        142,
+        465,
+        122,
+        328,
+        224,
+        310,
+        304,
+        317,
+        335,
+        440,
+        256,
+        149,
+        384,
+        380,
+        367,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        208,
+        198,
+        141,
+        215,
+        113,
+        171,
+        119,
+        136,
+        163,
+        151,
+        186,
+        197,
+        129,
+        149,
+        186,
+        201,
+        183,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 56.9,
+          "slopeRating": 86
+        },
+        {
+          "group": "women",
+          "courseRating": 59.6,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "red-winter-f-orange",
+      "name": "Red Winter (F) Orange",
+      "color": "red",
+      "yards": [
+        433,
+        339,
+        142,
+        465,
+        122,
+        328,
+        224,
+        310,
+        304,
+        317,
+        335,
+        440,
+        256,
+        149,
+        384,
+        380,
+        367,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

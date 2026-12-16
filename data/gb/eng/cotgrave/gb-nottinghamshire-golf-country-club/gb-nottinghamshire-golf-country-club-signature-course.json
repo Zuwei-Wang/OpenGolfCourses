@@ -1,0 +1,235 @@
+{
+  "id": "gb-nottinghamshire-golf-country-club-signature-course",
+  "name": "Signature Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    16,
+    4,
+    2,
+    18,
+    8,
+    14,
+    6,
+    11,
+    1,
+    7,
+    3,
+    9,
+    17,
+    15,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        484,
+        180,
+        360,
+        400,
+        160,
+        375,
+        488,
+        377,
+        136,
+        521,
+        313,
+        425,
+        340,
+        332,
+        180,
+        175,
+        463
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        302,
+        474,
+        161,
+        358,
+        396,
+        149,
+        339,
+        483,
+        366,
+        127,
+        514,
+        303,
+        417,
+        329,
+        323,
+        170,
+        151,
+        453
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        291,
+        437,
+        131,
+        337,
+        289,
+        138,
+        284,
+        409,
+        339,
+        92,
+        480,
+        275,
+        368,
+        291,
+        293,
+        106,
+        146,
+        401
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        323,
+        484,
+        180,
+        360,
+        400,
+        160,
+        375,
+        488,
+        377,
+        136,
+        521,
+        313,
+        425,
+        340,
+        332,
+        180,
+        175,
+        463
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        302,
+        474,
+        161,
+        358,
+        396,
+        149,
+        339,
+        483,
+        366,
+        127,
+        514,
+        303,
+        417,
+        329,
+        323,
+        170,
+        151,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        291,
+        437,
+        131,
+        337,
+        289,
+        138,
+        284,
+        409,
+        339,
+        92,
+        480,
+        275,
+        368,
+        291,
+        293,
+        106,
+        146,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

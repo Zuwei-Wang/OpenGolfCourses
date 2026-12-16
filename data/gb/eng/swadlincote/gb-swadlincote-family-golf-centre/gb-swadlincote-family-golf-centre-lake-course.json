@@ -1,0 +1,85 @@
+{
+  "id": "gb-swadlincote-family-golf-centre-lake-course",
+  "name": "Lake Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        366,
+        340,
+        432,
+        120,
+        402,
+        135,
+        270,
+        131,
+        280
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.6,
+          "slopeRating": 97
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        342,
+        314,
+        391,
+        120,
+        363,
+        110,
+        254,
+        126,
+        235
+      ],
+      "ratings": [
+        {
+          "courseRating": 31.3,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        319,
+        263,
+        381,
+        118,
+        354,
+        99,
+        244,
+        124,
+        230
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.0,
+          "slopeRating": 95
+        }
+      ]
+    }
+  ]
+}

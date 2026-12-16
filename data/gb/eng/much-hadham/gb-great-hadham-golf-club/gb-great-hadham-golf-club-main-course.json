@@ -1,0 +1,174 @@
+{
+  "id": "gb-great-hadham-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    11,
+    17,
+    13,
+    7,
+    15,
+    1,
+    9,
+    16,
+    10,
+    14,
+    4,
+    8,
+    18,
+    2,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        400,
+        555,
+        358,
+        149,
+        491,
+        427,
+        200,
+        408,
+        368,
+        185,
+        186,
+        512,
+        428,
+        354,
+        392,
+        395,
+        162,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        392,
+        537,
+        333,
+        134,
+        473,
+        401,
+        188,
+        398,
+        336,
+        179,
+        168,
+        475,
+        396,
+        333,
+        363,
+        384,
+        148,
+        473
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        383,
+        501,
+        310,
+        114,
+        450,
+        381,
+        147,
+        358,
+        319,
+        170,
+        150,
+        435,
+        349,
+        288,
+        338,
+        356,
+        101,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        383,
+        501,
+        310,
+        114,
+        450,
+        381,
+        147,
+        358,
+        319,
+        170,
+        150,
+        435,
+        349,
+        288,
+        338,
+        356,
+        101,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

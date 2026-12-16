@@ -1,0 +1,202 @@
+{
+  "id": "gb-stamford-golf-club-main",
+  "name": "Stamford Golf Club",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    17,
+    9,
+    5,
+    7,
+    4,
+    1,
+    13,
+    10,
+    8,
+    18,
+    2,
+    14,
+    3,
+    16,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        501,
+        299,
+        267,
+        189,
+        501,
+        176,
+        365,
+        427,
+        291,
+        323,
+        320,
+        276,
+        381,
+        147,
+        371,
+        167,
+        488,
+        212
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-i",
+      "name": "Yellow I",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

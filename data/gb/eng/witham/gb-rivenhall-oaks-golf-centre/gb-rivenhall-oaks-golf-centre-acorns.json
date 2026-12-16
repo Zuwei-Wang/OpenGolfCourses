@@ -1,0 +1,62 @@
+{
+  "id": "gb-rivenhall-oaks-golf-centre-acorns",
+  "name": "Acorns",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        84,
+        159,
+        104,
+        83,
+        95,
+        160,
+        122,
+        61,
+        97
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        84,
+        159,
+        104,
+        83,
+        95,
+        160,
+        122,
+        61,
+        97
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

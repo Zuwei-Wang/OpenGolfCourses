@@ -1,0 +1,172 @@
+{
+  "id": "gb-wisley-golf-club-church-mill",
+  "name": "Church/Mill",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    15,
+    1,
+    7,
+    17,
+    3,
+    13,
+    9,
+    10,
+    4,
+    16,
+    12,
+    2,
+    8,
+    18,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        385,
+        532,
+        160,
+        520,
+        440,
+        392,
+        188,
+        317,
+        422,
+        365,
+        413,
+        439,
+        360,
+        190,
+        520,
+        223,
+        530,
+        433
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        334,
+        474,
+        139,
+        465,
+        381,
+        330,
+        139,
+        277,
+        386,
+        309,
+        347,
+        382,
+        306,
+        154,
+        459,
+        142,
+        472,
+        356
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        334,
+        474,
+        139,
+        465,
+        381,
+        330,
+        139,
+        277,
+        386,
+        309,
+        347,
+        382,
+        306,
+        154,
+        459,
+        142,
+        472,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        324,
+        415,
+        127,
+        424,
+        344,
+        320,
+        121,
+        257,
+        312,
+        290,
+        327,
+        352,
+        285,
+        136,
+        416,
+        141,
+        453,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

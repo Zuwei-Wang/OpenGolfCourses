@@ -1,0 +1,139 @@
+{
+  "id": "gb-royston-golf-club-royston-course",
+  "name": "Royston Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    15,
+    1,
+    11,
+    17,
+    9,
+    7,
+    3,
+    8,
+    4,
+    12,
+    2,
+    10,
+    14,
+    16,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        480,
+        329,
+        371,
+        431,
+        182,
+        146,
+        308,
+        375,
+        537,
+        225,
+        346,
+        241,
+        348,
+        365,
+        346,
+        135,
+        528,
+        353
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

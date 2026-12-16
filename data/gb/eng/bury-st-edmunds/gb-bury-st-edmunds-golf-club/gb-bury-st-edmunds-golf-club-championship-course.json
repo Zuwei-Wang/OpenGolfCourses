@@ -1,0 +1,204 @@
+{
+  "id": "gb-bury-st-edmunds-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    14,
+    2,
+    6,
+    4,
+    10,
+    12,
+    18,
+    9,
+    13,
+    5,
+    17,
+    3,
+    15,
+    1,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        514,
+        153,
+        483,
+        440,
+        380,
+        393,
+        371,
+        365,
+        125,
+        373,
+        372,
+        406,
+        159,
+        506,
+        186,
+        454,
+        453,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "yards": [
+        501,
+        143,
+        478,
+        427,
+        367,
+        381,
+        358,
+        344,
+        116,
+        361,
+        355,
+        384,
+        149,
+        484,
+        175,
+        443,
+        435,
+        499
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        417,
+        128,
+        442,
+        413,
+        292,
+        330,
+        346,
+        311,
+        103,
+        352,
+        346,
+        375,
+        138,
+        457,
+        163,
+        333,
+        421,
+        464
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "light-blue-ladies",
+      "name": "Light Blue Ladies",
+      "yards": [
+        501,
+        143,
+        478,
+        427,
+        367,
+        381,
+        358,
+        344,
+        116,
+        361,
+        355,
+        384,
+        149,
+        484,
+        175,
+        443,
+        435,
+        499
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        417,
+        128,
+        442,
+        413,
+        292,
+        330,
+        346,
+        311,
+        103,
+        352,
+        346,
+        375,
+        138,
+        457,
+        163,
+        333,
+        421,
+        464
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

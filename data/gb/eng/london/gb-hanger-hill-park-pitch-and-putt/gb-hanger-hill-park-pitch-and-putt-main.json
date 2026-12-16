@@ -1,0 +1,62 @@
+{
+  "id": "gb-hanger-hill-park-pitch-and-putt-main",
+  "name": "Hanger Hill Park Pitch and Putt",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        68,
+        154,
+        100,
+        101,
+        121,
+        69,
+        78,
+        106,
+        80
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.2,
+          "slopeRating": 86
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        68,
+        154,
+        100,
+        101,
+        121,
+        69,
+        78,
+        106,
+        80
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.3,
+          "slopeRating": 88
+        }
+      ]
+    }
+  ]
+}

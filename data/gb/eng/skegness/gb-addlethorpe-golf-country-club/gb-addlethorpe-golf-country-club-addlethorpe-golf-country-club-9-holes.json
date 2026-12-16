@@ -1,0 +1,87 @@
+{
+  "id": "gb-addlethorpe-golf-country-club-addlethorpe-golf-country-club-9-holes",
+  "name": "Addlethorpe Golf & Country Club (9 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        447,
+        371,
+        184,
+        526,
+        162,
+        487,
+        429,
+        511,
+        318
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        427,
+        356,
+        168,
+        505,
+        150,
+        487,
+        379,
+        496,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        365,
+        282,
+        122,
+        450,
+        119,
+        404,
+        319,
+        418,
+        247
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

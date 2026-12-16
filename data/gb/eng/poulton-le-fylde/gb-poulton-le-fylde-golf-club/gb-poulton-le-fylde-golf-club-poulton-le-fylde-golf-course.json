@@ -1,0 +1,63 @@
+{
+  "id": "gb-poulton-le-fylde-golf-club-poulton-le-fylde-golf-course",
+  "name": "Poulton-le-Fylde Golf Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        386,
+        306,
+        182,
+        468,
+        117,
+        330,
+        404,
+        544,
+        126
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.3,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        378,
+        293,
+        178,
+        459,
+        109,
+        325,
+        330,
+        533,
+        126
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.6,
+          "slopeRating": 108
+        }
+      ]
+    }
+  ]
+}

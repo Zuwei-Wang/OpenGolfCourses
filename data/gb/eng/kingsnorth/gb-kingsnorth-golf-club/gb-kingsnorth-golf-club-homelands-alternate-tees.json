@@ -1,0 +1,108 @@
+{
+  "id": "gb-kingsnorth-golf-club-homelands-alternate-tees",
+  "name": "Homelands (Alternate Tees)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    17,
+    3,
+    16,
+    7,
+    15,
+    9,
+    1,
+    10,
+    4,
+    14,
+    18,
+    13,
+    8,
+    12,
+    6,
+    2
+  ],
+  "tees": [
+    {
+      "id": "yellow-blue",
+      "name": "Yellow/Blue",
+      "color": "yellow",
+      "yards": [
+        282,
+        380,
+        152,
+        337,
+        137,
+        304,
+        146,
+        298,
+        518,
+        280,
+        363,
+        150,
+        296,
+        135,
+        293,
+        162,
+        313,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.3,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-blue-l",
+      "name": "Red/Blue (L)",
+      "color": "red",
+      "yards": [
+        243,
+        344,
+        136,
+        279,
+        117,
+        278,
+        130,
+        277,
+        500,
+        280,
+        363,
+        150,
+        296,
+        135,
+        293,
+        162,
+        313,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

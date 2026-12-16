@@ -1,0 +1,221 @@
+{
+  "id": "gb-east-berkshire-golf-club-east-berkshire-18-holes",
+  "name": "East Berkshire (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    14,
+    4,
+    10,
+    16,
+    8,
+    2,
+    6,
+    12,
+    1,
+    15,
+    13,
+    5,
+    3,
+    11,
+    17,
+    7,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        298,
+        342,
+        429,
+        367,
+        148,
+        365,
+        408,
+        419,
+        145,
+        437,
+        495,
+        372,
+        213,
+        430,
+        379,
+        164,
+        416,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        289,
+        327,
+        423,
+        357,
+        138,
+        357,
+        400,
+        408,
+        138,
+        426,
+        477,
+        349,
+        203,
+        421,
+        361,
+        160,
+        409,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow-red-composite-m-bronze",
+      "name": "Yellow-Red Composite (M) Bronze",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        269,
+        292,
+        412,
+        312,
+        124,
+        325,
+        337,
+        384,
+        133,
+        388,
+        381,
+        291,
+        174,
+        377,
+        315,
+        145,
+        394,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow-red-composite-m-copper",
+      "name": "Yellow-Red Composite (M) Copper",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "gb-horsham-golf-oaks-course",
+  "name": "Oaks Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    16,
+    6,
+    18,
+    14,
+    2,
+    12,
+    10,
+    15,
+    9,
+    3,
+    17,
+    5,
+    1,
+    13,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        550,
+        344,
+        161,
+        455,
+        260,
+        210,
+        412,
+        177,
+        485,
+        321,
+        393,
+        570,
+        149,
+        485,
+        413,
+        173,
+        301,
+        188
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        515,
+        325,
+        151,
+        437,
+        240,
+        196,
+        376,
+        169,
+        471,
+        296,
+        371,
+        533,
+        139,
+        456,
+        370,
+        163,
+        301,
+        170
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        444,
+        306,
+        134,
+        376,
+        240,
+        176,
+        353,
+        158,
+        454,
+        285,
+        348,
+        513,
+        127,
+        438,
+        347,
+        143,
+        271,
+        157
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        444,
+        270,
+        119,
+        376,
+        230,
+        163,
+        337,
+        149,
+        428,
+        275,
+        338,
+        458,
+        127,
+        408,
+        321,
+        131,
+        280,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        444,
+        270,
+        119,
+        376,
+        230,
+        163,
+        337,
+        149,
+        428,
+        275,
+        338,
+        458,
+        127,
+        408,
+        321,
+        131,
+        280,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        438,
+        259,
+        108,
+        371,
+        202,
+        153,
+        309,
+        134,
+        424,
+        236,
+        323,
+        455,
+        103,
+        399,
+        318,
+        127,
+        274,
+        122
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.1,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "orange-golfshake",
+      "name": "Orange (Golfshake)",
+      "color": "orange",
+      "yards": [
+        438,
+        259,
+        108,
+        371,
+        202,
+        153,
+        309,
+        134,
+        424,
+        236,
+        323,
+        455,
+        103,
+        399,
+        318,
+        127,
+        274,
+        122
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

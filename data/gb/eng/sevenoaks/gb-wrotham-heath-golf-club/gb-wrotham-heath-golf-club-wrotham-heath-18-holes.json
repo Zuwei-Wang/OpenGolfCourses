@@ -1,0 +1,179 @@
+{
+  "id": "gb-wrotham-heath-golf-club-wrotham-heath-18-holes",
+  "name": "Wrotham Heath (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    7,
+    1,
+    15,
+    17,
+    9,
+    5,
+    13,
+    12,
+    4,
+    14,
+    8,
+    10,
+    2,
+    6,
+    18,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        433,
+        360,
+        500,
+        347,
+        173,
+        290,
+        177,
+        388,
+        503,
+        508,
+        388,
+        166,
+        350,
+        187,
+        379,
+        343,
+        130,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        399,
+        350,
+        482,
+        341,
+        164,
+        281,
+        171,
+        309,
+        480,
+        477,
+        372,
+        150,
+        343,
+        164,
+        329,
+        312,
+        129,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        378,
+        320,
+        456,
+        313,
+        148,
+        263,
+        115,
+        292,
+        377,
+        399,
+        356,
+        125,
+        290,
+        142,
+        299,
+        232,
+        115,
+        221
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

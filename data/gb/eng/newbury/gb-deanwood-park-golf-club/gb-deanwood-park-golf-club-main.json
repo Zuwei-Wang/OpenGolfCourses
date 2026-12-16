@@ -1,0 +1,155 @@
+{
+  "id": "gb-deanwood-park-golf-club-main",
+  "name": "Deanwood Park",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        178,
+        257,
+        192,
+        323,
+        133,
+        301,
+        116,
+        224,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.8,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        178,
+        257,
+        192,
+        323,
+        133,
+        301,
+        116,
+        224,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.8,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        169,
+        245,
+        182,
+        318,
+        129,
+        295,
+        107,
+        213,
+        300
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.6,
+          "slopeRating": 96
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        169,
+        245,
+        182,
+        318,
+        129,
+        295,
+        107,
+        213,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 62.6,
+          "slopeRating": 101
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.8,
+          "slopeRating": 95
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.4,
+          "slopeRating": 101
+        }
+      ]
+    }
+  ]
+}

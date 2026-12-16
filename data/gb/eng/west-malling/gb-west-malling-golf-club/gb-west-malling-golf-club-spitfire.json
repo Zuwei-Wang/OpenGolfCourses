@@ -1,0 +1,147 @@
+{
+  "id": "gb-west-malling-golf-club-spitfire",
+  "name": "Spitfire",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    18,
+    2,
+    4,
+    6,
+    16,
+    14,
+    8,
+    3,
+    17,
+    7,
+    5,
+    1,
+    11,
+    13,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        351,
+        110,
+        443,
+        414,
+        444,
+        154,
+        493,
+        208,
+        403,
+        318,
+        531,
+        519,
+        349,
+        377,
+        134,
+        329,
+        183
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        317,
+        319,
+        101,
+        386,
+        340,
+        380,
+        127,
+        434,
+        200,
+        339,
+        252,
+        469,
+        447,
+        307,
+        347,
+        103,
+        272,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        312,
+        100,
+        346,
+        327,
+        380,
+        102,
+        434,
+        186,
+        338,
+        197,
+        404,
+        434,
+        277,
+        347,
+        103,
+        272,
+        156
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

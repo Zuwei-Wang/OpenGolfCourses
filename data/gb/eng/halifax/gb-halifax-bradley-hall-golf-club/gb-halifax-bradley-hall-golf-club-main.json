@@ -1,0 +1,103 @@
+{
+  "id": "gb-halifax-bradley-hall-golf-club-main",
+  "name": "Halifax Bradley Hall",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    4,
+    17,
+    9,
+    5,
+    1,
+    12,
+    13,
+    10,
+    15,
+    18,
+    6,
+    7,
+    2,
+    11,
+    3,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        353,
+        117,
+        327,
+        139,
+        384,
+        443,
+        412,
+        505,
+        195,
+        326,
+        307,
+        363,
+        411,
+        400,
+        390,
+        480,
+        428,
+        158
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

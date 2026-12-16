@@ -1,0 +1,129 @@
+{
+  "id": "gb-ilfracombe-golf-club-main",
+  "name": "Ilfracombe Golf Club",
+  "pars": [
+    5,
+    3,
+    3,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    2,
+    18,
+    14,
+    6,
+    16,
+    8,
+    4,
+    3,
+    13,
+    7,
+    1,
+    11,
+    5,
+    17,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        469,
+        184,
+        201,
+        75,
+        453,
+        204,
+        322,
+        493,
+        399,
+        440,
+        343,
+        365,
+        395,
+        365,
+        391,
+        171,
+        327,
+        198
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

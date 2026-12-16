@@ -1,0 +1,172 @@
+{
+  "id": "gb-bernwood-park-main",
+  "name": "Bernwood Park",
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    15,
+    11,
+    9,
+    17,
+    3,
+    1,
+    7,
+    16,
+    2,
+    18,
+    6,
+    10,
+    14,
+    8,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        167,
+        533,
+        506,
+        175,
+        490,
+        424,
+        458,
+        447,
+        151,
+        537,
+        284,
+        408,
+        232,
+        355,
+        492,
+        341,
+        441
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        326,
+        130,
+        494,
+        488,
+        139,
+        440,
+        412,
+        436,
+        428,
+        144,
+        522,
+        269,
+        373,
+        209,
+        336,
+        469,
+        326,
+        418
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        294,
+        107,
+        412,
+        455,
+        113,
+        430,
+        387,
+        397,
+        371,
+        120,
+        416,
+        258,
+        351,
+        156,
+        291,
+        387,
+        289,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        205,
+        70,
+        308,
+        362,
+        58,
+        255,
+        261,
+        272,
+        291,
+        73,
+        284,
+        174,
+        240,
+        105,
+        220,
+        261,
+        187,
+        278
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

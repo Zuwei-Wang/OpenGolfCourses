@@ -1,0 +1,238 @@
+{
+  "id": "gb-erlestoke-golf-club-main",
+  "name": "Erlestoke",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    1,
+    17,
+    5,
+    11,
+    15,
+    3,
+    9,
+    12,
+    2,
+    8,
+    18,
+    10,
+    16,
+    4,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        373,
+        174,
+        487,
+        147,
+        490,
+        346,
+        166,
+        525,
+        370,
+        315,
+        422,
+        394,
+        472,
+        478,
+        144,
+        374,
+        323,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        359,
+        169,
+        449,
+        136,
+        465,
+        314,
+        158,
+        465,
+        340,
+        297,
+        386,
+        349,
+        437,
+        462,
+        137,
+        356,
+        320,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        351,
+        163,
+        429,
+        127,
+        462,
+        282,
+        143,
+        441,
+        310,
+        280,
+        375,
+        349,
+        369,
+        453,
+        134,
+        325,
+        261,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "black-ladies",
+      "name": "Black Ladies",
+      "color": "black",
+      "yards": [
+        373,
+        174,
+        487,
+        147,
+        490,
+        346,
+        166,
+        525,
+        370,
+        315,
+        422,
+        394,
+        472,
+        478,
+        144,
+        374,
+        323,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.9,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        359,
+        169,
+        449,
+        136,
+        465,
+        314,
+        158,
+        465,
+        340,
+        297,
+        386,
+        349,
+        437,
+        462,
+        137,
+        356,
+        320,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        351,
+        163,
+        429,
+        127,
+        462,
+        282,
+        143,
+        441,
+        310,
+        280,
+        375,
+        349,
+        369,
+        453,
+        134,
+        325,
+        261,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

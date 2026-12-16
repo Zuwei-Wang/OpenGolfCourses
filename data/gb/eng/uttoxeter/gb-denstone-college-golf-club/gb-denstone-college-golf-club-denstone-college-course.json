@@ -1,0 +1,58 @@
+{
+  "id": "gb-denstone-college-golf-club-denstone-college-course",
+  "name": "Denstone College course",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        311,
+        271,
+        212,
+        207,
+        356,
+        109,
+        155,
+        312,
+        267
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        280,
+        241,
+        160,
+        188,
+        300,
+        103,
+        145,
+        274,
+        242
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 31.2,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

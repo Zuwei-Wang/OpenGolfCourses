@@ -1,0 +1,216 @@
+{
+  "id": "gb-cannock-park-golf-club-18-hole-course",
+  "name": "18-hole course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        264,
+        285,
+        308,
+        161,
+        365,
+        194,
+        166,
+        335,
+        340,
+        338,
+        339,
+        265,
+        352,
+        171,
+        342,
+        325,
+        276,
+        132
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "white-w",
+      "name": "White W",
+      "color": "white",
+      "yards": [
+        264,
+        285,
+        308,
+        161,
+        365,
+        194,
+        166,
+        335,
+        340,
+        338,
+        339,
+        265,
+        352,
+        171,
+        342,
+        325,
+        276,
+        132
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        264,
+        285,
+        288,
+        155,
+        361,
+        173,
+        163,
+        290,
+        334,
+        328,
+        335,
+        256,
+        332,
+        163,
+        342,
+        319,
+        179,
+        126
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.0,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "yellow-w",
+      "name": "Yellow W",
+      "color": "yellow",
+      "yards": [
+        264,
+        285,
+        288,
+        155,
+        361,
+        173,
+        163,
+        290,
+        334,
+        328,
+        335,
+        256,
+        332,
+        163,
+        342,
+        319,
+        179,
+        126
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        264,
+        278,
+        277,
+        145,
+        351,
+        136,
+        155,
+        284,
+        326,
+        302,
+        293,
+        230,
+        311,
+        136,
+        331,
+        313,
+        179,
+        117
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.0,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "black-w",
+      "name": "Black W",
+      "color": "black",
+      "yards": [
+        264,
+        278,
+        277,
+        145,
+        351,
+        136,
+        155,
+        284,
+        326,
+        302,
+        293,
+        230,
+        311,
+        136,
+        331,
+        313,
+        179,
+        117
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 110
+        }
+      ]
+    }
+  ]
+}

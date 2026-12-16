@@ -1,0 +1,110 @@
+{
+  "id": "gb-wycombe-heights-golf-centre-short-course-par-3",
+  "name": "Short Course (Par 3)",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    5,
+    15,
+    11,
+    13,
+    17,
+    1,
+    9,
+    6,
+    2,
+    14,
+    18,
+    10,
+    8,
+    4,
+    16,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        144,
+        113,
+        114,
+        97,
+        85,
+        88,
+        73,
+        119,
+        90,
+        125,
+        116,
+        94,
+        73,
+        106,
+        94,
+        103,
+        70,
+        82
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 54.5,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        144,
+        113,
+        114,
+        97,
+        85,
+        88,
+        73,
+        119,
+        90,
+        125,
+        116,
+        94,
+        73,
+        106,
+        94,
+        103,
+        70,
+        82
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 54.8,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

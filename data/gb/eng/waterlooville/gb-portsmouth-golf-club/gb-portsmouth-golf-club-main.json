@@ -1,0 +1,141 @@
+{
+  "id": "gb-portsmouth-golf-club-main",
+  "name": "Portsmouth",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    18,
+    11,
+    17,
+    1,
+    4,
+    13,
+    9,
+    2,
+    10,
+    14,
+    7,
+    15,
+    5,
+    16,
+    8,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        308,
+        372,
+        148,
+        378,
+        168,
+        449,
+        405,
+        329,
+        514,
+        429,
+        183,
+        480,
+        416,
+        162,
+        441,
+        173,
+        309,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        280,
+        354,
+        110,
+        355,
+        159,
+        427,
+        395,
+        319,
+        504,
+        424,
+        173,
+        472,
+        404,
+        154,
+        431,
+        167,
+        300,
+        372
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "gb-woodbury-park-golf-club-oaks-course",
+  "name": "Oaks Course",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    13,
+    7,
+    17,
+    11,
+    9,
+    1,
+    15,
+    18,
+    6,
+    2,
+    12,
+    16,
+    8,
+    10,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        531,
+        568,
+        183,
+        465,
+        174,
+        393,
+        339,
+        436,
+        543,
+        384,
+        451,
+        472,
+        482,
+        527,
+        239,
+        486,
+        375,
+        204
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.1,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        496,
+        568,
+        183,
+        428,
+        150,
+        339,
+        332,
+        436,
+        543,
+        364,
+        451,
+        417,
+        407,
+        467,
+        239,
+        478,
+        368,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        453,
+        549,
+        180,
+        410,
+        145,
+        332,
+        323,
+        428,
+        493,
+        358,
+        451,
+        414,
+        327,
+        463,
+        236,
+        466,
+        361,
+        147
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        442,
+        517,
+        139,
+        403,
+        140,
+        322,
+        302,
+        393,
+        483,
+        347,
+        447,
+        408,
+        318,
+        457,
+        218,
+        458,
+        334,
+        118
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        432,
+        506,
+        122,
+        339,
+        129,
+        275,
+        272,
+        340,
+        426,
+        336,
+        364,
+        385,
+        292,
+        420,
+        207,
+        418,
+        263,
+        111
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        363,
+        455,
+        104,
+        290,
+        87,
+        249,
+        272,
+        340,
+        426,
+        278,
+        364,
+        330,
+        267,
+        349,
+        138,
+        384,
+        263,
+        111
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 144
+        },
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

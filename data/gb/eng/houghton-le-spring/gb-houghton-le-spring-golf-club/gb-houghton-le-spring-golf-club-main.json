@@ -1,0 +1,140 @@
+{
+  "id": "gb-houghton-le-spring-golf-club-main",
+  "name": "Houghton-le-Spring",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    17,
+    3,
+    5,
+    15,
+    1,
+    7,
+    9,
+    8,
+    16,
+    10,
+    4,
+    12,
+    18,
+    14,
+    6,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        289,
+        149,
+        428,
+        388,
+        314,
+        430,
+        218,
+        485,
+        497,
+        271,
+        347,
+        563,
+        335,
+        149,
+        382,
+        347,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        350,
+        281,
+        143,
+        405,
+        379,
+        308,
+        419,
+        209,
+        474,
+        467,
+        265,
+        322,
+        556,
+        322,
+        144,
+        334,
+        299,
+        422
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        323,
+        277,
+        133,
+        343,
+        309,
+        302,
+        283,
+        208,
+        416,
+        426,
+        206,
+        260,
+        458,
+        295,
+        133,
+        327,
+        239,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

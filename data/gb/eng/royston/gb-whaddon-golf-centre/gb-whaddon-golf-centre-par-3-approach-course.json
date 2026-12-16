@@ -1,0 +1,72 @@
+{
+  "id": "gb-whaddon-golf-centre-par-3-approach-course",
+  "name": "Par 3 Approach Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    8,
+    1,
+    3,
+    9,
+    6,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens-yellow",
+      "name": "Mens Yellow",
+      "yards": [
+        90,
+        102,
+        88,
+        112,
+        125,
+        78,
+        88,
+        102,
+        97
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.5,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies-yellow",
+      "name": "Ladies Yellow",
+      "yards": [
+        90,
+        102,
+        88,
+        112,
+        125,
+        78,
+        88,
+        102,
+        97
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.3,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "gb-uxbridge-golf-course-uxbridge-18-hole-composite-12-holes-repeat-of-holes-1-6",
+  "name": "Uxbridge (18-hole composite: 12 holes + repeat of holes 1-6)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    15,
+    9,
+    1,
+    13,
+    3,
+    7,
+    10,
+    6,
+    16,
+    8,
+    14,
+    2,
+    12,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        351,
+        197,
+        317,
+        293,
+        199,
+        466,
+        359,
+        500,
+        400,
+        328,
+        287,
+        399,
+        351,
+        197,
+        317,
+        293,
+        199,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        339,
+        175,
+        306,
+        277,
+        191,
+        453,
+        345,
+        480,
+        385,
+        304,
+        282,
+        394,
+        339,
+        175,
+        306,
+        277,
+        191,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        155,
+        295,
+        257,
+        177,
+        418,
+        359,
+        408,
+        400,
+        309,
+        287,
+        399,
+        303,
+        155,
+        295,
+        257,
+        177,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

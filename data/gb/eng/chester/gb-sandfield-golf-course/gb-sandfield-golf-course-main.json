@@ -1,0 +1,63 @@
+{
+  "id": "gb-sandfield-golf-course-main",
+  "name": "Sandfield Golf Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        325,
+        100,
+        306,
+        105,
+        166,
+        78,
+        395,
+        341,
+        120
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.2,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        325,
+        100,
+        306,
+        105,
+        166,
+        78,
+        395,
+        341,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.1,
+          "slopeRating": 96
+        }
+      ]
+    }
+  ]
+}

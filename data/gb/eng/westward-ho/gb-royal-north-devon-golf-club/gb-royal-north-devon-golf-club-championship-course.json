@@ -1,0 +1,244 @@
+{
+  "id": "gb-royal-north-devon-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    5,
+    11,
+    16,
+    1,
+    9,
+    13,
+    3,
+    10,
+    12,
+    2,
+    8,
+    14,
+    4,
+    17,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        521,
+        447,
+        423,
+        382,
+        163,
+        411,
+        553,
+        194,
+        478,
+        412,
+        395,
+        458,
+        477,
+        207,
+        434,
+        160,
+        555,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        481,
+        424,
+        423,
+        357,
+        138,
+        411,
+        515,
+        180,
+        451,
+        376,
+        368,
+        426,
+        444,
+        207,
+        434,
+        160,
+        555,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        461,
+        418,
+        410,
+        350,
+        138,
+        400,
+        499,
+        156,
+        429,
+        352,
+        363,
+        410,
+        441,
+        181,
+        412,
+        144,
+        545,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        426,
+        383,
+        386,
+        297,
+        127,
+        388,
+        450,
+        127,
+        404,
+        340,
+        328,
+        401,
+        410,
+        165,
+        388,
+        134,
+        516,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        393,
+        402,
+        384,
+        297,
+        120,
+        381,
+        420,
+        126,
+        354,
+        337,
+        328,
+        374,
+        401,
+        146,
+        323,
+        131,
+        433,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        313,
+        303,
+        293,
+        230,
+        103,
+        336,
+        342,
+        126,
+        282,
+        263,
+        280,
+        294,
+        277,
+        136,
+        259,
+        86,
+        390,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.4,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 66.2,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

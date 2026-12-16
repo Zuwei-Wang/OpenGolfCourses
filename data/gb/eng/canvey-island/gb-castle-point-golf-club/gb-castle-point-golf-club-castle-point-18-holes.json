@@ -1,0 +1,144 @@
+{
+  "id": "gb-castle-point-golf-club-castle-point-18-holes",
+  "name": "Castle Point (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    8,
+    2,
+    16,
+    14,
+    6,
+    18,
+    4,
+    15,
+    17,
+    7,
+    1,
+    13,
+    3,
+    11,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        328,
+        473,
+        365,
+        211,
+        467,
+        169,
+        374,
+        145,
+        377,
+        266,
+        153,
+        150,
+        409,
+        316,
+        402,
+        479,
+        168,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        324,
+        468,
+        360,
+        209,
+        464,
+        165,
+        368,
+        139,
+        370,
+        264,
+        144,
+        140,
+        407,
+        307,
+        400,
+        477,
+        163,
+        372
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        460,
+        353,
+        198,
+        456,
+        156,
+        361,
+        133,
+        363,
+        259,
+        140,
+        130,
+        316,
+        253,
+        393,
+        473,
+        155,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

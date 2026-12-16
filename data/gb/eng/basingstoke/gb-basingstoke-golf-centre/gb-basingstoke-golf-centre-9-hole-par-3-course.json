@@ -1,0 +1,62 @@
+{
+  "id": "gb-basingstoke-golf-centre-9-hole-par-3-course",
+  "name": "9-Hole Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        88,
+        105,
+        83,
+        105,
+        94,
+        99,
+        127,
+        99,
+        88
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        88,
+        105,
+        83,
+        105,
+        94,
+        99,
+        127,
+        99,
+        88
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

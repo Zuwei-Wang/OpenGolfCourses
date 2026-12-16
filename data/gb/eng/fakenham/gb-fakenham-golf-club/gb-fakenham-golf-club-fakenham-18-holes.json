@@ -1,0 +1,120 @@
+{
+  "id": "gb-fakenham-golf-club-fakenham-18-holes",
+  "name": "Fakenham (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    16,
+    4,
+    11,
+    1,
+    7,
+    13,
+    5,
+    18,
+    10,
+    17,
+    3,
+    15,
+    2,
+    8,
+    14,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        349,
+        265,
+        371,
+        188,
+        413,
+        376,
+        493,
+        388,
+        250,
+        349,
+        274,
+        352,
+        125,
+        413,
+        381,
+        488,
+        379,
+        162
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        255,
+        318,
+        178,
+        328,
+        357,
+        480,
+        378,
+        252,
+        343,
+        271,
+        361,
+        118,
+        399,
+        336,
+        456,
+        369,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

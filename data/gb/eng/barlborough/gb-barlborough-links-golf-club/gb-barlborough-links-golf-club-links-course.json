@@ -1,0 +1,85 @@
+{
+  "id": "gb-barlborough-links-golf-club-links-course",
+  "name": "Links Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        344,
+        158,
+        427,
+        492,
+        345,
+        144,
+        342,
+        360,
+        420
+      ],
+      "ratings": [
+        {
+          "courseRating": 34.4,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        326,
+        154,
+        404,
+        470,
+        336,
+        138,
+        304,
+        324,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        266,
+        145,
+        369,
+        448,
+        314,
+        130,
+        270,
+        288,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.6,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

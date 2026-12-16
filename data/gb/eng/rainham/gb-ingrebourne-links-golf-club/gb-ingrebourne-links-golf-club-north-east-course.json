@@ -1,0 +1,171 @@
+{
+  "id": "gb-ingrebourne-links-golf-club-north-east-course",
+  "name": "North/East Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    13,
+    3,
+    1,
+    11,
+    7,
+    17,
+    15,
+    10,
+    16,
+    4,
+    6,
+    12,
+    2,
+    8,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        413,
+        408,
+        503,
+        428,
+        459,
+        411,
+        409,
+        168,
+        502,
+        378,
+        186,
+        454,
+        413,
+        192,
+        634,
+        443,
+        140,
+        581
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.3,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        402,
+        390,
+        480,
+        404,
+        431,
+        381,
+        382,
+        154,
+        477,
+        347,
+        168,
+        434,
+        385,
+        166,
+        599,
+        386,
+        120,
+        527
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        391,
+        371,
+        442,
+        384,
+        392,
+        358,
+        365,
+        141,
+        472,
+        321,
+        147,
+        423,
+        367,
+        130,
+        563,
+        329,
+        120,
+        471
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        391,
+        371,
+        442,
+        384,
+        392,
+        358,
+        365,
+        141,
+        472,
+        321,
+        147,
+        423,
+        367,
+        130,
+        563,
+        329,
+        120,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "gb-jcb-golf-and-country-club-jcb-golf-country-club",
+  "name": "JCB Golf & Country Club",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    14,
+    8,
+    12,
+    16,
+    10,
+    2,
+    6,
+    18,
+    5,
+    13,
+    17,
+    7,
+    15,
+    1,
+    11,
+    9,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        424,
+        337,
+        610,
+        409,
+        199,
+        506,
+        470,
+        421,
+        170,
+        632,
+        399,
+        324,
+        627,
+        213,
+        470,
+        380,
+        255,
+        462
+      ],
+      "ratings": [
+        {
+          "courseRating": 77.1,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        403,
+        337,
+        586,
+        398,
+        194,
+        506,
+        443,
+        421,
+        170,
+        607,
+        373,
+        303,
+        606,
+        190,
+        443,
+        369,
+        244,
+        448
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.4,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        368,
+        322,
+        535,
+        385,
+        188,
+        485,
+        418,
+        387,
+        147,
+        563,
+        342,
+        280,
+        596,
+        180,
+        402,
+        355,
+        204,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        291,
+        261,
+        523,
+        309,
+        161,
+        428,
+        347,
+        308,
+        87,
+        515,
+        311,
+        239,
+        572,
+        159,
+        298,
+        315,
+        183,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        291,
+        261,
+        417,
+        309,
+        130,
+        367,
+        324,
+        308,
+        87,
+        515,
+        311,
+        206,
+        443,
+        136,
+        258,
+        315,
+        116,
+        256
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

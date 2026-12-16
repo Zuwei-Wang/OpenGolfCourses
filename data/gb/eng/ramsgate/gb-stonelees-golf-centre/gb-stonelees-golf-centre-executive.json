@@ -1,0 +1,108 @@
+{
+  "id": "gb-stonelees-golf-centre-executive",
+  "name": "Executive",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        87,
+        99,
+        103,
+        167,
+        294,
+        131,
+        113,
+        139,
+        171
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.9,
+          "slopeRating": 90
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        58,
+        62,
+        65,
+        107,
+        207,
+        88,
+        78,
+        99,
+        96
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.8,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        87,
+        99,
+        103,
+        167,
+        294,
+        131,
+        113,
+        139,
+        171
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.0,
+          "slopeRating": 90
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        58,
+        62,
+        65,
+        107,
+        207,
+        88,
+        78,
+        99,
+        96
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

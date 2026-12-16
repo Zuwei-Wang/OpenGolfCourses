@@ -1,0 +1,108 @@
+{
+  "id": "gb-basset-down-golf-club-18-hole-composite-12-hole-course",
+  "name": "18 Hole Composite (12-hole course)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    18,
+    15,
+    7,
+    4,
+    12,
+    9,
+    10,
+    6,
+    13,
+    1,
+    16,
+    14,
+    2,
+    11,
+    17,
+    5,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white-12",
+      "name": "White 12",
+      "color": "white",
+      "yards": [
+        394,
+        133,
+        408,
+        210,
+        519,
+        432,
+        366,
+        328,
+        359,
+        344,
+        409,
+        486,
+        344,
+        409,
+        486,
+        344,
+        409,
+        486
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow-12",
+      "name": "Yellow 12",
+      "color": "yellow",
+      "yards": [
+        374,
+        120,
+        379,
+        189,
+        481,
+        401,
+        342,
+        316,
+        337,
+        337,
+        400,
+        477,
+        337,
+        400,
+        477,
+        337,
+        400,
+        477
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "gb-broughton-heath-golf-club-18-hole-par-3-course",
+  "name": "18-hole par-3 course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    15,
+    5,
+    3,
+    1,
+    11,
+    17,
+    7,
+    2,
+    18,
+    4,
+    6,
+    10,
+    12,
+    14,
+    8,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        176,
+        164,
+        156,
+        193,
+        225,
+        216,
+        168,
+        121,
+        164,
+        210,
+        115,
+        200,
+        202,
+        167,
+        150,
+        140,
+        174,
+        184
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 57.2,
+          "slopeRating": 86
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        170,
+        161,
+        150,
+        188,
+        215,
+        194,
+        155,
+        120,
+        155,
+        170,
+        114,
+        190,
+        193,
+        153,
+        144,
+        123,
+        170,
+        160
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 55.9,
+          "slopeRating": 81
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        174,
+        162,
+        154,
+        191,
+        223,
+        202,
+        166,
+        121,
+        162,
+        181,
+        115,
+        198,
+        199,
+        157,
+        148,
+        140,
+        174,
+        168
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 59.5,
+          "slopeRating": 91
+        }
+      ]
+    }
+  ]
+}

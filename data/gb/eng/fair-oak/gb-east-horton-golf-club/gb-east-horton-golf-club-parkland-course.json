@@ -1,0 +1,140 @@
+{
+  "id": "gb-east-horton-golf-club-parkland-course",
+  "name": "Parkland Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    11,
+    17,
+    15,
+    3,
+    1,
+    7,
+    9,
+    18,
+    8,
+    12,
+    2,
+    16,
+    6,
+    14,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        331,
+        394,
+        194,
+        317,
+        351,
+        444,
+        500,
+        231,
+        362,
+        115,
+        314,
+        192,
+        376,
+        150,
+        444,
+        284,
+        186,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        324,
+        383,
+        187,
+        292,
+        302,
+        437,
+        493,
+        221,
+        355,
+        112,
+        307,
+        185,
+        369,
+        143,
+        434,
+        279,
+        179,
+        480
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        315,
+        375,
+        183,
+        283,
+        294,
+        376,
+        414,
+        154,
+        351,
+        106,
+        302,
+        176,
+        360,
+        139,
+        427,
+        273,
+        175,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

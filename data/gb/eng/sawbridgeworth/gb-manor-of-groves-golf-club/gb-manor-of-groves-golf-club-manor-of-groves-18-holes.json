@@ -1,0 +1,147 @@
+{
+  "id": "gb-manor-of-groves-golf-club-manor-of-groves-18-holes",
+  "name": "Manor of Groves (18 holes)",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    7,
+    17,
+    15,
+    13,
+    1,
+    5,
+    9,
+    12,
+    8,
+    4,
+    16,
+    6,
+    2,
+    18,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        178,
+        427,
+        582,
+        334,
+        304,
+        341,
+        213,
+        330,
+        375,
+        142,
+        300,
+        328,
+        149,
+        369,
+        412,
+        454,
+        354,
+        605
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

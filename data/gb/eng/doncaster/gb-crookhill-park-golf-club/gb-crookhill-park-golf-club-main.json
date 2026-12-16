@@ -1,0 +1,172 @@
+{
+  "id": "gb-crookhill-park-golf-club-main",
+  "name": "Crookhill Park",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    17,
+    3,
+    5,
+    1,
+    15,
+    11,
+    7,
+    10,
+    4,
+    2,
+    6,
+    18,
+    16,
+    12,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        470,
+        341,
+        155,
+        360,
+        375,
+        420,
+        324,
+        221,
+        377,
+        316,
+        445,
+        166,
+        354,
+        150,
+        318,
+        273,
+        493,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        460,
+        331,
+        144,
+        350,
+        365,
+        410,
+        306,
+        210,
+        367,
+        306,
+        434,
+        155,
+        329,
+        138,
+        304,
+        263,
+        484,
+        306
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        460,
+        331,
+        144,
+        350,
+        365,
+        410,
+        306,
+        210,
+        367,
+        306,
+        434,
+        155,
+        329,
+        138,
+        304,
+        263,
+        484,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        406,
+        322,
+        133,
+        342,
+        354,
+        360,
+        287,
+        194,
+        306,
+        296,
+        410,
+        144,
+        305,
+        112,
+        244,
+        256,
+        406,
+        292
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

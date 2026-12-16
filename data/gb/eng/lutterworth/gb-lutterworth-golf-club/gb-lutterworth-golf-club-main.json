@@ -1,0 +1,147 @@
+{
+  "id": "gb-lutterworth-golf-club-main",
+  "name": "Lutterworth Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    3,
+    11,
+    5,
+    15,
+    7,
+    1,
+    13,
+    4,
+    6,
+    12,
+    18,
+    2,
+    14,
+    8,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        324,
+        333,
+        392,
+        176,
+        385,
+        485,
+        399,
+        451,
+        162,
+        400,
+        375,
+        185,
+        489,
+        454,
+        199,
+        332,
+        335,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        313,
+        341,
+        138,
+        337,
+        404,
+        389,
+        436,
+        128,
+        327,
+        312,
+        139,
+        447,
+        380,
+        110,
+        250,
+        319,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

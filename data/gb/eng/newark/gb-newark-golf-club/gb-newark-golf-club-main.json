@@ -1,0 +1,189 @@
+{
+  "id": "gb-newark-golf-club-main",
+  "name": "Newark",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    11,
+    1,
+    9,
+    3,
+    13,
+    15,
+    7,
+    10,
+    8,
+    14,
+    4,
+    6,
+    16,
+    2,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        449,
+        171,
+        393,
+        459,
+        207,
+        542,
+        495,
+        366,
+        392,
+        332,
+        488,
+        287,
+        423,
+        389,
+        161,
+        454,
+        138,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

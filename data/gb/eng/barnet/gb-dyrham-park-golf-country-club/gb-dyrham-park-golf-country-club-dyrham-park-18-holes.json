@@ -1,0 +1,149 @@
+{
+  "id": "gb-dyrham-park-golf-country-club-dyrham-park-18-holes",
+  "name": "Dyrham Park (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    1,
+    13,
+    15,
+    7,
+    3,
+    17,
+    5,
+    8,
+    14,
+    16,
+    2,
+    4,
+    12,
+    18,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        439,
+        483,
+        416,
+        484,
+        173,
+        372,
+        363,
+        155,
+        430,
+        373,
+        142,
+        501,
+        505,
+        202,
+        371,
+        333,
+        361,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        421,
+        465,
+        396,
+        461,
+        148,
+        340,
+        338,
+        140,
+        409,
+        360,
+        130,
+        486,
+        484,
+        170,
+        355,
+        305,
+        344,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        409,
+        455,
+        388,
+        430,
+        143,
+        326,
+        301,
+        127,
+        396,
+        339,
+        122,
+        472,
+        473,
+        157,
+        340,
+        283,
+        334,
+        318
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

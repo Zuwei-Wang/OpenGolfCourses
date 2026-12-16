@@ -1,0 +1,263 @@
+{
+  "id": "gb-elton-furze-golf-club-main",
+  "name": "Elton Furze Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    5,
+    9,
+    13,
+    3,
+    1,
+    7,
+    15,
+    18,
+    2,
+    6,
+    12,
+    16,
+    14,
+    8,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        354,
+        159,
+        335,
+        343,
+        153,
+        412,
+        432,
+        411,
+        507,
+        375,
+        520,
+        201,
+        368,
+        345,
+        174,
+        334,
+        415,
+        383
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        346,
+        150,
+        319,
+        336,
+        136,
+        368,
+        418,
+        386,
+        491,
+        342,
+        507,
+        193,
+        357,
+        333,
+        165,
+        307,
+        408,
+        370
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        335,
+        137,
+        300,
+        329,
+        125,
+        356,
+        370,
+        364,
+        437,
+        315,
+        487,
+        149,
+        341,
+        304,
+        144,
+        284,
+        371,
+        355
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "men-s-red",
+      "name": "Men's Red",
+      "yards": [
+        335,
+        137,
+        300,
+        329,
+        125,
+        356,
+        370,
+        364,
+        437,
+        315,
+        487,
+        149,
+        341,
+        304,
+        144,
+        284,
+        371,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "ladies-yellow",
+      "name": "Ladies Yellow",
+      "yards": [
+        346,
+        150,
+        319,
+        336,
+        136,
+        368,
+        418,
+        386,
+        491,
+        342,
+        507,
+        193,
+        357,
+        333,
+        165,
+        307,
+        408,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "men-s-winter",
+      "name": "Men's Winter",
+      "yards": [
+        346,
+        150,
+        319,
+        336,
+        131,
+        361,
+        410,
+        386,
+        468,
+        342,
+        476,
+        177,
+        357,
+        333,
+        165,
+        307,
+        367,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "ladies-winter",
+      "name": "Ladies Winter",
+      "yards": [
+        335,
+        137,
+        300,
+        329,
+        131,
+        356,
+        370,
+        364,
+        423,
+        315,
+        476,
+        149,
+        341,
+        304,
+        144,
+        284,
+        371,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

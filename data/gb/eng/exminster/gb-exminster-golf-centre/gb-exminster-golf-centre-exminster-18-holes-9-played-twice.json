@@ -1,0 +1,140 @@
+{
+  "id": "gb-exminster-golf-centre-exminster-18-holes-9-played-twice",
+  "name": "Exminster (18 holes, 9 played twice)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    5,
+    15,
+    1,
+    9,
+    3,
+    13,
+    7,
+    12,
+    18,
+    6,
+    16,
+    2,
+    10,
+    4,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        160,
+        338,
+        136,
+        352,
+        196,
+        387,
+        478,
+        175,
+        401,
+        159,
+        347,
+        152,
+        332,
+        183,
+        391,
+        473,
+        210
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        381,
+        154,
+        340,
+        130,
+        342,
+        183,
+        382,
+        473,
+        170,
+        381,
+        156,
+        340,
+        146,
+        329,
+        183,
+        382,
+        470,
+        170
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.6,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        368,
+        148,
+        330,
+        98,
+        297,
+        137,
+        377,
+        435,
+        112,
+        396,
+        110,
+        283,
+        123,
+        254,
+        168,
+        313,
+        467,
+        158
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.3,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

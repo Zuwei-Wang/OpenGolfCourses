@@ -1,0 +1,206 @@
+{
+  "id": "gb-weston-super-mare-golf-club-main",
+  "name": "Weston-super-Mare",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    15,
+    9,
+    1,
+    7,
+    13,
+    17,
+    3,
+    14,
+    10,
+    4,
+    16,
+    18,
+    2,
+    12,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        349,
+        371,
+        150,
+        351,
+        406,
+        401,
+        149,
+        452,
+        416,
+        343,
+        199,
+        404,
+        454,
+        126,
+        452,
+        192,
+        521,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        343,
+        361,
+        139,
+        334,
+        399,
+        393,
+        140,
+        441,
+        411,
+        315,
+        184,
+        392,
+        437,
+        113,
+        443,
+        172,
+        476,
+        426
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        337,
+        349,
+        105,
+        329,
+        360,
+        355,
+        125,
+        433,
+        401,
+        285,
+        176,
+        378,
+        419,
+        114,
+        337,
+        167,
+        458,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        343,
+        361,
+        139,
+        334,
+        399,
+        393,
+        140,
+        441,
+        411,
+        315,
+        184,
+        392,
+        437,
+        113,
+        443,
+        172,
+        476,
+        426
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        337,
+        349,
+        105,
+        329,
+        360,
+        355,
+        125,
+        433,
+        401,
+        285,
+        176,
+        378,
+        419,
+        114,
+        337,
+        167,
+        458,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

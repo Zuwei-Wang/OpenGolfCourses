@@ -1,0 +1,160 @@
+{
+  "id": "gb-cuddington-golf-club-cuddington-18-holes",
+  "name": "Cuddington (18 holes)",
+  "pars": [
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    13,
+    9,
+    3,
+    1,
+    17,
+    7,
+    12,
+    18,
+    4,
+    16,
+    2,
+    8,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        521,
+        553,
+        442,
+        168,
+        359,
+        449,
+        457,
+        164,
+        365,
+        397,
+        140,
+        530,
+        168,
+        425,
+        358,
+        201,
+        486,
+        420
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "pars": [
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        452,
+        467,
+        392,
+        148,
+        312,
+        407,
+        434,
+        127,
+        328,
+        352,
+        122,
+        477,
+        145,
+        349,
+        327,
+        144,
+        357,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

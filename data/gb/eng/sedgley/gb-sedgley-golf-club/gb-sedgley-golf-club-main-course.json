@@ -1,0 +1,235 @@
+{
+  "id": "gb-sedgley-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    16,
+    2,
+    18,
+    14,
+    12,
+    8,
+    4,
+    5,
+    9,
+    15,
+    1,
+    17,
+    13,
+    11,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        393,
+        162,
+        383,
+        121,
+        240,
+        242,
+        484,
+        450,
+        371,
+        380,
+        162,
+        364,
+        115,
+        274,
+        327,
+        485,
+        450
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        358,
+        372,
+        164,
+        363,
+        97,
+        226,
+        239,
+        476,
+        441,
+        358,
+        372,
+        164,
+        363,
+        97,
+        226,
+        239,
+        476,
+        441
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        331,
+        364,
+        161,
+        358,
+        97,
+        211,
+        239,
+        406,
+        404,
+        331,
+        364,
+        161,
+        358,
+        97,
+        211,
+        239,
+        406,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        358,
+        372,
+        164,
+        363,
+        97,
+        226,
+        239,
+        476,
+        441,
+        358,
+        372,
+        164,
+        363,
+        97,
+        226,
+        239,
+        476,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.1,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        331,
+        364,
+        161,
+        358,
+        97,
+        211,
+        239,
+        406,
+        404,
+        331,
+        364,
+        161,
+        358,
+        97,
+        211,
+        239,
+        406,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        264,
+        282,
+        97,
+        279,
+        61,
+        183,
+        156,
+        299,
+        299,
+        264,
+        282,
+        97,
+        279,
+        61,
+        183,
+        156,
+        299,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 57.0,
+          "slopeRating": 100
+        }
+      ]
+    }
+  ]
+}

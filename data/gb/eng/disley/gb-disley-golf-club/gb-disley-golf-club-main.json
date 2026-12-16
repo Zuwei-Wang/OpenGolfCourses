@@ -1,0 +1,152 @@
+{
+  "id": "gb-disley-golf-club-main",
+  "name": "Disley Golf Club",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    5,
+    1,
+    9,
+    13,
+    15,
+    7,
+    3,
+    12,
+    6,
+    2,
+    14,
+    8,
+    18,
+    10,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        444,
+        205,
+        528,
+        420,
+        335,
+        164,
+        256,
+        375,
+        374,
+        379,
+        381,
+        389,
+        188,
+        283,
+        112,
+        301,
+        386,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        433,
+        196,
+        526,
+        383,
+        302,
+        155,
+        252,
+        346,
+        359,
+        375,
+        371,
+        385,
+        180,
+        273,
+        109,
+        282,
+        370,
+        476
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        422,
+        188,
+        381,
+        349,
+        265,
+        147,
+        214,
+        332,
+        291,
+        344,
+        358,
+        370,
+        166,
+        222,
+        108,
+        253,
+        341,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 120
+        },
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

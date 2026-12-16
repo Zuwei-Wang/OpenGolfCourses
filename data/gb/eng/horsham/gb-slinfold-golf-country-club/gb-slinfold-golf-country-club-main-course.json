@@ -1,0 +1,231 @@
+{
+  "id": "gb-slinfold-golf-country-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    6,
+    4,
+    12,
+    2,
+    16,
+    8,
+    14,
+    3,
+    11,
+    1,
+    13,
+    7,
+    15,
+    17,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        517,
+        150,
+        361,
+        489,
+        334,
+        419,
+        157,
+        358,
+        316,
+        388,
+        201,
+        417,
+        340,
+        536,
+        341,
+        163,
+        415,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        507,
+        139,
+        344,
+        473,
+        311,
+        393,
+        137,
+        348,
+        267,
+        381,
+        168,
+        411,
+        297,
+        486,
+        295,
+        149,
+        378,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        507,
+        139,
+        344,
+        473,
+        311,
+        393,
+        137,
+        348,
+        267,
+        381,
+        168,
+        411,
+        297,
+        486,
+        295,
+        149,
+        378,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        456,
+        123,
+        321,
+        406,
+        297,
+        384,
+        127,
+        321,
+        257,
+        369,
+        156,
+        398,
+        275,
+        470,
+        285,
+        124,
+        364,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        456,
+        123,
+        321,
+        406,
+        297,
+        384,
+        127,
+        321,
+        257,
+        369,
+        156,
+        398,
+        275,
+        470,
+        285,
+        124,
+        364,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "black-junior",
+      "name": "Black (Junior)",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

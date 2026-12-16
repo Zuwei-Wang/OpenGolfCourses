@@ -1,0 +1,326 @@
+{
+  "id": "gb-north-hants-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    6,
+    16,
+    2,
+    14,
+    8,
+    18,
+    10,
+    11,
+    7,
+    1,
+    15,
+    5,
+    17,
+    3,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "66-championship",
+      "name": "66 (Championship)",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "65-black",
+      "name": "65 Black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "62-silver",
+      "name": "62 Silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "57-green",
+      "name": "57 Green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "52-blue",
+      "name": "52 Blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.6,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "39-forward",
+      "name": "39 Forward",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.9,
+          "slopeRating": 96
+        }
+      ]
+    },
+    {
+      "id": "white-pre-2025",
+      "name": "White (pre-2025)",
+      "color": "white",
+      "yards": [
+        214,
+        433,
+        547,
+        332,
+        443,
+        377,
+        422,
+        122,
+        423,
+        189,
+        374,
+        450,
+        334,
+        383,
+        164,
+        425,
+        500,
+        424
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow-pre-2025",
+      "name": "Yellow (pre-2025)",
+      "color": "yellow",
+      "yards": [
+        194,
+        408,
+        522,
+        290,
+        432,
+        366,
+        412,
+        120,
+        416,
+        181,
+        363,
+        427,
+        319,
+        382,
+        151,
+        416,
+        480,
+        413
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-pre-2025",
+      "name": "Red (pre-2025)",
+      "color": "red",
+      "yards": [
+        147,
+        369,
+        438,
+        258,
+        392,
+        316,
+        371,
+        101,
+        378,
+        163,
+        352,
+        395,
+        266,
+        336,
+        139,
+        398,
+        453,
+        394
+      ],
+      "ratings": []
+    }
+  ]
+}

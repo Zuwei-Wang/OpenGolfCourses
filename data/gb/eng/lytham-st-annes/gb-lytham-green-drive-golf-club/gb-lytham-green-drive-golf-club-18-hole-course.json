@@ -1,0 +1,152 @@
+{
+  "id": "gb-lytham-green-drive-golf-club-18-hole-course",
+  "name": "18-hole course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    15,
+    7,
+    1,
+    13,
+    17,
+    11,
+    3,
+    4,
+    10,
+    18,
+    8,
+    2,
+    14,
+    6,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        396,
+        388,
+        337,
+        357,
+        515,
+        186,
+        345,
+        356,
+        410,
+        455,
+        347,
+        335,
+        164,
+        435,
+        147,
+        399,
+        205,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        382,
+        381,
+        332,
+        347,
+        508,
+        178,
+        335,
+        336,
+        396,
+        449,
+        343,
+        335,
+        153,
+        439,
+        142,
+        395,
+        199,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        360,
+        373,
+        326,
+        335,
+        454,
+        131,
+        318,
+        325,
+        311,
+        440,
+        330,
+        331,
+        142,
+        429,
+        129,
+        379,
+        163,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 130
+        },
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "gb-heysham-golf-club-main",
+  "name": "Heysham Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    17,
+    14,
+    11,
+    2,
+    6,
+    12,
+    9,
+    3,
+    10,
+    13,
+    7,
+    15,
+    1,
+    16,
+    18,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        438,
+        336,
+        166,
+        512,
+        177,
+        442,
+        392,
+        350,
+        343,
+        425,
+        175,
+        480,
+        206,
+        484,
+        465,
+        168,
+        355,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        430,
+        316,
+        152,
+        502,
+        165,
+        430,
+        380,
+        335,
+        337,
+        413,
+        135,
+        465,
+        196,
+        474,
+        458,
+        155,
+        334,
+        428
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        427,
+        293,
+        137,
+        454,
+        147,
+        383,
+        322,
+        278,
+        323,
+        410,
+        114,
+        413,
+        140,
+        417,
+        453,
+        149,
+        329,
+        424
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

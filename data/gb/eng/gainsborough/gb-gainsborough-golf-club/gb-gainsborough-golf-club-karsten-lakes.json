@@ -1,0 +1,185 @@
+{
+  "id": "gb-gainsborough-golf-club-karsten-lakes",
+  "name": "Karsten Lakes",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    17,
+    1,
+    13,
+    3,
+    15,
+    7,
+    9,
+    12,
+    4,
+    14,
+    6,
+    18,
+    2,
+    8,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        397,
+        436,
+        159,
+        444,
+        503,
+        425,
+        161,
+        518,
+        391,
+        534,
+        414,
+        179,
+        530,
+        359,
+        419,
+        433,
+        169,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.9,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        392,
+        406,
+        154,
+        439,
+        498,
+        410,
+        156,
+        513,
+        386,
+        529,
+        399,
+        174,
+        494,
+        354,
+        414,
+        428,
+        151,
+        424
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        382,
+        396,
+        149,
+        424,
+        474,
+        380,
+        146,
+        503,
+        376,
+        519,
+        389,
+        162,
+        477,
+        344,
+        404,
+        418,
+        127,
+        414
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        354,
+        371,
+        124,
+        388,
+        444,
+        344,
+        113,
+        437,
+        376,
+        464,
+        354,
+        147,
+        429,
+        325,
+        356,
+        375,
+        106,
+        357
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

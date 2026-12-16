@@ -1,0 +1,140 @@
+{
+  "id": "gb-meon-valley-hotel-country-club-meon-course-championship-course",
+  "name": "Meon Course (Championship Course)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    7,
+    15,
+    3,
+    13,
+    17,
+    5,
+    9,
+    4,
+    8,
+    14,
+    12,
+    10,
+    16,
+    2,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        496,
+        443,
+        408,
+        167,
+        445,
+        362,
+        156,
+        549,
+        390,
+        543,
+        359,
+        155,
+        328,
+        233,
+        312,
+        467,
+        385,
+        294
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        486,
+        410,
+        376,
+        150,
+        420,
+        345,
+        136,
+        486,
+        363,
+        528,
+        324,
+        121,
+        311,
+        201,
+        308,
+        456,
+        371,
+        281
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        433,
+        347,
+        362,
+        142,
+        389,
+        339,
+        124,
+        473,
+        314,
+        494,
+        298,
+        121,
+        275,
+        192,
+        292,
+        455,
+        307,
+        263
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

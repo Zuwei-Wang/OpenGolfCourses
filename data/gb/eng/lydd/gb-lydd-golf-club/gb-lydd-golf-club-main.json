@@ -1,0 +1,195 @@
+{
+  "id": "gb-lydd-golf-club-main",
+  "name": "Lydd Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    8,
+    10,
+    14,
+    4,
+    12,
+    18,
+    2,
+    6,
+    17,
+    11,
+    3,
+    1,
+    15,
+    13,
+    5,
+    7,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        282,
+        440,
+        527,
+        359,
+        404,
+        334,
+        141,
+        381,
+        413,
+        165,
+        402,
+        442,
+        440,
+        197,
+        510,
+        375,
+        402,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "yards": [
+        269,
+        395,
+        511,
+        343,
+        389,
+        325,
+        128,
+        369,
+        398,
+        147,
+        393,
+        429,
+        421,
+        172,
+        496,
+        344,
+        389,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "lime-ladies",
+      "name": "Lime Ladies",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

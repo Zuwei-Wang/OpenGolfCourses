@@ -1,0 +1,141 @@
+{
+  "id": "gb-sutton-bridge-golf-club-sutton-bridge-9-holes-played-twice",
+  "name": "Sutton Bridge (9 holes, played twice)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    9,
+    3,
+    5,
+    15,
+    7,
+    11,
+    1,
+    14,
+    18,
+    10,
+    4,
+    6,
+    16,
+    8,
+    12,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        291,
+        108,
+        329,
+        363,
+        535,
+        188,
+        324,
+        334,
+        439,
+        291,
+        108,
+        329,
+        363,
+        535,
+        188,
+        324,
+        334,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        278,
+        104,
+        321,
+        339,
+        522,
+        172,
+        312,
+        317,
+        429,
+        278,
+        104,
+        321,
+        339,
+        522,
+        172,
+        312,
+        317,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        98,
+        300,
+        301,
+        484,
+        162,
+        300,
+        298,
+        423,
+        274,
+        98,
+        300,
+        301,
+        484,
+        162,
+        300,
+        298,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

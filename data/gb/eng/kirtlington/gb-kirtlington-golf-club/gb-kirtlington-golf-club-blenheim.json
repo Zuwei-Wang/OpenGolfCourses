@@ -1,0 +1,85 @@
+{
+  "id": "gb-kirtlington-golf-club-blenheim",
+  "name": "The Blenheim",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        228,
+        146,
+        130,
+        245,
+        260,
+        176,
+        117,
+        104,
+        129
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.7,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        222,
+        141,
+        125,
+        240,
+        254,
+        172,
+        114,
+        98,
+        124
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.1,
+          "slopeRating": 86
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        213,
+        134,
+        117,
+        231,
+        246,
+        161,
+        105,
+        86,
+        116
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.2,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

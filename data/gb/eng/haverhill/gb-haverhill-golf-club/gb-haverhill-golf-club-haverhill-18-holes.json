@@ -1,0 +1,226 @@
+{
+  "id": "gb-haverhill-golf-club-haverhill-18-holes",
+  "name": "Haverhill (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    2,
+    8,
+    12,
+    6,
+    4,
+    18,
+    14,
+    1,
+    5,
+    13,
+    9,
+    7,
+    11,
+    17,
+    3,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        337,
+        137,
+        385,
+        475,
+        348,
+        545,
+        343,
+        143,
+        364,
+        435,
+        360,
+        201,
+        377,
+        402,
+        342,
+        177,
+        376,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        121,
+        385,
+        454,
+        337,
+        490,
+        343,
+        133,
+        329,
+        427,
+        340,
+        176,
+        365,
+        402,
+        334,
+        168,
+        366,
+        296
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        307,
+        112,
+        375,
+        454,
+        337,
+        467,
+        317,
+        120,
+        329,
+        427,
+        340,
+        176,
+        365,
+        369,
+        334,
+        168,
+        366,
+        296
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "strokeIndex": [
+        11,
+        15,
+        3,
+        1,
+        9,
+        7,
+        13,
+        17,
+        5,
+        4,
+        12,
+        16,
+        2,
+        10,
+        8,
+        14,
+        6,
+        18
+      ],
+      "yards": [
+        285,
+        112,
+        317,
+        420,
+        317,
+        420,
+        281,
+        109,
+        324,
+        420,
+        338,
+        160,
+        353,
+        340,
+        325,
+        160,
+        346,
+        268
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

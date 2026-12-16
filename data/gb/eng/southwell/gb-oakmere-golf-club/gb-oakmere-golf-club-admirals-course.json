@@ -1,0 +1,216 @@
+{
+  "id": "gb-oakmere-golf-club-admirals-course",
+  "name": "Admirals Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    2,
+    8,
+    4,
+    14,
+    6,
+    18,
+    16,
+    3,
+    9,
+    13,
+    1,
+    5,
+    17,
+    11,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        526,
+        176,
+        421,
+        388,
+        413,
+        331,
+        496,
+        177,
+        293,
+        414,
+        551,
+        203,
+        464,
+        431,
+        191,
+        524,
+        355,
+        438
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        526,
+        176,
+        421,
+        380,
+        404,
+        301,
+        496,
+        154,
+        268,
+        414,
+        551,
+        204,
+        407,
+        406,
+        159,
+        496,
+        355,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        516,
+        148,
+        383,
+        360,
+        383,
+        288,
+        448,
+        114,
+        253,
+        374,
+        519,
+        177,
+        389,
+        382,
+        143,
+        478,
+        338,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        481,
+        158,
+        373,
+        347,
+        374,
+        265,
+        462,
+        134,
+        253,
+        374,
+        532,
+        172,
+        394,
+        320,
+        132,
+        514,
+        328,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        461,
+        121,
+        364,
+        341,
+        363,
+        273,
+        390,
+        87,
+        209,
+        339,
+        398,
+        165,
+        394,
+        320,
+        120,
+        430,
+        291,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

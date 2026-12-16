@@ -1,0 +1,139 @@
+{
+  "id": "gb-hainsworth-park-golf-club-main",
+  "name": "Hainsworth Park Golf Club",
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    16,
+    12,
+    10,
+    4,
+    8,
+    6,
+    2,
+    17,
+    14,
+    5,
+    1,
+    9,
+    7,
+    3,
+    15,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        173,
+        477,
+        164,
+        327,
+        363,
+        517,
+        397,
+        437,
+        299,
+        361,
+        416,
+        402,
+        196,
+        366,
+        416,
+        319,
+        331,
+        342
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

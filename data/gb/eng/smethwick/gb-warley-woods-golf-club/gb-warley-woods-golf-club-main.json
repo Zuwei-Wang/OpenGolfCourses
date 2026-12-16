@@ -1,0 +1,172 @@
+{
+  "id": "gb-warley-woods-golf-club-main",
+  "name": "Warley Woods Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    9,
+    5,
+    15,
+    3,
+    13,
+    1,
+    11,
+    8,
+    18,
+    10,
+    6,
+    16,
+    4,
+    14,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        133,
+        294,
+        184,
+        237,
+        386,
+        334,
+        386,
+        345,
+        347,
+        133,
+        294,
+        184,
+        237,
+        386,
+        334,
+        386,
+        345
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.2,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        347,
+        133,
+        294,
+        184,
+        237,
+        386,
+        334,
+        386,
+        345,
+        347,
+        133,
+        294,
+        184,
+        237,
+        386,
+        334,
+        386,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        333,
+        115,
+        278,
+        156,
+        227,
+        306,
+        327,
+        367,
+        303,
+        333,
+        115,
+        278,
+        156,
+        227,
+        306,
+        327,
+        367,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

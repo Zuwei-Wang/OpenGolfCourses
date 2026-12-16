@@ -1,0 +1,152 @@
+{
+  "id": "gb-kibworth-golf-club-kibworth-18-holes",
+  "name": "Kibworth (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    14,
+    2,
+    8,
+    16,
+    18,
+    4,
+    12,
+    9,
+    3,
+    13,
+    17,
+    5,
+    15,
+    1,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        395,
+        168,
+        410,
+        402,
+        339,
+        484,
+        518,
+        147,
+        412,
+        421,
+        211,
+        310,
+        357,
+        136,
+        436,
+        368,
+        508
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        312,
+        368,
+        161,
+        390,
+        389,
+        332,
+        465,
+        504,
+        131,
+        401,
+        385,
+        206,
+        300,
+        343,
+        127,
+        423,
+        361,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        325,
+        156,
+        370,
+        375,
+        267,
+        445,
+        428,
+        124,
+        374,
+        366,
+        161,
+        290,
+        336,
+        121,
+        430,
+        349,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

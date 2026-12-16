@@ -1,0 +1,203 @@
+{
+  "id": "gb-stonelees-golf-centre-heights",
+  "name": "Heights",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    3,
+    13,
+    1,
+    17,
+    11,
+    7,
+    9,
+    16,
+    6,
+    4,
+    14,
+    2,
+    18,
+    12,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        383,
+        380,
+        138,
+        530,
+        482,
+        330,
+        178,
+        344,
+        332,
+        383,
+        380,
+        138,
+        530,
+        482,
+        330,
+        178,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        308,
+        349,
+        341,
+        126,
+        516,
+        459,
+        311,
+        164,
+        332,
+        308,
+        349,
+        341,
+        126,
+        516,
+        459,
+        311,
+        164,
+        332
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        277,
+        304,
+        284,
+        111,
+        464,
+        415,
+        290,
+        136,
+        300,
+        277,
+        304,
+        284,
+        111,
+        464,
+        415,
+        290,
+        136,
+        300
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        308,
+        349,
+        341,
+        126,
+        516,
+        459,
+        311,
+        164,
+        332,
+        308,
+        349,
+        341,
+        126,
+        516,
+        459,
+        311,
+        164,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        277,
+        304,
+        284,
+        111,
+        464,
+        415,
+        290,
+        136,
+        300,
+        277,
+        304,
+        284,
+        111,
+        464,
+        415,
+        290,
+        136,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

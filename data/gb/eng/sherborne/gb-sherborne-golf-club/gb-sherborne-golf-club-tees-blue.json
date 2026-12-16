@@ -1,0 +1,108 @@
+{
+  "id": "gb-sherborne-golf-club-tees-blue",
+  "name": "Tees Blue",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    9,
+    15,
+    7,
+    1,
+    17,
+    5,
+    13,
+    2,
+    8,
+    18,
+    6,
+    14,
+    12,
+    4,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "mens-blue",
+      "name": "Mens Blue",
+      "yards": [
+        347,
+        303,
+        295,
+        297,
+        348,
+        424,
+        128,
+        429,
+        144,
+        371,
+        417,
+        353,
+        275,
+        303,
+        115,
+        341,
+        257,
+        254
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "ladies-blue-ladies",
+      "name": "Ladies Blue Ladies",
+      "yards": [
+        347,
+        303,
+        295,
+        297,
+        348,
+        424,
+        128,
+        429,
+        144,
+        371,
+        417,
+        353,
+        275,
+        303,
+        115,
+        341,
+        257,
+        254
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

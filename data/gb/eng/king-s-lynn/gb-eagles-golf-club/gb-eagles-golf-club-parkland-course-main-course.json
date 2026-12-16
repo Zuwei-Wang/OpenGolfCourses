@@ -1,0 +1,109 @@
+{
+  "id": "gb-eagles-golf-club-parkland-course-main-course",
+  "name": "Parkland Course (Main Course)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    16,
+    4,
+    6,
+    12,
+    14,
+    8,
+    2,
+    9,
+    17,
+    15,
+    3,
+    5,
+    1,
+    13,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        254,
+        110,
+        252,
+        369,
+        202,
+        127,
+        390,
+        179,
+        259,
+        254,
+        110,
+        252,
+        369,
+        202,
+        127,
+        390,
+        179,
+        259
+      ],
+      "ratings": [
+        {
+          "courseRating": 61.4,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        254,
+        110,
+        252,
+        369,
+        202,
+        127,
+        390,
+        179,
+        259,
+        254,
+        110,
+        252,
+        369,
+        202,
+        127,
+        390,
+        179,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 64.6,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

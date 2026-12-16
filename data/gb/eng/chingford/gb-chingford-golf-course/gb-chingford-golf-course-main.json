@@ -1,0 +1,237 @@
+{
+  "id": "gb-chingford-golf-course-main",
+  "name": "Chingford Golf Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    10,
+    4,
+    12,
+    14,
+    18,
+    8,
+    16,
+    1,
+    3,
+    13,
+    15,
+    9,
+    7,
+    17,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        384,
+        383,
+        171,
+        356,
+        333,
+        282,
+        139,
+        371,
+        507,
+        562,
+        360,
+        365,
+        176,
+        370,
+        368,
+        304,
+        320,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        357,
+        368,
+        166,
+        323,
+        313,
+        252,
+        127,
+        354,
+        485,
+        508,
+        342,
+        348,
+        156,
+        349,
+        359,
+        287,
+        298,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "short-blue",
+      "name": "Short Blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        349,
+        360,
+        151,
+        297,
+        303,
+        215,
+        110,
+        282,
+        437,
+        440,
+        306,
+        333,
+        137,
+        341,
+        356,
+        273,
+        285,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

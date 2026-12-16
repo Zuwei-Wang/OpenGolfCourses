@@ -1,0 +1,184 @@
+{
+  "id": "gb-sunningdale-heath-golf-club-sunningdale-heath-18-holes",
+  "name": "Sunningdale Heath (18 holes)",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    17,
+    7,
+    15,
+    13,
+    3,
+    1,
+    11,
+    12,
+    6,
+    8,
+    2,
+    18,
+    14,
+    4,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        194,
+        181,
+        164,
+        328,
+        152,
+        211,
+        230,
+        274,
+        140,
+        178,
+        242,
+        239,
+        256,
+        181,
+        147,
+        293,
+        138,
+        148
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 61.5,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "silver-new-m-white",
+      "name": "Silver New (M) White",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 58.8,
+          "slopeRating": 93
+        },
+        {
+          "group": "women",
+          "courseRating": 60.7,
+          "slopeRating": 101
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.5,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

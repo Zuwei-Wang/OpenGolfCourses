@@ -1,0 +1,206 @@
+{
+  "id": "gb-radcliffe-on-trent-golf-club-radcliffe-on-trent-18-holes",
+  "name": "Radcliffe-on-Trent (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    9,
+    3,
+    13,
+    17,
+    1,
+    11,
+    5,
+    8,
+    16,
+    2,
+    6,
+    14,
+    18,
+    4,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        425,
+        341,
+        359,
+        444,
+        380,
+        175,
+        540,
+        211,
+        377,
+        403,
+        195,
+        533,
+        481,
+        358,
+        335,
+        423,
+        165,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        413,
+        341,
+        359,
+        444,
+        380,
+        175,
+        540,
+        205,
+        377,
+        372,
+        154,
+        533,
+        445,
+        358,
+        335,
+        423,
+        165,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        404,
+        300,
+        350,
+        439,
+        373,
+        160,
+        527,
+        192,
+        365,
+        361,
+        130,
+        492,
+        415,
+        343,
+        329,
+        412,
+        158,
+        316
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        370,
+        306,
+        339,
+        370,
+        343,
+        142,
+        497,
+        165,
+        347,
+        346,
+        104,
+        491,
+        415,
+        345,
+        319,
+        408,
+        138,
+        289
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        396,
+        294,
+        333,
+        388,
+        325,
+        130,
+        476,
+        150,
+        319,
+        331,
+        123,
+        420,
+        358,
+        309,
+        309,
+        403,
+        152,
+        306
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

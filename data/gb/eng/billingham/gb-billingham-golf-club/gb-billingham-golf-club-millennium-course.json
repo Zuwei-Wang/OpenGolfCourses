@@ -1,0 +1,166 @@
+{
+  "id": "gb-billingham-golf-club-millennium-course",
+  "name": "Millennium Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    18,
+    4,
+    10,
+    2,
+    12,
+    6,
+    14,
+    16,
+    5,
+    17,
+    11,
+    3,
+    15,
+    1,
+    13,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "millennium-blue",
+      "name": "Millennium Blue",
+      "yards": [
+        277,
+        106,
+        479,
+        285,
+        407,
+        167,
+        272,
+        279,
+        156,
+        519,
+        118,
+        465,
+        395,
+        134,
+        425,
+        153,
+        314,
+        331
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.7,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "millennium-oree",
+      "name": "Millennium Oree",
+      "yards": [
+        277,
+        106,
+        479,
+        285,
+        407,
+        167,
+        272,
+        279,
+        156,
+        519,
+        118,
+        340,
+        395,
+        134,
+        425,
+        153,
+        314,
+        331
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "millennium-red",
+      "name": "Millennium Red",
+      "yards": [
+        277,
+        106,
+        444,
+        278,
+        397,
+        167,
+        272,
+        279,
+        156,
+        461,
+        93,
+        395,
+        339,
+        149,
+        391,
+        144,
+        308,
+        312
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "millennium-green",
+      "name": "Millennium Green",
+      "yards": [
+        277,
+        106,
+        444,
+        278,
+        397,
+        167,
+        272,
+        279,
+        156,
+        461,
+        93,
+        270,
+        339,
+        149,
+        391,
+        144,
+        308,
+        312
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

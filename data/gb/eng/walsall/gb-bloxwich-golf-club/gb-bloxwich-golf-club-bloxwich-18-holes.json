@@ -1,0 +1,174 @@
+{
+  "id": "gb-bloxwich-golf-club-bloxwich-18-holes",
+  "name": "Bloxwich (18 holes)",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    8,
+    6,
+    14,
+    18,
+    2,
+    12,
+    4,
+    10,
+    13,
+    17,
+    1,
+    9,
+    3,
+    15,
+    7,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        292,
+        517,
+        186,
+        488,
+        307,
+        437,
+        371,
+        175,
+        513,
+        340,
+        478,
+        457,
+        146,
+        408,
+        171,
+        404,
+        184,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        285,
+        486,
+        179,
+        478,
+        279,
+        429,
+        356,
+        170,
+        501,
+        344,
+        468,
+        453,
+        132,
+        394,
+        155,
+        392,
+        168,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        279,
+        434,
+        117,
+        420,
+        271,
+        394,
+        311,
+        143,
+        414,
+        341,
+        417,
+        410,
+        126,
+        367,
+        115,
+        312,
+        149,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

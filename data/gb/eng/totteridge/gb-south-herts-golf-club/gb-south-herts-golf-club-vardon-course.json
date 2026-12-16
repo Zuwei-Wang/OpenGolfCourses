@@ -1,0 +1,185 @@
+{
+  "id": "gb-south-herts-golf-club-vardon-course",
+  "name": "Vardon Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    11,
+    3,
+    7,
+    9,
+    1,
+    13,
+    17,
+    6,
+    2,
+    16,
+    8,
+    18,
+    12,
+    4,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        305,
+        353,
+        570,
+        396,
+        516,
+        196,
+        445,
+        177,
+        481,
+        358,
+        473,
+        159,
+        329,
+        132,
+        498,
+        363,
+        363,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        292,
+        337,
+        558,
+        352,
+        484,
+        180,
+        435,
+        166,
+        465,
+        338,
+        467,
+        140,
+        318,
+        120,
+        488,
+        339,
+        357,
+        301
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        291,
+        315,
+        525,
+        298,
+        470,
+        155,
+        398,
+        145,
+        431,
+        330,
+        443,
+        139,
+        299,
+        108,
+        476,
+        323,
+        307,
+        290
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        231,
+        262,
+        475,
+        253,
+        467,
+        108,
+        333,
+        127,
+        345,
+        260,
+        378,
+        127,
+        234,
+        105,
+        402,
+        263,
+        262,
+        225
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.7,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

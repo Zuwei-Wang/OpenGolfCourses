@@ -1,0 +1,62 @@
+{
+  "id": "gb-thornes-park-pitch-and-putt-main",
+  "name": "Pitch and putt",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        60,
+        60,
+        43,
+        46,
+        75,
+        44,
+        41,
+        87,
+        66
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 26.4,
+          "slopeRating": 89
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        60,
+        60,
+        43,
+        46,
+        75,
+        44,
+        41,
+        87,
+        66
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 27.5,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "gb-dymock-grange-golf-club-18-holes-9-holes-with-alternate-tees-on-repeat-back-nine",
+  "name": "18 holes (9 holes with alternate tees on repeat back nine)",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    17,
+    9,
+    5,
+    15,
+    1,
+    7,
+    11,
+    16,
+    10,
+    18,
+    8,
+    4,
+    14,
+    2,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        442,
+        194,
+        340,
+        325,
+        128,
+        292,
+        312,
+        510,
+        369,
+        430,
+        156,
+        340,
+        325,
+        128,
+        292,
+        312,
+        510,
+        369
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        431,
+        188,
+        321,
+        305,
+        123,
+        290,
+        302,
+        480,
+        360,
+        425,
+        150,
+        321,
+        305,
+        123,
+        290,
+        302,
+        480,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        410,
+        178,
+        255,
+        275,
+        73,
+        278,
+        283,
+        465,
+        344,
+        400,
+        131,
+        309,
+        207,
+        73,
+        278,
+        283,
+        465,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gb-porters-wood-golf-course-porters-wood-9-holes",
+  "name": "Porters Wood (9 holes)",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        267,
+        124,
+        144,
+        100,
+        157,
+        142,
+        103,
+        124,
+        284
+      ],
+      "ratings": [
+        {
+          "courseRating": 29.2,
+          "slopeRating": 89
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        247,
+        121,
+        117,
+        94,
+        142,
+        84,
+        96,
+        117,
+        254
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 30.1,
+          "slopeRating": 90
+        }
+      ]
+    }
+  ]
+}

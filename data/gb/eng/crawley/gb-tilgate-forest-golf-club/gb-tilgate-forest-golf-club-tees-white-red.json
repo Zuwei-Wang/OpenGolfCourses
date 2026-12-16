@@ -1,0 +1,110 @@
+{
+  "id": "gb-tilgate-forest-golf-club-tees-white-red",
+  "name": "Tees White & Red",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    16,
+    2,
+    18,
+    4,
+    8,
+    12,
+    6,
+    9,
+    15,
+    7,
+    3,
+    11,
+    17,
+    13,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        387,
+        308,
+        132,
+        446,
+        140,
+        390,
+        392,
+        497,
+        395,
+        346,
+        181,
+        481,
+        384,
+        408,
+        157,
+        339,
+        501,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        360,
+        235,
+        123,
+        413,
+        119,
+        368,
+        336,
+        473,
+        295,
+        311,
+        161,
+        392,
+        332,
+        342,
+        140,
+        316,
+        434,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}
