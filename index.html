@@ -17,14 +17,21 @@
 </div></section>
 <section id="list" class="wrap">
 <div class="row"><h2 tabindex="-1"></h2><button id="more"></button></div>
+<div id="filters">
+<div id="modes"><button data-mode="clubs"></button><button data-mode="cities"></button><button data-mode="countries"></button></div>
+<label><input id="pending" type="checkbox"><span></span></label>
+</div>
 <div id="items"></div>
+<button id="next" hidden></button>
 </section>
 </main>
-<footer class="wrap"><span>opengolfcourses.airelane.com</span><span id="note"></span></footer>
+<footer class="wrap"><span>opengolfcourses.airelane.com</span><a id="license" href="https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/DATA-LICENSE.md"></a><span id="note"></span></footer>
 <dialog><button class="close" aria-label="Close">×</button><article></article></dialog>
 <script src="locales.js"></script>
 <script src="validate.js"></script>
 <script id="catalog" src="dist/catalog.js"></script>
+<script src="dist/directory.js"></script>
+<script src="coverage.js"></script>
 <script src="app.js"></script>
 <script src="contribute.js"></script>
 </html>
