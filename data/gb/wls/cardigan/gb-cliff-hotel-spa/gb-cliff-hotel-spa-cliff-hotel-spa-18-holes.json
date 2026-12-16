@@ -1,0 +1,140 @@
+{
+  "id": "gb-cliff-hotel-spa-cliff-hotel-spa-18-holes",
+  "name": "The Cliff Hotel & Spa (18 holes)",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    9,
+    11,
+    15,
+    7,
+    17,
+    3,
+    13,
+    6,
+    2,
+    10,
+    12,
+    16,
+    8,
+    18,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        157,
+        135,
+        157,
+        105,
+        342,
+        99,
+        104,
+        122,
+        281,
+        157,
+        135,
+        157,
+        105,
+        342,
+        99,
+        104,
+        122,
+        281
+      ],
+      "ratings": [
+        {
+          "courseRating": 56.2,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        157,
+        120,
+        155,
+        98,
+        330,
+        84,
+        87,
+        105,
+        252,
+        157,
+        120,
+        155,
+        98,
+        330,
+        84,
+        87,
+        105,
+        252
+      ],
+      "ratings": [
+        {
+          "courseRating": 54.0,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        157,
+        120,
+        155,
+        98,
+        330,
+        84,
+        87,
+        105,
+        252,
+        157,
+        120,
+        155,
+        98,
+        330,
+        84,
+        87,
+        105,
+        252
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 56.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

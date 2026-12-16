@@ -1,0 +1,157 @@
+{
+  "id": "gb-st-mellons-golf-club-st-mellons-18-holes",
+  "name": "St Mellons (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    5,
+    17,
+    9,
+    1,
+    13,
+    7,
+    11,
+    2,
+    18,
+    8,
+    12,
+    14,
+    16,
+    10,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        330,
+        421,
+        195,
+        320,
+        167,
+        467,
+        478,
+        187,
+        363,
+        454,
+        132,
+        549,
+        497,
+        174,
+        281,
+        358,
+        437,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        321,
+        385,
+        190,
+        315,
+        162,
+        462,
+        473,
+        182,
+        358,
+        449,
+        127,
+        382,
+        461,
+        151,
+        271,
+        353,
+        422,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        319,
+        172,
+        304,
+        164,
+        430,
+        469,
+        162,
+        318,
+        390,
+        121,
+        382,
+        429,
+        143,
+        265,
+        347,
+        397,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

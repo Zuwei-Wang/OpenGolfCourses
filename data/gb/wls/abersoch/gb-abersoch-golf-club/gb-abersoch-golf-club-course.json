@@ -1,0 +1,197 @@
+{
+  "id": "gb-abersoch-golf-club-course",
+  "name": "Abersoch Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    5,
+    17,
+    11,
+    15,
+    1,
+    9,
+    13,
+    8,
+    2,
+    18,
+    6,
+    16,
+    10,
+    14,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 114,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.1,
+          "slopeRating": 123,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 119,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.4,
+          "slopeRating": 130,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 117,
+          "group": "men"
+        },
+        {
+          "courseRating": 74.2,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3
+      ]
+    }
+  ]
+}

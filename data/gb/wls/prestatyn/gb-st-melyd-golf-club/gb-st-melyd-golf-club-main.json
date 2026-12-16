@@ -1,0 +1,157 @@
+{
+  "id": "gb-st-melyd-golf-club-main",
+  "name": "St Melyd",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    14,
+    16,
+    2,
+    8,
+    6,
+    18,
+    10,
+    3,
+    5,
+    13,
+    17,
+    1,
+    7,
+    11,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        451,
+        399,
+        322,
+        112,
+        439,
+        177,
+        500,
+        135,
+        386,
+        423,
+        386,
+        337,
+        128,
+        402,
+        207,
+        499,
+        145,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        440,
+        357,
+        318,
+        110,
+        427,
+        164,
+        488,
+        127,
+        390,
+        416,
+        345,
+        323,
+        118,
+        389,
+        185,
+        488,
+        127,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        401,
+        330,
+        304,
+        118,
+        352,
+        172,
+        441,
+        127,
+        383,
+        360,
+        371,
+        305,
+        118,
+        381,
+        172,
+        441,
+        127,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

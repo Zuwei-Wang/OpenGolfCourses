@@ -1,0 +1,213 @@
+{
+  "id": "gb-mountain-park-hotel-golf-club-mountain-park-18-holes",
+  "name": "Mountain Park (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens-summer-white",
+      "name": "Mens Summer White",
+      "yards": [
+        189,
+        272,
+        288,
+        176,
+        324,
+        464,
+        392,
+        391,
+        256,
+        189,
+        272,
+        288,
+        176,
+        324,
+        464,
+        392,
+        391,
+        256
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "mens-summer-yellow",
+      "name": "Mens Summer Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "summer-red",
+      "name": "Summer Red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "winter-white-men",
+      "name": "Winter White Men",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.6,
+          "slopeRating": 100
+        }
+      ]
+    },
+    {
+      "id": "mens-winter-yellow",
+      "name": "Mens Winter Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.5,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "womens-winter-red",
+      "name": "Womens Winter Red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.6,
+          "slopeRating": 99
+        }
+      ]
+    }
+  ]
+}

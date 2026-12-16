@@ -1,0 +1,154 @@
+{
+  "id": "gb-knighton-golf-club-main",
+  "name": "Knighton",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        316,
+        371,
+        107,
+        306,
+        133,
+        224,
+        289,
+        490,
+        334,
+        316,
+        371,
+        107,
+        306,
+        133,
+        224,
+        289,
+        490,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "yellites",
+      "name": "Yellites",
+      "yards": [
+        299,
+        326,
+        105,
+        259,
+        130,
+        213,
+        284,
+        480,
+        275,
+        316,
+        371,
+        107,
+        306,
+        133,
+        224,
+        289,
+        490,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.3,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        299,
+        326,
+        105,
+        259,
+        130,
+        213,
+        284,
+        480,
+        275,
+        299,
+        326,
+        105,
+        259,
+        130,
+        213,
+        284,
+        480,
+        275
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.6,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        295,
+        307,
+        103,
+        223,
+        126,
+        207,
+        281,
+        473,
+        271,
+        295,
+        307,
+        103,
+        223,
+        126,
+        207,
+        281,
+        473,
+        271
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.8,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

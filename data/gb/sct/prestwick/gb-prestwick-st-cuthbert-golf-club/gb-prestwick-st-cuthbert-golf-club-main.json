@@ -1,0 +1,294 @@
+{
+  "id": "gb-prestwick-st-cuthbert-golf-club-main",
+  "name": "Prestwick St Cuthbert",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    5,
+    1,
+    13,
+    15,
+    17,
+    3,
+    16,
+    14,
+    2,
+    9,
+    6,
+    12,
+    4,
+    11,
+    18,
+    7
+  ],
+  "tees": [
+    {
+      "id": "gents-white",
+      "name": "Gents White",
+      "yards": [
+        376,
+        385,
+        480,
+        461,
+        334,
+        352,
+        187,
+        500,
+        167,
+        329,
+        460,
+        342,
+        439,
+        174,
+        380,
+        364,
+        163,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "ladies-white",
+      "name": "Ladies White",
+      "yards": [
+        376,
+        385,
+        480,
+        461,
+        334,
+        352,
+        187,
+        500,
+        167,
+        329,
+        460,
+        342,
+        439,
+        174,
+        380,
+        364,
+        163,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "gents-yellow",
+      "name": "Gents Yellow",
+      "yards": [
+        363,
+        372,
+        472,
+        443,
+        323,
+        313,
+        163,
+        424,
+        162,
+        308,
+        450,
+        335,
+        400,
+        157,
+        331,
+        353,
+        149,
+        475
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "ladies-yellow",
+      "name": "Ladies Yellow",
+      "yards": [
+        363,
+        372,
+        472,
+        443,
+        323,
+        313,
+        163,
+        424,
+        162,
+        308,
+        450,
+        335,
+        400,
+        157,
+        331,
+        353,
+        149,
+        475
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "gents-red",
+      "name": "Gents Red",
+      "yards": [
+        341,
+        326,
+        425,
+        383,
+        285,
+        238,
+        152,
+        420,
+        161,
+        298,
+        398,
+        258,
+        343,
+        137,
+        286,
+        289,
+        134,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "ladies-red",
+      "name": "Ladies Red",
+      "yards": [
+        341,
+        326,
+        425,
+        383,
+        285,
+        238,
+        152,
+        420,
+        161,
+        298,
+        398,
+        258,
+        343,
+        137,
+        286,
+        289,
+        134,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "gents-winter",
+      "name": "Gents Winter",
+      "yards": [
+        344,
+        310,
+        403,
+        381,
+        314,
+        299,
+        164,
+        400,
+        150,
+        285,
+        437,
+        313,
+        380,
+        148,
+        292,
+        329,
+        135,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "ladies-winter",
+      "name": "Ladies Winter",
+      "yards": [
+        344,
+        310,
+        403,
+        381,
+        314,
+        299,
+        164,
+        400,
+        150,
+        285,
+        437,
+        313,
+        380,
+        148,
+        292,
+        329,
+        135,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

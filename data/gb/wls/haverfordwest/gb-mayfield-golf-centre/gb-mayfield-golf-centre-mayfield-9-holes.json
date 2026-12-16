@@ -1,0 +1,85 @@
+{
+  "id": "gb-mayfield-golf-centre-mayfield-9-holes",
+  "name": "Mayfield (9 holes)",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        151,
+        167,
+        410,
+        84,
+        350,
+        107,
+        134,
+        169,
+        220
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.0,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        146,
+        163,
+        395,
+        80,
+        344,
+        100,
+        122,
+        163,
+        208
+      ],
+      "ratings": [
+        {
+          "courseRating": 28.9,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        110,
+        135,
+        331,
+        80,
+        304,
+        81,
+        113,
+        140,
+        105
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.1,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

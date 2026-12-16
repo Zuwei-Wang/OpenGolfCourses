@@ -1,0 +1,177 @@
+{
+  "id": "gb-styal-golf-club-course",
+  "name": "Main Course (Yellow tees)",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    3,
+    15,
+    17,
+    5,
+    11,
+    1,
+    13,
+    4,
+    10,
+    12,
+    8,
+    18,
+    2,
+    16,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        168,
+        271,
+        330,
+        117,
+        272,
+        198,
+        285,
+        377,
+        409,
+        354,
+        285,
+        315,
+        352,
+        99,
+        345,
+        282,
+        412,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.5,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 129
+        }
+      ],
+      "pars": [
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        186,
+        323,
+        391,
+        150,
+        298,
+        237,
+        300,
+        418,
+        482,
+        454,
+        383,
+        345,
+        373,
+        118,
+        398,
+        302,
+        478,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        177,
+        299,
+        344,
+        127,
+        278,
+        204,
+        291,
+        396,
+        474,
+        401,
+        361,
+        325,
+        364,
+        111,
+        360,
+        291,
+        471,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 138
+        }
+      ]
+    }
+  ]
+}

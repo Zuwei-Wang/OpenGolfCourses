@@ -1,0 +1,62 @@
+{
+  "id": "gb-llyn-golf-centre-llyn-golf-centre-9-holes",
+  "name": "Llyn Golf Centre (9 holes)",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        243,
+        131,
+        153,
+        180,
+        140,
+        173,
+        423,
+        172,
+        167
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 30.2,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        243,
+        131,
+        153,
+        180,
+        140,
+        173,
+        423,
+        172,
+        167
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.1,
+          "slopeRating": 104
+        }
+      ]
+    }
+  ]
+}

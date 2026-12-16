@@ -1,0 +1,235 @@
+{
+  "id": "gb-lakeside-golf-course-lakeside-18-holes",
+  "name": "Lakeside (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    16,
+    14,
+    3,
+    2,
+    7,
+    15,
+    17,
+    11,
+    4,
+    6,
+    13,
+    9,
+    1,
+    10,
+    12,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        478,
+        278,
+        297,
+        175,
+        393,
+        198,
+        287,
+        134,
+        465,
+        478,
+        193,
+        310,
+        156,
+        416,
+        197,
+        302,
+        124,
+        468
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        468,
+        268,
+        287,
+        165,
+        375,
+        188,
+        272,
+        124,
+        451,
+        468,
+        182,
+        300,
+        143,
+        406,
+        174,
+        292,
+        116,
+        458
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.4,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        387,
+        181,
+        257,
+        142,
+        337,
+        173,
+        266,
+        115,
+        424,
+        459,
+        132,
+        286,
+        123,
+        374,
+        145,
+        271,
+        103,
+        450
+      ],
+      "ratings": [
+        {
+          "courseRating": 61.7,
+          "slopeRating": 99
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        478,
+        278,
+        297,
+        175,
+        393,
+        198,
+        287,
+        134,
+        465,
+        478,
+        193,
+        310,
+        156,
+        416,
+        197,
+        302,
+        124,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        468,
+        268,
+        287,
+        165,
+        375,
+        188,
+        272,
+        124,
+        451,
+        468,
+        182,
+        300,
+        143,
+        406,
+        174,
+        292,
+        116,
+        458
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        387,
+        181,
+        257,
+        142,
+        337,
+        173,
+        266,
+        115,
+        424,
+        459,
+        132,
+        286,
+        123,
+        374,
+        145,
+        271,
+        103,
+        450
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.2,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

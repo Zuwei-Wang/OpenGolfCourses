@@ -1,0 +1,134 @@
+{
+  "id": "gb-st-idloes-golf-club-main",
+  "name": "St Idloes Golf Club",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    7,
+    13,
+    5,
+    17,
+    15,
+    3,
+    11,
+    10,
+    2,
+    8,
+    14,
+    6,
+    18,
+    16,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        206,
+        426,
+        364,
+        189,
+        321,
+        285,
+        162,
+        369,
+        386,
+        206,
+        426,
+        364,
+        189,
+        321,
+        285,
+        162,
+        369,
+        386
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        179,
+        346,
+        325,
+        169,
+        266,
+        269,
+        140,
+        348,
+        351,
+        179,
+        346,
+        325,
+        169,
+        266,
+        269,
+        140,
+        348,
+        351
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

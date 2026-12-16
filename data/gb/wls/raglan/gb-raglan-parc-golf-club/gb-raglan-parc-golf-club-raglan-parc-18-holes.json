@@ -1,0 +1,194 @@
+{
+  "id": "gb-raglan-parc-golf-club-raglan-parc-18-holes",
+  "name": "Raglan Parc (18 holes)",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    17,
+    13,
+    15,
+    6,
+    1,
+    3,
+    16,
+    14,
+    5,
+    2,
+    18,
+    7,
+    9,
+    8,
+    10,
+    11,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        470,
+        373,
+        510,
+        389,
+        184,
+        482,
+        407,
+        181,
+        369,
+        526,
+        450,
+        314,
+        333,
+        193,
+        358,
+        522,
+        179,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        451,
+        341,
+        470,
+        374,
+        176,
+        446,
+        387,
+        152,
+        352,
+        479,
+        412,
+        315,
+        329,
+        154,
+        337,
+        504,
+        161,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        422,
+        295,
+        409,
+        327,
+        166,
+        414,
+        368,
+        130,
+        307,
+        431,
+        345,
+        298,
+        311,
+        138,
+        310,
+        450,
+        136,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        395,
+        306,
+        448,
+        276,
+        159,
+        388,
+        365,
+        133,
+        326,
+        429,
+        386,
+        290,
+        293,
+        147,
+        304,
+        452,
+        136,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

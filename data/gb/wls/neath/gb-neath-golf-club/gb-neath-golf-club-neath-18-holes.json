@@ -1,0 +1,273 @@
+{
+  "id": "gb-neath-golf-club-neath-18-holes",
+  "name": "Neath (18 holes)",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    18,
+    13,
+    7,
+    15,
+    10,
+    5,
+    1,
+    12,
+    9,
+    14,
+    6,
+    2,
+    17,
+    11,
+    4,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "championship-black",
+      "name": "Championship Black",
+      "yards": [
+        497,
+        136,
+        404,
+        487,
+        173,
+        379,
+        395,
+        419,
+        349,
+        361,
+        344,
+        525,
+        458,
+        145,
+        379,
+        377,
+        189,
+        559
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        495,
+        139,
+        404,
+        486,
+        175,
+        375,
+        392,
+        415,
+        344,
+        365,
+        346,
+        525,
+        460,
+        141,
+        391,
+        409,
+        195,
+        562
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        497,
+        136,
+        316,
+        487,
+        173,
+        379,
+        395,
+        419,
+        349,
+        361,
+        344,
+        505,
+        458,
+        145,
+        379,
+        377,
+        189,
+        559
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        494,
+        132,
+        310,
+        484,
+        166,
+        372,
+        392,
+        413,
+        345,
+        356,
+        333,
+        499,
+        446,
+        139,
+        372,
+        372,
+        184,
+        554
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "winter-mat",
+      "name": "Winter Mat",
+      "yards": [
+        473,
+        137,
+        317,
+        473,
+        159,
+        325,
+        374,
+        375,
+        285,
+        337,
+        326,
+        427,
+        438,
+        120,
+        329,
+        366,
+        175,
+        528
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        482,
+        126,
+        306,
+        484,
+        147,
+        314,
+        357,
+        378,
+        312,
+        259,
+        314,
+        471,
+        428,
+        117,
+        337,
+        357,
+        170,
+        526
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        378,
+        98,
+        292,
+        459,
+        123,
+        268,
+        353,
+        358,
+        300,
+        241,
+        285,
+        415,
+        404,
+        116,
+        278,
+        328,
+        121,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

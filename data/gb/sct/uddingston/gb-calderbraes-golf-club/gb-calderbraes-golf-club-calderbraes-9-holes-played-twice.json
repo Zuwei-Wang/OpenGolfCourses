@@ -1,0 +1,108 @@
+{
+  "id": "gb-calderbraes-golf-club-calderbraes-9-holes-played-twice",
+  "name": "Calderbraes (9 holes played twice)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    5,
+    13,
+    3,
+    15,
+    7,
+    9,
+    17,
+    12,
+    2,
+    6,
+    14,
+    4,
+    16,
+    8,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        359,
+        325,
+        131,
+        434,
+        261,
+        381,
+        228,
+        150,
+        324,
+        359,
+        325,
+        131,
+        434,
+        261,
+        381,
+        228,
+        150,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        359,
+        325,
+        131,
+        434,
+        261,
+        381,
+        228,
+        150,
+        324,
+        359,
+        325,
+        131,
+        434,
+        261,
+        381,
+        228,
+        150,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 62.6,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}
