@@ -55,3 +55,11 @@ test('coverage keeps missing positions and combines all routes and tees',()=>{
   assert.deepEqual(coverage([route,{...route,tees:[tee,incomplete]}]),['group','yards'])
   assert.deepEqual(missingFields({strokeIndex:[]},{yards:[120]}),['group','cr','sr','si'])
 })
+
+test('nearby distances use kilometres and handle the date line',()=>{
+  const distance=require('./explore')
+  const point=(latitude,longitude)=>({latitude,longitude})
+  assert.equal(distance(point(0,0),point(0,0)),0)
+  assert.ok(Math.abs(distance(point(0,179),point(0,-179))-222.39)<0.01)
+  assert.ok(Math.abs(distance(point(60,0),point(60,1))-55.597)<0.01)
+})

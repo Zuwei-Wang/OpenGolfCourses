@@ -3,7 +3,7 @@ function missingFields(route,tee){
  if(!tee.group) fields.push('group')
  if(tee.courseRating==null) fields.push('cr')
  if(tee.slopeRating==null) fields.push('sr')
- if(!route.strokeIndex.length) fields.push('si')
+ if(!(tee.strokeIndex??route.strokeIndex).length) fields.push('si')
  if(tee.yards.includes(null)) fields.push('yards')
  return fields
 }

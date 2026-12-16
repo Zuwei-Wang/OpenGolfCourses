@@ -6,7 +6,9 @@ import re
 import sqlite3
 import subprocess
 import shutil
-from catalog import catalog
+from catalog import catalog, tee_options
+from swingplus import native_cards
+from bundle import write_bundle
 from datetime import datetime
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -67,7 +69,24 @@ def excel(path, data):
             out.writestr(entry, content)
 
 
+def scopes(courses):
+    """Existing route paths remain stable. All other scopes live in subdirectories."""
+    groups = {"all":courses}
+    for course in courses:
+        country = course["code"]
+        area = country+"/"+course["region"]
+        for key in ("country/"+country,"region/"+area,"city/"+area+"/"+course["cityId"],
+                    "club/"+course["clubId"]):
+            groups.setdefault(key,[]).append(course)
+        groups[course["id"]] = [course]
+        for tee in course["tees"]:
+            key = "/".join(("tee",course["id"],tee["id"],tee["group"]))
+            groups[key] = [{**course,"tees":[tee]}]
+    return groups
+
+
 def export(stem, courses):
+    (OUT/stem).parent.mkdir(parents=True,exist_ok=True)
     data = list(rows(courses))
     for row in data:
         if any(isinstance(v, str) and v.lstrip().startswith(("=", "+", "-", "@")) for v in row):
@@ -88,16 +107,30 @@ def export(stem, courses):
 if __name__ == "__main__":
     subprocess.run(["node", "--test", "catalog.test.js"], check=True)
     directory = []
-    courses = catalog(directory=directory)
+    records = []
+    courses = catalog(directory=directory,records=records)
     if SITE.exists():
         shutil.rmtree(SITE)
     OUT.mkdir(parents=True)
     for name in ("index.html", "style.css", "links.png", "app.js", "contribute.js",
-                 "validate.js", "locales.js", "coverage.js"):
+                 "validate.js", "locales.js", "coverage.js", "tees.js", "explore.js", "downloads.js"):
         shutil.copyfile(name, SITE / name)
     index = SITE/"index.html"
     index.write_text(index.read_text(encoding="utf8").replace('src="dist/','src="'),encoding="utf8")
     shutil.copytree("flags", SITE / "flags")
+    shutil.copytree("vendor", SITE/"vendor")
+    labels = json.loads(Path("tee-labels.json").read_text(encoding="utf8"))
+    (SITE/"tee-labels.js").write_text("const teeLabels = "+json.dumps(labels,ensure_ascii=False),encoding="utf8")
+    native = {}
+    for club in records:
+        for route in club["routes"]:
+            for group,card in native_cards(club,route,list(tee_options(route))):
+                name = f"swingplus/{route['id']}/{group}.swingcourse"
+                file = SITE/name
+                file.parent.mkdir(parents=True,exist_ok=True)
+                native[name] = json.dumps(card,ensure_ascii=False,separators=(",",":")).encode("utf8")
+                file.write_bytes(native[name])
+    write_bundle(SITE, records, courses, native)
     listings = json.dumps(directory, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     (SITE/"directory.js").write_text("const directory = "+listings+"\n", encoding="utf8")
     body = json.dumps(courses, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
@@ -106,6 +139,5 @@ if __name__ == "__main__":
         "const fs=require('node:fs');const validate=require('./validate');"
         "JSON.parse(fs.readFileSync('dist/catalog.js','utf8').split('const courses = ')[1]).forEach(validate)"],
         check=True)
-    export("all", courses)
-    for course in courses:
-        export(course["id"], [course])
+    for stem, records in scopes(courses).items():
+        export(stem, records)

@@ -111,3 +111,29 @@ article select{max-width:100%}
 #guide{display:inline-block;margin-bottom:14px}
 #review button{color:var(--green);background:#e7eee3}
 @media(max-width:680px){#modes button{font-size:14px;padding:9px 10px}#filters label{font-size:14px}#items.results button{font-size:16px}#items.results small{font-size:14px}#review button{padding:12px}}
+#explorer {margin:20px 0}
+.mapTools,.mapTools label{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.mapTools label{margin-left:10px;cursor:pointer}
+.mapTools select{margin:0}
+#precise{width:17px;height:17px;accent-color:var(--green)}
+#locate,.extraScope{background:var(--green);color:white;padding:10px 16px;border-radius:7px}
+#clearOrigin,#packLinks a{color:var(--green);text-decoration:underline}
+#geoStatus,#mapHelp{display:block;font-size:14px;margin:10px 0;line-height:1.5}
+#map{height:clamp(330px,52vh,600px);border-radius:10px;border:1px solid var(--line);background:#e3ece5;isolation:isolate}
+#map img{border-radius:0;box-shadow:none}
+#mapNotice{color:#87440e}
+#map .leaflet-tooltip{max-width:240px;white-space:normal}
+#choices{display:flex;gap:8px;flex-wrap:wrap}
+#choices select{margin:0;min-width:0;max-width:100%}
+#scopeValue{flex:1 1 280px}
+article .extraScope{margin:12px 8px 0 0;font-size:14px}
+#packLinks{padding:16px;background:#edf3e9;border-radius:8px;font-size:14px}#packLinks a{font-size:16px;font-weight:bold}
+@media(max-width:680px){#modes{row-gap:5px}#modes button{padding:8px}#map{height:360px}.mapTools label{margin:0}#map .leaflet-control-attribution{font-size:10px}}
+
+#chosen{display:block;margin-top:12px;line-height:1.5}
+#explorer small a{text-decoration:underline}
+article button.showMap{padding:0;background:none;color:var(--green);text-decoration:underline}
+article button.showMap:hover{background:none;color:#093a2b}
+.native{margin:18px 0;padding:15px;background:#edf3e9;border-radius:8px}
+.native a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.native small{line-height:1.6;margin-top:8px}

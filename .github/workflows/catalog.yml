@@ -25,6 +25,11 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python build_exports.py
       - run: python -m unittest discover
+      - name: Check the Swift consumer contract
+        run: |
+          swiftc examples/OpenGolfCourses.swift examples/CheckCatalog.swift -o /tmp/check-catalog
+          unzip -q dist/packages/open-golf-courses-v1.zip -d /tmp/ogc-pack
+          /tmp/check-catalog /tmp/ogc-pack
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
