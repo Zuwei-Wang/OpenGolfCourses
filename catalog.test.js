@@ -1,10 +1,10 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
-const validate = require('./validate')
+const validate = require('./web/validate')
 const demo = require('./examples/demo.json')
-const { matchLanguage } = require('./locales')
+const { matchLanguage } = require('./web/locales')
 
-test('match SwingPlus languages, respecting script, region and fallback order', () => {
+test('match supported languages, respecting script, region and fallback order', () => {
   const available = ['en','zh-Hans','zh-Hant','es','fr','de','ja','ko']
   for (const tag of available) assert.equal(matchLanguage([tag],available),tag)
   for (const tag of ['zh-HK','zh-MO','zh-TW','zh-Hant-CN'])
@@ -57,7 +57,7 @@ for (const [name,mutate] of Object.entries(invalid)) {
   })
 }
 
-const {missingFields,coverage}=require('./coverage')
+const {missingFields,coverage}=require('./web/coverage')
 test('coverage keeps missing positions and combines all routes and tees',()=>{
   const tee={group:'men',courseRating:35,slopeRating:99,yards:Array(9).fill(120)}
   const route={tees:[tee],strokeIndex:[1,2,3,4,5,6,7,8,9]}
@@ -69,7 +69,7 @@ test('coverage keeps missing positions and combines all routes and tees',()=>{
 })
 
 test('nearby distances use kilometres and handle the date line',()=>{
-  const distance=require('./explore')
+  const distance=require('./web/explore')
   const point=(latitude,longitude)=>({latitude,longitude})
   assert.equal(distance(point(0,0),point(0,0)),0)
   assert.ok(Math.abs(distance(point(0,179),point(0,-179))-222.39)<0.01)
@@ -77,7 +77,7 @@ test('nearby distances use kilometres and handle the date line',()=>{
 })
 
 test('tee options group ratings by route-local ID without changing the source',()=>{
- const {groupTees}=require('./tees')
+ const {groupTees}=require('./web/tees')
  const red={id:'red',name:'Red',group:'men',courseRating:70.6}
  const white={id:'white',name:'White'}
  const women={...red,group:'women',courseRating:77.4}

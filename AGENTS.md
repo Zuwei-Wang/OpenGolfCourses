@@ -26,12 +26,12 @@ These instructions apply to the entire repository. Read [CONTRIBUTING.md](CONTRI
 | Route | One file per independent layout with its own ID, published name and one or more tees. Preserve short and nonstandard layouts. Use a verified `isShortCourse` override when needed. The fallback tests for all par 3s. |
 | `pars` | One integer from 3 to 5 per hole in playing order. The length defines the hole count N from 1 to 18. Do not pad a nine to eighteen. |
 | `strokeIndex` | A permutation of 1 through N, or `[]` on the route if unknown. A tee may override the route with a complete permutation. Omit the override to inherit. |
-| Tee | Keep one entry per physical tee with stable ID, original name and optional sourced color. Preserve Yellow and Gold separately. Translation and SwingPlus aliases belong in the website and exporter. |
+| Tee | Keep one entry per physical tee with stable ID, original name and optional sourced color. Preserve Yellow and Gold separately. Keep display translations separate from the original tee name. |
 | `yards` | Exactly N entries. Use integer yards from 1 to 999 and `null` at each unknown position. Never enter zero or divide the total by N. For confirmed metres divide each hole by 0.9144 and round once to the nearest yard. Document the conversion. |
 | `ratings` | Use `[]` if unavailable. Each entry needs a positive numeric `courseRating` and integer `slopeRating` from 55 to 155 from the same source and layout. Omit `group` if unidentified. Use `men` or `women` only when explicit. Color never implies a group. Keep different groups on one tee and avoid duplicate tee name/group pairs. |
 | Nines | Keep dedicated `nineHoleRatings` separate. Preserve `segment` values `front9` and `back9` for split ratings. Never double a nine or substitute a segment for the full layout. |
 
-Cross-check front, back and total par and distance against the published card. Investigate discrepancies and preserve unknowns. For example, when only hole 5 is confirmed, update index 4 of that tee's yards and leave the other holes and ratings alone. Incomplete cards remain visible. Only complete rated tee options qualify for rated downloads. The developer archive and SwingPlus files can include gaps.
+Cross-check front, back and total par and distance against the published card. Investigate discrepancies and preserve unknowns. For example, when only hole 5 is confirmed, update index 4 of that tee's yards and leave the other holes and ratings alone. Incomplete cards remain visible. Only complete rated tee options qualify for rated downloads. The developer archive can include gaps.
 
 ## Verify and hand off
 

@@ -1,9 +1,4 @@
 {
-  "separateYellow": "このルートではゴールドとイエローを別々に保存します。",
-  "goldAlias": "SwingPlus では標準のイエローはゴールドとして表示されます。",
-  "nativeHint": ".swingcourse を SwingPlus で開きます。全ティーと選択した区分の評価を収録。未入力項目は空欄です。",
-  "noRating": "レーティングなし",
-  "swingFile": "SwingPlus 用に保存",
   "shortCourse": "Par 3 / ショートコース",
   "pack": "開発者向けデータ",
   "allIndex": "未完成の施設を含む全件",
@@ -46,7 +41,7 @@
   "route": "ルート",
   "supply": "データを補う",
   "otherTees": "通常形式には選択中の未完成のティーは含まれません。",
-  "noDownload": "このルートの評価は未完成ですが、SwingPlus に取り込めます。",
+  "noDownload": "このルートにはレーティングを含むデータが揃ったティーがまだありません。",
   "license": "データ · CC BY 4.0",
   "openIssue": "GitHub で確認 ↗",
   "longDraft": "長文のため、上の内容をコピーして GitHub に貼り付けてください。",
@@ -111,7 +106,6 @@
   "here": "この範囲を検索",
   "viewList": "一覧を表示",
   "viewMap": "地図を表示",
-  "formats": "その他の形式",
   "reset": "リセット",
   "mapInfo": "地図情報"
 }

@@ -14,7 +14,7 @@ Import a copy into your own application or service. The project publishes static
 | clubs.json | Lightweight summaries with a stable ID and SHA-256 of each SQLite payload. |
 | locations.geojson | WGS84 points in longitude, latitude order. Unlocated clubs are omitted. |
 | rated.json | Complete rated tees only, grouped by route, one hole object per playing position. |
-| OpenGolfCourses.swift | Local file reader for Swift applications. |
+| tee-labels.json | Localized display labels for standard tee colors. |
 | DATA-LICENSE.md and LICENSE | Database terms, third-party credits and software terms. |
 
 V1 readers should ignore unknown keys. A breaking change to an existing field's type or meaning requires a new package major version. IDs are strings. A club ID identifies one venue, a route ID identifies one scorecard, and a tee ID is local to that route. Do not use names or array indexes as IDs.
@@ -51,14 +51,11 @@ Store the revision alongside your deployed database. Keep the old copy available
 - Each route has a name, 1–18 pars, a strokeIndex array and tees. An empty strokeIndex means unknown. A null entry in yards means that hole distance is unknown. Never count it as zero.
 - The ratings array contains group, courseRating and slopeRating for explicitly identified groups. Keep nineHoleRatings and otherRatings separate. A segment is not a full-route rating. A club is complete only if every listed tee option has a group, ratings, yardages and stroke indexes. The complete flag is independent of coordinates.
 - location is optional and reserved for sourced club coordinates. mapPoint can be null, or has latitude, longitude, source and precision. Precision is club or postcode. A postcode centre can be far from an entrance. For nearby queries, filter on latitude/longitude and calculate straight-line distances locally. Retain precision labels.
-- In Swift, add OpenGolfCourses.swift and use an extracted folder URL. Load files off the UI thread. For an existing compatible Decodable model, call `try OpenGolfCourses(folder: folder).load(CatalogClub.self)`. Use `index()` for summaries. Keep IDs and unknown values intact. The reader is an optional example. The JSON schema and versioned package define the data contract.
 
-## SwingPlus files
+## Import rules
 
-The archive includes `swingplus/<route-id>/<group>.swingcourse` and tee-labels.json. The main catalog preserves tee identifiers, original names, colors, per-tee stroke indexes and rating groups. Use the native files for direct import into SwingPlus, including short courses or layouts outside the 9/18-hole directory model.
-
-- Each version 1 file contains one route, all tee distances and the selected group's ratings only. An unrated file has no ratings. Do not combine ratings from different groups. Nine-hole ratings require a nine-hole route without a segment tag.
-- Unknown distances remain null in catalog.json. The native format omits a completely unknown yardage array and uses 0 for missing elements of a partially known array. The default stroke index can be empty. A tee's own stroke index overrides the route default.
-- An explicit isShortCourse flag takes precedence. For older records the export marks all-par-3 routes as short. Ordinary nine-hole layouts are not automatically short courses.
-- Standard Black, Gold, Blue, White and Red use native keys. SwingPlus aliases standard Yellow to Gold. If both are present, Yellow gets a separate catalog key. Custom keys preserve the original identifier, color and name. Use tee-labels.json for the eight localized standard tee names. Keep custom names and original IDs intact.
-- Use the local Swift reader for offline access. The basic app directory model omits extended fields, including short-course flags and dedicated nine-hole ratings. The native files carry those where applicable.
+- A physical tee can have several rating groups. Store the tee under its route-local ID and keep group ratings separate. Never infer a group from color.
+- A tee-specific stroke index takes precedence over the route default. Preserve the hole order and keep unknown yardages as null.
+- Retain the original tee names and colors. Standard colors can use the eight languages in tee-labels.json for display. Yellow and Gold remain distinct.
+- Honor explicit isShortCourse values. Older cards default to short only when every hole is par 3. Nine holes alone do not determine the classification.
+- Importers should validate the package version and use the published JSON fields. Convert to application-specific models at the consumer boundary.

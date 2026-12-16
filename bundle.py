@@ -54,7 +54,7 @@ def database(clubs):
     return body
 
 
-def write_bundle(site, clubs, courses, native):
+def write_bundle(site, clubs, courses):
     root = site/"packages"
     root.mkdir(exist_ok=True)
     summaries, points, details = [], [], []
@@ -84,7 +84,6 @@ def write_bundle(site, clubs, courses, native):
                 geometry=dict(type="Point",coordinates=[point["longitude"],point["latitude"]]),
                 properties=dict(name=club["name"],precision=point["precision"],source=point["source"])))
     files = {
-        **native,
         "tee-labels.json": Path("tee-labels.json").read_bytes(),
         "catalog.json": encode(details),
         "clubs.json": encode(summaries),
@@ -94,7 +93,6 @@ def write_bundle(site, clubs, courses, native):
         "LICENSE": Path("LICENSE").read_bytes(),
         "DATA-LICENSE.md": Path("DATA-LICENSE.md").read_bytes(),
         "README.md": Path("DEVELOPERS.md").read_bytes(),
-        "OpenGolfCourses.swift": Path("examples/OpenGolfCourses.swift").read_bytes(),
     }
     hashes = {k:hashlib.sha256(v).hexdigest() for k,v in files.items()}
     files["manifest.json"] = encode(dict(version=1,revision=hashes["catalog.json"],
