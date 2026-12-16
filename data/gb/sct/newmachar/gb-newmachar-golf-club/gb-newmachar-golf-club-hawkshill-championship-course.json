@@ -1,0 +1,190 @@
+{
+  "id": "gb-newmachar-golf-club-hawkshill-championship-course",
+  "name": "Hawkshill Championship Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    3,
+    13,
+    1,
+    15,
+    17,
+    7,
+    11,
+    9,
+    12,
+    18,
+    2,
+    5,
+    16,
+    10,
+    8,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        400,
+        543,
+        334,
+        381,
+        331,
+        181,
+        419,
+        491,
+        181,
+        356,
+        395,
+        425,
+        398,
+        382,
+        208,
+        524,
+        431,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 142
+        },
+        {
+          "group": "women",
+          "courseRating": 80.7,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        529,
+        334,
+        381,
+        318,
+        172,
+        408,
+        491,
+        169,
+        336,
+        381,
+        425,
+        398,
+        359,
+        192,
+        501,
+        431,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 141
+        },
+        {
+          "group": "women",
+          "courseRating": 79.8,
+          "slopeRating": 151
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        366,
+        508,
+        312,
+        353,
+        298,
+        161,
+        393,
+        477,
+        141,
+        297,
+        372,
+        407,
+        384,
+        342,
+        177,
+        484,
+        419,
+        351
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 77.9,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        348,
+        482,
+        273,
+        314,
+        267,
+        135,
+        326,
+        441,
+        96,
+        261,
+        342,
+        363,
+        357,
+        310,
+        129,
+        410,
+        394,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 139
+        }
+      ]
+    }
+  ]
+}

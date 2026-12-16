@@ -1,0 +1,141 @@
+{
+  "id": "gb-lochgilphead-golf-club-lochgilphead-9-holes-played-twice",
+  "name": "Lochgilphead (9 holes played twice)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    13,
+    1,
+    7,
+    17,
+    11,
+    5,
+    10,
+    4,
+    16,
+    14,
+    2,
+    8,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        366,
+        370,
+        131,
+        257,
+        177,
+        392,
+        139,
+        264,
+        163,
+        366,
+        370,
+        131,
+        257,
+        177,
+        392,
+        139,
+        264,
+        163
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.8,
+          "slopeRating": 101
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        297,
+        360,
+        114,
+        214,
+        170,
+        382,
+        124,
+        264,
+        131,
+        297,
+        360,
+        114,
+        214,
+        170,
+        382,
+        124,
+        264,
+        131
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.6,
+          "slopeRating": 97
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        297,
+        307,
+        114,
+        241,
+        153,
+        354,
+        136,
+        260,
+        101,
+        297,
+        307,
+        114,
+        241,
+        153,
+        354,
+        136,
+        260,
+        101
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.4,
+          "slopeRating": 102
+        }
+      ]
+    }
+  ]
+}

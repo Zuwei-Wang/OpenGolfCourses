@@ -1,0 +1,69 @@
+{
+  "id": "gb-inveraray-golf-club-main",
+  "name": "Inveraray Golf Club",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        126,
+        288,
+        500,
+        361,
+        287,
+        152,
+        385,
+        395,
+        320
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        121,
+        280,
+        491,
+        355,
+        280,
+        125,
+        380,
+        390,
+        311
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        105,
+        228,
+        470,
+        323,
+        267,
+        116,
+        316,
+        316,
+        289
+      ],
+      "ratings": []
+    }
+  ]
+}

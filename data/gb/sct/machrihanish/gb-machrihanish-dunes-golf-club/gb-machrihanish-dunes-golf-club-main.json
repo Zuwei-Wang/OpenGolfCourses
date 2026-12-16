@@ -1,0 +1,180 @@
+{
+  "id": "gb-machrihanish-dunes-golf-club-main",
+  "name": "Machrihanish Dunes",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    4,
+    14,
+    16,
+    18,
+    6,
+    2,
+    10,
+    9,
+    13,
+    17,
+    5,
+    15,
+    11,
+    1,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        345,
+        480,
+        592,
+        307,
+        165,
+        134,
+        461,
+        620,
+        435,
+        397,
+        375,
+        178,
+        417,
+        332,
+        419,
+        555,
+        455,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.1,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        294,
+        421,
+        546,
+        247,
+        165,
+        134,
+        397,
+        559,
+        378,
+        369,
+        335,
+        160,
+        387,
+        332,
+        364,
+        500,
+        396,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        260,
+        373,
+        510,
+        216,
+        130,
+        134,
+        351,
+        517,
+        354,
+        341,
+        335,
+        151,
+        368,
+        304,
+        329,
+        474,
+        364,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        220,
+        373,
+        491,
+        181,
+        115,
+        95,
+        269,
+        461,
+        322,
+        303,
+        274,
+        101,
+        334,
+        240,
+        257,
+        417,
+        338,
+        285
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}
