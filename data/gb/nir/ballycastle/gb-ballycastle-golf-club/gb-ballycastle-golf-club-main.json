@@ -1,0 +1,151 @@
+{
+  "id": "gb-ballycastle-golf-club-main",
+  "name": "Ballycastle Golf Club",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    13,
+    1,
+    17,
+    15,
+    7,
+    11,
+    5,
+    12,
+    4,
+    14,
+    16,
+    2,
+    8,
+    18,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        456,
+        366,
+        167,
+        409,
+        261,
+        321,
+        400,
+        329,
+        353,
+        113,
+        348,
+        490,
+        149,
+        358,
+        404,
+        296,
+        190,
+        503
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        446,
+        351,
+        160,
+        403,
+        252,
+        311,
+        390,
+        319,
+        344,
+        107,
+        339,
+        485,
+        143,
+        355,
+        395,
+        292,
+        180,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        438,
+        348,
+        137,
+        400,
+        256,
+        290,
+        325,
+        296,
+        307,
+        106,
+        333,
+        405,
+        138,
+        302,
+        343,
+        290,
+        160,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

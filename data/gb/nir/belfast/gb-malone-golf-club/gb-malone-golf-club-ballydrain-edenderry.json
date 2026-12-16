@@ -1,0 +1,142 @@
+{
+  "id": "gb-malone-golf-club-ballydrain-edenderry",
+  "name": "Ballydrain/Edenderry",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    12,
+    4,
+    2,
+    16,
+    18,
+    14,
+    6,
+    9,
+    5,
+    1,
+    17,
+    15,
+    13,
+    3,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        406,
+        384,
+        191,
+        403,
+        444,
+        131,
+        294,
+        520,
+        420,
+        383,
+        402,
+        383,
+        317,
+        171,
+        347,
+        372,
+        375,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        388,
+        346,
+        173,
+        383,
+        422,
+        138,
+        286,
+        502,
+        382,
+        383,
+        375,
+        368,
+        308,
+        156,
+        337,
+        358,
+        359,
+        144
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        358,
+        317,
+        141,
+        335,
+        419,
+        103,
+        293,
+        420,
+        329,
+        383,
+        318,
+        334,
+        276,
+        142,
+        241,
+        346,
+        375,
+        135
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

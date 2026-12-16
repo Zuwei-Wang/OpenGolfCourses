@@ -1,0 +1,152 @@
+{
+  "id": "gb-clandeboye-golf-club-ava-course",
+  "name": "The Ava Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    5,
+    9,
+    17,
+    13,
+    7,
+    3,
+    15,
+    14,
+    2,
+    10,
+    12,
+    4,
+    18,
+    8,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        346,
+        524,
+        166,
+        319,
+        310,
+        183,
+        312,
+        530,
+        309,
+        157,
+        432,
+        178,
+        495,
+        359,
+        131,
+        317,
+        329,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        335,
+        506,
+        148,
+        303,
+        303,
+        171,
+        305,
+        522,
+        294,
+        147,
+        421,
+        167,
+        479,
+        345,
+        120,
+        303,
+        315,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        328,
+        417,
+        148,
+        263,
+        298,
+        167,
+        300,
+        490,
+        255,
+        132,
+        363,
+        156,
+        477,
+        309,
+        127,
+        255,
+        247,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.8,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

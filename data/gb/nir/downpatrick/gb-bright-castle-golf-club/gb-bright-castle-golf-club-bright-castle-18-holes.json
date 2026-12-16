@@ -1,0 +1,142 @@
+{
+  "id": "gb-bright-castle-golf-club-bright-castle-18-holes",
+  "name": "Bright Castle (18 holes)",
+  "pars": [
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    4,
+    7,
+    15,
+    9,
+    17,
+    16,
+    13,
+    1,
+    2,
+    12,
+    10,
+    8,
+    5,
+    14,
+    18,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        507,
+        502,
+        422,
+        413,
+        300,
+        329,
+        125,
+        505,
+        328,
+        403,
+        432,
+        352,
+        208,
+        486,
+        388,
+        178,
+        282,
+        314
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        462,
+        440,
+        402,
+        385,
+        260,
+        279,
+        108,
+        423,
+        305,
+        340,
+        380,
+        321,
+        192,
+        476,
+        333,
+        134,
+        241,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        434,
+        395,
+        325,
+        340,
+        253,
+        262,
+        92,
+        368,
+        287,
+        300,
+        367,
+        288,
+        186,
+        447,
+        308,
+        122,
+        241,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

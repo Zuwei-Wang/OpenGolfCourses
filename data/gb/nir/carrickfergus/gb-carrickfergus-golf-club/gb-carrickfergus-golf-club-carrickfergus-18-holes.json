@@ -1,0 +1,157 @@
+{
+  "id": "gb-carrickfergus-golf-club-carrickfergus-18-holes",
+  "name": "Carrickfergus (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    14,
+    4,
+    18,
+    10,
+    2,
+    12,
+    16,
+    6,
+    1,
+    5,
+    15,
+    3,
+    11,
+    9,
+    7,
+    17,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        405,
+        105,
+        381,
+        125,
+        315,
+        415,
+        133,
+        284,
+        435,
+        429,
+        390,
+        166,
+        433,
+        193,
+        350,
+        292,
+        483,
+        322
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        402,
+        101,
+        378,
+        123,
+        305,
+        413,
+        130,
+        280,
+        391,
+        427,
+        380,
+        157,
+        429,
+        183,
+        347,
+        290,
+        478,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        343,
+        105,
+        348,
+        113,
+        283,
+        412,
+        130,
+        274,
+        390,
+        422,
+        369,
+        147,
+        346,
+        136,
+        348,
+        290,
+        438,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.3,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "gb-portstewart-golf-club-riverside-course",
+  "name": "The Riverside Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    16,
+    8,
+    12,
+    14,
+    6,
+    2,
+    10,
+    18,
+    1,
+    7,
+    11,
+    13,
+    5,
+    15,
+    9,
+    17,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        415,
+        140,
+        372,
+        189,
+        323,
+        506,
+        447,
+        347,
+        277,
+        412,
+        345,
+        330,
+        171,
+        366,
+        148,
+        332,
+        147,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        391,
+        123,
+        361,
+        178,
+        313,
+        474,
+        412,
+        336,
+        268,
+        399,
+        337,
+        326,
+        159,
+        357,
+        133,
+        322,
+        131,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        341,
+        113,
+        330,
+        158,
+        301,
+        445,
+        386,
+        308,
+        245,
+        314,
+        324,
+        302,
+        136,
+        330,
+        125,
+        283,
+        120,
+        426
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

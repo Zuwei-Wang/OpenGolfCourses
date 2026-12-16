@@ -1,0 +1,150 @@
+{
+  "id": "gb-balmoral-golf-club-balmoral-18-holes",
+  "name": "Balmoral (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    1,
+    13,
+    9,
+    5,
+    15,
+    17,
+    7,
+    12,
+    16,
+    2,
+    8,
+    14,
+    6,
+    10,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        448,
+        399,
+        410,
+        194,
+        395,
+        393,
+        491,
+        159,
+        386,
+        362,
+        157,
+        419,
+        192,
+        170,
+        338,
+        528,
+        344,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        430,
+        386,
+        398,
+        169,
+        387,
+        388,
+        478,
+        143,
+        374,
+        349,
+        144,
+        407,
+        174,
+        160,
+        329,
+        517,
+        335,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        409,
+        377,
+        368,
+        154,
+        364,
+        381,
+        465,
+        128,
+        348,
+        343,
+        128,
+        396,
+        166,
+        139,
+        284,
+        457,
+        324,
+        419
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

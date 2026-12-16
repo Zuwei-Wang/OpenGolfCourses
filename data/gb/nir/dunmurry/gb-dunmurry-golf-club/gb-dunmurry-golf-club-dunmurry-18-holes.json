@@ -1,0 +1,149 @@
+{
+  "id": "gb-dunmurry-golf-club-dunmurry-18-holes",
+  "name": "Dunmurry (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    15,
+    7,
+    11,
+    1,
+    17,
+    3,
+    5,
+    12,
+    8,
+    14,
+    6,
+    18,
+    2,
+    16,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        349,
+        163,
+        517,
+        354,
+        417,
+        155,
+        389,
+        418,
+        346,
+        378,
+        159,
+        510,
+        274,
+        365,
+        182,
+        319,
+        370
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        338,
+        338,
+        150,
+        509,
+        342,
+        404,
+        139,
+        380,
+        379,
+        336,
+        359,
+        151,
+        483,
+        264,
+        341,
+        171,
+        296,
+        343
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        291,
+        325,
+        123,
+        494,
+        278,
+        385,
+        132,
+        375,
+        360,
+        331,
+        331,
+        136,
+        468,
+        256,
+        332,
+        162,
+        285,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

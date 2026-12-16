@@ -1,0 +1,74 @@
+{
+  "id": "gb-castlerock-golf-club-bann-course",
+  "name": "Bann Course",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    1,
+    9,
+    8,
+    3,
+    5,
+    2,
+    6,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        367,
+        92,
+        153,
+        491,
+        337,
+        288,
+        276,
+        141
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.7,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        289,
+        357,
+        76,
+        143,
+        396,
+        306,
+        276,
+        266,
+        124
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.9,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

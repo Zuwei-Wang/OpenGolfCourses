@@ -1,0 +1,152 @@
+{
+  "id": "gb-aberdelghy-golf-course-aberdelghy-course",
+  "name": "Aberdelghy Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    2,
+    16,
+    8,
+    12,
+    10,
+    18,
+    4,
+    3,
+    5,
+    17,
+    9,
+    11,
+    1,
+    7,
+    15,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        312,
+        194,
+        361,
+        241,
+        129,
+        282,
+        261,
+        99,
+        347,
+        385,
+        357,
+        105,
+        302,
+        268,
+        397,
+        354,
+        166,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.4,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        311,
+        184,
+        355,
+        237,
+        124,
+        277,
+        254,
+        97,
+        341,
+        369,
+        354,
+        102,
+        301,
+        264,
+        366,
+        351,
+        154,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 67.4,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        181,
+        330,
+        221,
+        119,
+        272,
+        229,
+        92,
+        327,
+        376,
+        351,
+        94,
+        300,
+        260,
+        323,
+        345,
+        141,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.5,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 66.8,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

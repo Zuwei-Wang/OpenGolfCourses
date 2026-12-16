@@ -1,0 +1,203 @@
+{
+  "id": "gb-temple-golf-club-boardmills-temple-18-holes",
+  "name": "Temple (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    7,
+    17,
+    1,
+    11,
+    15,
+    3,
+    14,
+    8,
+    18,
+    12,
+    6,
+    2,
+    10,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        310,
+        162,
+        365,
+        124,
+        367,
+        326,
+        350,
+        344,
+        305,
+        321,
+        121,
+        359,
+        198,
+        372,
+        351,
+        324,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        324,
+        303,
+        154,
+        360,
+        122,
+        361,
+        320,
+        265,
+        341,
+        296,
+        316,
+        116,
+        332,
+        133,
+        368,
+        347,
+        268,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        324,
+        303,
+        154,
+        360,
+        122,
+        361,
+        320,
+        265,
+        341,
+        296,
+        316,
+        116,
+        332,
+        133,
+        368,
+        347,
+        268,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        324,
+        296,
+        140,
+        358,
+        119,
+        355,
+        311,
+        350,
+        341,
+        288,
+        311,
+        111,
+        327,
+        131,
+        363,
+        341,
+        324,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        324,
+        296,
+        140,
+        358,
+        119,
+        355,
+        311,
+        350,
+        341,
+        288,
+        311,
+        111,
+        327,
+        131,
+        363,
+        341,
+        324,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

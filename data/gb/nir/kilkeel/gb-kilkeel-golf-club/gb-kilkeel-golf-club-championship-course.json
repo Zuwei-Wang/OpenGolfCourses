@@ -1,0 +1,152 @@
+{
+  "id": "gb-kilkeel-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    16,
+    14,
+    18,
+    6,
+    2,
+    12,
+    8,
+    13,
+    17,
+    9,
+    5,
+    1,
+    15,
+    7,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white-medal",
+      "name": "White (Medal)",
+      "color": "white",
+      "yards": [
+        480,
+        450,
+        382,
+        394,
+        288,
+        487,
+        356,
+        163,
+        388,
+        395,
+        172,
+        342,
+        378,
+        411,
+        130,
+        422,
+        414,
+        527
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green-society",
+      "name": "Green (Society)",
+      "color": "green",
+      "yards": [
+        469,
+        435,
+        366,
+        382,
+        268,
+        471,
+        343,
+        148,
+        378,
+        378,
+        158,
+        327,
+        354,
+        391,
+        114,
+        393,
+        407,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red (Ladies)",
+      "color": "red",
+      "yards": [
+        435,
+        412,
+        322,
+        352,
+        260,
+        424,
+        330,
+        135,
+        368,
+        347,
+        151,
+        295,
+        348,
+        373,
+        105,
+        325,
+        378,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

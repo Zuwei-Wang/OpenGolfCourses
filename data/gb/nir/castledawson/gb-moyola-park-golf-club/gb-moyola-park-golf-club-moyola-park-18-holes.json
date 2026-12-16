@@ -1,0 +1,184 @@
+{
+  "id": "gb-moyola-park-golf-club-moyola-park-18-holes",
+  "name": "Moyola Park (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    15,
+    13,
+    17,
+    7,
+    11,
+    1,
+    9,
+    14,
+    8,
+    12,
+    16,
+    2,
+    10,
+    6,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        430,
+        415,
+        340,
+        152,
+        519,
+        427,
+        389,
+        418,
+        373,
+        349,
+        377,
+        198,
+        492,
+        415,
+        310,
+        173,
+        115,
+        562
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        399,
+        406,
+        297,
+        140,
+        512,
+        417,
+        385,
+        399,
+        360,
+        343,
+        370,
+        192,
+        479,
+        402,
+        307,
+        159,
+        115,
+        556
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        382,
+        401,
+        292,
+        127,
+        508,
+        409,
+        382,
+        391,
+        342,
+        335,
+        363,
+        189,
+        460,
+        389,
+        299,
+        150,
+        115,
+        547
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        370,
+        391,
+        275,
+        123,
+        454,
+        333,
+        372,
+        312,
+        342,
+        325,
+        345,
+        172,
+        453,
+        350,
+        291,
+        137,
+        94,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

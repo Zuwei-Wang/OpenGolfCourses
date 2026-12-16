@@ -1,0 +1,152 @@
+{
+  "id": "gb-cushendall-golf-club-cushendall-18-holes",
+  "name": "Cushendall (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    3,
+    9,
+    13,
+    17,
+    15,
+    1,
+    5,
+    12,
+    6,
+    4,
+    10,
+    14,
+    18,
+    16,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        299,
+        177,
+        311,
+        289,
+        156,
+        262,
+        122,
+        384,
+        385,
+        293,
+        177,
+        331,
+        305,
+        142,
+        262,
+        122,
+        384,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.8,
+          "slopeRating": 100
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        293,
+        156,
+        311,
+        282,
+        133,
+        261,
+        122,
+        379,
+        338,
+        293,
+        156,
+        318,
+        282,
+        133,
+        261,
+        122,
+        379,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.2,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 67.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        292,
+        144,
+        311,
+        277,
+        94,
+        262,
+        122,
+        377,
+        372,
+        294,
+        144,
+        312,
+        305,
+        94,
+        262,
+        122,
+        377,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.9,
+          "slopeRating": 95
+        },
+        {
+          "group": "women",
+          "courseRating": 66.7,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

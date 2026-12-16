@@ -1,0 +1,137 @@
+{
+  "id": "gb-royal-portrush-golf-club-valley-links",
+  "name": "Valley Links",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    17,
+    11,
+    1,
+    5,
+    13,
+    9,
+    15,
+    2,
+    18,
+    4,
+    16,
+    12,
+    8,
+    14,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "championship-blue",
+      "name": "Championship (Blue)",
+      "yards": [
+        349,
+        385,
+        141,
+        534,
+        443,
+        409,
+        320,
+        496,
+        150,
+        465,
+        486,
+        421,
+        165,
+        391,
+        171,
+        493,
+        194,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "medal-white",
+      "name": "Medal (White)",
+      "yards": [
+        339,
+        374,
+        135,
+        520,
+        419,
+        399,
+        311,
+        489,
+        140,
+        452,
+        478,
+        412,
+        155,
+        349,
+        165,
+        469,
+        178,
+        323
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "ladies-red",
+      "name": "Ladies (Red)",
+      "yards": [
+        332,
+        292,
+        132,
+        510,
+        417,
+        359,
+        310,
+        413,
+        126,
+        457,
+        466,
+        339,
+        144,
+        340,
+        151,
+        423,
+        157,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

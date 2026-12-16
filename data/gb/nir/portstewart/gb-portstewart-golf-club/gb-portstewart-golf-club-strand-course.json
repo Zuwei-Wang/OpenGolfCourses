@@ -1,0 +1,179 @@
+{
+  "id": "gb-portstewart-golf-club-strand-course",
+  "name": "The Strand Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    13,
+    7,
+    1,
+    15,
+    17,
+    5,
+    11,
+    12,
+    6,
+    18,
+    10,
+    4,
+    16,
+    14,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        427,
+        366,
+        218,
+        583,
+        461,
+        143,
+        516,
+        445,
+        378,
+        413,
+        407,
+        167,
+        543,
+        460,
+        168,
+        417,
+        440,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        417,
+        360,
+        205,
+        522,
+        449,
+        135,
+        475,
+        411,
+        350,
+        396,
+        376,
+        154,
+        535,
+        430,
+        148,
+        387,
+        420,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        409,
+        322,
+        174,
+        503,
+        431,
+        120,
+        445,
+        382,
+        272,
+        384,
+        318,
+        146,
+        502,
+        390,
+        123,
+        371,
+        410,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        400,
+        347,
+        166,
+        442,
+        334,
+        110,
+        423,
+        357,
+        268,
+        313,
+        312,
+        140,
+        459,
+        345,
+        104,
+        363,
+        381,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

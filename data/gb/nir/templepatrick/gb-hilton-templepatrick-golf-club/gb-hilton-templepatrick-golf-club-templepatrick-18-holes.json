@@ -1,0 +1,184 @@
+{
+  "id": "gb-hilton-templepatrick-golf-club-templepatrick-18-holes",
+  "name": "Templepatrick (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    8,
+    18,
+    14,
+    4,
+    16,
+    2,
+    10,
+    11,
+    13,
+    1,
+    3,
+    15,
+    7,
+    17,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        395,
+        435,
+        564,
+        170,
+        568,
+        450,
+        200,
+        434,
+        392,
+        354,
+        183,
+        461,
+        428,
+        374,
+        182,
+        526,
+        445,
+        520
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        394,
+        532,
+        161,
+        521,
+        417,
+        186,
+        421,
+        379,
+        351,
+        173,
+        431,
+        363,
+        356,
+        175,
+        511,
+        432,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        368,
+        381,
+        507,
+        137,
+        503,
+        401,
+        172,
+        406,
+        368,
+        332,
+        143,
+        414,
+        333,
+        344,
+        147,
+        448,
+        411,
+        470
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        352,
+        325,
+        460,
+        124,
+        455,
+        329,
+        160,
+        334,
+        314,
+        272,
+        126,
+        375,
+        285,
+        333,
+        130,
+        392,
+        341,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

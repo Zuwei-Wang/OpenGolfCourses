@@ -1,0 +1,203 @@
+{
+  "id": "gb-donaghadee-golf-club-donaghadee-18-holes",
+  "name": "Donaghadee (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    10,
+    4,
+    6,
+    2,
+    12,
+    8,
+    14,
+    18,
+    1,
+    13,
+    17,
+    15,
+    3,
+    7,
+    11,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white-70",
+      "name": "White 70",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        295,
+        478,
+        405,
+        393,
+        378,
+        362,
+        328,
+        326,
+        126,
+        410,
+        355,
+        469,
+        154,
+        399,
+        352,
+        331,
+        193,
+        368
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        288,
+        470,
+        382,
+        377,
+        344,
+        355,
+        322,
+        321,
+        118,
+        401,
+        337,
+        455,
+        143,
+        369,
+        340,
+        322,
+        184,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        368,
+        400,
+        357,
+        335,
+        353,
+        316,
+        323,
+        107,
+        392,
+        315,
+        430,
+        113,
+        389,
+        303,
+        310,
+        168,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        265,
+        412,
+        364,
+        346,
+        321,
+        343,
+        301,
+        303,
+        95,
+        381,
+        310,
+        423,
+        107,
+        360,
+        300,
+        293,
+        162,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

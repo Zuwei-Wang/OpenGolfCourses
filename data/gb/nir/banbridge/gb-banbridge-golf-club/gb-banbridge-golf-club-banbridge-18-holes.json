@@ -1,0 +1,193 @@
+{
+  "id": "gb-banbridge-golf-club-banbridge-18-holes",
+  "name": "Banbridge (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    10,
+    6,
+    4,
+    2,
+    12,
+    18,
+    16,
+    14,
+    5,
+    1,
+    15,
+    17,
+    11,
+    13,
+    7,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        492,
+        319,
+        378,
+        381,
+        340,
+        319,
+        158,
+        337,
+        209,
+        374,
+        138,
+        337,
+        520,
+        167,
+        314,
+        313,
+        196
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        350,
+        464,
+        306,
+        368,
+        360,
+        316,
+        315,
+        153,
+        333,
+        206,
+        366,
+        131,
+        320,
+        512,
+        161,
+        310,
+        307,
+        188
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        347,
+        435,
+        279,
+        342,
+        330,
+        315,
+        310,
+        315,
+        149,
+        203,
+        277,
+        127,
+        310,
+        449,
+        111,
+        306,
+        302,
+        183
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        295,
+        338,
+        275,
+        334,
+        317,
+        306,
+        295,
+        147,
+        295,
+        200,
+        270,
+        123,
+        303,
+        385,
+        105,
+        304,
+        296,
+        180
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.8,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}
