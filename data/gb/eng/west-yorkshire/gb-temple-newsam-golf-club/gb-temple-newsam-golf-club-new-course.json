@@ -1,0 +1,167 @@
+{
+  "id": "gb-temple-newsam-golf-club-new-course",
+  "name": "New Course Tees White & Red",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    17,
+    7,
+    1,
+    15,
+    13,
+    9,
+    5,
+    14,
+    4,
+    8,
+    2,
+    18,
+    12,
+    10,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        445,
+        304,
+        150,
+        397,
+        400,
+        147,
+        507,
+        370,
+        422,
+        319,
+        394,
+        417,
+        421,
+        310,
+        161,
+        379,
+        320,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        403,
+        228,
+        128,
+        326,
+        340,
+        125,
+        341,
+        295,
+        383,
+        311,
+        323,
+        359,
+        336,
+        276,
+        124,
+        341,
+        279,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        426,
+        279,
+        138,
+        326,
+        360,
+        134,
+        392,
+        310,
+        402,
+        315,
+        374,
+        405,
+        366,
+        285,
+        157,
+        358,
+        304,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 127
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "gb-dinas-powis-golf-club-new-front-nine",
+  "name": "Women Yellow New Front Nine",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    6,
+    7,
+    2,
+    9,
+    8,
+    3,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red New",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.4,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White New",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.4,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow New",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.9,
+          "slopeRating": 127,
+          "group": "men"
+        }
+      ],
+      "strokeIndex": [
+        1,
+        7,
+        5,
+        2,
+        9,
+        8,
+        3,
+        4,
+        6
+      ]
+    }
+  ]
+}

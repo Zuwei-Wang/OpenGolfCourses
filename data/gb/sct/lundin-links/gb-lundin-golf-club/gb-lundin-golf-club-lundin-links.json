@@ -1,0 +1,157 @@
+{
+  "id": "gb-lundin-golf-club-lundin-links",
+  "name": "Lundin Links (Women)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    14,
+    1,
+    18,
+    9,
+    16,
+    7,
+    3,
+    10,
+    2,
+    17,
+    8,
+    15,
+    4,
+    13,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        420,
+        345,
+        331,
+        455,
+        141,
+        331,
+        272,
+        367,
+        555,
+        352,
+        464,
+        149,
+        499,
+        177,
+        420,
+        311,
+        343,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 77.8,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        403,
+        339,
+        312,
+        415,
+        128,
+        325,
+        266,
+        355,
+        546,
+        348,
+        447,
+        140,
+        490,
+        170,
+        417,
+        280,
+        330,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        346,
+        326,
+        269,
+        395,
+        106,
+        301,
+        247,
+        325,
+        526,
+        332,
+        420,
+        126,
+        444,
+        155,
+        409,
+        261,
+        316,
+        367
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

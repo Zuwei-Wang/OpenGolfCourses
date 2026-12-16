@@ -1,8 +1,8 @@
 {
   "id": "gb-princes-golf-club-dunes",
-  "name": "Dunes",
+  "name": "Dunes (White card)",
   "pars": [
-    4,
+    5,
     3,
     5,
     4,
@@ -10,10 +10,27 @@
     5,
     4,
     3,
-    4
+    5
   ],
   "strokeIndex": [],
   "tees": [
+    {
+      "id": "gb-princes-golf-club-dunes-white-white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        400,
+        140,
+        397,
+        315,
+        324,
+        415,
+        286,
+        151,
+        364
+      ],
+      "ratings": []
+    },
     {
       "id": "gb-princes-golf-club-dunes-black-gold",
       "name": "Black/ Gold",
@@ -28,7 +45,18 @@
         220,
         486
       ],
-      "ratings": []
+      "ratings": [],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4
+      ]
     },
     {
       "id": "gb-princes-golf-club-dunes-black",
@@ -45,7 +73,18 @@
         198,
         462
       ],
-      "ratings": []
+      "ratings": [],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4
+      ]
     },
     {
       "id": "gb-princes-golf-club-dunes-gold",
@@ -62,7 +101,18 @@
         186,
         424
       ],
-      "ratings": []
+      "ratings": [],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4
+      ]
     }
   ]
 }

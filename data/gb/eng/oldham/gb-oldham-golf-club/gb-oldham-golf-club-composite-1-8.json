@@ -1,0 +1,130 @@
+{
+  "id": "gb-oldham-golf-club-composite-1-8",
+  "name": "9 Hole Composite (Holes 1–8 + 18)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    7,
+    3,
+    9,
+    2,
+    6,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Ladies",
+      "color": "red",
+      "yards": [
+        325,
+        240,
+        223,
+        326,
+        134,
+        405,
+        129,
+        396,
+        269
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.2,
+          "slopeRating": 119,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        258,
+        290,
+        367,
+        150,
+        462,
+        135,
+        410,
+        308
+      ],
+      "ratings": [],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4
+      ],
+      "strokeIndex": [
+        6,
+        9,
+        7,
+        3,
+        4,
+        1,
+        8,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        348,
+        240,
+        265,
+        353,
+        142,
+        428,
+        132,
+        406,
+        290
+      ],
+      "ratings": [],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4
+      ],
+      "strokeIndex": [
+        6,
+        9,
+        7,
+        3,
+        4,
+        1,
+        8,
+        2,
+        5
+      ]
+    }
+  ]
+}

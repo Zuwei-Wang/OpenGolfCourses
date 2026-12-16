@@ -1,0 +1,94 @@
+{
+  "id": "gb-ormeau-golf-club-ormeau",
+  "name": "Ormeau (9 holes) (Women)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "medal",
+      "name": "Medal",
+      "yards": [
+        311,
+        331,
+        511,
+        101,
+        455,
+        194,
+        306,
+        222,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 33.2,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "men-s",
+      "name": "Men's",
+      "yards": [
+        284,
+        318,
+        505,
+        100,
+        416,
+        184,
+        298,
+        212,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.6,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "ladies-l",
+      "name": "Ladies (L)",
+      "yards": [
+        271,
+        314,
+        503,
+        94,
+        412,
+        183,
+        295,
+        208,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 35.1,
+          "slopeRating": 121
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}

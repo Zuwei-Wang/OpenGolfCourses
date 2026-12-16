@@ -1,0 +1,202 @@
+{
+  "id": "gb-celtic-minor-golf-club-course",
+  "name": "Celtic Minor Golf Club",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    3,
+    17,
+    18,
+    9,
+    11,
+    13,
+    5,
+    4,
+    7,
+    15,
+    16,
+    14,
+    6,
+    12,
+    2,
+    1,
+    10
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 121,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5
+      ],
+      "strokeIndex": [
+        3,
+        4,
+        13,
+        18,
+        10,
+        11,
+        15,
+        1,
+        5,
+        7,
+        8,
+        14,
+        16,
+        9,
+        12,
+        17,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 123,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 117,
+          "group": "men"
+        }
+      ],
+      "strokeIndex": [
+        9,
+        4,
+        16,
+        17,
+        7,
+        10,
+        13,
+        2,
+        3,
+        6,
+        12,
+        15,
+        14,
+        5,
+        11,
+        18,
+        1,
+        8
+      ]
+    }
+  ]
+}

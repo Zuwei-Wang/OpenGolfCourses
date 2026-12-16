@@ -1,0 +1,234 @@
+{
+  "id": "gb-west-end-golf-club-west-end",
+  "name": "West End (Blue/White/Red tees)",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    1,
+    9,
+    11,
+    7,
+    17,
+    13,
+    3,
+    18,
+    6,
+    8,
+    16,
+    2,
+    10,
+    14,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        122,
+        434,
+        416,
+        161,
+        360,
+        389,
+        459,
+        146,
+        428,
+        176,
+        468,
+        423,
+        105,
+        400,
+        212,
+        487,
+        409,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        122,
+        434,
+        416,
+        161,
+        360,
+        359,
+        459,
+        146,
+        428,
+        138,
+        468,
+        417,
+        105,
+        400,
+        212,
+        487,
+        409,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        106,
+        389,
+        382,
+        120,
+        345,
+        313,
+        428,
+        138,
+        424,
+        120,
+        401,
+        346,
+        95,
+        334,
+        198,
+        418,
+        389,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        113,
+        425,
+        407,
+        152,
+        351,
+        350,
+        450,
+        138,
+        424,
+        127,
+        413,
+        399,
+        99,
+        391,
+        208,
+        432,
+        389,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 132
+        }
+      ],
+      "pars": [
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4
+      ],
+      "strokeIndex": [
+        15,
+        5,
+        1,
+        9,
+        11,
+        7,
+        17,
+        13,
+        3,
+        18,
+        6,
+        10,
+        16,
+        2,
+        12,
+        8,
+        14,
+        4
+      ]
+    }
+  ]
+}

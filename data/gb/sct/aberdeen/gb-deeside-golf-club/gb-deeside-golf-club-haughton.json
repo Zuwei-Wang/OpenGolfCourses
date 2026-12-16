@@ -1,0 +1,216 @@
+{
+  "id": "gb-deeside-golf-club-haughton",
+  "name": "Haughton",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    7,
+    1,
+    11,
+    17,
+    3,
+    9,
+    15,
+    6,
+    8,
+    12,
+    2,
+    14,
+    10,
+    16,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        189,
+        410,
+        557,
+        414,
+        179,
+        499,
+        490,
+        353,
+        330,
+        414,
+        394,
+        176,
+        549,
+        172,
+        357,
+        191,
+        282,
+        457
+      ],
+      "ratings": [
+        {
+          "courseRating": 72,
+          "slopeRating": 137,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        170,
+        410,
+        529,
+        393,
+        160,
+        486,
+        443,
+        353,
+        312,
+        414,
+        394,
+        167,
+        529,
+        151,
+        357,
+        171,
+        282,
+        444
+      ],
+      "ratings": [
+        {
+          "courseRating": 71,
+          "slopeRating": 133,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        154,
+        395,
+        506,
+        386,
+        149,
+        479,
+        428,
+        331,
+        302,
+        389,
+        381,
+        156,
+        495,
+        140,
+        348,
+        154,
+        272,
+        440
+      ],
+      "ratings": [
+        {
+          "courseRating": 70,
+          "slopeRating": 130,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        136,
+        370,
+        494,
+        364,
+        149,
+        447,
+        402,
+        322,
+        292,
+        344,
+        358,
+        143,
+        485,
+        133,
+        345,
+        128,
+        268,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 127,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.6,
+          "slopeRating": 129,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        133,
+        344,
+        447,
+        340,
+        128,
+        447,
+        396,
+        299,
+        265,
+        335,
+        330,
+        120,
+        482,
+        129,
+        345,
+        128,
+        262,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 67,
+          "slopeRating": 124,
+          "group": "men"
+        },
+        {
+          "courseRating": 70.9,
+          "slopeRating": 125,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

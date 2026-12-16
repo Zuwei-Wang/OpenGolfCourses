@@ -1,0 +1,100 @@
+{
+  "id": "gb-dinas-powis-golf-club-new-loop-nine",
+  "name": "Women Yellow New Loop Nine",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    6,
+    3,
+    4,
+    1,
+    8,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red New",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.9,
+          "slopeRating": 113,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White New",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.5,
+          "slopeRating": 123,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow New",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34,
+          "slopeRating": 119,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

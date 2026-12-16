@@ -1,0 +1,103 @@
+{
+  "id": "gb-vaul-golf-club-vaul-1",
+  "name": "Vaul — White/Yellow (Holes 1",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "men-blue",
+      "name": "Men Blue",
+      "color": "blue",
+      "yards": [
+        296,
+        288,
+        440,
+        209,
+        177,
+        210,
+        325,
+        304,
+        327
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.0,
+          "slopeRating": 98,
+          "source": "https://static.clubhouse.scottishgolf.org/clubs/2675/uploads/course%20handicap%20tables/gents%20blue%20f9%20-par.pdf",
+          "group": "men"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        296,
+        288,
+        440,
+        209,
+        177,
+        210,
+        325,
+        304,
+        327
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.2,
+          "slopeRating": 112,
+          "source": "https://static.clubhouse.scottishgolf.org/clubs/2675/uploads/course%20handicap%20tables/ladies%20red%20f9%20-par.pdf",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white-yellow",
+      "name": "White/Yellow",
+      "yards": [
+        353,
+        288,
+        494,
+        262,
+        177,
+        344,
+        325,
+        304,
+        347
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.9,
+          "slopeRating": 103,
+          "source": "https://static.clubhouse.scottishgolf.org/clubs/2675/uploads/course%20handicap%20tables/gents%20white%20yellow%20f9%20-par.pdf",
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}
