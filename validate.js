@@ -14,7 +14,7 @@ function validateCourse(c) {
     check(text(c.permission),'permission')
   }
   const n=c.holeCount
-  check(n===9 || n===18,'holeCount')
+  check(Number.isInteger(n) && n>=1 && n<=18,'holeCount')
   check(Array.isArray(c.tees) && c.tees.length,'tees')
   const pairs=new Set()
   for (const [i,tee] of c.tees.entries()) {

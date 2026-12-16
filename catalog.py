@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from urllib.parse import urlsplit
+from bundle import map_point
 
 from jsonschema import Draft202012Validator, FormatChecker
 
@@ -36,7 +37,7 @@ def tee_options(route):
             ratings.extend(tee.get("nineHoleRatings", []))
         full = [rating for rating in ratings if "segment" not in rating]
         for rating in full or [{}]:
-            yield dict(id=tee["id"], name=tee["name"], yards=tee["yards"], **rating)
+            yield {**{k:tee[k] for k in ("id","name","color","yards","strokeIndex") if k in tee}, **rating}
 
 
 def rated_tees(route):
@@ -47,6 +48,8 @@ def rated_tees(route):
     for tee in route["tees"]:
         require(tee["id"] not in ids, "duplicate tee ID")
         ids.add(tee["id"])
+        if "strokeIndex" in tee:
+            require(sorted(tee["strokeIndex"])==list(range(1,n+1)),tee["id"]+" strokeIndex")
         require(len(tee["yards"]) == n, tee["id"]+" yard count")
     for tee in tee_options(route):
         if not tee.get("group"):
@@ -54,16 +57,18 @@ def rated_tees(route):
         pair = (tee["name"].strip().casefold(),tee["group"])
         require(pair not in pairs, f"duplicate tee/group {pair}")
         pairs.add(pair)
-        if not si or None in tee["yards"]:
+        effective = tee.pop("strokeIndex",si)
+        if not effective or None in tee["yards"]:
             continue
         yards = tee.pop("yards")
         yield dict(**tee, holes=[
-            dict(number=i+1,par=par,yards=yards[i],strokeIndex=si[i])
+            dict(number=i+1,par=par,yards=yards[i],strokeIndex=effective[i])
             for i,par in enumerate(route["pars"])
         ])
 
 
-def catalog(root=ROOT, *, directory=None):
+def catalog(root=ROOT, *, directory=None, records=None):
+    centroids = json.loads(Path("gb-postcodes.json").read_text(encoding="utf8"))
     files = set(root.rglob("*.json"))
     places = {}
     for path in sorted(root.glob("*/regions.json")):
@@ -91,6 +96,10 @@ def catalog(root=ROOT, *, directory=None):
         listing = {k:club[k] for k in ("id","name","code","region","cityId","city","address","reviewed")}
         listing.update(area=country["regions"].get(region,country["name"]),country=country["name"],
                        district=club.get("district",""),sources=club["sources"],routes=[])
+        listing["mapPoint"] = map_point(club, centroids)
+        record = dict(**club, mapPoint=listing["mapPoint"], routes=[], complete=True)
+        if records is not None:
+            records.append(record)
         if directory is not None:
             directory.append(listing)
         for card in cards:
@@ -103,10 +112,14 @@ def catalog(root=ROOT, *, directory=None):
                 tees = list(rated_tees(route))
             except ValueError as e:
                 raise ValueError(f"{card}: {e}") from e
-            listing["routes"].append({**route,"tees":list(tee_options(route))})
+            options = list(tee_options(route))
+            route.setdefault("isShortCourse",all(p==3 for p in route["pars"]))
+            listing["routes"].append({**route,"tees":options})
+            record["routes"].append(route)
+            record["complete"] &= len(tees) == len(options)
             if tees:
                 published.append({**club,"id":key,"clubId":club["id"],"route":route["name"],
-                    "source":club["sources"][0],"sample":False,"holeCount":len(route["pars"]),
+                    "source":club["sources"][0],"sample":False,"isShortCourse":route["isShortCourse"],"holeCount":len(route["pars"]),
                     "en":country["name"]["en"],"cn":country["name"].get("zh",country["name"]["en"]),
                     "area":country["regions"].get(region,country["name"]),"tees":tees})
     require(not files, f"unrecognized JSON: {sorted(files)[:3]}")

@@ -8,7 +8,7 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 from catalog import catalog
-from build_exports import SITE, OUT, FIELDS, rows
+from build_exports import SITE, OUT, FIELDS, rows, scopes as download_scopes
 
 
 class ExportTest(unittest.TestCase):
@@ -22,14 +22,14 @@ class ExportTest(unittest.TestCase):
         self.assertEqual({r["id"] for c in directory for r in c["routes"]},
                          {p.stem for p in Path("data").glob("*/*/*/*/*.json") if p.name!="club.json"})
         eligible = {(r["id"], tee["id"], tee["group"]) for c in directory for r in c["routes"]
-                    for tee in r["tees"] if r["strokeIndex"] and None not in tee["yards"]
+                    for tee in r["tees"] if tee.get("strokeIndex",r["strokeIndex"]) and None not in tee["yards"]
                     and tee.get("group") and tee.get("courseRating") and tee.get("slopeRating")}
         self.assertEqual(eligible, {(c["id"], tee["id"], tee["group"])
                                     for c in courses for tee in c["tees"]})
         script = (SITE/"catalog.js").read_text(encoding="utf-8")
         self.assertEqual(json.loads(script.split("const courses = ", 1)[1]), courses)
-        scopes = {"all": courses, **{c["id"]: [c] for c in courses}}
-        self.assertEqual({p.name for p in OUT.iterdir()},
+        scopes = download_scopes(courses)
+        self.assertEqual({p.relative_to(OUT).as_posix() for p in OUT.rglob("*") if p.is_file()},
                          {f"{stem}.{ext}" for stem in scopes for ext in ("csv", "xlsx", "sqlite")})
         for stem, records in scopes.items():
             with self.subTest(scope=stem):

@@ -12,9 +12,9 @@ const gaps=fields=>fields.map(k=>t(k==='yards'?'distance':k)).join(' · ')
 for(const c of directory){
  c.missing=coverage(c.routes)
  c.search=[c.code,...Object.values(c.country),...Object.values(c.city),...Object.values(c.area),
-  c.name,c.address,c.district,...c.routes.map(r=>r.name)].join(' ').toLowerCase()
+  c.name,c.address,c.district,...c.routes.flatMap(r=>[r.name,...r.tees.map(tee=>tee.name)])].join(' ').toLowerCase()
 }
-const modes={clubs:['clubs'],cities:['cities','clubs'],countries:['countries','areas','cities','clubs']}
+const modes={map:['clubs'],clubs:['clubs'],cities:['cities','clubs'],countries:['countries','areas','cities','clubs']}
 let mode='clubs', path=[], limit=24
 function render(){
  document.documentElement.lang=locale
@@ -41,6 +41,7 @@ function render(){
  $('.close').setAttribute('aria-label',t('close'))
  $('#filters label span').textContent=t('pendingOnly')
  for(const b of document.querySelectorAll('[data-mode]')) b.textContent=t(b.dataset.mode)
+ $('#dev').textContent=t('pack')+' ↗'
  $('#license').textContent=t('license')
  list()
 }
@@ -54,15 +55,17 @@ function list(){
  const q=field.value.trim().toLowerCase()
  const levels=modes[mode], level=levels[path.length]
  const groups=new Map()
- for(const c of directory){
-  if(!path.every((parent,i)=>key(c,levels[i])===key(parent,levels[i]))) continue
-  if(pending.checked&&!c.missing.length) continue
-  if(q&&!c.search.includes(q)) continue
+ const matching=directory.filter(c=>{
+  if(!path.every((parent,i)=>key(c,levels[i])===key(parent,levels[i]))) return false
+  if(pending.checked&&!c.missing.length) return false
+  return !q||c.search.includes(q)
+ })
+ for(const c of mapRows(matching)){
   const id=key(c,level)
   if(!groups.has(id)) groups.set(id,[])
   groups.get(id).push(c)
  }
- const heading=path.length?label(path.at(-1),levels[path.length-1]):t(level)
+ const heading=mode==='map'?t('map'):path.length?label(path.at(-1),levels[path.length-1]):t(level)
  $('h2').textContent=heading+' ('+groups.size+')'
  $('#more').hidden=!q&&!path.length
  $('#more').textContent=t('back')
@@ -71,7 +74,7 @@ function list(){
  $('#items').replaceChildren()
  if(!groups.size) $('#items').textContent=t('empty')
  const collator=new Intl.Collator(locale)
- const visible=[...groups.values()].sort(([a],[b])=>collator.compare(label(a,level),label(b,level)))
+ const visible=[...groups.values()].sort(([a],[b])=>(distances.get(a.id)-distances.get(b.id))||collator.compare(label(a,level),label(b,level)))
  for(const group of visible.slice(0,limit)){
   const c=group[0], n=group.length
   const b=document.createElement('button')
@@ -85,6 +88,10 @@ function list(){
   title.textContent=label(c,level)
   sub.textContent=level==='clubs'?local(c)+' · '+format('routes',c.routes.length):
    (level==='cities'?place(c.area)+' · '+region(c.code)+' · ':'')+format(n===1?'oneCourse':'manyCourses',n)
+  if(mode==='map'){
+   const km=distances.get(c.id)
+   sub.textContent=(km!=null?km.toFixed(1)+' km · ':'')+t(c.mapPoint.precision==='club'?'exact':'approx')+' · '+place(c.city)
+  }
   title.append(sub)
   const status=document.createElement('small')
   const needs=group.filter(item=>item.missing.length).length
@@ -112,11 +119,11 @@ function show(){
  $('h2').focus({preventScroll:true})
  $('#list').scrollIntoView()
 }
-function search(){mode='clubs';path=[];show()}
+function search(){if(mode!=='map')mode='clubs';path=[];show()}
 function browse(next){
  mode=next
  path=[]
- field.value=''
+ if(next!=='map')field.value=''
  show()
 }
 for(const b of document.querySelectorAll('[data-mode]')) b.onclick=()=>browse(b.dataset.mode)
@@ -135,7 +142,7 @@ $('#language').onchange=e=>{
  try{localStorage.setItem('ogc-lang',locale)}catch{}
  render()
 }
-field.oninput=()=>{mode='clubs';path=[];limit=24;list()}
+field.oninput=()=>{if(mode!=='map')mode='clubs';path=[];limit=24;list()}
 $('form').onsubmit=e=>{e.preventDefault();search()}
 $('.close').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal && (e.offsetX<0||e.offsetY<0||e.offsetX>modal.clientWidth||e.offsetY>modal.clientHeight))modal.close()}
@@ -149,28 +156,10 @@ function save(data,text=false,stem='all'){
 function popup(title,body,data){
  modal.scrollTop=0;article.innerHTML='<h2></h2>'+body
  article.querySelector('h2').textContent=title
- if(data){
- const stem=Array.isArray(data)?'all':data.id
- const group=document.createElement('section')
- group.className='downloads'
- const caption=document.createElement('small')
- caption.textContent=t('sample')
- group.append(caption)
- for(const [ext,label] of Object.entries({json:'JSON',csv:'CSV',xlsx:'Excel',sqlite:'SQLite'})){
-  const link=document.createElement(ext==='json'?'button':'a')
-  link.textContent=label
-  if(ext==='json') link.onclick=()=>save(data,false,stem)
-  else {
-   link.href=new URL('downloads/', $('#catalog').src).href+stem+'.'+ext
-   link.download='open-golf-courses-'+stem+'.'+ext
-  }
-  group.append(link)
- }
- article.append(group)
- }
+ if(data) article.append(downloadLinks(data,data.id))
  if(!modal.open) modal.showModal()
 }
-$('#download').onclick=()=>popup(t('download'),'<p>'+t('dataset').replace('{clubs}',exportClubs).replace('{routes}',courses.length)+'</p>',courses)
+$('#download').onclick=()=>downloadPicker()
 function missingText(route,tee){
  const fields=missingFields(route,tee)
  const numbers=tee.yards.flatMap((v,i)=>v==null?[i+1]:[])
@@ -181,8 +170,8 @@ function detail(c,routeIndex=0){
  const route=c.routes[routeIndex]
  const data=exportsById.get(route.id)
  popup(c.name,'<p id="location"></p><label id="routeLabel"><select id="route"></select></label>'+
-  '<select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
-  '<div id="gap"></div><div class="scroll"></div><button id="fix"></button><small id="scope"></small>',data)
+  '<span id="teeDot" aria-hidden="true"></span><select id="tee" aria-label="'+t('tee')+'"></select><select id="unit" aria-label="'+t('unit')+'"><option>'+t('yards')+'</option><option>'+t('metres')+'</option></select>'+
+  '<div id="gap"></div><div class="scroll"></div><button id="fix"></button><small id="scope"></small><div class="native"><a id="swingFile"></a><small id="swingNote"></small></div>',data)
  $('#location').append(c.address+' · ')
  const source=document.createElement('a')
  source.textContent=t('reference')
@@ -190,14 +179,35 @@ function detail(c,routeIndex=0){
  source.target='_blank'
  source.rel='noopener noreferrer'
  $('#location').append(source)
+ if(c.mapPoint){
+  const loc=document.createElement('a')
+  loc.textContent=t(c.mapPoint.precision==='club'?'exact':'approx')
+  loc.href=c.mapPoint.source
+  loc.target='_blank'
+  loc.rel='noopener noreferrer'
+  const showMap=document.createElement('button')
+  showMap.className='showMap'
+  showMap.textContent=t('map')
+  showMap.onclick=()=>{
+   modal.close()
+   mode='map'
+   field.value=''
+   path=[]
+   pending.checked=false
+   $('#precise').checked=false
+   setOrigin(c.mapPoint)
+   $('#explorer').scrollIntoView()
+  }
+  $('#location').append(' · ',loc,' · ',showMap)
+ }
  $('#routeLabel').prepend(t('route')+' ')
  const routes=$('#route')
- routes.replaceChildren(...c.routes.map(r=>new Option(r.name+' · '+format('holes',r.pars.length)+
+ routes.replaceChildren(...c.routes.map(r=>new Option(r.name+' · '+format('holes',r.pars.length)+(r.isShortCourse?' · '+t('shortCourse'):'')+
   (coverage([r]).length?' · '+t('pending'):''),r.id)))
  routes.selectedIndex=routeIndex
  routes.onchange=()=>{detail(c,routes.selectedIndex);$('#route').focus()}
  const picker=$('#tee')
- picker.replaceChildren(...route.tees.map(tee=>new Option([tee.name,tee.group?t(tee.group):'',
+ picker.replaceChildren(...route.tees.map(tee=>new Option([teeName(tee),tee.group?t(tee.group):'',
   missingFields(route,tee).length?t('pending'):''].filter(Boolean).join(' · '),tee.id)))
  if(pending.checked){
   const gap=route.tees.findIndex(tee=>missingFields(route,tee).length)
@@ -205,20 +215,35 @@ function detail(c,routeIndex=0){
  }
  function update(){
   const tee=route.tees[picker.selectedIndex]
+  const dot=$('#teeDot')
+  dot.style.backgroundColor=teeColors[tee.color]||'#adb5b2'
+  swingDownload(route,tee)
   const missing=missingText(route,tee)
   $('#gap').textContent=missing?t('pending')+' · '+missing:t('complete')
   $('#gap').className=missing?'incomplete':'complete'
   $('#fix').textContent=missing?t('supply'):t('fix')
   $('#fix').onclick=()=>contribute(c,route,tee,missing)
+  article.querySelectorAll('.extraScope').forEach(el=>el.remove())
+  const stem=['tee',route.id,tee.id,tee.group].join('/')
+  for(const [type,id,key] of [['club','club/'+c.id,'clubDownload'],['tee',stem,'teeDownload']]){
+   if(type==='club'?!courses.some(row=>row.clubId===c.id):!!missing) continue
+   const button=document.createElement('button')
+   button.className='extraScope'
+   button.textContent=t(key)
+   button.onclick=()=>downloadPicker(type,id)
+   article.append(button)
+  }
   $('#scope').textContent=data?(missing?t('otherTees'):''):t('noDownload')
   const par=route.pars
-  const si=par.map((_,i)=>route.strokeIndex[i]??'–')
+  const si=par.map((_,i)=>(tee.strokeIndex??route.strokeIndex)[i]??'–')
   const d=tee.yards.map(y=>y==null?'–':Math.round(y*($('#unit').selectedIndex?0.9144:1)))
   const sum=a=>a.includes('–')?'–':a.reduce((x,y)=>x+y,0)
   let html='<table>'
-  for(let start=0;start<par.length;start+=9){
-   const part=a=>a.slice(start,start+9)
-   html+='<tr><th>'+t('hole')+'</th>'+part(par).map((_,i)=>'<th>'+(i+1+start)+'</th>').join('')+'<th>'+(start?t('in'):t('out'))+'</th></tr>'
+  const segment=par.length<=9?par.length:Math.ceil(par.length/2)
+  for(let start=0;start<par.length;start+=segment){
+   const part=a=>a.slice(start,start+segment)
+   const title=[9,18].includes(par.length)?(start?t('in'):t('out')):(start+1)+'–'+(start+part(par).length)
+   html+='<tr><th>'+t('hole')+'</th>'+part(par).map((_,i)=>'<th>'+(i+1+start)+'</th>').join('')+'<th>'+title+'</th></tr>'
    for(const [name,a] of [[t('par'),par],[$('#unit').value,d],[t('si'),si]]){
     html+='<tr><td>'+[name,...part(a),a===si?'–':sum(part(a))].join('</td><td>')+'</td></tr>'
    }
