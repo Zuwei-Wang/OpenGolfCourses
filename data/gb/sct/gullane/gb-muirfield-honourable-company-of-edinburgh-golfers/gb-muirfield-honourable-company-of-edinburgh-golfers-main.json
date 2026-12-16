@@ -1,0 +1,150 @@
+{
+  "id": "gb-muirfield-honourable-company-of-edinburgh-golfers-main",
+  "name": "Muirfield",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    11,
+    13,
+    7,
+    3,
+    15,
+    1,
+    9,
+    4,
+    18,
+    16,
+    14,
+    2,
+    8,
+    12,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        446,
+        365,
+        377,
+        182,
+        510,
+        440,
+        147,
+        443,
+        505,
+        470,
+        354,
+        380,
+        156,
+        449,
+        394,
+        186,
+        506,
+        418
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "boxes",
+      "name": "Boxes",
+      "yards": [
+        420,
+        346,
+        370,
+        180,
+        487,
+        419,
+        156,
+        430,
+        474,
+        446,
+        332,
+        366,
+        159,
+        432,
+        393,
+        179,
+        478,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 139
+        },
+        {
+          "group": "women",
+          "courseRating": 78.9,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        404,
+        336,
+        336,
+        136,
+        463,
+        404,
+        131,
+        419,
+        454,
+        416,
+        315,
+        356,
+        133,
+        395,
+        362,
+        139,
+        460,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 140
+        }
+      ]
+    }
+  ]
+}

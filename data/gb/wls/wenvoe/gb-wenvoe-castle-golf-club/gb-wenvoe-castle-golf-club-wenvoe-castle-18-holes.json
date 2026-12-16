@@ -1,0 +1,220 @@
+{
+  "id": "gb-wenvoe-castle-golf-club-wenvoe-castle-18-holes",
+  "name": "Wenvoe Castle (18 holes)",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    11,
+    17,
+    7,
+    15,
+    1,
+    3,
+    9,
+    4,
+    16,
+    18,
+    14,
+    2,
+    10,
+    8,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        518,
+        115,
+        332,
+        295,
+        460,
+        333,
+        375,
+        481,
+        182,
+        402,
+        329,
+        293,
+        554,
+        431,
+        200,
+        407,
+        368,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 78.2,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        505,
+        115,
+        325,
+        295,
+        455,
+        315,
+        341,
+        466,
+        157,
+        382,
+        326,
+        276,
+        513,
+        413,
+        195,
+        382,
+        362,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        504,
+        100,
+        299,
+        259,
+        435,
+        292,
+        309,
+        444,
+        165,
+        363,
+        266,
+        247,
+        492,
+        381,
+        178,
+        368,
+        340,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "winter-black",
+      "name": "Winter Black",
+      "yards": [
+        504,
+        100,
+        299,
+        259,
+        435,
+        292,
+        309,
+        444,
+        165,
+        363,
+        266,
+        247,
+        492,
+        381,
+        178,
+        368,
+        340,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        414,
+        90,
+        272,
+        243,
+        429,
+        302,
+        341,
+        425,
+        144,
+        354,
+        326,
+        258,
+        460,
+        324,
+        153,
+        329,
+        313,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

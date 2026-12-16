@@ -1,0 +1,172 @@
+{
+  "id": "gb-royal-norwich-golf-club-academy-course",
+  "name": "Academy Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    3,
+    11,
+    13,
+    1,
+    7,
+    15,
+    5,
+    12,
+    14,
+    4,
+    8,
+    18,
+    2,
+    10,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "navy",
+      "name": "Navy",
+      "yards": [
+        290,
+        141,
+        318,
+        259,
+        150,
+        217,
+        290,
+        141,
+        318,
+        259,
+        150,
+        217,
+        290,
+        141,
+        318,
+        259,
+        150,
+        217
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.2,
+          "slopeRating": 96
+        }
+      ]
+    },
+    {
+      "id": "navy-ladies",
+      "name": "Navy Ladies",
+      "yards": [
+        290,
+        141,
+        318,
+        259,
+        150,
+        217,
+        290,
+        141,
+        318,
+        259,
+        150,
+        217,
+        290,
+        141,
+        318,
+        259,
+        150,
+        217
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.2,
+          "slopeRating": 101
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        245,
+        122,
+        275,
+        226,
+        121,
+        205,
+        245,
+        122,
+        275,
+        226,
+        121,
+        205,
+        245,
+        122,
+        275,
+        226,
+        121,
+        205
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 58.1,
+          "slopeRating": 82
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        245,
+        122,
+        275,
+        226,
+        121,
+        205,
+        245,
+        122,
+        275,
+        226,
+        121,
+        205,
+        245,
+        122,
+        275,
+        226,
+        121,
+        205
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 59.8,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

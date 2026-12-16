@@ -1,0 +1,235 @@
+{
+  "id": "gb-hilton-park-golf-club-allander",
+  "name": "Allander",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    7,
+    1,
+    17,
+    13,
+    11,
+    3,
+    8,
+    4,
+    16,
+    2,
+    18,
+    14,
+    6,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        289,
+        544,
+        181,
+        374,
+        320,
+        154,
+        315,
+        306,
+        158,
+        526,
+        284,
+        383,
+        334,
+        169,
+        327,
+        161,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        361,
+        287,
+        544,
+        181,
+        372,
+        268,
+        156,
+        313,
+        306,
+        156,
+        526,
+        282,
+        381,
+        334,
+        169,
+        324,
+        159,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        345,
+        267,
+        447,
+        120,
+        357,
+        259,
+        142,
+        289,
+        291,
+        136,
+        512,
+        199,
+        323,
+        324,
+        130,
+        316,
+        130,
+        279
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        363,
+        289,
+        544,
+        181,
+        374,
+        320,
+        154,
+        315,
+        306,
+        158,
+        526,
+        284,
+        383,
+        334,
+        169,
+        327,
+        161,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        361,
+        287,
+        544,
+        181,
+        372,
+        268,
+        156,
+        313,
+        306,
+        156,
+        526,
+        282,
+        381,
+        334,
+        169,
+        324,
+        159,
+        327
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        345,
+        267,
+        447,
+        120,
+        357,
+        259,
+        142,
+        289,
+        291,
+        136,
+        512,
+        199,
+        323,
+        324,
+        130,
+        316,
+        130,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.5,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

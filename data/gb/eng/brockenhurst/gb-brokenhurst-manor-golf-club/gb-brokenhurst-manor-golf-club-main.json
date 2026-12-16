@@ -1,0 +1,176 @@
+{
+  "id": "gb-brokenhurst-manor-golf-club-main",
+  "name": "Brokenhurst Manor",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    11,
+    3,
+    13,
+    17,
+    9,
+    5,
+    1,
+    6,
+    8,
+    14,
+    2,
+    18,
+    16,
+    10,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        311,
+        503,
+        185,
+        370,
+        158,
+        319,
+        373,
+        450,
+        457,
+        213,
+        409,
+        170,
+        423,
+        291,
+        318,
+        513,
+        442,
+        333
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        304,
+        489,
+        159,
+        361,
+        152,
+        315,
+        371,
+        440,
+        440,
+        194,
+        399,
+        152,
+        412,
+        285,
+        304,
+        503,
+        380,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        278,
+        387,
+        90,
+        307,
+        103,
+        274,
+        309,
+        408,
+        333,
+        159,
+        351,
+        82,
+        258,
+        265,
+        278,
+        423,
+        293,
+        142
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 67.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        295,
+        435,
+        139,
+        349,
+        122,
+        301,
+        337,
+        426,
+        439,
+        178,
+        362,
+        136,
+        385,
+        283,
+        300,
+        467,
+        346,
+        271
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

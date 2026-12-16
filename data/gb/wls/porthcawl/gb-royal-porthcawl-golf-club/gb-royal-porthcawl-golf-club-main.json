@@ -1,0 +1,268 @@
+{
+  "id": "gb-royal-porthcawl-golf-club-main",
+  "name": "Royal Porthcawl",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    8,
+    16,
+    14,
+    6,
+    18,
+    10,
+    2,
+    13,
+    15,
+    1,
+    5,
+    17,
+    3,
+    7,
+    9,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        374,
+        464,
+        452,
+        216,
+        611,
+        394,
+        122,
+        474,
+        402,
+        360,
+        184,
+        582,
+        475,
+        173,
+        476,
+        430,
+        569,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 143
+        },
+        {
+          "group": "women",
+          "courseRating": 83.6,
+          "slopeRating": 154
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        374,
+        464,
+        445,
+        216,
+        556,
+        394,
+        122,
+        474,
+        402,
+        360,
+        184,
+        565,
+        435,
+        163,
+        451,
+        430,
+        557,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 142
+        },
+        {
+          "group": "women",
+          "courseRating": 82.6,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        353,
+        425,
+        388,
+        200,
+        486,
+        387,
+        119,
+        472,
+        377,
+        333,
+        180,
+        549,
+        421,
+        150,
+        422,
+        426,
+        541,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 80.3,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        316,
+        410,
+        376,
+        180,
+        473,
+        378,
+        116,
+        439,
+        368,
+        323,
+        158,
+        529,
+        410,
+        146,
+        411,
+        422,
+        532,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 135
+        },
+        {
+          "group": "women",
+          "courseRating": 78.8,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        310,
+        373,
+        336,
+        153,
+        432,
+        358,
+        113,
+        420,
+        320,
+        320,
+        143,
+        503,
+        360,
+        143,
+        384,
+        392,
+        483,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        230,
+        313,
+        336,
+        143,
+        432,
+        358,
+        113,
+        420,
+        227,
+        301,
+        122,
+        437,
+        360,
+        143,
+        291,
+        344,
+        451,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

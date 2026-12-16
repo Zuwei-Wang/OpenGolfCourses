@@ -1,0 +1,232 @@
+{
+  "id": "gb-perranporth-golf-club-perranporth-18-holes",
+  "name": "Perranporth (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    10,
+    14,
+    6,
+    18,
+    8,
+    16,
+    2,
+    11,
+    3,
+    7,
+    17,
+    1,
+    9,
+    13,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        525,
+        357,
+        197,
+        531,
+        128,
+        365,
+        292,
+        364,
+        351,
+        561,
+        317,
+        294,
+        394,
+        356,
+        211,
+        392,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        379,
+        501,
+        354,
+        197,
+        531,
+        118,
+        365,
+        273,
+        330,
+        314,
+        541,
+        306,
+        282,
+        394,
+        346,
+        187,
+        339,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        379,
+        435,
+        309,
+        169,
+        435,
+        97,
+        283,
+        292,
+        317,
+        351,
+        425,
+        147,
+        163,
+        389,
+        330,
+        187,
+        354,
+        240
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        379,
+        501,
+        354,
+        197,
+        531,
+        118,
+        365,
+        273,
+        330,
+        314,
+        541,
+        306,
+        282,
+        394,
+        346,
+        187,
+        339,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        379,
+        435,
+        309,
+        169,
+        435,
+        97,
+        283,
+        292,
+        317,
+        351,
+        425,
+        147,
+        163,
+        389,
+        330,
+        187,
+        354,
+        240
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

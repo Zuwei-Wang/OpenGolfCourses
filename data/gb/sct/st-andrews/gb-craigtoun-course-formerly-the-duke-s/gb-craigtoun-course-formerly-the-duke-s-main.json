@@ -1,0 +1,214 @@
+{
+  "id": "gb-craigtoun-course-formerly-the-duke-s-main",
+  "name": "Craigtoun Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    17,
+    11,
+    13,
+    1,
+    15,
+    7,
+    5,
+    16,
+    4,
+    18,
+    6,
+    14,
+    10,
+    2,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        448,
+        603,
+        221,
+        391,
+        472,
+        445,
+        229,
+        431,
+        395,
+        476,
+        442,
+        168,
+        433,
+        369,
+        588,
+        458,
+        196,
+        414
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.6,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        425,
+        567,
+        207,
+        372,
+        432,
+        409,
+        206,
+        402,
+        395,
+        476,
+        402,
+        168,
+        433,
+        369,
+        560,
+        458,
+        196,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        392,
+        538,
+        185,
+        361,
+        406,
+        361,
+        183,
+        377,
+        372,
+        473,
+        351,
+        154,
+        396,
+        333,
+        498,
+        420,
+        178,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "color": "grey",
+      "yards": [
+        365,
+        487,
+        150,
+        328,
+        390,
+        350,
+        159,
+        366,
+        354,
+        455,
+        328,
+        138,
+        352,
+        295,
+        449,
+        390,
+        145,
+        322
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        293,
+        439,
+        133,
+        301,
+        310,
+        304,
+        134,
+        334,
+        303,
+        412,
+        289,
+        124,
+        316,
+        270,
+        402,
+        323,
+        112,
+        274
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

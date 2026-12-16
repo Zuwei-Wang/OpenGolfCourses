@@ -1,0 +1,106 @@
+{
+  "id": "gb-colin-valley-golf-club-colin-valley",
+  "name": "Colin Valley (9 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        296,
+        287,
+        118,
+        166,
+        448,
+        167,
+        250,
+        269,
+        276
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.9,
+          "slopeRating": 96
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        253,
+        282,
+        111,
+        162,
+        440,
+        163,
+        232,
+        266,
+        226
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.4,
+          "slopeRating": 113
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        307,
+        415,
+        148,
+        174,
+        453,
+        173,
+        317,
+        287,
+        286
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.0,
+          "slopeRating": 100
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

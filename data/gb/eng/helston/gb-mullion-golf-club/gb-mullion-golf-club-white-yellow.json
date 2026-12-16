@@ -1,0 +1,118 @@
+{
+  "id": "gb-mullion-golf-club-white-yellow",
+  "name": "White & Yellow",
+  "pars": [
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    5,
+    13,
+    9,
+    17,
+    1,
+    15,
+    11,
+    6,
+    16,
+    2,
+    12,
+    10,
+    4,
+    18,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        196,
+        407,
+        410,
+        485,
+        358,
+        311,
+        432,
+        155,
+        443,
+        394,
+        158,
+        385,
+        344,
+        354,
+        404,
+        124,
+        305,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        180,
+        369,
+        398,
+        481,
+        351,
+        292,
+        421,
+        150,
+        429,
+        389,
+        149,
+        375,
+        334,
+        348,
+        399,
+        119,
+        302,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

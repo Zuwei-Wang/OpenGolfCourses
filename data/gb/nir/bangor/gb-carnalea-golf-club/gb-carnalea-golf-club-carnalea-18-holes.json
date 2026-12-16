@@ -1,0 +1,154 @@
+{
+  "id": "gb-carnalea-golf-club-carnalea-18-holes",
+  "name": "Carnalea (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    7,
+    1,
+    17,
+    15,
+    3,
+    9,
+    12,
+    8,
+    6,
+    18,
+    2,
+    16,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        260,
+        355,
+        191,
+        533,
+        404,
+        358,
+        289,
+        427,
+        133,
+        292,
+        166,
+        324,
+        174,
+        336,
+        182,
+        508,
+        374,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

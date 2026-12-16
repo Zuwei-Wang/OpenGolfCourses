@@ -1,0 +1,140 @@
+{
+  "id": "gb-cowdray-park-golf-club-cowdray-park-18-holes",
+  "name": "Cowdray Park (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    1,
+    12,
+    3,
+    15,
+    7,
+    5,
+    17,
+    9,
+    2,
+    18,
+    13,
+    8,
+    4,
+    11,
+    16,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        380,
+        427,
+        178,
+        400,
+        549,
+        370,
+        362,
+        550,
+        202,
+        440,
+        121,
+        340,
+        368,
+        361,
+        390,
+        352,
+        164,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        372,
+        414,
+        171,
+        377,
+        509,
+        360,
+        352,
+        530,
+        155,
+        427,
+        114,
+        332,
+        348,
+        356,
+        356,
+        341,
+        154,
+        367
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        364,
+        402,
+        165,
+        354,
+        432,
+        345,
+        345,
+        513,
+        123,
+        415,
+        106,
+        315,
+        300,
+        350,
+        336,
+        322,
+        144,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

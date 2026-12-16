@@ -1,0 +1,172 @@
+{
+  "id": "gb-warren-golf-club-dawlish",
+  "name": "Dawlish",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    6,
+    14,
+    2,
+    18,
+    8,
+    12,
+    10,
+    4,
+    1,
+    15,
+    5,
+    17,
+    9,
+    11,
+    13,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        296,
+        363,
+        186,
+        429,
+        170,
+        345,
+        332,
+        194,
+        431,
+        462,
+        510,
+        477,
+        155,
+        304,
+        335,
+        177,
+        403,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        271,
+        349,
+        165,
+        426,
+        149,
+        300,
+        327,
+        187,
+        424,
+        434,
+        461,
+        442,
+        131,
+        269,
+        281,
+        160,
+        389,
+        369
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        271,
+        349,
+        165,
+        426,
+        149,
+        300,
+        327,
+        187,
+        424,
+        434,
+        461,
+        442,
+        131,
+        269,
+        281,
+        160,
+        389,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        273,
+        310,
+        161,
+        423,
+        141,
+        297,
+        291,
+        158,
+        410,
+        401,
+        451,
+        433,
+        126,
+        266,
+        273,
+        153,
+        381,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

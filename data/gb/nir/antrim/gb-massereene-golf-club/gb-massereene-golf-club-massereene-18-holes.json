@@ -1,0 +1,189 @@
+{
+  "id": "gb-massereene-golf-club-massereene-18-holes",
+  "name": "Massereene (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    17,
+    5,
+    13,
+    1,
+    7,
+    15,
+    11,
+    10,
+    16,
+    8,
+    2,
+    18,
+    6,
+    14,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        365,
+        401,
+        131,
+        372,
+        398,
+        452,
+        564,
+        225,
+        348,
+        521,
+        198,
+        344,
+        423,
+        160,
+        398,
+        544,
+        483,
+        533
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 78.4,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        401,
+        131,
+        365,
+        378,
+        444,
+        552,
+        197,
+        326,
+        515,
+        198,
+        344,
+        407,
+        154,
+        387,
+        512,
+        426,
+        501
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        353,
+        389,
+        121,
+        354,
+        366,
+        431,
+        540,
+        190,
+        313,
+        494,
+        183,
+        337,
+        407,
+        148,
+        377,
+        481,
+        414,
+        493
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        322,
+        361,
+        103,
+        298,
+        314,
+        373,
+        475,
+        177,
+        280,
+        439,
+        176,
+        329,
+        366,
+        122,
+        366,
+        408,
+        331,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

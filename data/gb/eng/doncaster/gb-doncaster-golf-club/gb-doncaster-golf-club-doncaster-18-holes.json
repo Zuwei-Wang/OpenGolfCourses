@@ -1,0 +1,140 @@
+{
+  "id": "gb-doncaster-golf-club-doncaster-18-holes",
+  "name": "Doncaster (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    9,
+    15,
+    1,
+    17,
+    13,
+    3,
+    14,
+    10,
+    11,
+    6,
+    2,
+    8,
+    4,
+    16,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        394,
+        389,
+        388,
+        187,
+        422,
+        135,
+        383,
+        413,
+        374,
+        358,
+        199,
+        528,
+        446,
+        377,
+        436,
+        292,
+        148,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

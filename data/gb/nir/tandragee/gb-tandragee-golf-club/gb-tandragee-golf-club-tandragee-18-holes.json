@@ -1,0 +1,152 @@
+{
+  "id": "gb-tandragee-golf-club-tandragee-18-holes",
+  "name": "Tandragee (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    2,
+    18,
+    11,
+    6,
+    3,
+    13,
+    12,
+    14,
+    1,
+    5,
+    9,
+    17,
+    7,
+    10,
+    15,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        378,
+        291,
+        538,
+        337,
+        182,
+        350,
+        420,
+        492,
+        196,
+        336,
+        410,
+        375,
+        393,
+        151,
+        330,
+        174,
+        523,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        358,
+        282,
+        534,
+        320,
+        167,
+        334,
+        388,
+        477,
+        170,
+        316,
+        393,
+        363,
+        373,
+        142,
+        324,
+        166,
+        505,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        353,
+        282,
+        478,
+        285,
+        153,
+        332,
+        367,
+        470,
+        137,
+        308,
+        386,
+        291,
+        316,
+        132,
+        315,
+        143,
+        467,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

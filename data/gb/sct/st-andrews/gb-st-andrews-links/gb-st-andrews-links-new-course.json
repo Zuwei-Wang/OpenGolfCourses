@@ -1,0 +1,157 @@
+{
+  "id": "gb-st-andrews-links-new-course",
+  "name": "New Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    3,
+    7,
+    17,
+    1,
+    11,
+    5,
+    15,
+    6,
+    14,
+    4,
+    18,
+    8,
+    12,
+    2,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        316,
+        360,
+        508,
+        367,
+        172,
+        441,
+        349,
+        480,
+        223,
+        456,
+        365,
+        513,
+        147,
+        385,
+        397,
+        424,
+        221,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 78.4,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        287,
+        355,
+        497,
+        349,
+        167,
+        431,
+        329,
+        473,
+        211,
+        445,
+        331,
+        490,
+        147,
+        375,
+        376,
+        403,
+        202,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        278,
+        349,
+        497,
+        339,
+        158,
+        404,
+        320,
+        469,
+        202,
+        425,
+        308,
+        469,
+        133,
+        365,
+        318,
+        387,
+        192,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

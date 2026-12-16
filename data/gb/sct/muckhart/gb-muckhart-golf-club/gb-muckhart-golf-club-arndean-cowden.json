@@ -1,0 +1,144 @@
+{
+  "id": "gb-muckhart-golf-club-arndean-cowden",
+  "name": "Arndean/Cowden",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    10,
+    8,
+    18,
+    6,
+    16,
+    2,
+    4,
+    12,
+    17,
+    9,
+    3,
+    11,
+    1,
+    15,
+    5,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        307,
+        290,
+        168,
+        361,
+        195,
+        530,
+        487,
+        195,
+        109,
+        375,
+        431,
+        330,
+        422,
+        281,
+        450,
+        308,
+        545
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        278,
+        287,
+        290,
+        165,
+        361,
+        192,
+        469,
+        475,
+        195,
+        173,
+        353,
+        381,
+        289,
+        421,
+        272,
+        424,
+        307,
+        501
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        275,
+        280,
+        156,
+        361,
+        157,
+        469,
+        475,
+        135,
+        101,
+        316,
+        337,
+        264,
+        356,
+        250,
+        370,
+        307,
+        438
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

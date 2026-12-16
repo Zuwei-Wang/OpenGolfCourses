@@ -1,0 +1,149 @@
+{
+  "id": "gb-shooters-hill-golf-club-main",
+  "name": "Shooters Hill",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    2,
+    14,
+    7,
+    9,
+    3,
+    18,
+    5,
+    15,
+    6,
+    10,
+    4,
+    13,
+    1,
+    8,
+    17,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        493,
+        378,
+        392,
+        143,
+        486,
+        340,
+        343,
+        259,
+        245,
+        161,
+        159,
+        373,
+        352,
+        359,
+        376,
+        364,
+        139,
+        342
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        486,
+        354,
+        350,
+        133,
+        477,
+        331,
+        338,
+        254,
+        241,
+        155,
+        150,
+        365,
+        320,
+        348,
+        369,
+        350,
+        130,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        460,
+        277,
+        331,
+        122,
+        392,
+        326,
+        304,
+        224,
+        190,
+        117,
+        144,
+        304,
+        315,
+        307,
+        297,
+        324,
+        114,
+        317
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.5,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

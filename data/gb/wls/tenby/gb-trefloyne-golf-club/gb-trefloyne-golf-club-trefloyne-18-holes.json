@@ -1,0 +1,237 @@
+{
+  "id": "gb-trefloyne-golf-club-trefloyne-18-holes",
+  "name": "Trefloyne (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    16,
+    10,
+    4,
+    14,
+    12,
+    18,
+    8,
+    7,
+    3,
+    17,
+    11,
+    5,
+    15,
+    13,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        421,
+        173,
+        549,
+        414,
+        179,
+        536,
+        464,
+        389,
+        308,
+        335,
+        138,
+        423,
+        383,
+        404,
+        137,
+        437,
+        580
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        370,
+        349,
+        165,
+        539,
+        406,
+        170,
+        526,
+        458,
+        381,
+        300,
+        330,
+        138,
+        417,
+        357,
+        355,
+        135,
+        432,
+        570
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        323,
+        343,
+        161,
+        464,
+        334,
+        145,
+        461,
+        383,
+        377,
+        295,
+        325,
+        132,
+        375,
+        318,
+        341,
+        127,
+        369,
+        481
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        379,
+        421,
+        173,
+        549,
+        414,
+        179,
+        536,
+        464,
+        389,
+        308,
+        335,
+        138,
+        423,
+        383,
+        404,
+        137,
+        437,
+        580
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        370,
+        349,
+        165,
+        539,
+        406,
+        170,
+        526,
+        458,
+        381,
+        300,
+        330,
+        138,
+        417,
+        357,
+        355,
+        135,
+        432,
+        570
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        323,
+        343,
+        161,
+        464,
+        334,
+        145,
+        461,
+        383,
+        377,
+        295,
+        325,
+        132,
+        375,
+        318,
+        341,
+        127,
+        369,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

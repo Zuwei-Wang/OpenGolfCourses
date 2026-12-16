@@ -1,0 +1,193 @@
+{
+  "id": "gb-market-harborough-golf-club-18-hole-course",
+  "name": "18-hole course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    16,
+    6,
+    4,
+    12,
+    14,
+    18,
+    8,
+    11,
+    1,
+    7,
+    5,
+    13,
+    17,
+    3,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        421,
+        254,
+        366,
+        527,
+        166,
+        476,
+        110,
+        373,
+        347,
+        455,
+        188,
+        390,
+        488,
+        124,
+        429,
+        150,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-par-71-card",
+      "name": "Red (par-71 card)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

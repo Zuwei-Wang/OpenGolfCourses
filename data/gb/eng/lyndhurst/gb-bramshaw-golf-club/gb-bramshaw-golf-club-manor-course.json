@@ -1,0 +1,128 @@
+{
+  "id": "gb-bramshaw-golf-club-manor-course",
+  "name": "Manor Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        358,
+        554,
+        410,
+        150,
+        501,
+        415,
+        225,
+        405,
+        188,
+        318,
+        397,
+        273,
+        172,
+        325,
+        543,
+        391,
+        438,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        348,
+        528,
+        356,
+        145,
+        492,
+        405,
+        194,
+        393,
+        176,
+        308,
+        376,
+        262,
+        162,
+        312,
+        538,
+        385,
+        422,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        335,
+        457,
+        340,
+        129,
+        390,
+        395,
+        175,
+        373,
+        160,
+        284,
+        370,
+        226,
+        141,
+        276,
+        452,
+        360,
+        416,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

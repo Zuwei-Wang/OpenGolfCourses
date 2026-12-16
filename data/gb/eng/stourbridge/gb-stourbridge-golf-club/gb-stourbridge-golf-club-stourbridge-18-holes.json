@@ -1,0 +1,170 @@
+{
+  "id": "gb-stourbridge-golf-club-stourbridge-18-holes",
+  "name": "Stourbridge (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    15,
+    1,
+    7,
+    5,
+    3,
+    13,
+    17,
+    6,
+    14,
+    8,
+    4,
+    12,
+    2,
+    16,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        346,
+        369,
+        319,
+        408,
+        535,
+        387,
+        400,
+        180,
+        144,
+        430,
+        494,
+        197,
+        385,
+        188,
+        397,
+        319,
+        267,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        340,
+        372,
+        322,
+        411,
+        542,
+        392,
+        403,
+        182,
+        147,
+        435,
+        499,
+        201,
+        393,
+        193,
+        407,
+        322,
+        267,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

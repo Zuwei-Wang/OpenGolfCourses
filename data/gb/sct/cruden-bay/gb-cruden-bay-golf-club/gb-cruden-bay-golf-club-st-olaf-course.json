@@ -1,0 +1,176 @@
+{
+  "id": "gb-cruden-bay-golf-club-st-olaf-course",
+  "name": "St Olaf Course (Men)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    5,
+    17,
+    11,
+    7,
+    13,
+    1,
+    15,
+    10,
+    4,
+    6,
+    18,
+    12,
+    8,
+    14,
+    2,
+    16
+  ],
+  "tees": [
+    {
+      "id": "brown",
+      "name": "Brown",
+      "yards": [
+        340,
+        375,
+        328,
+        130,
+        281,
+        139,
+        109,
+        394,
+        109,
+        340,
+        375,
+        328,
+        130,
+        281,
+        139,
+        109,
+        394,
+        109
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.8,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 66.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        233,
+        277,
+        237,
+        120,
+        198,
+        129,
+        95,
+        260,
+        96,
+        233,
+        277,
+        237,
+        120,
+        198,
+        129,
+        95,
+        260,
+        96
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 60.4,
+          "slopeRating": 105
+        },
+        {
+          "group": "men",
+          "courseRating": 57.4,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        138,
+        176,
+        155,
+        82,
+        127,
+        124,
+        95,
+        141,
+        71,
+        138,
+        176,
+        155,
+        82,
+        127,
+        124,
+        95,
+        141,
+        71
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 53.2,
+          "slopeRating": 83
+        },
+        {
+          "group": "women",
+          "courseRating": 56.2,
+          "slopeRating": 93
+        }
+      ],
+      "pars": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}

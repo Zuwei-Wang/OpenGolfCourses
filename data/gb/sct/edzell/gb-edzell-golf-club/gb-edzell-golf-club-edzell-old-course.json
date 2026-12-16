@@ -1,0 +1,157 @@
+{
+  "id": "gb-edzell-golf-club-edzell-old-course",
+  "name": "Edzell Old Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    17,
+    5,
+    1,
+    11,
+    7,
+    9,
+    13,
+    14,
+    2,
+    8,
+    4,
+    12,
+    18,
+    10,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        310,
+        447,
+        311,
+        425,
+        452,
+        192,
+        404,
+        366,
+        512,
+        367,
+        446,
+        378,
+        429,
+        151,
+        338,
+        314,
+        190,
+        545
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 126,
+          "group": "men"
+        },
+        {
+          "courseRating": 78.5,
+          "slopeRating": 139,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        299,
+        438,
+        298,
+        396,
+        424,
+        165,
+        369,
+        349,
+        450,
+        320,
+        434,
+        353,
+        403,
+        135,
+        302,
+        300,
+        172,
+        499
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 122,
+          "group": "men"
+        },
+        {
+          "courseRating": 75.9,
+          "slopeRating": 133,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        286,
+        431,
+        252,
+        383,
+        412,
+        153,
+        337,
+        294,
+        416,
+        295,
+        420,
+        317,
+        356,
+        116,
+        265,
+        277,
+        136,
+        473
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 117,
+          "group": "men"
+        },
+        {
+          "courseRating": 73.1,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gb-temple-newsam-golf-club-new-course-tees-red-par-68",
+  "name": "New Course Tees Red Par-68",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    17,
+    7,
+    1,
+    15,
+    13,
+    9,
+    5,
+    14,
+    4,
+    8,
+    2,
+    18,
+    12,
+    10,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        403,
+        228,
+        128,
+        326,
+        340,
+        125,
+        341,
+        295,
+        383,
+        311,
+        323,
+        359,
+        336,
+        276,
+        124,
+        341,
+        279,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

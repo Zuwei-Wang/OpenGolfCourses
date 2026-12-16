@@ -1,0 +1,96 @@
+{
+  "id": "gb-cliftonville-golf-club-cliftonville",
+  "name": "Cliftonville (9 holes) (Women)",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        191,
+        453,
+        359,
+        164,
+        371,
+        386,
+        362,
+        476,
+        369
+      ],
+      "ratings": [
+        {
+          "courseRating": 35.5,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        186,
+        404,
+        336,
+        154,
+        360,
+        372,
+        350,
+        463,
+        345
+      ],
+      "ratings": [
+        {
+          "courseRating": 34.7,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "red-l",
+      "name": "Red (L)",
+      "color": "red",
+      "yards": [
+        186,
+        402,
+        330,
+        114,
+        360,
+        370,
+        345,
+        462,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 37.1,
+          "slopeRating": 131
+        }
+      ],
+      "pars": [
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4
+      ]
+    }
+  ]
+}

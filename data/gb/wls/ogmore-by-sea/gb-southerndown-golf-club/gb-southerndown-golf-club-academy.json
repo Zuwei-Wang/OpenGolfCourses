@@ -1,0 +1,46 @@
+{
+  "id": "gb-southerndown-golf-club-academy",
+  "name": "Academy",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        148,
+        248,
+        245,
+        178,
+        89,
+        229,
+        92,
+        248,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 28.9,
+          "slopeRating": 93
+        },
+        {
+          "group": "women",
+          "courseRating": 30.7,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

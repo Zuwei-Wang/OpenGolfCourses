@@ -1,0 +1,134 @@
+{
+  "id": "gb-clyne-golf-club-b9-par-36",
+  "name": "Yellow B9 · Par 36",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    9,
+    4,
+    1,
+    7,
+    3,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue-b9",
+      "name": "Blue B9",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.5,
+          "slopeRating": 110,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red-b9",
+      "name": "Red B9",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.4,
+          "slopeRating": 115,
+          "group": "men"
+        },
+        {
+          "courseRating": 35.5,
+          "slopeRating": 123,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.9,
+          "slopeRating": 132,
+          "group": "men"
+        },
+        {
+          "courseRating": 38.4,
+          "slopeRating": 133,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 37.3,
+          "slopeRating": 131,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

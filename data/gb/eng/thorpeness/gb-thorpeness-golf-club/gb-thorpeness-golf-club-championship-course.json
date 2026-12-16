@@ -1,0 +1,238 @@
+{
+  "id": "gb-thorpeness-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    17,
+    5,
+    1,
+    7,
+    11,
+    13,
+    9,
+    3,
+    12,
+    16,
+    8,
+    2,
+    10,
+    4,
+    14,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        322,
+        189,
+        400,
+        450,
+        420,
+        386,
+        178,
+        404,
+        470,
+        180,
+        343,
+        406,
+        425,
+        525,
+        409,
+        206,
+        279,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        319,
+        177,
+        404,
+        447,
+        418,
+        379,
+        168,
+        404,
+        489,
+        170,
+        315,
+        368,
+        421,
+        504,
+        414,
+        208,
+        277,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow-long-ladies",
+      "name": "Yellow Long Ladies",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

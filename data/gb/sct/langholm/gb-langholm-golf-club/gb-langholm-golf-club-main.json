@@ -1,0 +1,69 @@
+{
+  "id": "gb-langholm-golf-club-main",
+  "name": "Langholm Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        368,
+        418,
+        511,
+        172,
+        333,
+        412,
+        334,
+        391,
+        151
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        350,
+        400,
+        500,
+        156,
+        300,
+        410,
+        310,
+        380,
+        130
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        322,
+        374,
+        448,
+        156,
+        323,
+        410,
+        238,
+        317,
+        106
+      ],
+      "ratings": []
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "gb-royal-eastbourne-golf-club-devonshire-course",
+  "name": "Devonshire Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    5,
+    13,
+    15,
+    9,
+    1,
+    7,
+    17,
+    2,
+    12,
+    4,
+    6,
+    10,
+    16,
+    8,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        424,
+        160,
+        340,
+        508,
+        497,
+        392,
+        437,
+        172,
+        309,
+        432,
+        387,
+        362,
+        194,
+        358,
+        176,
+        512,
+        225,
+        162
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        415,
+        150,
+        333,
+        494,
+        484,
+        378,
+        419,
+        150,
+        299,
+        417,
+        374,
+        350,
+        190,
+        358,
+        159,
+        477,
+        225,
+        154
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        391,
+        145,
+        309,
+        478,
+        475,
+        321,
+        413,
+        136,
+        288,
+        413,
+        341,
+        303,
+        133,
+        349,
+        166,
+        446,
+        213,
+        146
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.4,
+          "slopeRating": 101
+        },
+        {
+          "group": "women",
+          "courseRating": 67.5,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

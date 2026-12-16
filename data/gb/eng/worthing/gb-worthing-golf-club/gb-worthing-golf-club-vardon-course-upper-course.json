@@ -1,0 +1,146 @@
+{
+  "id": "gb-worthing-golf-club-vardon-course-upper-course",
+  "name": "Vardon Course (Upper Course)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    17,
+    6,
+    9,
+    16,
+    2,
+    14,
+    12,
+    4,
+    1,
+    7,
+    18,
+    11,
+    15,
+    5,
+    13,
+    3,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        359,
+        135,
+        362,
+        212,
+        188,
+        335,
+        156,
+        324,
+        413,
+        388,
+        397,
+        127,
+        329,
+        142,
+        367,
+        276,
+        374,
+        327
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        345,
+        135,
+        358,
+        212,
+        151,
+        302,
+        153,
+        317,
+        399,
+        385,
+        394,
+        106,
+        323,
+        117,
+        353,
+        250,
+        374,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.5,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

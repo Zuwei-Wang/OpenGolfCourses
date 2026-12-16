@@ -1,0 +1,301 @@
+{
+  "id": "gb-royal-norwich-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    5,
+    15,
+    1,
+    11,
+    3,
+    13,
+    7,
+    4,
+    14,
+    8,
+    16,
+    18,
+    2,
+    6,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        374,
+        149,
+        555,
+        181,
+        465,
+        446,
+        576,
+        440,
+        532,
+        440,
+        188,
+        608,
+        381,
+        321,
+        459,
+        399,
+        164,
+        531
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "yards": [
+        353,
+        134,
+        525,
+        158,
+        440,
+        415,
+        548,
+        413,
+        526,
+        418,
+        164,
+        554,
+        346,
+        298,
+        425,
+        395,
+        155,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        337,
+        127,
+        496,
+        150,
+        411,
+        380,
+        533,
+        406,
+        489,
+        379,
+        153,
+        525,
+        316,
+        286,
+        397,
+        372,
+        142,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        337,
+        127,
+        496,
+        150,
+        411,
+        380,
+        533,
+        406,
+        489,
+        379,
+        153,
+        525,
+        316,
+        286,
+        397,
+        372,
+        142,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        308,
+        121,
+        471,
+        127,
+        380,
+        360,
+        473,
+        367,
+        476,
+        349,
+        124,
+        500,
+        277,
+        263,
+        361,
+        345,
+        128,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "black-ladies",
+      "name": "Black Ladies",
+      "color": "black",
+      "yards": [
+        308,
+        121,
+        471,
+        127,
+        380,
+        360,
+        473,
+        367,
+        476,
+        349,
+        124,
+        500,
+        277,
+        263,
+        361,
+        345,
+        128,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "bronze",
+      "yards": [
+        281,
+        97,
+        412,
+        120,
+        351,
+        324,
+        433,
+        322,
+        434,
+        317,
+        116,
+        455,
+        270,
+        256,
+        322,
+        314,
+        95,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "bronze-ladies",
+      "name": "Bronze Ladies",
+      "color": "bronze",
+      "yards": [
+        281,
+        97,
+        412,
+        120,
+        351,
+        324,
+        433,
+        322,
+        434,
+        317,
+        116,
+        455,
+        270,
+        256,
+        322,
+        314,
+        95,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

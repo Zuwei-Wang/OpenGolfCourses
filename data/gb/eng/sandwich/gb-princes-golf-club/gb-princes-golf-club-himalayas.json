@@ -1,6 +1,6 @@
 {
   "id": "gb-princes-golf-club-himalayas",
-  "name": "Himalayas",
+  "name": "Himalayas (White card)",
   "pars": [
     4,
     5,
@@ -14,6 +14,23 @@
   ],
   "strokeIndex": [],
   "tees": [
+    {
+      "id": "gb-princes-golf-club-himalayas-white-white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        500,
+        294,
+        335,
+        103,
+        470,
+        141,
+        278,
+        349
+      ],
+      "ratings": []
+    },
     {
       "id": "gb-princes-golf-club-himalayas-black-gold",
       "name": "Black/ Gold",

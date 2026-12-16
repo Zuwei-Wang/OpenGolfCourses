@@ -1,0 +1,154 @@
+{
+  "id": "gb-aigas-golf-club-aigas-18-holes-two-loops",
+  "name": "Aigas (18 holes, two loops)",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    1,
+    13,
+    17,
+    3,
+    7,
+    11,
+    15,
+    6,
+    10,
+    2,
+    14,
+    18,
+    4,
+    8,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        524,
+        142,
+        401,
+        202,
+        132,
+        339,
+        153,
+        287,
+        259,
+        524,
+        142,
+        401,
+        202,
+        132,
+        339,
+        153,
+        287,
+        259
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.4,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        515,
+        140,
+        395,
+        190,
+        126,
+        323,
+        140,
+        270,
+        253,
+        515,
+        140,
+        395,
+        190,
+        126,
+        323,
+        140,
+        270,
+        253
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        507,
+        132,
+        387,
+        173,
+        120,
+        296,
+        122,
+        262,
+        243,
+        507,
+        132,
+        387,
+        173,
+        120,
+        296,
+        122,
+        262,
+        243
+      ],
+      "ratings": [
+        {
+          "courseRating": 61.8,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 65.8,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

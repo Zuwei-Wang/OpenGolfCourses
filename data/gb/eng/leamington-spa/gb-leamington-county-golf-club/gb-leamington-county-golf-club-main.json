@@ -1,0 +1,140 @@
+{
+  "id": "gb-leamington-county-golf-club-main",
+  "name": "Leamington & County Golf Club",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    3,
+    11,
+    1,
+    7,
+    15,
+    17,
+    12,
+    18,
+    6,
+    4,
+    10,
+    14,
+    2,
+    8,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        498,
+        355,
+        318,
+        432,
+        349,
+        447,
+        485,
+        173,
+        452,
+        327,
+        129,
+        407,
+        382,
+        548,
+        189,
+        368,
+        385,
+        159
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        487,
+        330,
+        310,
+        417,
+        339,
+        428,
+        474,
+        156,
+        442,
+        321,
+        120,
+        398,
+        373,
+        533,
+        179,
+        359,
+        371,
+        128
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        462,
+        312,
+        279,
+        397,
+        316,
+        384,
+        437,
+        111,
+        430,
+        298,
+        113,
+        384,
+        313,
+        482,
+        150,
+        334,
+        298,
+        122
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "gb-croham-hurst-golf-club-course",
+  "name": "Croham Hurst Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    18,
+    16,
+    14,
+    2,
+    12,
+    6,
+    10,
+    15,
+    5,
+    3,
+    17,
+    11,
+    1,
+    7,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        396,
+        397,
+        258,
+        265,
+        116,
+        472,
+        130,
+        495,
+        333,
+        447,
+        139,
+        373,
+        138,
+        343,
+        447,
+        164,
+        324,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        390,
+        372,
+        279,
+        258,
+        127,
+        466,
+        117,
+        470,
+        345,
+        403,
+        158,
+        381,
+        143,
+        357,
+        441,
+        188,
+        278,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        412,
+        432,
+        295,
+        306,
+        141,
+        535,
+        172,
+        514,
+        354,
+        486,
+        179,
+        403,
+        149,
+        378,
+        449,
+        217,
+        362,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 121
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        402,
+        422,
+        285,
+        289,
+        134,
+        494,
+        154,
+        509,
+        350,
+        468,
+        171,
+        395,
+        144,
+        364,
+        445,
+        204,
+        349,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 134
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ]
+    }
+  ]
+}

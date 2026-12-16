@@ -1,0 +1,235 @@
+{
+  "id": "gb-sutton-coldfield-golf-club-sutton-coldfield-18-holes",
+  "name": "Sutton Coldfield (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    4,
+    14,
+    2,
+    12,
+    8,
+    6,
+    16,
+    11,
+    7,
+    3,
+    13,
+    1,
+    15,
+    5,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        316,
+        131,
+        448,
+        381,
+        483,
+        523,
+        483,
+        384,
+        159,
+        328,
+        427,
+        433,
+        351,
+        501,
+        187,
+        404,
+        196,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        301,
+        111,
+        435,
+        358,
+        476,
+        490,
+        461,
+        349,
+        140,
+        322,
+        401,
+        417,
+        335,
+        483,
+        174,
+        386,
+        183,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        282,
+        104,
+        422,
+        360,
+        466,
+        481,
+        441,
+        338,
+        127,
+        296,
+        381,
+        351,
+        316,
+        440,
+        154,
+        375,
+        166,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        282,
+        104,
+        422,
+        360,
+        466,
+        481,
+        441,
+        338,
+        127,
+        296,
+        381,
+        351,
+        316,
+        440,
+        154,
+        375,
+        166,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        308,
+        113,
+        398,
+        329,
+        412,
+        447,
+        421,
+        307,
+        113,
+        307,
+        378,
+        384,
+        279,
+        435,
+        130,
+        377,
+        161,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "purple-ladies",
+      "name": "Purple Ladies",
+      "color": "purple",
+      "yards": [
+        278,
+        91,
+        310,
+        258,
+        345,
+        417,
+        373,
+        305,
+        106,
+        213,
+        286,
+        283,
+        237,
+        378,
+        105,
+        362,
+        131,
+        284
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

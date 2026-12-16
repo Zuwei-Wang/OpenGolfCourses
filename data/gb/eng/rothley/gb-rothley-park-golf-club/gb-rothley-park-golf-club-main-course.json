@@ -1,0 +1,238 @@
+{
+  "id": "gb-rothley-park-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    4,
+    16,
+    18,
+    2,
+    14,
+    10,
+    6,
+    11,
+    3,
+    17,
+    1,
+    5,
+    13,
+    7,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        393,
+        341,
+        427,
+        163,
+        251,
+        447,
+        149,
+        328,
+        457,
+        281,
+        393,
+        192,
+        423,
+        450,
+        521,
+        391,
+        368,
+        515
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        384,
+        331,
+        415,
+        150,
+        241,
+        440,
+        136,
+        321,
+        444,
+        281,
+        387,
+        183,
+        408,
+        439,
+        491,
+        379,
+        346,
+        508
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        370,
+        315,
+        413,
+        140,
+        241,
+        430,
+        136,
+        321,
+        434,
+        280,
+        377,
+        182,
+        404,
+        415,
+        491,
+        369,
+        341,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        367,
+        283,
+        367,
+        124,
+        232,
+        418,
+        103,
+        275,
+        421,
+        237,
+        323,
+        147,
+        368,
+        370,
+        442,
+        320,
+        331,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        370,
+        315,
+        413,
+        140,
+        241,
+        430,
+        136,
+        321,
+        434,
+        280,
+        377,
+        182,
+        404,
+        415,
+        491,
+        369,
+        341,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        367,
+        283,
+        367,
+        124,
+        232,
+        418,
+        103,
+        275,
+        421,
+        237,
+        323,
+        147,
+        368,
+        370,
+        442,
+        320,
+        331,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

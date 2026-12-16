@@ -1,0 +1,152 @@
+{
+  "id": "gb-kettering-golf-club-main",
+  "name": "Kettering",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    6,
+    2,
+    11,
+    8,
+    13,
+    9,
+    14,
+    4,
+    10,
+    5,
+    15,
+    16,
+    3,
+    12,
+    1,
+    18,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        151,
+        413,
+        413,
+        157,
+        502,
+        328,
+        185,
+        507,
+        390,
+        359,
+        396,
+        166,
+        300,
+        415,
+        171,
+        451,
+        308,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        136,
+        406,
+        399,
+        144,
+        498,
+        317,
+        169,
+        480,
+        383,
+        349,
+        374,
+        153,
+        293,
+        408,
+        147,
+        440,
+        300,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        123,
+        399,
+        373,
+        131,
+        408,
+        306,
+        155,
+        421,
+        374,
+        342,
+        360,
+        138,
+        287,
+        379,
+        142,
+        430,
+        295,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

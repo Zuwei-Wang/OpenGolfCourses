@@ -1,0 +1,235 @@
+{
+  "id": "gb-felixstowe-ferry-golf-club-kingsfleet-course",
+  "name": "Kingsfleet Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    13,
+    5,
+    7,
+    1,
+    15,
+    11,
+    9,
+    18,
+    4,
+    14,
+    6,
+    8,
+    2,
+    16,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        279,
+        359,
+        186,
+        513,
+        151,
+        396,
+        379,
+        485,
+        208,
+        279,
+        359,
+        186,
+        513,
+        151,
+        396,
+        379,
+        485,
+        208
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        275,
+        355,
+        180,
+        507,
+        144,
+        391,
+        371,
+        481,
+        202,
+        275,
+        355,
+        180,
+        507,
+        144,
+        391,
+        371,
+        481,
+        202
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        272,
+        352,
+        132,
+        429,
+        142,
+        387,
+        368,
+        409,
+        183,
+        272,
+        352,
+        132,
+        429,
+        142,
+        387,
+        368,
+        409,
+        183
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        279,
+        359,
+        186,
+        513,
+        151,
+        396,
+        379,
+        485,
+        208,
+        279,
+        359,
+        186,
+        513,
+        151,
+        396,
+        379,
+        485,
+        208
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        275,
+        355,
+        180,
+        507,
+        144,
+        391,
+        371,
+        481,
+        202,
+        275,
+        355,
+        180,
+        507,
+        144,
+        391,
+        371,
+        481,
+        202
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        272,
+        352,
+        132,
+        429,
+        142,
+        387,
+        368,
+        409,
+        183,
+        272,
+        352,
+        132,
+        429,
+        142,
+        387,
+        368,
+        409,
+        183
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

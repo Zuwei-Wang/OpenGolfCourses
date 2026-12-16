@@ -1,0 +1,171 @@
+{
+  "id": "gb-lewes-golf-club-lewes-18-holes",
+  "name": "Lewes (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    13,
+    17,
+    5,
+    15,
+    11,
+    1,
+    7,
+    16,
+    8,
+    14,
+    10,
+    2,
+    4,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        333,
+        359,
+        321,
+        125,
+        332,
+        127,
+        516,
+        383,
+        550,
+        303,
+        349,
+        189,
+        371,
+        377,
+        396,
+        485,
+        148,
+        414
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        324,
+        351,
+        299,
+        123,
+        329,
+        122,
+        495,
+        362,
+        516,
+        303,
+        341,
+        180,
+        342,
+        337,
+        385,
+        466,
+        147,
+        382
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        305,
+        325,
+        257,
+        92,
+        324,
+        109,
+        439,
+        344,
+        505,
+        232,
+        332,
+        142,
+        320,
+        314,
+        361,
+        455,
+        140,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "gb-benone-golf-club-benone-9-holes",
+  "name": "Benone (9 holes)",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        157,
+        120,
+        171,
+        177,
+        212,
+        175,
+        170,
+        124,
+        131
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 25.3,
+          "slopeRating": 82
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        157,
+        120,
+        171,
+        177,
+        212,
+        175,
+        170,
+        124,
+        131
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 23.1,
+          "slopeRating": 80
+        }
+      ]
+    }
+  ]
+}

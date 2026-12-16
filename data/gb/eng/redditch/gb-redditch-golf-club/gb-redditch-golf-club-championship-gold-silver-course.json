@@ -1,0 +1,205 @@
+{
+  "id": "gb-redditch-golf-club-championship-gold-silver-course",
+  "name": "Championship / Gold / Silver Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    14,
+    2,
+    8,
+    18,
+    16,
+    4,
+    10,
+    11,
+    13,
+    3,
+    7,
+    1,
+    17,
+    15,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "navy",
+      "name": "Navy",
+      "yards": [
+        314,
+        202,
+        512,
+        417,
+        341,
+        476,
+        170,
+        406,
+        398,
+        387,
+        168,
+        369,
+        205,
+        433,
+        432,
+        349,
+        342,
+        508
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        305,
+        184,
+        494,
+        391,
+        331,
+        417,
+        152,
+        397,
+        388,
+        377,
+        156,
+        359,
+        167,
+        398,
+        426,
+        331,
+        326,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        305,
+        184,
+        494,
+        391,
+        331,
+        417,
+        152,
+        397,
+        388,
+        377,
+        156,
+        359,
+        167,
+        398,
+        426,
+        331,
+        326,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        289,
+        168,
+        413,
+        376,
+        313,
+        416,
+        134,
+        358,
+        375,
+        367,
+        136,
+        341,
+        155,
+        383,
+        411,
+        258,
+        314,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "silver-ladies",
+      "name": "Silver Ladies",
+      "color": "silver",
+      "yards": [
+        289,
+        168,
+        413,
+        376,
+        313,
+        416,
+        134,
+        358,
+        375,
+        367,
+        136,
+        341,
+        155,
+        383,
+        411,
+        258,
+        314,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

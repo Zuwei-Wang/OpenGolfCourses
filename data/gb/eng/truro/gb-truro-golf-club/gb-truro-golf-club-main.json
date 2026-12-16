@@ -1,0 +1,138 @@
+{
+  "id": "gb-truro-golf-club-main",
+  "name": "Truro",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        350,
+        168,
+        375,
+        152,
+        117,
+        454,
+        486,
+        354,
+        159,
+        309,
+        328,
+        355,
+        343,
+        210,
+        371,
+        176,
+        334,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        344,
+        162,
+        369,
+        126,
+        117,
+        436,
+        400,
+        347,
+        159,
+        304,
+        323,
+        313,
+        337,
+        205,
+        342,
+        155,
+        329,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.5,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 68.7,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

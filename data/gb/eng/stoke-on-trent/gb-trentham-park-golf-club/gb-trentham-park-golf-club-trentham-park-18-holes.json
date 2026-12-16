@@ -1,0 +1,297 @@
+{
+  "id": "gb-trentham-park-golf-club-trentham-park-18-holes",
+  "name": "Trentham Park (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    14,
+    18,
+    12,
+    2,
+    16,
+    4,
+    8,
+    11,
+    15,
+    3,
+    17,
+    1,
+    7,
+    13,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        473,
+        399,
+        284,
+        102,
+        359,
+        441,
+        191,
+        462,
+        402,
+        529,
+        359,
+        565,
+        156,
+        420,
+        168,
+        385,
+        468,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "blue-w",
+      "name": "Blue (W)",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue-green",
+      "name": "Blue/Green",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "blue-green-w",
+      "name": "Blue/Green (W)",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.6,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "green-rated-course",
+      "name": "Green Rated Course",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "green-w",
+      "name": "Green (W)",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

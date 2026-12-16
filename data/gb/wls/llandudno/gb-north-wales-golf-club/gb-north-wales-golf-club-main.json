@@ -1,0 +1,235 @@
+{
+  "id": "gb-north-wales-golf-club-main",
+  "name": "North Wales Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    15,
+    7,
+    2,
+    14,
+    17,
+    3,
+    9,
+    5,
+    1,
+    12,
+    11,
+    16,
+    4,
+    18,
+    13,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        351,
+        370,
+        193,
+        548,
+        384,
+        506,
+        385,
+        348,
+        399,
+        415,
+        356,
+        178,
+        532,
+        329,
+        143,
+        137,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        333,
+        344,
+        333,
+        183,
+        468,
+        372,
+        478,
+        377,
+        312,
+        380,
+        406,
+        339,
+        175,
+        527,
+        321,
+        138,
+        114,
+        305
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        340,
+        327,
+        168,
+        420,
+        362,
+        439,
+        304,
+        305,
+        313,
+        386,
+        345,
+        169,
+        486,
+        328,
+        135,
+        114,
+        297
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        341,
+        351,
+        370,
+        193,
+        548,
+        384,
+        506,
+        385,
+        348,
+        399,
+        415,
+        356,
+        178,
+        532,
+        329,
+        143,
+        137,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        333,
+        344,
+        333,
+        183,
+        468,
+        372,
+        478,
+        377,
+        312,
+        380,
+        406,
+        339,
+        175,
+        527,
+        321,
+        138,
+        114,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        327,
+        340,
+        327,
+        168,
+        420,
+        362,
+        439,
+        304,
+        305,
+        313,
+        386,
+        345,
+        169,
+        486,
+        328,
+        135,
+        114,
+        297
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

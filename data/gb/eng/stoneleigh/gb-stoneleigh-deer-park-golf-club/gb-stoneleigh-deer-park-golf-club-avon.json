@@ -1,0 +1,72 @@
+{
+  "id": "gb-stoneleigh-deer-park-golf-club-avon",
+  "name": "Avon",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    7,
+    1,
+    9,
+    4,
+    8,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        166,
+        127,
+        142,
+        173,
+        114,
+        147,
+        118,
+        140,
+        124
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        166,
+        127,
+        142,
+        173,
+        114,
+        147,
+        118,
+        140,
+        124
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

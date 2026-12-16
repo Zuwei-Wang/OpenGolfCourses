@@ -1,0 +1,203 @@
+{
+  "id": "gb-tandridge-golf-club-tandridge-18-holes",
+  "name": "Tandridge (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    6,
+    12,
+    2,
+    8,
+    18,
+    14,
+    10,
+    3,
+    7,
+    13,
+    11,
+    1,
+    15,
+    17,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        475,
+        454,
+        399,
+        152,
+        444,
+        359,
+        308,
+        172,
+        506,
+        430,
+        382,
+        475,
+        223,
+        477,
+        180,
+        294,
+        366,
+        413
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        464,
+        406,
+        367,
+        132,
+        384,
+        331,
+        297,
+        149,
+        480,
+        418,
+        366,
+        458,
+        195,
+        438,
+        131,
+        261,
+        352,
+        363
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        464,
+        406,
+        367,
+        132,
+        384,
+        331,
+        297,
+        149,
+        480,
+        418,
+        366,
+        458,
+        195,
+        438,
+        131,
+        261,
+        352,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        440,
+        342,
+        332,
+        114,
+        374,
+        307,
+        285,
+        142,
+        411,
+        367,
+        330,
+        428,
+        167,
+        412,
+        125,
+        245,
+        331,
+        345
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        440,
+        342,
+        332,
+        114,
+        374,
+        307,
+        285,
+        142,
+        411,
+        367,
+        330,
+        428,
+        167,
+        412,
+        125,
+        245,
+        331,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

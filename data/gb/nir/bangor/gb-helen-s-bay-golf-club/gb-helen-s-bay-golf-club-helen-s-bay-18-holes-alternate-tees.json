@@ -1,0 +1,157 @@
+{
+  "id": "gb-helen-s-bay-golf-club-helen-s-bay-18-holes-alternate-tees",
+  "name": "Helen's Bay (18 holes, alternate tees)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    2,
+    16,
+    14,
+    4,
+    18,
+    10,
+    8,
+    11,
+    1,
+    3,
+    15,
+    13,
+    5,
+    17,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        296,
+        377,
+        386,
+        135,
+        366,
+        353,
+        312,
+        218,
+        355,
+        316,
+        391,
+        410,
+        138,
+        325,
+        353,
+        312,
+        171,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        294,
+        369,
+        381,
+        112,
+        340,
+        341,
+        298,
+        202,
+        340,
+        302,
+        381,
+        389,
+        118,
+        320,
+        341,
+        298,
+        161,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        297,
+        327,
+        395,
+        121,
+        351,
+        336,
+        291,
+        191,
+        340,
+        301,
+        333,
+        407,
+        130,
+        316,
+        336,
+        283,
+        171,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

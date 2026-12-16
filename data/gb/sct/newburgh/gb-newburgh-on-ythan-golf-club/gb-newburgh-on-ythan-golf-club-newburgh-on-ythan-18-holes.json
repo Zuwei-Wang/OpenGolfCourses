@@ -1,0 +1,154 @@
+{
+  "id": "gb-newburgh-on-ythan-golf-club-newburgh-on-ythan-18-holes",
+  "name": "Newburgh-on-Ythan (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    18,
+    8,
+    14,
+    2,
+    16,
+    6,
+    12,
+    9,
+    3,
+    1,
+    13,
+    17,
+    7,
+    15,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        224,
+        467,
+        354,
+        201,
+        347,
+        382,
+        317,
+        509,
+        339,
+        440,
+        432,
+        316,
+        342,
+        306,
+        150,
+        364,
+        548
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 77.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        365,
+        202,
+        450,
+        275,
+        188,
+        323,
+        278,
+        275,
+        472,
+        326,
+        380,
+        387,
+        284,
+        316,
+        264,
+        135,
+        350,
+        540
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        355,
+        152,
+        406,
+        273,
+        180,
+        265,
+        278,
+        257,
+        430,
+        322,
+        371,
+        380,
+        277,
+        309,
+        237,
+        126,
+        342,
+        456
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

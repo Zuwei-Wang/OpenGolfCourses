@@ -1,0 +1,220 @@
+{
+  "id": "gb-downfield-golf-club-downfield-18-holes",
+  "name": "Downfield (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    1,
+    13,
+    17,
+    3,
+    7,
+    11,
+    10,
+    4,
+    16,
+    2,
+    8,
+    14,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        424,
+        406,
+        227,
+        551,
+        416,
+        176,
+        490,
+        404,
+        413,
+        435,
+        495,
+        180,
+        470,
+        510,
+        324,
+        346,
+        148,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        412,
+        397,
+        214,
+        535,
+        388,
+        169,
+        475,
+        388,
+        407,
+        426,
+        475,
+        156,
+        464,
+        502,
+        321,
+        335,
+        137,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "sg-open-series-composite",
+      "name": "SG Open Series Composite",
+      "yards": [
+        412,
+        387,
+        209,
+        507,
+        354,
+        154,
+        475,
+        388,
+        407,
+        426,
+        454,
+        145,
+        431,
+        502,
+        320,
+        307,
+        121,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        373,
+        387,
+        209,
+        507,
+        354,
+        154,
+        430,
+        360,
+        395,
+        381,
+        454,
+        145,
+        431,
+        468,
+        320,
+        307,
+        121,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        370,
+        376,
+        195,
+        487,
+        356,
+        142,
+        419,
+        335,
+        390,
+        331,
+        422,
+        125,
+        386,
+        434,
+        270,
+        288,
+        107,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

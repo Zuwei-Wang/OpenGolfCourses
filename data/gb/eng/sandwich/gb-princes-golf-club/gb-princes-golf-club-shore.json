@@ -1,6 +1,6 @@
 {
   "id": "gb-princes-golf-club-shore",
-  "name": "Shore",
+  "name": "Shore (White card)",
   "pars": [
     4,
     5,
@@ -14,6 +14,23 @@
   ],
   "strokeIndex": [],
   "tees": [
+    {
+      "id": "gb-princes-golf-club-shore-white-white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        325,
+        431,
+        124,
+        339,
+        103,
+        282,
+        303,
+        512,
+        340
+      ],
+      "ratings": []
+    },
     {
       "id": "gb-princes-golf-club-shore-black-gold",
       "name": "Black/ Gold",

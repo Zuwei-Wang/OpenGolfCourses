@@ -1,0 +1,154 @@
+{
+  "id": "gb-buchanan-castle-golf-club-main",
+  "name": "Buchanan Castle",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    3,
+    15,
+    17,
+    13,
+    1,
+    9,
+    5,
+    14,
+    18,
+    12,
+    2,
+    16,
+    6,
+    10,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        395,
+        391,
+        399,
+        141,
+        262,
+        500,
+        423,
+        147,
+        387,
+        160,
+        359,
+        348,
+        435,
+        483,
+        350,
+        181,
+        367,
+        405
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        390,
+        346,
+        358,
+        135,
+        256,
+        475,
+        392,
+        135,
+        349,
+        153,
+        332,
+        339,
+        404,
+        455,
+        340,
+        171,
+        331,
+        381
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        384,
+        344,
+        339,
+        131,
+        254,
+        444,
+        380,
+        121,
+        343,
+        145,
+        329,
+        312,
+        357,
+        377,
+        316,
+        140,
+        302,
+        396
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "gb-newton-stewart-golf-club-bottom-nine",
+  "name": "Bottom Nine",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        134,
+        305,
+        396,
+        382,
+        280,
+        238,
+        140,
+        279
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        152,
+        357,
+        480,
+        408,
+        320,
+        349,
+        159,
+        320
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        332,
+        147,
+        349,
+        396,
+        404,
+        302,
+        338,
+        152,
+        314
+      ],
+      "ratings": [],
+      "pars": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}

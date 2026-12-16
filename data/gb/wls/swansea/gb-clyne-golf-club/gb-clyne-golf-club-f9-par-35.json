@@ -1,0 +1,110 @@
+{
+  "id": "gb-clyne-golf-club-f9-par-35",
+  "name": "Orange F9 · Par 35",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    2,
+    7,
+    9,
+    3,
+    1,
+    8,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue-f9",
+      "name": "Blue F9",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.7,
+          "slopeRating": 103,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "orange-f9",
+      "name": "Orange F9",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.6,
+          "slopeRating": 121,
+          "group": "men"
+        },
+        {
+          "courseRating": 37.3,
+          "slopeRating": 124,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow-f9",
+      "name": "Yellow F9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35,
+          "slopeRating": 122,
+          "group": "men"
+        },
+        {
+          "courseRating": 37.8,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

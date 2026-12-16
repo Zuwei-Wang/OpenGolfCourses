@@ -1,0 +1,122 @@
+{
+  "id": "gb-blackwood-golf-club-back-nine",
+  "name": "Women Red Back Nine",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    7,
+    8,
+    5,
+    2,
+    4,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.4,
+          "slopeRating": 124,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.7,
+          "slopeRating": 121,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red-b9",
+      "name": "Red B9",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.4,
+          "slopeRating": 120,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        5,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4
+      ],
+      "strokeIndex": [
+        4,
+        1,
+        8,
+        6,
+        7,
+        2,
+        3,
+        9,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "gb-garnant-park-golf-club-garnant-park-18-holes",
+  "name": "Garnant Park (18 holes)",
+  "pars": [
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    6,
+    4,
+    16,
+    18,
+    2,
+    8,
+    10,
+    11,
+    15,
+    1,
+    7,
+    3,
+    17,
+    5,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        339,
+        449,
+        510,
+        406,
+        159,
+        299,
+        433,
+        176,
+        565,
+        369,
+        392,
+        578,
+        364,
+        410,
+        162,
+        385,
+        172,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        339,
+        449,
+        496,
+        406,
+        159,
+        299,
+        410,
+        148,
+        516,
+        369,
+        392,
+        552,
+        364,
+        410,
+        162,
+        385,
+        172,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        335,
+        440,
+        462,
+        387,
+        150,
+        270,
+        379,
+        148,
+        487,
+        348,
+        372,
+        515,
+        337,
+        379,
+        143,
+        363,
+        146,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        396,
+        377,
+        365,
+        141,
+        256,
+        343,
+        126,
+        383,
+        326,
+        357,
+        450,
+        250,
+        353,
+        129,
+        349,
+        130,
+        242
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 139
+        }
+      ]
+    }
+  ]
+}

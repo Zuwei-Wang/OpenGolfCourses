@@ -1,0 +1,221 @@
+{
+  "id": "gb-clandeboye-golf-club-dufferin-course",
+  "name": "The Dufferin Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    5,
+    3,
+    17,
+    15,
+    13,
+    1,
+    11,
+    2,
+    10,
+    8,
+    12,
+    14,
+    16,
+    4,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        388,
+        167,
+        420,
+        399,
+        190,
+        520,
+        366,
+        465,
+        409,
+        446,
+        165,
+        524,
+        381,
+        175,
+        503,
+        424,
+        375,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        378,
+        158,
+        414,
+        388,
+        182,
+        516,
+        360,
+        457,
+        397,
+        418,
+        148,
+        520,
+        360,
+        166,
+        495,
+        403,
+        370,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        369,
+        149,
+        403,
+        378,
+        169,
+        494,
+        354,
+        437,
+        385,
+        402,
+        141,
+        487,
+        350,
+        148,
+        483,
+        381,
+        351,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        352,
+        130,
+        382,
+        297,
+        149,
+        480,
+        327,
+        422,
+        364,
+        379,
+        131,
+        468,
+        315,
+        138,
+        439,
+        291,
+        308,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        334,
+        136,
+        361,
+        298,
+        149,
+        484,
+        330,
+        371,
+        345,
+        304,
+        136,
+        476,
+        320,
+        138,
+        450,
+        291,
+        308,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "gb-king-s-lynn-golf-club-king-s-lynn-18-holes",
+  "name": "King's Lynn (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    1,
+    7,
+    17,
+    5,
+    13,
+    3,
+    11,
+    10,
+    2,
+    16,
+    8,
+    4,
+    14,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        386,
+        324,
+        400,
+        367,
+        133,
+        397,
+        366,
+        389,
+        513,
+        499,
+        439,
+        210,
+        483,
+        424,
+        359,
+        160,
+        383,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        374,
+        311,
+        388,
+        361,
+        122,
+        366,
+        358,
+        375,
+        503,
+        489,
+        392,
+        199,
+        476,
+        411,
+        316,
+        144,
+        370,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        345,
+        266,
+        366,
+        339,
+        109,
+        341,
+        324,
+        362,
+        473,
+        459,
+        378,
+        178,
+        441,
+        376,
+        291,
+        117,
+        339,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        317,
+        285,
+        327,
+        344,
+        115,
+        340,
+        341,
+        382,
+        489,
+        411,
+        343,
+        142,
+        404,
+        398,
+        301,
+        133,
+        349,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": "gb-hankley-common-golf-club-main",
+  "name": "Hankley Common",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    18,
+    16,
+    12,
+    2,
+    10,
+    4,
+    14,
+    6,
+    1,
+    11,
+    7,
+    13,
+    3,
+    15,
+    17,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "tee-70-purple",
+      "name": "Tee 70 Purple",
+      "yards": [
+        423,
+        167,
+        429,
+        328,
+        380,
+        586,
+        204,
+        598,
+        368,
+        476,
+        222,
+        460,
+        496,
+        411,
+        334,
+        160,
+        395,
+        467
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "tee-65-white",
+      "name": "Tee 65 White",
+      "yards": [
+        419,
+        143,
+        346,
+        324,
+        376,
+        532,
+        180,
+        549,
+        364,
+        461,
+        210,
+        398,
+        492,
+        383,
+        314,
+        155,
+        392,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "tee-62-yellow",
+      "name": "Tee 62 Yellow",
+      "yards": [
+        412,
+        117,
+        327,
+        317,
+        362,
+        514,
+        155,
+        517,
+        360,
+        432,
+        199,
+        382,
+        482,
+        366,
+        300,
+        148,
+        365,
+        421
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "tee-56-red",
+      "name": "Tee 56 Red",
+      "yards": [
+        402,
+        105,
+        314,
+        233,
+        340,
+        505,
+        144,
+        482,
+        312,
+        363,
+        158,
+        334,
+        446,
+        330,
+        260,
+        141,
+        359,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "tee-46-orange",
+      "name": "Tee 46 Orange",
+      "yards": [
+        395,
+        96,
+        215,
+        228,
+        257,
+        419,
+        106,
+        445,
+        229,
+        315,
+        113,
+        258,
+        373,
+        223,
+        232,
+        112,
+        240,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.2,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "tee-62-yellow-ladies",
+      "name": "Tee 62 Yellow Ladies",
+      "yards": [
+        412,
+        117,
+        327,
+        317,
+        362,
+        514,
+        155,
+        517,
+        360,
+        432,
+        199,
+        382,
+        482,
+        366,
+        300,
+        148,
+        365,
+        421
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "tee-56-red-ladies",
+      "name": "Tee 56 Red Ladies",
+      "yards": [
+        402,
+        105,
+        314,
+        233,
+        340,
+        505,
+        144,
+        482,
+        312,
+        363,
+        158,
+        334,
+        446,
+        330,
+        260,
+        141,
+        359,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "tee-46-orange-ladies",
+      "name": "Tee 46 Orange Ladies",
+      "yards": [
+        395,
+        96,
+        215,
+        228,
+        257,
+        419,
+        106,
+        445,
+        229,
+        315,
+        113,
+        258,
+        373,
+        223,
+        232,
+        112,
+        240,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.4,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

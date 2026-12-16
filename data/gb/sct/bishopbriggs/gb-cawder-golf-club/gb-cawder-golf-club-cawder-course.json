@@ -1,0 +1,154 @@
+{
+  "id": "gb-cawder-golf-club-cawder-course",
+  "name": "Cawder Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    2,
+    10,
+    8,
+    16,
+    14,
+    18,
+    6,
+    5,
+    13,
+    17,
+    11,
+    1,
+    3,
+    9,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        354,
+        411,
+        426,
+        397,
+        385,
+        163,
+        526,
+        143,
+        374,
+        356,
+        522,
+        507,
+        154,
+        455,
+        396,
+        157,
+        355,
+        200
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        354,
+        410,
+        408,
+        382,
+        375,
+        160,
+        490,
+        133,
+        365,
+        346,
+        510,
+        497,
+        138,
+        445,
+        384,
+        144,
+        345,
+        200
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        353,
+        368,
+        315,
+        375,
+        360,
+        139,
+        436,
+        125,
+        364,
+        341,
+        426,
+        438,
+        138,
+        414,
+        351,
+        134,
+        223,
+        173
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

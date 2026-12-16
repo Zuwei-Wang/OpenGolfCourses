@@ -1,0 +1,118 @@
+{
+  "id": "gb-musselburgh-links-the-old-golf-course-the-old-golf-course",
+  "name": "The Old Golf Course (Women)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    8,
+    2,
+    1,
+    6,
+    5,
+    7,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        141,
+        317,
+        298,
+        412,
+        167,
+        316,
+        457,
+        220,
+        340
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        240,
+        348,
+        357,
+        431,
+        183,
+        326,
+        479,
+        240,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 34.8,
+          "slopeRating": 118
+        }
+      ],
+      "pars": [
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        142,
+        332,
+        313,
+        322,
+        177,
+        321,
+        472,
+        229,
+        357
+      ],
+      "ratings": [],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4
+      ],
+      "strokeIndex": [
+        7,
+        5,
+        6,
+        1,
+        9,
+        3,
+        2,
+        4,
+        8
+      ]
+    }
+  ]
+}

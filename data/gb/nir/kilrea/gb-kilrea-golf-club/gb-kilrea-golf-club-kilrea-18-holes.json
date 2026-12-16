@@ -1,0 +1,149 @@
+{
+  "id": "gb-kilrea-golf-club-kilrea-18-holes",
+  "name": "Kilrea (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    1,
+    15,
+    5,
+    17,
+    7,
+    3,
+    9,
+    8,
+    14,
+    2,
+    16,
+    6,
+    18,
+    12,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        344,
+        141,
+        483,
+        323,
+        201,
+        291,
+        187,
+        402,
+        476,
+        347,
+        141,
+        483,
+        323,
+        201,
+        291,
+        160,
+        402,
+        476
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        334,
+        130,
+        465,
+        310,
+        190,
+        283,
+        150,
+        380,
+        460,
+        337,
+        130,
+        465,
+        310,
+        190,
+        283,
+        150,
+        380,
+        460
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        329,
+        124,
+        446,
+        277,
+        194,
+        276,
+        145,
+        373,
+        441,
+        329,
+        124,
+        446,
+        277,
+        194,
+        276,
+        145,
+        373,
+        441
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.4,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

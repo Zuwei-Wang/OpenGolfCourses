@@ -1,0 +1,63 @@
+{
+  "id": "gb-piperdam-golf-club-wee-piper-par-3",
+  "name": "Wee Piper Par 3",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        201,
+        155,
+        155,
+        197,
+        119,
+        170,
+        111,
+        153,
+        138
+      ],
+      "ratings": [
+        {
+          "courseRating": 27.2,
+          "slopeRating": 87
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        172,
+        132,
+        132,
+        176,
+        106,
+        145,
+        95,
+        136,
+        116
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 29.2,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

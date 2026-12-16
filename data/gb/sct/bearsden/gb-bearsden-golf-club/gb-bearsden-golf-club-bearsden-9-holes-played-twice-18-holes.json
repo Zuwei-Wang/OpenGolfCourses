@@ -1,0 +1,140 @@
+{
+  "id": "gb-bearsden-golf-club-bearsden-9-holes-played-twice-18-holes",
+  "name": "Bearsden (9 holes played twice, 18 holes)",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    11,
+    5,
+    1,
+    15,
+    13,
+    17,
+    9,
+    4,
+    8,
+    12,
+    6,
+    2,
+    16,
+    14,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        200,
+        163,
+        206,
+        398,
+        148,
+        248,
+        137,
+        373,
+        375,
+        200,
+        163,
+        206,
+        398,
+        148,
+        248,
+        137,
+        373
+      ],
+      "ratings": [
+        {
+          "courseRating": 61.6,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        345,
+        160,
+        136,
+        201,
+        319,
+        138,
+        248,
+        131,
+        364,
+        345,
+        160,
+        136,
+        201,
+        319,
+        138,
+        248,
+        131,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.0,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        345,
+        145,
+        136,
+        195,
+        312,
+        138,
+        248,
+        122,
+        338,
+        345,
+        145,
+        136,
+        195,
+        312,
+        138,
+        248,
+        122,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 62.8,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

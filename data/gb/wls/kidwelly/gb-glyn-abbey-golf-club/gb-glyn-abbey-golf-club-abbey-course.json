@@ -1,0 +1,139 @@
+{
+  "id": "gb-glyn-abbey-golf-club-abbey-course",
+  "name": "The Abbey Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    12,
+    16,
+    8,
+    6,
+    2,
+    18,
+    4,
+    5,
+    1,
+    9,
+    13,
+    11,
+    17,
+    15,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        477,
+        318,
+        357,
+        183,
+        352,
+        357,
+        447,
+        162,
+        441,
+        387,
+        448,
+        214,
+        309,
+        494,
+        153,
+        323,
+        437,
+        343
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

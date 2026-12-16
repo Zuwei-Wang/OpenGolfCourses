@@ -1,0 +1,87 @@
+{
+  "id": "gb-dawn-til-dusk-golf-club-winter-front-nine",
+  "name": "Women Winter Front Nine",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    7,
+    1,
+    2,
+    8,
+    9,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "winter-yellow",
+      "name": "Winter Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 31.8,
+          "slopeRating": 108,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "winter-red",
+      "name": "Winter Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.9,
+          "slopeRating": 109,
+          "group": "women"
+        }
+      ],
+      "strokeIndex": [
+        2,
+        4,
+        6,
+        1,
+        7,
+        8,
+        9,
+        3,
+        5
+      ]
+    }
+  ]
+}

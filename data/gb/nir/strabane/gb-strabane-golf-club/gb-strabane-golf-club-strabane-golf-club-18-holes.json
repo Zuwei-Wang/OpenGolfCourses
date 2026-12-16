@@ -1,0 +1,187 @@
+{
+  "id": "gb-strabane-golf-club-strabane-golf-club-18-holes",
+  "name": "Strabane Golf Club (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    1,
+    5,
+    9,
+    17,
+    15,
+    11,
+    3,
+    12,
+    6,
+    16,
+    10,
+    2,
+    18,
+    14,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        157,
+        463,
+        421,
+        509,
+        322,
+        169,
+        187,
+        358,
+        498,
+        392,
+        147,
+        389,
+        407,
+        309,
+        185,
+        430,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        353,
+        144,
+        452,
+        411,
+        497,
+        312,
+        158,
+        170,
+        322,
+        488,
+        379,
+        136,
+        378,
+        357,
+        263,
+        174,
+        421,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        130,
+        450,
+        360,
+        452,
+        308,
+        152,
+        143,
+        304,
+        406,
+        342,
+        131,
+        372,
+        351,
+        224,
+        164,
+        419,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "yards": [
+        331,
+        151,
+        389,
+        384,
+        347,
+        290,
+        182,
+        125,
+        266,
+        416,
+        353,
+        153,
+        340,
+        376,
+        211,
+        164,
+        377,
+        296
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.9,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

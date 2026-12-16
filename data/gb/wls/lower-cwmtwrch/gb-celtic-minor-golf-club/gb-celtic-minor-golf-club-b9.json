@@ -1,0 +1,133 @@
+{
+  "id": "gb-celtic-minor-golf-club-b9",
+  "name": "Yellow B9",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    9,
+    7,
+    3,
+    6,
+    2,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "red-b9",
+      "name": "Red B9",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.8,
+          "slopeRating": 121,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5
+      ],
+      "strokeIndex": [
+        3,
+        4,
+        7,
+        8,
+        5,
+        6,
+        9,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "white-b9",
+      "name": "White B9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.9,
+          "slopeRating": 127,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow-b9",
+      "name": "Yellow B9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.4,
+          "slopeRating": 119,
+          "group": "men"
+        }
+      ],
+      "strokeIndex": [
+        3,
+        6,
+        8,
+        7,
+        2,
+        5,
+        9,
+        1,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "gb-gosforth-golf-club-winter-course",
+  "name": "Winter Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        315,
+        435,
+        163,
+        342,
+        182,
+        412,
+        179,
+        260,
+        434
+      ],
+      "ratings": [
+        {
+          "courseRating": 30.0,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        301,
+        398,
+        159,
+        336,
+        153,
+        397,
+        164,
+        252,
+        403
+      ],
+      "ratings": [
+        {
+          "courseRating": 29.9,
+          "slopeRating": 98
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        297,
+        388,
+        153,
+        332,
+        131,
+        388,
+        167,
+        251,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 30.4,
+          "slopeRating": 100
+        }
+      ]
+    }
+  ]
+}

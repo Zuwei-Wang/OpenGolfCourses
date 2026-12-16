@@ -1,0 +1,140 @@
+{
+  "id": "gb-ashburnham-golf-club-course",
+  "name": "Ashburnham Golf Club",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    15,
+    7,
+    17,
+    1,
+    13,
+    5,
+    9,
+    12,
+    4,
+    14,
+    18,
+    2,
+    8,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67,
+          "slopeRating": 116,
+          "group": "men"
+        },
+        {
+          "courseRating": 72.8,
+          "slopeRating": 127,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow-temp",
+      "name": "Yellow Temp",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 122,
+          "group": "men"
+        },
+        {
+          "courseRating": 74.3,
+          "slopeRating": 129,
+          "group": "women"
+        }
+      ],
+      "pars": [
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4
+      ]
+    }
+  ]
+}

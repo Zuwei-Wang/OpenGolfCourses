@@ -1,0 +1,184 @@
+{
+  "id": "gb-garforth-golf-club-main",
+  "name": "Garforth",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    18,
+    2,
+    12,
+    4,
+    10,
+    8,
+    16,
+    3,
+    13,
+    17,
+    11,
+    9,
+    1,
+    15,
+    5,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        322,
+        500,
+        268,
+        444,
+        181,
+        397,
+        184,
+        376,
+        370,
+        428,
+        351,
+        157,
+        507,
+        376,
+        441,
+        176,
+        431,
+        431
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        311,
+        478,
+        263,
+        432,
+        165,
+        386,
+        172,
+        365,
+        357,
+        417,
+        329,
+        147,
+        497,
+        376,
+        430,
+        154,
+        414,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        309,
+        459,
+        251,
+        424,
+        149,
+        374,
+        162,
+        361,
+        343,
+        414,
+        322,
+        142,
+        488,
+        371,
+        424,
+        137,
+        406,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        305,
+        453,
+        231,
+        409,
+        139,
+        341,
+        158,
+        354,
+        335,
+        398,
+        315,
+        137,
+        482,
+        339,
+        363,
+        132,
+        400,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

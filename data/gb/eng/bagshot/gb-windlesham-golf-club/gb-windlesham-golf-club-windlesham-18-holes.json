@@ -1,0 +1,224 @@
+{
+  "id": "gb-windlesham-golf-club-windlesham-18-holes",
+  "name": "Windlesham (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    11,
+    17,
+    1,
+    15,
+    9,
+    13,
+    3,
+    8,
+    14,
+    6,
+    2,
+    18,
+    10,
+    12,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "navy",
+      "name": "Navy",
+      "yards": [
+        441,
+        405,
+        377,
+        182,
+        431,
+        196,
+        480,
+        293,
+        489,
+        403,
+        208,
+        502,
+        400,
+        161,
+        343,
+        297,
+        428,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        435,
+        364,
+        358,
+        165,
+        410,
+        176,
+        456,
+        274,
+        459,
+        381,
+        133,
+        463,
+        379,
+        145,
+        330,
+        283,
+        408,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        406,
+        338,
+        331,
+        148,
+        396,
+        155,
+        430,
+        258,
+        413,
+        371,
+        114,
+        396,
+        353,
+        127,
+        317,
+        268,
+        387,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "composite",
+      "name": "Composite",
+      "yards": [
+        312,
+        338,
+        358,
+        142,
+        307,
+        155,
+        335,
+        274,
+        287,
+        371,
+        133,
+        352,
+        353,
+        145,
+        317,
+        283,
+        322,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        312,
+        276,
+        256,
+        113,
+        307,
+        104,
+        335,
+        219,
+        287,
+        312,
+        92,
+        352,
+        273,
+        113,
+        256,
+        210,
+        322,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.7,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

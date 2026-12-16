@@ -1,0 +1,197 @@
+{
+  "id": "gb-heaton-moor-golf-club-heaton-moor-golf-club",
+  "name": "Heaton Moor Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    13,
+    3,
+    18,
+    10,
+    6,
+    12,
+    2,
+    17,
+    15,
+    8,
+    1,
+    4,
+    7,
+    11,
+    16,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        236,
+        153,
+        363,
+        136,
+        291,
+        302,
+        249,
+        352,
+        269,
+        119,
+        294,
+        373,
+        467,
+        418,
+        287,
+        147,
+        431,
+        253
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 129,
+          "group": "women"
+        },
+        {
+          "courseRating": 66.7,
+          "slopeRating": 115,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        259,
+        160,
+        431,
+        170,
+        344,
+        362,
+        288,
+        406,
+        315,
+        126,
+        320,
+        437,
+        513,
+        418,
+        348,
+        161,
+        502,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.7,
+          "slopeRating": 135,
+          "group": "women"
+        },
+        {
+          "courseRating": 69.4,
+          "slopeRating": 129,
+          "group": "men"
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        242,
+        153,
+        378,
+        162,
+        326,
+        353,
+        271,
+        386,
+        315,
+        126,
+        320,
+        424,
+        492,
+        411,
+        339,
+        154,
+        466,
+        313
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 133,
+          "group": "women"
+        },
+        {
+          "courseRating": 68.4,
+          "slopeRating": 125,
+          "group": "men"
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4
+      ]
+    }
+  ]
+}

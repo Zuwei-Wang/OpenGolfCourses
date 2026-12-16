@@ -1,0 +1,333 @@
+{
+  "id": "gb-notts-golf-club-hollinwell-main",
+  "name": "Hollinwell",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    1,
+    15,
+    7,
+    3,
+    11,
+    17,
+    14,
+    8,
+    2,
+    16,
+    10,
+    4,
+    12,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        381,
+        462,
+        547,
+        454,
+        189,
+        582,
+        404,
+        408,
+        178,
+        414,
+        360,
+        474,
+        241,
+        403,
+        439,
+        353,
+        501,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.2,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        366,
+        428,
+        514,
+        440,
+        189,
+        540,
+        404,
+        363,
+        178,
+        364,
+        360,
+        430,
+        198,
+        387,
+        439,
+        353,
+        501,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        351,
+        413,
+        482,
+        429,
+        165,
+        516,
+        388,
+        357,
+        149,
+        350,
+        353,
+        423,
+        179,
+        368,
+        421,
+        349,
+        486,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "winter-m-silver",
+      "name": "Winter (M) Silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        348,
+        391,
+        395,
+        397,
+        139,
+        453,
+        353,
+        326,
+        108,
+        265,
+        269,
+        406,
+        182,
+        349,
+        352,
+        309,
+        419,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 79.8,
+          "slopeRating": 154
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        348,
+        391,
+        395,
+        397,
+        139,
+        453,
+        353,
+        326,
+        108,
+        265,
+        269,
+        406,
+        182,
+        349,
+        352,
+        309,
+        419,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "gb-ballyclare-golf-club-ballyclare-18-holes",
+  "name": "Ballyclare (18 holes)",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    1,
+    15,
+    5,
+    13,
+    3,
+    17,
+    9,
+    12,
+    6,
+    14,
+    8,
+    2,
+    18,
+    4,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        320,
+        504,
+        431,
+        364,
+        378,
+        157,
+        374,
+        360,
+        191,
+        364,
+        175,
+        509,
+        437,
+        404,
+        132,
+        418,
+        483,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        308,
+        494,
+        399,
+        343,
+        362,
+        148,
+        358,
+        349,
+        166,
+        347,
+        153,
+        471,
+        429,
+        394,
+        115,
+        406,
+        470,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        313,
+        431,
+        353,
+        300,
+        365,
+        103,
+        299,
+        254,
+        153,
+        286,
+        116,
+        410,
+        431,
+        302,
+        108,
+        404,
+        355,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

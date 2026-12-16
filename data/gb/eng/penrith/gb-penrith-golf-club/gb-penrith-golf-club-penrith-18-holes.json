@@ -1,0 +1,171 @@
+{
+  "id": "gb-penrith-golf-club-penrith-18-holes",
+  "name": "Penrith (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    3,
+    17,
+    1,
+    5,
+    9,
+    7,
+    11,
+    18,
+    10,
+    2,
+    6,
+    16,
+    8,
+    14,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        398,
+        313,
+        447,
+        175,
+        470,
+        445,
+        369,
+        361,
+        214,
+        138,
+        334,
+        366,
+        386,
+        153,
+        517,
+        187,
+        401,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        315,
+        448,
+        174,
+        475,
+        408,
+        374,
+        362,
+        213,
+        135,
+        332,
+        365,
+        385,
+        155,
+        516,
+        183,
+        397,
+        477
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        308,
+        276,
+        423,
+        146,
+        433,
+        391,
+        349,
+        285,
+        198,
+        95,
+        317,
+        359,
+        338,
+        127,
+        446,
+        169,
+        330,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

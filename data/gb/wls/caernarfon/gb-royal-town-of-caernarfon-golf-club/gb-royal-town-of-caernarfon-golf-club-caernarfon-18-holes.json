@@ -1,0 +1,147 @@
+{
+  "id": "gb-royal-town-of-caernarfon-golf-club-caernarfon-18-holes",
+  "name": "Caernarfon (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    17,
+    3,
+    13,
+    1,
+    11,
+    5,
+    9,
+    4,
+    8,
+    16,
+    2,
+    14,
+    12,
+    6,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        343,
+        325,
+        313,
+        360,
+        195,
+        425,
+        386,
+        199,
+        474,
+        210,
+        428,
+        171,
+        394,
+        335,
+        372,
+        420,
+        157,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        335,
+        288,
+        308,
+        355,
+        162,
+        413,
+        364,
+        188,
+        464,
+        193,
+        423,
+        165,
+        388,
+        329,
+        348,
+        382,
+        154,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        335,
+        279,
+        300,
+        332,
+        162,
+        399,
+        354,
+        174,
+        397,
+        179,
+        418,
+        113,
+        382,
+        322,
+        337,
+        306,
+        154,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

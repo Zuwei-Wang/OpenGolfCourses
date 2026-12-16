@@ -1,0 +1,157 @@
+{
+  "id": "gb-royal-winchester-golf-club-main",
+  "name": "Royal Winchester Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    8,
+    5,
+    10,
+    4,
+    13,
+    2,
+    16,
+    6,
+    12,
+    7,
+    3,
+    17,
+    1,
+    9,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        304,
+        374,
+        201,
+        384,
+        387,
+        517,
+        159,
+        383,
+        482,
+        515,
+        189,
+        394,
+        451,
+        261,
+        407,
+        500,
+        144,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

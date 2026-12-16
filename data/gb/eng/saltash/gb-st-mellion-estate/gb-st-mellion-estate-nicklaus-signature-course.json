@@ -1,0 +1,234 @@
+{
+  "id": "gb-st-mellion-estate-nicklaus-signature-course",
+  "name": "Nicklaus Signature Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    14,
+    4,
+    16,
+    8,
+    2,
+    12,
+    18,
+    10,
+    3,
+    11,
+    5,
+    15,
+    17,
+    1,
+    13,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        416,
+        545,
+        361,
+        180,
+        344,
+        435,
+        501,
+        132,
+        405,
+        442,
+        202,
+        562,
+        399,
+        191,
+        428,
+        544,
+        451,
+        470
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.3,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        396,
+        518,
+        339,
+        163,
+        330,
+        417,
+        470,
+        126,
+        373,
+        412,
+        179,
+        536,
+        353,
+        166,
+        393,
+        512,
+        423,
+        455
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        376,
+        507,
+        324,
+        150,
+        307,
+        408,
+        460,
+        114,
+        365,
+        407,
+        143,
+        521,
+        344,
+        154,
+        347,
+        503,
+        414,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        472,
+        279,
+        116,
+        242,
+        366,
+        396,
+        89,
+        317,
+        388,
+        95,
+        433,
+        306,
+        124,
+        331,
+        471,
+        340,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        376,
+        507,
+        324,
+        150,
+        307,
+        408,
+        460,
+        114,
+        365,
+        407,
+        143,
+        521,
+        344,
+        154,
+        347,
+        503,
+        414,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        332,
+        472,
+        279,
+        116,
+        242,
+        366,
+        396,
+        89,
+        317,
+        388,
+        95,
+        433,
+        306,
+        124,
+        331,
+        471,
+        340,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

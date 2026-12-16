@@ -1,0 +1,174 @@
+{
+  "id": "gb-ulverston-golf-club-ulverston-18-holes",
+  "name": "Ulverston (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    2,
+    8,
+    14,
+    4,
+    6,
+    18,
+    12,
+    17,
+    7,
+    5,
+    15,
+    11,
+    1,
+    13,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        315,
+        414,
+        505,
+        156,
+        408,
+        368,
+        161,
+        358,
+        139,
+        523,
+        351,
+        484,
+        188,
+        390,
+        352,
+        379,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        322,
+        306,
+        398,
+        493,
+        155,
+        394,
+        361,
+        153,
+        331,
+        136,
+        480,
+        334,
+        480,
+        176,
+        372,
+        317,
+        369,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        301,
+        391,
+        474,
+        141,
+        409,
+        329,
+        131,
+        302,
+        127,
+        431,
+        324,
+        417,
+        164,
+        350,
+        310,
+        360,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

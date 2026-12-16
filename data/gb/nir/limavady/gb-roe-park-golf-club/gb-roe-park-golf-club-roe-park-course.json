@@ -1,0 +1,179 @@
+{
+  "id": "gb-roe-park-golf-club-roe-park-course",
+  "name": "Roe Park Course",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    4,
+    14,
+    2,
+    18,
+    8,
+    10,
+    16,
+    5,
+    9,
+    15,
+    1,
+    11,
+    17,
+    13,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        402,
+        560,
+        208,
+        486,
+        390,
+        122,
+        392,
+        393,
+        178,
+        383,
+        340,
+        163,
+        406,
+        349,
+        269,
+        490,
+        229,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        396,
+        500,
+        203,
+        462,
+        383,
+        117,
+        384,
+        385,
+        154,
+        372,
+        334,
+        154,
+        403,
+        320,
+        260,
+        480,
+        202,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        373,
+        472,
+        186,
+        446,
+        343,
+        112,
+        354,
+        352,
+        138,
+        360,
+        317,
+        143,
+        372,
+        302,
+        243,
+        465,
+        175,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        357,
+        429,
+        160,
+        402,
+        336,
+        104,
+        303,
+        293,
+        118,
+        353,
+        265,
+        98,
+        352,
+        296,
+        230,
+        389,
+        142,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

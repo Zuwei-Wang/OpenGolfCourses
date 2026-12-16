@@ -1,0 +1,81 @@
+{
+  "id": "gb-carmarthen-golf-club-f9-par-36",
+  "name": "Yellow F9 · Par 36",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    4,
+    6,
+    1,
+    5,
+    8,
+    2,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white-f9",
+      "name": "White F9",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.9,
+          "slopeRating": 128,
+          "group": "men"
+        },
+        {
+          "courseRating": 38.3,
+          "slopeRating": 142,
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "yellow-f9",
+      "name": "Yellow F9",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.4,
+          "slopeRating": 126,
+          "group": "men"
+        }
+      ]
+    }
+  ]
+}

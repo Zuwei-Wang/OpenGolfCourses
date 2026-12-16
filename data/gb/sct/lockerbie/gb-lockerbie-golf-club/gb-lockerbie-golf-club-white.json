@@ -1,0 +1,108 @@
+{
+  "id": "gb-lockerbie-golf-club-white",
+  "name": "Lockerbie",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    6,
+    10,
+    8,
+    14,
+    2,
+    16,
+    12,
+    11,
+    3,
+    7,
+    17,
+    1,
+    13,
+    5,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        249,
+        366,
+        407,
+        218,
+        375,
+        410,
+        121,
+        338,
+        360,
+        369,
+        360,
+        131,
+        401,
+        326,
+        171,
+        334,
+        170
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

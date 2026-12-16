@@ -1,0 +1,140 @@
+{
+  "id": "gb-royal-west-norfolk-golf-club-royal-west-norfolk-18-holes",
+  "name": "Royal West Norfolk (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    3,
+    17,
+    5,
+    15,
+    13,
+    1,
+    7,
+    18,
+    4,
+    8,
+    14,
+    2,
+    16,
+    6,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        417,
+        449,
+        408,
+        130,
+        438,
+        182,
+        496,
+        503,
+        403,
+        149,
+        476,
+        382,
+        312,
+        433,
+        187,
+        336,
+        393,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        408,
+        437,
+        380,
+        124,
+        396,
+        175,
+        476,
+        487,
+        402,
+        141,
+        466,
+        372,
+        306,
+        420,
+        180,
+        329,
+        366,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        396,
+        419,
+        359,
+        121,
+        361,
+        162,
+        458,
+        443,
+        376,
+        134,
+        440,
+        361,
+        291,
+        404,
+        165,
+        315,
+        354,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

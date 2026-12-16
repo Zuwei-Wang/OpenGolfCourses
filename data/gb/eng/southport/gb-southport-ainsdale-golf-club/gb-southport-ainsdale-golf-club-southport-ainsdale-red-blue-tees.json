@@ -1,0 +1,115 @@
+{
+  "id": "gb-southport-ainsdale-golf-club-southport-ainsdale-red-blue-tees",
+  "name": "Southport & Ainsdale (Red/Blue tees)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    3,
+    15,
+    1,
+    9,
+    11,
+    17,
+    5,
+    16,
+    6,
+    2,
+    18,
+    10,
+    12,
+    4,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        144,
+        472,
+        296,
+        273,
+        362,
+        339,
+        444,
+        122,
+        431,
+        123,
+        354,
+        378,
+        136,
+        319,
+        292,
+        457,
+        386,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        92,
+        466,
+        289,
+        266,
+        352,
+        329,
+        384,
+        121,
+        428,
+        112,
+        350,
+        310,
+        131,
+        315,
+        287,
+        451,
+        383,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

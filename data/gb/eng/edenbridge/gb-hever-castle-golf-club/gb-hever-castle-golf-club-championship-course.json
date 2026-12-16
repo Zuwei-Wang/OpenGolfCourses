@@ -1,0 +1,260 @@
+{
+  "id": "gb-hever-castle-golf-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    2,
+    10,
+    12,
+    18,
+    14,
+    8,
+    4,
+    17,
+    3,
+    15,
+    5,
+    13,
+    1,
+    9,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        400,
+        357,
+        429,
+        403,
+        352,
+        126,
+        520,
+        179,
+        525,
+        486,
+        402,
+        140,
+        355,
+        201,
+        431,
+        447,
+        626,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        388,
+        348,
+        387,
+        385,
+        344,
+        116,
+        495,
+        166,
+        511,
+        460,
+        383,
+        124,
+        338,
+        181,
+        422,
+        424,
+        609,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        382,
+        328,
+        381,
+        364,
+        338,
+        112,
+        409,
+        134,
+        503,
+        457,
+        354,
+        122,
+        291,
+        172,
+        341,
+        408,
+        497,
+        379
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        377,
+        322,
+        343,
+        356,
+        333,
+        107,
+        401,
+        135,
+        452,
+        454,
+        349,
+        85,
+        278,
+        130,
+        303,
+        342,
+        489,
+        371
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        382,
+        328,
+        381,
+        364,
+        338,
+        112,
+        409,
+        134,
+        503,
+        457,
+        354,
+        122,
+        291,
+        172,
+        341,
+        408,
+        497,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        377,
+        322,
+        343,
+        356,
+        333,
+        107,
+        401,
+        135,
+        452,
+        454,
+        349,
+        85,
+        278,
+        130,
+        303,
+        342,
+        489,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

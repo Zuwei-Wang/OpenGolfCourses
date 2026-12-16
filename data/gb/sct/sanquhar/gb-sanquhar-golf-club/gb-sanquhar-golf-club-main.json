@@ -1,0 +1,203 @@
+{
+  "id": "gb-sanquhar-golf-club-main",
+  "name": "Sanquhar Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    1,
+    5,
+    15,
+    13,
+    11,
+    9,
+    3,
+    10,
+    8,
+    2,
+    6,
+    18,
+    16,
+    14,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        259,
+        444,
+        384,
+        314,
+        294,
+        149,
+        332,
+        182,
+        431,
+        197,
+        444,
+        384,
+        314,
+        294,
+        149,
+        332,
+        182,
+        465
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow-women",
+      "name": "Yellow (women)",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.2,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red-women",
+      "name": "Red (women)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

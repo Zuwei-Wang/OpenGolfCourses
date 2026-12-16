@@ -48,7 +48,7 @@ def tee_options(route):
             ratings.extend(tee.get("nineHoleRatings", []))
         full = [rating for rating in ratings if "segment" not in rating]
         for rating in full or [{}]:
-            yield {**{k:tee[k] for k in ("id","name","color","yards","strokeIndex") if k in tee}, **rating}
+            yield {**{k:tee[k] for k in ("id","name","color","yards","strokeIndex","pars") if k in tee}, **rating}
 
 
 def rated_tees(route):
@@ -62,6 +62,7 @@ def rated_tees(route):
         if "strokeIndex" in tee:
             require(sorted(tee["strokeIndex"])==list(range(1,n+1)),tee["id"]+" strokeIndex")
         require(len(tee["yards"]) == n, tee["id"]+" yard count")
+        require(len(tee.get("pars", route["pars"])) == n, tee["id"]+" par count")
     for tee in tee_options(route):
         if not tee.get("group"):
             continue
@@ -72,9 +73,10 @@ def rated_tees(route):
         if not effective or None in tee["yards"]:
             continue
         yards = tee.pop("yards")
+        pars = tee.pop("pars", route["pars"])
         yield dict(**tee, holes=[
             dict(number=i+1,par=par,yards=yards[i],strokeIndex=effective[i])
-            for i,par in enumerate(route["pars"])
+            for i,par in enumerate(pars)
         ])
 
 

@@ -1,0 +1,157 @@
+{
+  "id": "gb-turnhouse-golf-club-turnhouse-18-holes",
+  "name": "Turnhouse (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    8,
+    16,
+    12,
+    10,
+    2,
+    4,
+    14,
+    1,
+    17,
+    3,
+    9,
+    5,
+    11,
+    15,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        391,
+        276,
+        412,
+        470,
+        180,
+        428,
+        451,
+        410,
+        141,
+        442,
+        108,
+        446,
+        333,
+        363,
+        158,
+        339,
+        247,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        381,
+        265,
+        406,
+        460,
+        173,
+        420,
+        442,
+        401,
+        131,
+        432,
+        100,
+        436,
+        328,
+        353,
+        148,
+        328,
+        242,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        244,
+        353,
+        454,
+        165,
+        413,
+        421,
+        393,
+        121,
+        424,
+        93,
+        429,
+        299,
+        341,
+        140,
+        322,
+        238,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

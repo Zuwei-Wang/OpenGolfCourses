@@ -1,0 +1,140 @@
+{
+  "id": "gb-flint-golf-club-flint-9-holes-played-twice-18-hole-card",
+  "name": "Flint (9 holes played twice, 18-hole card)",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    10,
+    14,
+    12,
+    3,
+    16,
+    1,
+    18,
+    5,
+    7,
+    9,
+    13,
+    11,
+    4,
+    15,
+    2,
+    17
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        219,
+        403,
+        485,
+        273,
+        182,
+        450,
+        268,
+        423,
+        253,
+        249,
+        419,
+        504,
+        273,
+        179,
+        446,
+        285,
+        416,
+        253
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        207,
+        373,
+        475,
+        263,
+        172,
+        435,
+        260,
+        418,
+        253,
+        234,
+        391,
+        484,
+        263,
+        170,
+        436,
+        265,
+        404,
+        253
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        196,
+        330,
+        440,
+        244,
+        180,
+        365,
+        250,
+        410,
+        232,
+        196,
+        330,
+        440,
+        244,
+        145,
+        450,
+        250,
+        410,
+        232
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

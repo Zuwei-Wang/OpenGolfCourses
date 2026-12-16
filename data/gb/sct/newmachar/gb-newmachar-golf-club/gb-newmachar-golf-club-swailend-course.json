@@ -1,0 +1,154 @@
+{
+  "id": "gb-newmachar-golf-club-swailend-course",
+  "name": "Swailend Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    8,
+    12,
+    14,
+    4,
+    18,
+    6,
+    16,
+    13,
+    9,
+    17,
+    7,
+    1,
+    3,
+    15,
+    5,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        309,
+        408,
+        512,
+        304,
+        169,
+        356,
+        151,
+        516,
+        301,
+        191,
+        484,
+        158,
+        399,
+        519,
+        418,
+        334,
+        418,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        289,
+        396,
+        494,
+        286,
+        157,
+        340,
+        142,
+        497,
+        286,
+        178,
+        471,
+        140,
+        377,
+        498,
+        398,
+        322,
+        404,
+        343
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        314,
+        484,
+        272,
+        148,
+        320,
+        136,
+        475,
+        272,
+        156,
+        455,
+        129,
+        355,
+        441,
+        386,
+        308,
+        361,
+        316
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

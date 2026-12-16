@@ -1,0 +1,215 @@
+{
+  "id": "gb-cleckheaton-golf-club-cleckheaton-18-holes",
+  "name": "Cleckheaton (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    4,
+    18,
+    8,
+    2,
+    6,
+    12,
+    16,
+    7,
+    5,
+    17,
+    1,
+    11,
+    3,
+    15,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue-alt-plus",
+      "name": "Blue alt plus",
+      "color": "blue",
+      "yards": [
+        354,
+        148,
+        419,
+        299,
+        175,
+        486,
+        488,
+        535,
+        284,
+        361,
+        552,
+        188,
+        431,
+        364,
+        244,
+        314,
+        188,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        354,
+        148,
+        419,
+        299,
+        175,
+        486,
+        488,
+        535,
+        284,
+        361,
+        505,
+        188,
+        431,
+        364,
+        244,
+        314,
+        188,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        353,
+        145,
+        416,
+        293,
+        171,
+        485,
+        484,
+        532,
+        282,
+        359,
+        508,
+        177,
+        418,
+        353,
+        245,
+        307,
+        187,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        347,
+        132,
+        382,
+        293,
+        163,
+        479,
+        473,
+        507,
+        275,
+        302,
+        500,
+        153,
+        408,
+        352,
+        243,
+        287,
+        178,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        125,
+        350,
+        287,
+        157,
+        472,
+        459,
+        497,
+        278,
+        297,
+        458,
+        141,
+        397,
+        346,
+        245,
+        282,
+        138,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

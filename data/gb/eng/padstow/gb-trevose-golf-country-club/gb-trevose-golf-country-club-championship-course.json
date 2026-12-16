@@ -1,0 +1,296 @@
+{
+  "id": "gb-trevose-golf-country-club-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    12,
+    16,
+    18,
+    2,
+    10,
+    6,
+    14,
+    8,
+    13,
+    7,
+    1,
+    3,
+    15,
+    17,
+    11,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        437,
+        411,
+        166,
+        487,
+        451,
+        364,
+        420,
+        155,
+        492,
+        523,
+        221,
+        460,
+        569,
+        326,
+        323,
+        247,
+        428,
+        468
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        437,
+        386,
+        166,
+        487,
+        451,
+        364,
+        420,
+        155,
+        492,
+        503,
+        196,
+        460,
+        569,
+        326,
+        323,
+        224,
+        407,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        431,
+        348,
+        154,
+        459,
+        435,
+        319,
+        359,
+        152,
+        465,
+        503,
+        196,
+        451,
+        553,
+        319,
+        317,
+        200,
+        407,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        425,
+        326,
+        141,
+        439,
+        420,
+        306,
+        351,
+        141,
+        445,
+        459,
+        179,
+        441,
+        514,
+        314,
+        303,
+        178,
+        374,
+        407
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        419,
+        313,
+        139,
+        439,
+        390,
+        307,
+        342,
+        137,
+        393,
+        430,
+        168,
+        386,
+        486,
+        282,
+        252,
+        153,
+        357,
+        389
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        360,
+        276,
+        131,
+        430,
+        390,
+        272,
+        335,
+        137,
+        393,
+        392,
+        159,
+        386,
+        486,
+        282,
+        252,
+        151,
+        314,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        419,
+        313,
+        139,
+        439,
+        390,
+        307,
+        342,
+        137,
+        393,
+        430,
+        168,
+        386,
+        486,
+        282,
+        252,
+        153,
+        357,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "orange-ladies",
+      "name": "Orange Ladies",
+      "color": "orange",
+      "yards": [
+        360,
+        276,
+        131,
+        430,
+        390,
+        272,
+        335,
+        137,
+        393,
+        392,
+        159,
+        386,
+        486,
+        282,
+        252,
+        151,
+        314,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

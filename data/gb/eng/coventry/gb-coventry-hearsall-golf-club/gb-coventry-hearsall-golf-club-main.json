@@ -1,0 +1,142 @@
+{
+  "id": "gb-coventry-hearsall-golf-club-main",
+  "name": "Coventry Hearsall",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    1,
+    15,
+    7,
+    13,
+    17,
+    5,
+    3,
+    12,
+    6,
+    10,
+    16,
+    2,
+    8,
+    14,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        211,
+        404,
+        289,
+        357,
+        353,
+        139,
+        415,
+        568,
+        185,
+        374,
+        306,
+        272,
+        409,
+        537,
+        346,
+        149,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        353,
+        197,
+        398,
+        283,
+        344,
+        344,
+        126,
+        407,
+        525,
+        174,
+        360,
+        286,
+        267,
+        385,
+        511,
+        335,
+        132,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        351,
+        183,
+        337,
+        280,
+        280,
+        328,
+        120,
+        374,
+        506,
+        149,
+        320,
+        241,
+        252,
+        324,
+        486,
+        324,
+        120,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "gb-city-of-derry-golf-club-prehen-course",
+  "name": "Prehen Course (Women)",
+  "pars": [
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    13,
+    9,
+    1,
+    5,
+    15,
+    11,
+    17,
+    12,
+    16,
+    6,
+    8,
+    2,
+    18,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        217,
+        393,
+        138,
+        555,
+        442,
+        374,
+        345,
+        503,
+        162,
+        395,
+        349,
+        520,
+        409,
+        439,
+        139,
+        403,
+        171,
+        368
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        203,
+        376,
+        132,
+        546,
+        426,
+        363,
+        326,
+        485,
+        141,
+        369,
+        318,
+        480,
+        391,
+        427,
+        119,
+        391,
+        163,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.9,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        192,
+        280,
+        135,
+        470,
+        355,
+        317,
+        300,
+        465,
+        136,
+        370,
+        323,
+        480,
+        406,
+        414,
+        139,
+        391,
+        160,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        228,
+        327,
+        127,
+        442,
+        337,
+        337,
+        312,
+        415,
+        117,
+        344,
+        296,
+        411,
+        376,
+        336,
+        100,
+        359,
+        154,
+        277
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 126
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}

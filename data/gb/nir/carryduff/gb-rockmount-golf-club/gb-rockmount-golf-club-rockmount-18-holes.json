@@ -1,0 +1,180 @@
+{
+  "id": "gb-rockmount-golf-club-rockmount-18-holes",
+  "name": "Rockmount (18 holes)",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    6,
+    10,
+    4,
+    16,
+    2,
+    12,
+    18,
+    9,
+    5,
+    15,
+    13,
+    7,
+    1,
+    17,
+    11,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        496,
+        213,
+        324,
+        541,
+        489,
+        410,
+        349,
+        129,
+        358,
+        397,
+        157,
+        353,
+        361,
+        554,
+        193,
+        360,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        289,
+        485,
+        199,
+        305,
+        513,
+        473,
+        384,
+        338,
+        121,
+        345,
+        381,
+        147,
+        340,
+        343,
+        511,
+        157,
+        336,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        403,
+        169,
+        270,
+        446,
+        459,
+        367,
+        310,
+        110,
+        334,
+        354,
+        134,
+        331,
+        319,
+        386,
+        143,
+        313,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 57.2,
+          "slopeRating": 91
+        },
+        {
+          "group": "women",
+          "courseRating": 59.5,
+          "slopeRating": 88
+        }
+      ]
+    }
+  ]
+}

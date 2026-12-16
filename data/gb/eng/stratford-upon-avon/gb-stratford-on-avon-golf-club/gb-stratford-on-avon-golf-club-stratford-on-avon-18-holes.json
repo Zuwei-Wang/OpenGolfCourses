@@ -1,0 +1,140 @@
+{
+  "id": "gb-stratford-on-avon-golf-club-stratford-on-avon-18-holes",
+  "name": "Stratford-on-Avon (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    13,
+    1,
+    5,
+    15,
+    7,
+    3,
+    11,
+    18,
+    12,
+    2,
+    8,
+    14,
+    4,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        371,
+        167,
+        393,
+        418,
+        400,
+        185,
+        483,
+        362,
+        378,
+        145,
+        367,
+        479,
+        350,
+        213,
+        470,
+        150,
+        475,
+        472
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        360,
+        167,
+        381,
+        404,
+        392,
+        178,
+        477,
+        359,
+        360,
+        140,
+        354,
+        470,
+        341,
+        195,
+        459,
+        143,
+        470,
+        464
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        353,
+        151,
+        373,
+        342,
+        388,
+        133,
+        399,
+        334,
+        340,
+        130,
+        336,
+        436,
+        326,
+        168,
+        448,
+        115,
+        417,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

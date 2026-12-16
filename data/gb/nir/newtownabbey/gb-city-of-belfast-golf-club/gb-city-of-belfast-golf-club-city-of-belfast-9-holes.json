@@ -1,0 +1,89 @@
+{
+  "id": "gb-city-of-belfast-golf-club-city-of-belfast-9-holes",
+  "name": "City of Belfast (9 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "medal-back",
+      "name": "Medal - Back",
+      "yards": [
+        192,
+        324,
+        353,
+        360,
+        278,
+        212,
+        94,
+        375,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "men-back",
+      "name": "Men - Back",
+      "yards": [
+        155,
+        316,
+        338,
+        350,
+        260,
+        200,
+        86,
+        324,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.4,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "ladies-back",
+      "name": "Ladies - Back",
+      "yards": [
+        155,
+        316,
+        338,
+        350,
+        260,
+        200,
+        86,
+        324,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

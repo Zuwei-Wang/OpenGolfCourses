@@ -1,0 +1,176 @@
+{
+  "id": "gb-morpeth-golf-club-morpeth-18-holes",
+  "name": "Morpeth (18 holes)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    7,
+    13,
+    1,
+    9,
+    11,
+    15,
+    5,
+    2,
+    6,
+    10,
+    8,
+    12,
+    16,
+    18,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        253,
+        434,
+        548,
+        190,
+        454,
+        525,
+        391,
+        156,
+        425,
+        587,
+        376,
+        367,
+        312,
+        184,
+        313,
+        278,
+        151,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        251,
+        424,
+        520,
+        172,
+        448,
+        479,
+        351,
+        137,
+        383,
+        534,
+        366,
+        332,
+        308,
+        172,
+        305,
+        274,
+        130,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        251,
+        424,
+        465,
+        166,
+        416,
+        468,
+        347,
+        139,
+        379,
+        489,
+        370,
+        327,
+        298,
+        155,
+        290,
+        267,
+        102,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.7,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

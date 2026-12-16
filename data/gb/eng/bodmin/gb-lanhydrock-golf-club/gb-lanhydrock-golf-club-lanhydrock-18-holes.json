@@ -1,0 +1,142 @@
+{
+  "id": "gb-lanhydrock-golf-club-lanhydrock-18-holes",
+  "name": "Lanhydrock (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    8,
+    2,
+    12,
+    14,
+    4,
+    6,
+    18,
+    10,
+    3,
+    11,
+    1,
+    7,
+    17,
+    15,
+    13,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        279,
+        381,
+        423,
+        481,
+        331,
+        187,
+        408,
+        317,
+        309,
+        434,
+        185,
+        392,
+        395,
+        300,
+        167,
+        318,
+        201,
+        570
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        279,
+        381,
+        383,
+        469,
+        317,
+        175,
+        405,
+        297,
+        265,
+        412,
+        173,
+        385,
+        395,
+        288,
+        153,
+        302,
+        189,
+        525
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        269,
+        320,
+        377,
+        427,
+        306,
+        156,
+        332,
+        294,
+        219,
+        377,
+        173,
+        320,
+        334,
+        283,
+        145,
+        295,
+        149,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "gb-trump-turnberry-ailsa-course",
+  "name": "Ailsa Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    4,
+    16,
+    8,
+    18,
+    12,
+    2,
+    14,
+    9,
+    15,
+    3,
+    13,
+    11,
+    17,
+    1,
+    5,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        441,
+        425,
+        496,
+        194,
+        531,
+        201,
+        591,
+        481,
+        248,
+        565,
+        215,
+        468,
+        409,
+        568,
+        234,
+        479,
+        509,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.6,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        402,
+        375,
+        390,
+        189,
+        501,
+        152,
+        511,
+        426,
+        187,
+        496,
+        178,
+        388,
+        385,
+        511,
+        183,
+        420,
+        449,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 140
+        },
+        {
+          "group": "women",
+          "courseRating": 79.3,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        393,
+        375,
+        390,
+        189,
+        501,
+        153,
+        491,
+        429,
+        187,
+        496,
+        178,
+        388,
+        380,
+        498,
+        183,
+        420,
+        406,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 140
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        369,
+        360,
+        382,
+        179,
+        483,
+        128,
+        491,
+        386,
+        168,
+        487,
+        146,
+        383,
+        344,
+        493,
+        167,
+        381,
+        387,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        330,
+        374,
+        143,
+        413,
+        103,
+        402,
+        323,
+        143,
+        371,
+        115,
+        356,
+        331,
+        409,
+        107,
+        375,
+        350,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

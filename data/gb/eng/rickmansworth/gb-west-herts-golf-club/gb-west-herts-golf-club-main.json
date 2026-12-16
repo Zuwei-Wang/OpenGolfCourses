@@ -1,0 +1,205 @@
+{
+  "id": "gb-west-herts-golf-club-main",
+  "name": "West Herts",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    7,
+    1,
+    13,
+    5,
+    11,
+    17,
+    4,
+    14,
+    8,
+    18,
+    2,
+    12,
+    10,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        350,
+        430,
+        516,
+        199,
+        414,
+        210,
+        449,
+        372,
+        126,
+        379,
+        366,
+        479,
+        489,
+        423,
+        339,
+        184,
+        376,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        400,
+        505,
+        185,
+        375,
+        197,
+        393,
+        350,
+        104,
+        346,
+        344,
+        474,
+        479,
+        378,
+        332,
+        172,
+        366,
+        467
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        309,
+        332,
+        457,
+        172,
+        301,
+        187,
+        389,
+        319,
+        104,
+        281,
+        332,
+        431,
+        442,
+        357,
+        329,
+        160,
+        360,
+        405
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        332,
+        400,
+        505,
+        185,
+        375,
+        197,
+        393,
+        350,
+        104,
+        346,
+        344,
+        474,
+        479,
+        378,
+        332,
+        172,
+        366,
+        467
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "gold-ladies",
+      "name": "Gold Ladies",
+      "color": "gold",
+      "yards": [
+        309,
+        332,
+        457,
+        172,
+        301,
+        187,
+        389,
+        319,
+        104,
+        281,
+        332,
+        431,
+        442,
+        357,
+        329,
+        160,
+        360,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

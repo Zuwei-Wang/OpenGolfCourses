@@ -1,0 +1,157 @@
+{
+  "id": "gb-winterfield-golf-club-winterfield-18-holes",
+  "name": "Winterfield (18 holes)",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    15,
+    17,
+    12,
+    13,
+    1,
+    9,
+    5,
+    11,
+    6,
+    16,
+    4,
+    2,
+    8,
+    14,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        228,
+        366,
+        290,
+        139,
+        306,
+        320,
+        436,
+        243,
+        235,
+        211,
+        188,
+        301,
+        369,
+        202,
+        236,
+        312,
+        491,
+        269
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        224,
+        341,
+        275,
+        127,
+        296,
+        297,
+        387,
+        228,
+        225,
+        196,
+        122,
+        291,
+        357,
+        192,
+        223,
+        294,
+        481,
+        261
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.8,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        215,
+        330,
+        267,
+        116,
+        289,
+        287,
+        419,
+        219,
+        189,
+        187,
+        113,
+        273,
+        350,
+        162,
+        211,
+        263,
+        471,
+        256
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 67.1,
+          "slopeRating": 108
+        }
+      ]
+    }
+  ]
+}

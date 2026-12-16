@@ -1,0 +1,151 @@
+{
+  "id": "gb-whitehead-golf-club-whitehead-18-holes",
+  "name": "Whitehead (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    16,
+    6,
+    8,
+    12,
+    14,
+    2,
+    10,
+    18,
+    9,
+    17,
+    5,
+    3,
+    11,
+    1,
+    15,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        334,
+        161,
+        525,
+        309,
+        189,
+        510,
+        395,
+        364,
+        160,
+        510,
+        147,
+        367,
+        424,
+        318,
+        408,
+        345,
+        354,
+        184
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        325,
+        154,
+        515,
+        301,
+        185,
+        476,
+        370,
+        359,
+        148,
+        505,
+        138,
+        361,
+        420,
+        311,
+        401,
+        340,
+        344,
+        179
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        120,
+        402,
+        297,
+        183,
+        391,
+        368,
+        333,
+        133,
+        452,
+        127,
+        335,
+        416,
+        302,
+        363,
+        338,
+        259,
+        176
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

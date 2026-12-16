@@ -1,0 +1,142 @@
+{
+  "id": "gb-enniskillen-golf-club-enniskillen-18-holes",
+  "name": "Enniskillen (18 holes)",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    7,
+    1,
+    3,
+    17,
+    15,
+    9,
+    11,
+    10,
+    18,
+    6,
+    4,
+    16,
+    2,
+    8,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        346,
+        525,
+        176,
+        395,
+        390,
+        153,
+        331,
+        458,
+        374,
+        349,
+        160,
+        359,
+        358,
+        178,
+        410,
+        383,
+        336,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        326,
+        511,
+        159,
+        373,
+        371,
+        140,
+        314,
+        428,
+        359,
+        339,
+        135,
+        348,
+        336,
+        162,
+        395,
+        376,
+        324,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        299,
+        442,
+        151,
+        337,
+        333,
+        132,
+        271,
+        407,
+        320,
+        327,
+        98,
+        290,
+        293,
+        140,
+        343,
+        368,
+        290,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

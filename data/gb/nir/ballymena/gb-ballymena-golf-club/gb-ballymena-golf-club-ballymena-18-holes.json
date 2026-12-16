@@ -1,0 +1,151 @@
+{
+  "id": "gb-ballymena-golf-club-ballymena-18-holes",
+  "name": "Ballymena (18 holes)",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    14,
+    16,
+    6,
+    2,
+    18,
+    4,
+    12,
+    9,
+    1,
+    5,
+    17,
+    13,
+    3,
+    7,
+    11,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        353,
+        178,
+        490,
+        151,
+        383,
+        387,
+        113,
+        377,
+        491,
+        205,
+        444,
+        417,
+        296,
+        219,
+        394,
+        206,
+        364,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        344,
+        168,
+        481,
+        138,
+        370,
+        353,
+        101,
+        369,
+        478,
+        194,
+        432,
+        387,
+        285,
+        209,
+        351,
+        197,
+        353,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        162,
+        471,
+        129,
+        267,
+        330,
+        110,
+        363,
+        478,
+        183,
+        420,
+        411,
+        256,
+        189,
+        341,
+        206,
+        339,
+        308
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.5,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "gb-wentworth-club-east-course",
+  "name": "East Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    16,
+    12,
+    14,
+    6,
+    8,
+    2,
+    18,
+    13,
+    1,
+    15,
+    5,
+    17,
+    9,
+    3,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        384,
+        421,
+        332,
+        195,
+        327,
+        354,
+        226,
+        456,
+        526,
+        191,
+        462,
+        159,
+        403,
+        323,
+        331,
+        459,
+        215,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        374,
+        418,
+        320,
+        162,
+        313,
+        343,
+        217,
+        443,
+        493,
+        174,
+        453,
+        149,
+        391,
+        308,
+        325,
+        456,
+        210,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        350,
+        412,
+        292,
+        154,
+        275,
+        313,
+        177,
+        401,
+        476,
+        147,
+        400,
+        139,
+        350,
+        288,
+        294,
+        408,
+        207,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        346,
+        400,
+        286,
+        153,
+        283,
+        301,
+        177,
+        401,
+        465,
+        143,
+        400,
+        132,
+        328,
+        286,
+        294,
+        408,
+        198,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        374,
+        418,
+        320,
+        162,
+        313,
+        343,
+        217,
+        443,
+        493,
+        174,
+        453,
+        149,
+        391,
+        308,
+        325,
+        456,
+        210,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        350,
+        412,
+        292,
+        154,
+        275,
+        313,
+        177,
+        401,
+        476,
+        147,
+        400,
+        139,
+        350,
+        288,
+        294,
+        408,
+        207,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        346,
+        400,
+        286,
+        153,
+        283,
+        301,
+        177,
+        401,
+        465,
+        143,
+        400,
+        132,
+        328,
+        286,
+        294,
+        408,
+        198,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 135
+        }
+      ]
+    }
+  ]
+}

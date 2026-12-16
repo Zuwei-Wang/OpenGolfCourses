@@ -1,0 +1,64 @@
+{
+  "id": "gb-isle-of-gigha-golf-club-main",
+  "name": "Isle of Gigha",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White (Blue)",
+      "color": "white",
+      "yards": [
+        326,
+        175,
+        370,
+        353,
+        117,
+        364,
+        310,
+        344,
+        162
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 30.2,
+          "slopeRating": 90
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        274,
+        135,
+        318,
+        291,
+        112,
+        323,
+        231,
+        297,
+        140
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 31.6,
+          "slopeRating": 95
+        }
+      ]
+    }
+  ]
+}

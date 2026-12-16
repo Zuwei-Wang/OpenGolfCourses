@@ -1,0 +1,148 @@
+{
+  "id": "gb-gracehill-golf-club-gracehill-golf-course",
+  "name": "Gracehill Golf Course",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    9,
+    1,
+    7,
+    3,
+    17,
+    13,
+    5,
+    6,
+    14,
+    10,
+    18,
+    2,
+    12,
+    8,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "new-blue",
+      "name": "New Blue",
+      "yards": [
+        480,
+        161,
+        487,
+        411,
+        211,
+        430,
+        143,
+        357,
+        405,
+        344,
+        348,
+        378,
+        492,
+        448,
+        374,
+        183,
+        386,
+        486
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "new-yellow",
+      "name": "New Yellow",
+      "yards": [
+        454,
+        148,
+        450,
+        390,
+        170,
+        380,
+        117,
+        329,
+        385,
+        329,
+        331,
+        346,
+        480,
+        426,
+        360,
+        173,
+        372,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "new-white",
+      "name": "New White",
+      "yards": [
+        402,
+        127,
+        433,
+        340,
+        138,
+        270,
+        100,
+        273,
+        321,
+        312,
+        271,
+        336,
+        462,
+        339,
+        290,
+        116,
+        316,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

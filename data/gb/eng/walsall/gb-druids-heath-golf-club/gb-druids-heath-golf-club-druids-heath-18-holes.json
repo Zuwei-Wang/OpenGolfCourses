@@ -1,0 +1,179 @@
+{
+  "id": "gb-druids-heath-golf-club-druids-heath-18-holes",
+  "name": "Druids Heath (18 holes)",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    11,
+    17,
+    15,
+    3,
+    13,
+    5,
+    1,
+    14,
+    16,
+    2,
+    6,
+    18,
+    8,
+    10,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        531,
+        369,
+        551,
+        304,
+        341,
+        446,
+        186,
+        566,
+        436,
+        303,
+        160,
+        435,
+        562,
+        119,
+        388,
+        234,
+        423,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        520,
+        330,
+        492,
+        294,
+        322,
+        429,
+        182,
+        544,
+        418,
+        289,
+        152,
+        420,
+        501,
+        112,
+        361,
+        223,
+        417,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        511,
+        319,
+        471,
+        287,
+        313,
+        425,
+        167,
+        535,
+        407,
+        270,
+        152,
+        397,
+        479,
+        112,
+        349,
+        204,
+        413,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        465,
+        294,
+        454,
+        258,
+        298,
+        422,
+        152,
+        466,
+        347,
+        279,
+        152,
+        368,
+        448,
+        105,
+        330,
+        192,
+        409,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "gb-pennard-golf-club-main",
+  "name": "Pennard",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    8,
+    16,
+    12,
+    2,
+    13,
+    11,
+    1,
+    10,
+    7,
+    18,
+    9,
+    6,
+    14,
+    15,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship-blue",
+      "name": "Championship Blue",
+      "yards": [
+        416,
+        145,
+        397,
+        550,
+        162,
+        399,
+        347,
+        355,
+        456,
+        485,
+        178,
+        297,
+        207,
+        410,
+        163,
+        518,
+        480,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 78.2,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "competition-white",
+      "name": "Competition White",
+      "yards": [
+        416,
+        145,
+        369,
+        519,
+        162,
+        399,
+        347,
+        355,
+        456,
+        487,
+        178,
+        297,
+        207,
+        360,
+        163,
+        486,
+        480,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "back-gold",
+      "name": "Back Gold",
+      "yards": [
+        404,
+        136,
+        363,
+        512,
+        154,
+        390,
+        333,
+        339,
+        446,
+        476,
+        167,
+        258,
+        192,
+        340,
+        157,
+        472,
+        471,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "winter-back-gold",
+      "name": "Winter Back Gold",
+      "yards": [
+        379,
+        128,
+        363,
+        488,
+        134,
+        374,
+        333,
+        339,
+        446,
+        476,
+        147,
+        258,
+        192,
+        340,
+        157,
+        472,
+        471,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "forward-purple",
+      "name": "Forward Purple",
+      "yards": [
+        412,
+        128,
+        326,
+        478,
+        133,
+        325,
+        283,
+        309,
+        407,
+        419,
+        140,
+        222,
+        173,
+        258,
+        137,
+        429,
+        394,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "winter-forward-purple",
+      "name": "Winter Forward Purple",
+      "yards": [
+        412,
+        128,
+        363,
+        478,
+        133,
+        241,
+        283,
+        309,
+        407,
+        419,
+        124,
+        222,
+        173,
+        258,
+        137,
+        304,
+        348,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        379,
+        88,
+        297,
+        459,
+        126,
+        241,
+        245,
+        211,
+        294,
+        397,
+        124,
+        112,
+        62,
+        220,
+        115,
+        304,
+        348,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.8,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 66.8,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

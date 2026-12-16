@@ -1,0 +1,108 @@
+{
+  "id": "gb-woolley-park-golf-club-lodge-9-hole-course-18-holes-as-published-by-thegrint",
+  "name": "Lodge 9 Hole Course (18 holes as published by TheGrint)",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    13,
+    5,
+    1,
+    17,
+    7,
+    11,
+    10,
+    16,
+    4,
+    14,
+    6,
+    2,
+    18,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        171,
+        148,
+        214,
+        155,
+        197,
+        182,
+        137,
+        189,
+        211,
+        261,
+        114,
+        256,
+        115,
+        151,
+        265,
+        121,
+        147,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 58.4,
+          "slopeRating": 94
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        171,
+        148,
+        214,
+        155,
+        197,
+        182,
+        137,
+        189,
+        211,
+        261,
+        114,
+        256,
+        115,
+        151,
+        265,
+        121,
+        147,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 58.8,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

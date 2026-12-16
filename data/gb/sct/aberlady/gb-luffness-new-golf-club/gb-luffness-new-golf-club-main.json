@@ -1,0 +1,152 @@
+{
+  "id": "gb-luffness-new-golf-club-main",
+  "name": "Luffness New",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    9,
+    5,
+    11,
+    17,
+    15,
+    7,
+    1,
+    16,
+    4,
+    14,
+    12,
+    8,
+    2,
+    18,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        330,
+        447,
+        192,
+        572,
+        360,
+        152,
+        323,
+        413,
+        424,
+        210,
+        442,
+        365,
+        401,
+        552,
+        420,
+        163,
+        360,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        306,
+        417,
+        173,
+        506,
+        341,
+        136,
+        271,
+        378,
+        407,
+        175,
+        432,
+        314,
+        379,
+        504,
+        352,
+        140,
+        342,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        306,
+        374,
+        173,
+        483,
+        322,
+        136,
+        271,
+        355,
+        367,
+        155,
+        331,
+        314,
+        301,
+        502,
+        348,
+        140,
+        304,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

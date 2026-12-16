@@ -1,0 +1,171 @@
+{
+  "id": "gb-bewdley-pines-golf-club-bewdley-pines-18-holes",
+  "name": "Bewdley Pines (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    2,
+    12,
+    10,
+    4,
+    14,
+    16,
+    8,
+    3,
+    15,
+    1,
+    13,
+    9,
+    17,
+    5,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "white-summer-winter",
+      "name": "White/Summer-Winter",
+      "color": "white",
+      "yards": [
+        479,
+        340,
+        372,
+        306,
+        202,
+        182,
+        346,
+        326,
+        220,
+        404,
+        453,
+        440,
+        245,
+        142,
+        333,
+        410,
+        360,
+        207
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow-summer",
+      "name": "Yellow/Summer",
+      "color": "yellow",
+      "yards": [
+        469,
+        325,
+        344,
+        290,
+        179,
+        182,
+        270,
+        313,
+        216,
+        401,
+        435,
+        415,
+        240,
+        126,
+        330,
+        371,
+        340,
+        192
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.6,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "yellow-winter",
+      "name": "Yellow/Winter",
+      "color": "yellow",
+      "yards": [
+        469,
+        325,
+        344,
+        290,
+        179,
+        182,
+        270,
+        313,
+        216,
+        401,
+        435,
+        415,
+        240,
+        126,
+        330,
+        371,
+        340,
+        192
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-summer-winter-w",
+      "name": "Red/Summer-Winter (W)",
+      "color": "red",
+      "yards": [
+        469,
+        302,
+        264,
+        262,
+        159,
+        136,
+        241,
+        290,
+        164,
+        398,
+        405,
+        366,
+        233,
+        117,
+        323,
+        317,
+        300,
+        178
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.8,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

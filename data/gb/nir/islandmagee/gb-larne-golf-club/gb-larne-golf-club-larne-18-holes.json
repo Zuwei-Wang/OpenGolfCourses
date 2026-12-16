@@ -1,0 +1,182 @@
+{
+  "id": "gb-larne-golf-club-larne-18-holes",
+  "name": "Larne (18 holes)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    14,
+    16,
+    6,
+    10,
+    8,
+    2,
+    18,
+    4,
+    12,
+    1,
+    17,
+    5,
+    13,
+    7,
+    11,
+    15,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "grey",
+      "name": "Grey",
+      "color": "grey",
+      "yards": [
+        513,
+        285,
+        370,
+        370,
+        371,
+        436,
+        98,
+        392,
+        161,
+        448,
+        290,
+        437,
+        355,
+        390,
+        515,
+        108,
+        417,
+        186
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "yards": [
+        493,
+        270,
+        367,
+        363,
+        363,
+        433,
+        85,
+        375,
+        152,
+        441,
+        284,
+        428,
+        346,
+        376,
+        505,
+        105,
+        404,
+        181
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        507,
+        279,
+        430,
+        330,
+        366,
+        436,
+        98,
+        378,
+        154,
+        448,
+        286,
+        314,
+        349,
+        382,
+        422,
+        108,
+        408,
+        159
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        340,
+        278,
+        227,
+        330,
+        327,
+        420,
+        85,
+        250,
+        128,
+        340,
+        278,
+        227,
+        323,
+        327,
+        422,
+        88,
+        250,
+        128
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.2,
+          "slopeRating": 95
+        },
+        {
+          "group": "women",
+          "courseRating": 62.4,
+          "slopeRating": 95
+        }
+      ]
+    }
+  ]
+}

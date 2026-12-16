@@ -1,0 +1,185 @@
+{
+  "id": "gb-brickhampton-court-golf-complex-spa-course",
+  "name": "Spa Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    16,
+    4,
+    14,
+    6,
+    18,
+    8,
+    12,
+    17,
+    5,
+    1,
+    7,
+    15,
+    13,
+    3,
+    9,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        338,
+        449,
+        161,
+        546,
+        210,
+        399,
+        322,
+        417,
+        355,
+        290,
+        396,
+        456,
+        496,
+        140,
+        513,
+        433,
+        148,
+        334
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "color": "grey",
+      "yards": [
+        324,
+        440,
+        152,
+        526,
+        162,
+        361,
+        277,
+        398,
+        344,
+        274,
+        378,
+        436,
+        484,
+        128,
+        504,
+        399,
+        140,
+        311
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        316,
+        429,
+        152,
+        513,
+        153,
+        351,
+        277,
+        398,
+        282,
+        262,
+        361,
+        425,
+        462,
+        119,
+        483,
+        389,
+        131,
+        298
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        308,
+        374,
+        129,
+        469,
+        141,
+        336,
+        269,
+        358,
+        269,
+        236,
+        354,
+        383,
+        427,
+        112,
+        426,
+        334,
+        124,
+        243
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

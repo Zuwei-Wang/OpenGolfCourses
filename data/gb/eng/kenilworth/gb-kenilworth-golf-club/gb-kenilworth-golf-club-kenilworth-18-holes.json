@@ -1,0 +1,211 @@
+{
+  "id": "gb-kenilworth-golf-club-kenilworth-18-holes",
+  "name": "Kenilworth (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    3,
+    17,
+    1,
+    9,
+    15,
+    13,
+    5,
+    10,
+    16,
+    6,
+    4,
+    18,
+    2,
+    12,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        475,
+        206,
+        383,
+        138,
+        443,
+        496,
+        141,
+        499,
+        384,
+        190,
+        308,
+        518,
+        383,
+        316,
+        368,
+        516,
+        368,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        459,
+        198,
+        338,
+        133,
+        438,
+        490,
+        132,
+        485,
+        369,
+        183,
+        300,
+        513,
+        374,
+        294,
+        361,
+        513,
+        364,
+        148
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        434,
+        173,
+        297,
+        122,
+        429,
+        452,
+        109,
+        453,
+        355,
+        169,
+        291,
+        451,
+        344,
+        286,
+        356,
+        431,
+        312,
+        137
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

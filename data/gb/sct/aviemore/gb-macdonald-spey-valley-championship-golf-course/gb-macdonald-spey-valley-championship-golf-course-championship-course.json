@@ -1,0 +1,179 @@
+{
+  "id": "gb-macdonald-spey-valley-championship-golf-course-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    13,
+    11,
+    1,
+    9,
+    3,
+    5,
+    17,
+    18,
+    2,
+    4,
+    16,
+    8,
+    10,
+    14,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        363,
+        377,
+        486,
+        210,
+        635,
+        205,
+        432,
+        396,
+        330,
+        196,
+        456,
+        486,
+        534,
+        420,
+        422,
+        229,
+        523,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.6,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        377,
+        486,
+        210,
+        621,
+        190,
+        409,
+        396,
+        330,
+        196,
+        456,
+        464,
+        534,
+        420,
+        422,
+        202,
+        523,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        348,
+        355,
+        463,
+        189,
+        608,
+        181,
+        399,
+        380,
+        308,
+        167,
+        428,
+        453,
+        513,
+        401,
+        393,
+        173,
+        489,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        332,
+        289,
+        408,
+        168,
+        513,
+        152,
+        368,
+        322,
+        262,
+        144,
+        399,
+        419,
+        462,
+        349,
+        352,
+        148,
+        449,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}
