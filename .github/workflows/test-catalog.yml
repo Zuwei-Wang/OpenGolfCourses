@@ -14,11 +14,6 @@ concurrency:
 
 jobs:
   test-catalog:
-    name: ${{ matrix.check }}
-    strategy:
-      fail-fast: false
-      matrix:
-        check: [web, test-catalog]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
