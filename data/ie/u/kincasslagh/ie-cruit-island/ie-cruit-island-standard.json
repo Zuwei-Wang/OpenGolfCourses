@@ -1,0 +1,93 @@
+{
+  "id": "ie-cruit-island-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white-front",
+      "name": "White Front",
+      "color": "white",
+      "yards": [
+        431,
+        422,
+        330,
+        348,
+        280,
+        150,
+        320,
+        213,
+        316
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white-back",
+      "name": "White Back",
+      "color": "white",
+      "yards": [
+        423,
+        422,
+        330,
+        348,
+        280,
+        159,
+        320,
+        213,
+        316
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-front",
+      "name": "Red Front",
+      "color": "red",
+      "yards": [
+        297,
+        324,
+        295,
+        282,
+        259,
+        135,
+        284,
+        164,
+        279
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 33.8,
+          "slopeRating": 116,
+          "source": "https://www.golfify.io/courses/cruit-island-golf-club-cruit-island"
+        }
+      ]
+    },
+    {
+      "id": "red-back",
+      "name": "Red Back",
+      "color": "red",
+      "yards": [
+        388,
+        317,
+        295,
+        282,
+        259,
+        135,
+        284,
+        139,
+        279
+      ],
+      "ratings": []
+    }
+  ]
+}

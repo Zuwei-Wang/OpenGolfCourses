@@ -1,0 +1,177 @@
+{
+  "id": "ie-headfort-old-course",
+  "name": "Old Course",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    12,
+    5,
+    8,
+    1,
+    3,
+    18,
+    14,
+    10,
+    16,
+    13,
+    4,
+    6,
+    11,
+    15,
+    2,
+    7,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        475,
+        190,
+        394,
+        484,
+        431,
+        414,
+        475,
+        155,
+        348,
+        186,
+        547,
+        383,
+        382,
+        187,
+        327,
+        387,
+        359,
+        369
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-old-course"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        466,
+        178,
+        386,
+        472,
+        412,
+        396,
+        465,
+        149,
+        337,
+        173,
+        540,
+        357,
+        371,
+        179,
+        323,
+        370,
+        353,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-old-course"
+        },
+        {
+          "courseRating": 76.9,
+          "slopeRating": 132,
+          "group": "women",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-old-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        413,
+        162,
+        355,
+        405,
+        386,
+        378,
+        373,
+        130,
+        318,
+        142,
+        453,
+        320,
+        354,
+        143,
+        292,
+        324,
+        307,
+        353
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 114,
+          "group": "men",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-old-course"
+        },
+        {
+          "courseRating": 72.8,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://greenfee365.com/golf-course/headfort-golf-club-old-course"
+        }
+      ],
+      "strokeIndex": [
+        9,
+        17,
+        3,
+        5,
+        11,
+        1,
+        13,
+        15,
+        7,
+        18,
+        10,
+        4,
+        2,
+        14,
+        16,
+        6,
+        12,
+        8
+      ]
+    }
+  ]
+}

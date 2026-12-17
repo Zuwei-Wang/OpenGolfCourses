@@ -1,0 +1,250 @@
+{
+  "id": "ie-royal-dublin-links",
+  "name": "The Links",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    18,
+    8,
+    14,
+    2,
+    6,
+    10,
+    4,
+    16,
+    3,
+    11,
+    15,
+    7,
+    13,
+    9,
+    17,
+    5,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        400,
+        484,
+        405,
+        179,
+        488,
+        595,
+        215,
+        413,
+        174,
+        464,
+        558,
+        205,
+        465,
+        561,
+        454,
+        305,
+        446,
+        478
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.2,
+          "slopeRating": 139,
+          "group": "men",
+          "source": "https://golfhandicapcalculator.co/courses/the-royal-dublin/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        387,
+        467,
+        397,
+        172,
+        446,
+        571,
+        188,
+        390,
+        163,
+        441,
+        540,
+        185,
+        431,
+        544,
+        430,
+        284,
+        422,
+        465
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.6,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://golfhandicapcalculator.co/courses/the-royal-dublin/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        372,
+        458,
+        375,
+        154,
+        425,
+        515,
+        156,
+        346,
+        144,
+        412,
+        527,
+        159,
+        414,
+        501,
+        418,
+        262,
+        394,
+        453
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://golfhandicapcalculator.co/courses/the-royal-dublin/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        369,
+        446,
+        309,
+        149,
+        417,
+        509,
+        132,
+        342,
+        133,
+        377,
+        419,
+        149,
+        405,
+        387,
+        384,
+        245,
+        381,
+        427
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.9,
+          "slopeRating": 136,
+          "group": "women",
+          "source": "https://golfhandicapcalculator.co/courses/the-royal-dublin/"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        281,
+        378,
+        305,
+        106,
+        317,
+        506,
+        129,
+        341,
+        129,
+        311,
+        417,
+        145,
+        402,
+        386,
+        383,
+        234,
+        369,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 122,
+          "group": "men",
+          "source": "https://golfhandicapcalculator.co/courses/the-royal-dublin/"
+        },
+        {
+          "courseRating": 73.5,
+          "slopeRating": 128,
+          "group": "women",
+          "source": "https://golfhandicapcalculator.co/courses/the-royal-dublin/"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        231,
+        307,
+        209,
+        109,
+        269,
+        361,
+        127,
+        276,
+        125,
+        253,
+        358,
+        143,
+        235,
+        354,
+        203,
+        205,
+        217,
+        248
+      ],
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 101,
+          "group": "men",
+          "source": "https://golfhandicapcalculator.co/courses/the-royal-dublin/"
+        }
+      ]
+    }
+  ]
+}

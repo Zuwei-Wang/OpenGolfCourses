@@ -1,0 +1,126 @@
+{
+  "id": "ie-castlegregory-9-hole",
+  "name": "9-Hole Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    9,
+    2,
+    5,
+    8,
+    1,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        534,
+        199,
+        265,
+        402,
+        199,
+        285,
+        430,
+        399,
+        163
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 34.0,
+          "slopeRating": 122,
+          "source": "https://www.coursevaults.com/course/castlegregory-at-castlegregory-golf-and-fishing-club-castlegregory-kerry-ireland"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        518,
+        188,
+        255,
+        392,
+        187,
+        285,
+        408,
+        384,
+        149
+      ],
+      "ratings": []
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        507,
+        174,
+        242,
+        377,
+        178,
+        264,
+        383,
+        362,
+        136
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        442,
+        144,
+        209,
+        330,
+        126,
+        247,
+        296,
+        399,
+        124
+      ],
+      "ratings": [],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3
+      ],
+      "strokeIndex": [
+        4,
+        5,
+        8,
+        2,
+        9,
+        7,
+        3,
+        1,
+        6
+      ]
+    }
+  ]
+}

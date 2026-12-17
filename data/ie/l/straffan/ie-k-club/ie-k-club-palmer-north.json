@@ -1,0 +1,222 @@
+{
+  "id": "ie-k-club-palmer-north",
+  "name": "Palmer North",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    18,
+    8,
+    16,
+    10,
+    2,
+    14,
+    4,
+    9,
+    3,
+    17,
+    11,
+    7,
+    5,
+    1,
+    15,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        581,
+        429,
+        182,
+        431,
+        214,
+        452,
+        596,
+        422,
+        452,
+        417,
+        412,
+        172,
+        568,
+        445,
+        483,
+        434,
+        177,
+        546
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.1,
+          "slopeRating": 138,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-k-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        558,
+        396,
+        173,
+        386,
+        199,
+        418,
+        560,
+        366,
+        420,
+        400,
+        400,
+        161,
+        545,
+        406,
+        418,
+        394,
+        160,
+        527
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 133,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-k-club"
+        }
+      ]
+    },
+    {
+      "id": "white-green",
+      "name": "White/Green",
+      "yards": [
+        558,
+        379,
+        173,
+        386,
+        188,
+        418,
+        528,
+        330,
+        420,
+        364,
+        400,
+        145,
+        517,
+        406,
+        392,
+        394,
+        160,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-k-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        539,
+        379,
+        149,
+        348,
+        188,
+        390,
+        528,
+        330,
+        394,
+        364,
+        371,
+        145,
+        517,
+        378,
+        392,
+        370,
+        160,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-k-club"
+        },
+        {
+          "courseRating": 78.1,
+          "slopeRating": 140,
+          "group": "women",
+          "source": "https://vpar.com/courses/the-k-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        410,
+        303,
+        135,
+        291,
+        154,
+        321,
+        491,
+        295,
+        373,
+        302,
+        293,
+        114,
+        458,
+        317,
+        317,
+        305,
+        137,
+        451
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 113,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-k-club"
+        },
+        {
+          "courseRating": 71.6,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://vpar.com/courses/the-k-club"
+        }
+      ]
+    }
+  ]
+}
