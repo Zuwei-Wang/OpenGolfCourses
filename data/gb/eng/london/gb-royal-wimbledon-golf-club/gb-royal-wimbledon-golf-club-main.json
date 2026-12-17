@@ -66,7 +66,12 @@
         135,
         329
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 123
+        }
+      ]
     },
     {
       "id": "gb-royal-wimbledon-golf-club-white",
@@ -92,7 +97,12 @@
         127,
         305
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 119
+        }
+      ]
     },
     {
       "id": "gb-royal-wimbledon-golf-club-green",
@@ -118,7 +128,12 @@
         122,
         293
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 118
+        }
+      ]
     },
     {
       "id": "gb-royal-wimbledon-golf-club-purple",
@@ -144,7 +159,17 @@
         119,
         242
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 63.8,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 120
+        }
+      ]
     }
   ]
 }

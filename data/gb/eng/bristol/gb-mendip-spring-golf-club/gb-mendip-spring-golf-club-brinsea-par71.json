@@ -66,7 +66,13 @@
         370,
         143
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 129
+        }
+      ]
     },
     {
       "id": "gb-mendip-spring-golf-club-brinsea-par71-white",
@@ -92,7 +98,13 @@
         373,
         126
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 127
+        }
+      ]
     },
     {
       "id": "gb-mendip-spring-golf-club-brinsea-par71-yellow",
@@ -118,7 +130,18 @@
         370,
         123
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 140
+        }
+      ]
     },
     {
       "id": "gb-mendip-spring-golf-club-brinsea-par71-red",
@@ -144,7 +167,18 @@
         368,
         118
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 131
+        }
+      ]
     },
     {
       "id": "gb-mendip-spring-golf-club-brinsea-par71-blue",
@@ -170,7 +204,13 @@
         370,
         129
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 126
+        }
+      ]
     }
   ]
 }

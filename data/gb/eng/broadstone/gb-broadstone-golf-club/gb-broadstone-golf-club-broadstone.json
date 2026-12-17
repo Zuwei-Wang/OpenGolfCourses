@@ -66,7 +66,12 @@
         414,
         376
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 140
+        }
+      ]
     },
     {
       "id": "gb-broadstone-golf-club-blue-white-yellow-white",
@@ -92,7 +97,13 @@
         412,
         373
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 139
+        }
+      ]
     },
     {
       "id": "gb-broadstone-golf-club-blue-white-yellow-yellow",
@@ -118,7 +129,18 @@
         396,
         363
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 142
+        }
+      ]
     },
     {
       "id": "gb-broadstone-golf-club-red-red",
@@ -144,7 +166,17 @@
         370,
         346
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 132
+        }
+      ],
       "pars": [
         5,
         4,

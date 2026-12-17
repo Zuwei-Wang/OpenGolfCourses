@@ -66,7 +66,13 @@
         479,
         344
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
     },
     {
       "id": "gb-wrag-barn-golf-club-men-yellow",
@@ -92,7 +98,12 @@
         471,
         334
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 128
+        }
+      ]
     },
     {
       "id": "gb-wrag-barn-golf-club-men-winter",
@@ -117,7 +128,18 @@
         393,
         325
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 126
+        }
+      ]
     },
     {
       "id": "gb-wrag-barn-golf-club-men-red",
@@ -143,7 +165,13 @@
         381,
         297
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 127
+        }
+      ]
     }
   ]
 }

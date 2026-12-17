@@ -29,7 +29,18 @@
         186,
         240
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 56.3,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 57.6,
+          "slopeRating": 106
+        }
+      ]
     },
     {
       "id": "purple",
@@ -46,7 +57,18 @@
         235,
         240
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.3,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 63.6,
+          "slopeRating": 108
+        }
+      ],
       "pars": [
         5,
         3,
@@ -74,7 +96,12 @@
         349,
         381
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 126
+        }
+      ],
       "pars": [
         5,
         3,

@@ -66,7 +66,12 @@
         153,
         354
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 123
+        }
+      ]
     },
     {
       "id": "gb-saltford-golf-club-par71-yellow",
@@ -118,7 +123,18 @@
         110,
         312
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.6,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 68.1,
+          "slopeRating": 118
+        }
+      ]
     }
   ]
 }

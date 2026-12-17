@@ -28,7 +28,13 @@
         137,
         170
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 52.6,
+          "slopeRating": 102
+        }
+      ]
     },
     {
       "id": "ladies",
@@ -44,7 +50,13 @@
         137,
         170
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 54.9,
+          "slopeRating": 104
+        }
+      ]
     }
   ]
 }
