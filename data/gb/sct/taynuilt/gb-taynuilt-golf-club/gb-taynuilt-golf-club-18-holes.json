@@ -92,7 +92,13 @@
         191,
         311
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.8,
+          "slopeRating": 105
+        }
+      ]
     },
     {
       "id": "yellow-men",
@@ -118,7 +124,12 @@
         195,
         337
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 62.6,
+          "slopeRating": 107
+        }
+      ]
     },
     {
       "id": "red",
@@ -144,7 +155,13 @@
         208,
         337
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.8,
+          "slopeRating": 111
+        }
+      ]
     },
     {
       "id": "winter-yellow-ladies",
@@ -170,7 +187,13 @@
         191,
         311
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 103
+        }
+      ]
     },
     {
       "id": "yellow-ladies",
@@ -196,7 +219,13 @@
         195,
         337
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 110
+        }
+      ]
     }
   ]
 }
