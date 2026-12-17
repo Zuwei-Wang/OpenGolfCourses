@@ -1,9 +1,5 @@
 # Open Golf Courses · Kurzanleitung
 
-Suche im [Verzeichnis](https://opengolfcourses.airelane.com) nach einem Golfplatz oder einer Stadt. Wähle auf der Karte einen Punkt oder gib deinen Standort frei. Entfernungen sind Luftlinien. Positionen anhand der Postleitzahl sind Näherungswerte.
+[English](../README.md) · [JSON Schema](../schema/catalog.json) · [CC BY 4.0](../DATA-LICENSE.md)
 
-Wähle eine Platzvariante und einen Abschlag für die Scorekarte. Für einen Abschlag kann es mehrere Bewertungen geben. Reguläre Downloads enthalten nur vollständig erfasste und bewertete Abschläge. Das [Entwicklerpaket](../DEVELOPERS.md) enthält auch unvollständige Einträge.
-
-Gib bei [Korrekturen](../CONTRIBUTING.md) eine öffentliche Quelle, Datum und Einheiten an. Prüfe die Rechte zur Weitergabe. Lass persönliche Daten und Kopien von Scorekarten weg.
-
-[English](../README.md) · [AGENTS.md](../AGENTS.md) · [MIT](../LICENSE) · [CC BY 4.0](../DATA-LICENSE.md)
+Die JSON-Dateien liegen unter [data](../data). In jedem Clubordner stehen Adresse, Quellen und Prüfdatum in `club.json`. Jede Spielrunde hat eine eigene Scorekarte. Unbekannte Entfernungen sind mit `null` gekennzeichnet.

@@ -1,16 +1,24 @@
 name: Validate JSON and places
 on:
+  workflow_dispatch:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
 
 permissions:
   contents: read
 concurrency:
-  group: data-${{ github.event.pull_request.number }}
+  group: data-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
-  build:
+  validate-data:
+    name: ${{ matrix.check }}
+    strategy:
+      fail-fast: false
+      matrix:
+        check: [build, validate-data]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -18,26 +26,15 @@ jobs:
         with:
           fetch-depth: 2
           persist-credentials: false
-      - name: Identify published changes
-        id: changes
-        env:
-          BASE: ${{ github.event.pull_request.base.sha }}
-        run: python3 scripts/ci_scope.py "$BASE" | tee -a "$GITHUB_OUTPUT"
-        shell: bash
-      - name: Check documentation diff
-        if: steps.changes.outputs.scope == 'docs'
-        env:
-          BASE: ${{ github.event.pull_request.base.sha }}
-        run: git diff --check "$BASE" HEAD
+      - name: Check whitespace in the proposed changes
+        if: github.event_name == 'pull_request'
+        run: git diff --check HEAD^1 HEAD
       - uses: actions/setup-python@v5
-        if: steps.changes.outputs.scope == 'full'
         with:
           python-version: '3.13'
           cache: pip
-      - if: steps.changes.outputs.scope == 'full'
-        run: python -m pip install -r requirements.txt
-      - name: Check JSON schema, IDs, locations and scorecards
-        if: steps.changes.outputs.scope == 'full'
-        run: |
-          python catalog.py
-          python -m unittest test_catalog test_ci_scope
+      - run: python -m pip install -r requirements.txt
+      - name: Validate all records and summarize coverage
+        shell: bash
+        run: python catalog.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: python -m unittest test_catalog

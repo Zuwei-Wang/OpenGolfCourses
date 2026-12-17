@@ -1,10 +1,12 @@
-"""Validate all source records, then select complete rated tees for publication."""
+"""Validate source records and report coverage by country."""
 import json
+from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
-from bundle import map_point
 
 from jsonschema import Draft202012Validator, FormatChecker
+
+from scripts.postcodes import postcode
 
 ROOT = Path("data")
 SCHEMA = json.loads(Path("schema/catalog.json").read_text(encoding="utf8"))
@@ -80,8 +82,21 @@ def rated_tees(route):
         ])
 
 
-def catalog(root=ROOT, *, directory=None, records=None):
+def location_kind(club, centroids):
+    if "location" in club:
+        return "club"
+    if club["code"] == "gb" and postcode(club["address"]) in centroids:
+        return "postcode"
+    return "unmapped"
+
+
+def catalog(root=ROOT):
+    stats = {}
     centroids = json.loads(Path("gb-postcodes.json").read_text(encoding="utf8"))
+    for key, point in centroids.items():
+        require(key and key == key.strip().upper() and isinstance(point, list) and len(point) == 2
+                and all(type(value) in (float, int) for value in point)
+                and 49 <= point[0] <= 61 and -9 <= point[1] <= 2.5, f"invalid centroid {key}")
     files = set(root.rglob("*.json"))
     places = {}
     for path in sorted(root.glob("*/regions.json")):
@@ -91,7 +106,7 @@ def catalog(root=ROOT, *, directory=None, records=None):
         files.remove(path)
     require(len(places)==246 and not {"tw","mo","hk"} & places.keys(), "country registry")
     require({"tw","hk","mo"} <= places["cn"]["regions"].keys(), "China regions")
-    clubs, routes, published = set(), set(), []
+    clubs, routes = set(), set()
     for path in sorted(root.glob("*/*/*/*/club.json")):
         club = read(path,"club")
         files.remove(path)
@@ -106,15 +121,10 @@ def catalog(root=ROOT, *, directory=None, records=None):
             require(parts.hostname and not parts.username and not parts.password, path)
         cards = sorted(set(path.parent.glob("*.json"))-{path})
         require(cards, f"no routes at {path}")
-        listing = {k:club[k] for k in ("id","name","code","region","cityId","city","address","reviewed")}
-        listing.update(area=country["regions"].get(region,country["name"]),country=country["name"],
-                       district=club.get("district",""),sources=club["sources"],routes=[])
-        listing["mapPoint"] = map_point(club, centroids)
-        record = dict(**club, mapPoint=listing["mapPoint"], routes=[], complete=True)
-        if records is not None:
-            records.append(record)
-        if directory is not None:
-            directory.append(listing)
+        counts = stats.setdefault(code, Counter())
+        counts["clubs"] += 1
+        counts[location_kind(club, centroids)] += 1
+        rated = False
         for card in cards:
             route = read(card,"route")
             files.remove(card)
@@ -125,23 +135,28 @@ def catalog(root=ROOT, *, directory=None, records=None):
                 tees = list(rated_tees(route))
             except ValueError as e:
                 raise ValueError(f"{card}: {e}") from e
-            options = list(tee_options(route))
-            route.setdefault("isShortCourse",all(p==3 for p in route["pars"]))
-            listing["routes"].append({**route,"tees":options})
-            record["routes"].append(route)
-            record["complete"] &= len(tees) == len(options)
+            counts["routes"] += 1
             if tees:
-                published.append({**club,"id":key,"clubId":club["id"],"route":route["name"],
-                    "source":club["sources"][0],"sample":False,"isShortCourse":route["isShortCourse"],"holeCount":len(route["pars"]),
-                    "en":country["name"]["en"],"cn":country["name"].get("zh",country["name"]["en"]),
-                    "area":country["regions"].get(region,country["name"]),"tees":tees})
+                rated = True
+                counts["rated_routes"] += 1
+                counts["rated_tees"] += len(tees)
+        counts["rated_clubs"] += int(rated)
     require(not files, f"unrecognized JSON: {sorted(files)[:3]}")
-    require(published, "No complete routes")
-    print(f"{len(clubs)} clubs, {len(routes)} routes in directory. Exporting "
-          f"{len({c['clubId'] for c in published})} clubs, {len(published)} routes, "
-          f"{sum(len(c['tees']) for c in published)} rated tees")
-    return published
+    require(any(c["rated_routes"] for c in stats.values()), "No complete routes")
+    return stats
 
 
-if __name__=="__main__":
-    catalog()
+def report(stats):
+    columns = ("clubs", "routes", "rated_clubs", "rated_routes", "rated_tees",
+               "club", "postcode", "unmapped")
+    print("| Country | Clubs | Routes | Rated clubs | Rated routes | Rated tees | Club points | Postcodes | Unmapped |")
+    print("| --- " + "| ---: " * len(columns) + "|")
+    total = Counter()
+    for counts in stats.values():
+        total.update(counts)
+    for code, counts in [*sorted(stats.items()), ("Total", total)]:
+        print("| " + code + " | " + " | ".join(str(counts[key]) for key in columns) + " |")
+
+
+if __name__ == "__main__":
+    report(catalog())

@@ -48,3 +48,14 @@ class ValidationTest(unittest.TestCase):
                 list(rated_tees(dict(self.route, **{key:value})))
         self.rating["slopeRating"]=156
         self.assertFalse(VALIDATORS["route"].is_valid(self.route))
+
+    def test_per_tee_overrides_and_groups(self):
+        self.route["strokeIndex"] = []
+        self.tee.update(pars=[4]*9, strokeIndex=list(range(9, 0, -1)))
+        self.tee["ratings"] = [dict(self.rating, group="men")]
+        tees = list(rated_tees(self.route))
+        self.assertEqual([t["group"] for t in tees], ["men", "women"])
+        self.assertEqual(tees[0]["holes"][0], dict(number=1, par=4, yards=150, strokeIndex=9))
+        self.tee["ratings"].append(self.rating)
+        with self.assertRaisesRegex(ValueError, "duplicate tee/group"):
+            list(rated_tees(self.route))

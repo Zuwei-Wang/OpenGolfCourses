@@ -1,9 +1,5 @@
 # Open Golf Courses · Guía rápida
 
-Busca un campo o una ciudad en el [directorio](https://opengolfcourses.airelane.com). En el mapa, marca un punto o permite el acceso a tu ubicación. Las distancias se calculan en línea recta. Las ubicaciones por código postal son aproximadas.
+[English](../README.md) · [JSON Schema](../schema/catalog.json) · [CC BY 4.0](../DATA-LICENSE.md)
 
-Elige un recorrido y unas barras de salida para consultar la tarjeta. Puede haber varias valoraciones para las mismas barras. Las descargas habituales solo incluyen salidas con datos y valoraciones completos. El [paquete para desarrolladores](../DEVELOPERS.md) incluye también registros incompletos.
-
-Para [proponer una corrección](../CONTRIBUTING.md), indica una fuente pública, la fecha y las unidades. Comprueba que puedes compartir los datos. Omite los datos personales y las copias de tarjetas.
-
-[English](../README.md) · [AGENTS.md](../AGENTS.md) · [MIT](../LICENSE) · [CC BY 4.0](../DATA-LICENSE.md)
+Los archivos JSON están en [data](../data). En cada carpeta, `club.json` incluye la dirección del club, las fuentes y la fecha de revisión. Cada recorrido tiene su propia tarjeta. Las distancias desconocidas se indican con `null`.
