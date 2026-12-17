@@ -66,7 +66,13 @@
         151,
         429
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 132
+        }
+      ]
     },
     {
       "id": "gb-long-sutton-golf-club-course-guide-yellow",
@@ -92,7 +98,18 @@
         146,
         411
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 141
+        }
+      ]
     },
     {
       "id": "gb-long-sutton-golf-club-course-guide-red",
@@ -118,7 +135,18 @@
         138,
         380
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 130
+        }
+      ]
     }
   ]
 }

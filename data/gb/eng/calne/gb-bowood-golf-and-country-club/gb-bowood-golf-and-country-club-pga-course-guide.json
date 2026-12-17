@@ -47,7 +47,12 @@
         157,
         420
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 76.1,
+          "slopeRating": 134
+        }
+      ]
     },
     {
       "id": "gb-bowood-golf-and-country-club-pga-course-guide-white",
@@ -73,7 +78,12 @@
         149,
         373
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 132
+        }
+      ]
     },
     {
       "id": "gb-bowood-golf-and-country-club-pga-course-guide-yellow",
@@ -99,7 +109,17 @@
         145,
         354
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 123
+        }
+      ]
     },
     {
       "id": "gb-bowood-golf-and-country-club-pga-course-guide-purple",
@@ -125,7 +145,18 @@
         137,
         334
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 133
+        }
+      ]
     }
   ]
 }

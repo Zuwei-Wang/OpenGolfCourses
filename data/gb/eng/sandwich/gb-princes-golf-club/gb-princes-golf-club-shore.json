@@ -29,7 +29,18 @@
         512,
         340
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.9,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 35.9,
+          "slopeRating": 123
+        }
+      ]
     },
     {
       "id": "gb-princes-golf-club-shore-black-gold",
@@ -45,7 +56,13 @@
         568,
         442
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 37.0,
+          "slopeRating": 127
+        }
+      ]
     },
     {
       "id": "gb-princes-golf-club-shore-black",
@@ -62,7 +79,13 @@
         542,
         413
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 36.4,
+          "slopeRating": 130
+        }
+      ]
     },
     {
       "id": "gb-princes-golf-club-shore-gold",
@@ -79,7 +102,18 @@
         522,
         385
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 35.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 38.1,
+          "slopeRating": 131
+        }
+      ]
     }
   ]
 }

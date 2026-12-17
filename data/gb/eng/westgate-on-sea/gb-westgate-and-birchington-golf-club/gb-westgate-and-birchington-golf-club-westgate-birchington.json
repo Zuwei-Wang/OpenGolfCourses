@@ -47,7 +47,12 @@
         177,
         321
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 64.6,
+          "slopeRating": 113
+        }
+      ]
     },
     {
       "id": "gb-westgate-and-birchington-golf-club-yellow",
@@ -73,7 +78,12 @@
         171,
         309
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 63.4,
+          "slopeRating": 111
+        }
+      ]
     },
     {
       "id": "gb-westgate-and-birchington-golf-club-blue",
@@ -99,7 +109,17 @@
         163,
         298
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 62.5,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 110
+        }
+      ]
     },
     {
       "id": "gb-westgate-and-birchington-golf-club-red",
@@ -125,7 +145,13 @@
         171,
         314
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 114
+        }
+      ],
       "pars": [
         3,
         4,

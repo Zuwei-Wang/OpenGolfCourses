@@ -65,7 +65,13 @@
         185,
         345
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 130
+        }
+      ]
     },
     {
       "id": "gb-rushmore-golf-club-par72-presidents",
@@ -90,7 +96,18 @@
         165,
         326
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 131
+        }
+      ]
     },
     {
       "id": "gb-rushmore-golf-club-par72-chase",
@@ -115,7 +132,17 @@
         159,
         309
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 66.3,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 126
+        }
+      ]
     },
     {
       "id": "gb-rushmore-golf-club-par72-park",
