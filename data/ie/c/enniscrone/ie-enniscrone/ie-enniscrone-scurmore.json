@@ -1,0 +1,157 @@
+{
+  "id": "ie-enniscrone-scurmore",
+  "name": "Scurmore Links",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    14,
+    2,
+    8,
+    18,
+    4,
+    16,
+    12,
+    11,
+    1,
+    7,
+    17,
+    5,
+    13,
+    3,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        506,
+        328,
+        160,
+        518,
+        349,
+        332,
+        149,
+        329,
+        340,
+        548,
+        381,
+        162,
+        295,
+        325,
+        373,
+        196,
+        353,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 109,
+          "group": "men",
+          "source": "https://roaminggolf.com/venue/enniscrone-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        506,
+        328,
+        154,
+        512,
+        335,
+        332,
+        140,
+        322,
+        330,
+        529,
+        371,
+        162,
+        295,
+        325,
+        369,
+        140,
+        322,
+        330
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 108,
+          "group": "men",
+          "source": "https://roaminggolf.com/venue/enniscrone-golf-club"
+        },
+        {
+          "courseRating": 73.4,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://roaminggolf.com/venue/enniscrone-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        493,
+        319,
+        145,
+        443,
+        304,
+        306,
+        124,
+        272,
+        280,
+        442,
+        371,
+        137,
+        278,
+        290,
+        373,
+        136,
+        250,
+        340
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 101,
+          "group": "men",
+          "source": "https://roaminggolf.com/venue/enniscrone-golf-club"
+        },
+        {
+          "courseRating": 70.3,
+          "slopeRating": 118,
+          "group": "women",
+          "source": "https://roaminggolf.com/venue/enniscrone-golf-club"
+        }
+      ]
+    }
+  ]
+}

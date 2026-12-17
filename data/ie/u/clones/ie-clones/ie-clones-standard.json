@@ -1,0 +1,196 @@
+{
+  "id": "ie-clones-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    12,
+    16,
+    10,
+    6,
+    2,
+    8,
+    14,
+    13,
+    17,
+    3,
+    11,
+    5,
+    1,
+    15,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        147,
+        515,
+        173,
+        358,
+        385,
+        413,
+        376,
+        332,
+        189,
+        455,
+        397,
+        218,
+        400,
+        422,
+        551,
+        367,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://clubs.glfr.com/ie/clones-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        361,
+        136,
+        455,
+        147,
+        339,
+        366,
+        391,
+        349,
+        302,
+        170,
+        431,
+        377,
+        186,
+        383,
+        407,
+        549,
+        357,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 119,
+          "group": "men",
+          "source": "https://clubs.glfr.com/ie/clones-golf-club"
+        },
+        {
+          "courseRating": 76.1,
+          "slopeRating": 134,
+          "group": "women",
+          "source": "https://clubs.glfr.com/ie/clones-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        287,
+        132,
+        414,
+        137,
+        309,
+        346,
+        352,
+        332,
+        289,
+        155,
+        370,
+        354,
+        162,
+        335,
+        407,
+        301,
+        344,
+        318
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 117,
+          "group": "men",
+          "source": "https://clubs.glfr.com/ie/clones-golf-club"
+        },
+        {
+          "courseRating": 70.5,
+          "slopeRating": 123,
+          "group": "women",
+          "source": "https://clubs.glfr.com/ie/clones-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        308,
+        101,
+        352,
+        115,
+        245,
+        311,
+        337,
+        288,
+        266,
+        154,
+        351,
+        305,
+        143,
+        323,
+        404,
+        369,
+        355,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.6,
+          "slopeRating": 114,
+          "group": "men",
+          "source": "https://roaminggolf.com/venue/clones-golf-club"
+        },
+        {
+          "courseRating": 68.7,
+          "slopeRating": 117,
+          "group": "women",
+          "source": "https://roaminggolf.com/venue/clones-golf-club"
+        }
+      ]
+    }
+  ]
+}

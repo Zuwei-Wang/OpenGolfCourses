@@ -1,0 +1,190 @@
+{
+  "id": "ie-st-margarets-championship-course",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    11,
+    1,
+    15,
+    3,
+    5,
+    9,
+    7,
+    10,
+    6,
+    18,
+    12,
+    4,
+    14,
+    16,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        358,
+        170,
+        524,
+        456,
+        174,
+        429,
+        374,
+        517,
+        398,
+        395,
+        380,
+        474,
+        194,
+        402,
+        165,
+        526,
+        512,
+        458
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.3,
+          "slopeRating": 135,
+          "group": "men",
+          "source": "https://golfmango.io/golf-courses/ireland/st-margaret-s"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        348,
+        145,
+        509,
+        438,
+        159,
+        417,
+        362,
+        492,
+        384,
+        380,
+        354,
+        464,
+        170,
+        393,
+        155,
+        505,
+        502,
+        443
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 132,
+          "group": "men",
+          "source": "https://golfmango.io/golf-courses/ireland/st-margaret-s"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        336,
+        125,
+        491,
+        428,
+        153,
+        408,
+        353,
+        465,
+        378,
+        368,
+        343,
+        458,
+        152,
+        383,
+        148,
+        430,
+        492,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://golfmango.io/golf-courses/ireland/st-margaret-s"
+        },
+        {
+          "courseRating": 77.0,
+          "slopeRating": 133,
+          "group": "women",
+          "source": "https://clubs.glfr.com/ie/st-margaret-s-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        333,
+        100,
+        388,
+        387,
+        144,
+        322,
+        348,
+        443,
+        328,
+        303,
+        314,
+        402,
+        116,
+        336,
+        135,
+        413,
+        431,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://golfmango.io/golf-courses/ireland/st-margaret-s"
+        },
+        {
+          "courseRating": 72.9,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://clubs.glfr.com/ie/st-margaret-s-golf-country-club"
+        }
+      ]
+    }
+  ]
+}

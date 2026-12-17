@@ -1,0 +1,177 @@
+{
+  "id": "ie-tullamore-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    4,
+    9,
+    2,
+    8,
+    18,
+    15,
+    16,
+    10,
+    17,
+    7,
+    6,
+    1,
+    11,
+    3,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        362,
+        176,
+        437,
+        495,
+        439,
+        189,
+        498,
+        338,
+        148,
+        396,
+        325,
+        197,
+        402,
+        474,
+        542,
+        419,
+        178,
+        452
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://vpar.com/courses/tullamore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        166,
+        401,
+        485,
+        429,
+        175,
+        488,
+        328,
+        138,
+        386,
+        315,
+        189,
+        387,
+        464,
+        519,
+        405,
+        171,
+        448
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://vpar.com/courses/tullamore-golf-club"
+        },
+        {
+          "courseRating": 77.0,
+          "slopeRating": 140,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/tullamore-golf-club/tullamore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        326,
+        133,
+        325,
+        461,
+        382,
+        167,
+        453,
+        296,
+        132,
+        295,
+        300,
+        150,
+        303,
+        444,
+        403,
+        321,
+        164,
+        405
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 122,
+          "group": "men",
+          "source": "https://vpar.com/courses/tullamore-golf-club"
+        },
+        {
+          "courseRating": 72.7,
+          "slopeRating": 129,
+          "group": "women",
+          "source": "https://vpar.com/courses/tullamore-golf-club"
+        }
+      ],
+      "strokeIndex": [
+        7,
+        17,
+        9,
+        3,
+        1,
+        11,
+        5,
+        15,
+        13,
+        6,
+        10,
+        16,
+        18,
+        2,
+        8,
+        4,
+        12,
+        14
+      ]
+    }
+  ]
+}

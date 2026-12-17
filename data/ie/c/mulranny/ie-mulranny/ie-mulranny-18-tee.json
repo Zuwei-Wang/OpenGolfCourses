@@ -1,0 +1,124 @@
+{
+  "id": "ie-mulranny-18-tee",
+  "name": "18-Tee Course (9 greens)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    11,
+    1,
+    3,
+    7,
+    9,
+    13,
+    15,
+    16,
+    6,
+    14,
+    2,
+    18,
+    12,
+    4,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        481,
+        392,
+        342,
+        437,
+        428,
+        209,
+        381,
+        160,
+        301,
+        527,
+        378,
+        339,
+        420,
+        492,
+        180,
+        421,
+        170,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://roaminggolf.com/venue/mulranny-golf-club"
+        },
+        {
+          "courseRating": 77.2,
+          "slopeRating": 129,
+          "group": "women",
+          "source": "https://roaminggolf.com/venue/mulranny-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        361,
+        312,
+        317,
+        354,
+        418,
+        175,
+        332,
+        130,
+        245,
+        361,
+        312,
+        317,
+        354,
+        418,
+        175,
+        332,
+        130,
+        245
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 105,
+          "group": "men",
+          "source": "https://roaminggolf.com/venue/mulranny-golf-club"
+        },
+        {
+          "courseRating": 71.2,
+          "slopeRating": 114,
+          "group": "women",
+          "source": "https://roaminggolf.com/venue/mulranny-golf-club"
+        }
+      ]
+    }
+  ]
+}

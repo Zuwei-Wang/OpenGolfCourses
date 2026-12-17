@@ -1,0 +1,87 @@
+{
+  "id": "ie-county-sligo-bomore",
+  "name": "Bomore Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    6,
+    2,
+    9,
+    1,
+    4,
+    3,
+    8,
+    5
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        334,
+        352,
+        380,
+        139,
+        500,
+        398,
+        399,
+        194,
+        350
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://countysligogolfclub.ie/wp-content/uploads/2022/10/Co-Sligo-Golf-Club-Bomore-Score-Card-2022.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        307,
+        327,
+        369,
+        117,
+        474,
+        383,
+        373,
+        164,
+        329
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.9,
+          "slopeRating": 129,
+          "group": "women",
+          "source": "https://countysligogolfclub.ie/wp-content/uploads/2022/10/Co-Sligo-Golf-Club-Bomore-Score-Card-2022.pdf"
+        }
+      ],
+      "strokeIndex": [
+        9,
+        5,
+        3,
+        6,
+        2,
+        1,
+        4,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -26,3 +26,5 @@ Postcode centroids in gb-postcodes.json and derived mapPoint and GeoJSON fields 
 - Contains Royal Mail data © Royal Mail copyright and database right 2025.
 - Contains National Statistics data © Crown copyright and database right 2025.
 - Contains NRS data © Crown copyright and database right 2025.
+
+Club coordinates whose `locationSource` points to OpenStreetMap (including via Mapcarta) come from © OpenStreetMap contributors and are available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). They are separate from the CC BY 4.0 grant above; retain this credit and the record's `locationSource` when redistributing them. See [openstreetmap.org/copyright](https://www.openstreetmap.org/copyright).

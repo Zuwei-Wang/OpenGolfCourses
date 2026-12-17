@@ -1,0 +1,237 @@
+{
+  "id": "ie-old-head-standard",
+  "name": "Old Head Golf Links",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    10,
+    18,
+    2,
+    8,
+    4,
+    16,
+    12,
+    6,
+    11,
+    15,
+    1,
+    13,
+    3,
+    17,
+    9,
+    5,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        446,
+        402,
+        178,
+        427,
+        430,
+        554,
+        192,
+        542,
+        455,
+        548,
+        207,
+        564,
+        168,
+        452,
+        342,
+        186,
+        623,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 142,
+          "source": "https://clubs.glfr.com/ie/old-head-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        418,
+        388,
+        176,
+        423,
+        409,
+        546,
+        179,
+        542,
+        450,
+        524,
+        198,
+        554,
+        160,
+        428,
+        328,
+        178,
+        600,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 139,
+          "source": "https://clubs.glfr.com/ie/old-head-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        390,
+        376,
+        163,
+        415,
+        385,
+        536,
+        158,
+        521,
+        431,
+        515,
+        184,
+        537,
+        145,
+        411,
+        284,
+        163,
+        575,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 136,
+          "source": "https://clubs.glfr.com/ie/old-head-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        378,
+        329,
+        152,
+        388,
+        365,
+        475,
+        150,
+        497,
+        410,
+        487,
+        164,
+        508,
+        121,
+        383,
+        264,
+        160,
+        464,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 131,
+          "source": "https://clubs.glfr.com/ie/old-head-golf-links"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 133,
+          "source": "https://clubs.glfr.com/ie/old-head-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        360,
+        297,
+        134,
+        357,
+        330,
+        441,
+        112,
+        432,
+        379,
+        433,
+        146,
+        425,
+        121,
+        370,
+        264,
+        120,
+        464,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 129,
+          "source": "https://clubs.glfr.com/ie/old-head-golf-links"
+        }
+      ],
+      "strokeIndex": [
+        6,
+        14,
+        16,
+        2,
+        8,
+        10,
+        18,
+        12,
+        4,
+        9,
+        15,
+        3,
+        11,
+        1,
+        17,
+        13,
+        7,
+        5
+      ]
+    }
+  ]
+}

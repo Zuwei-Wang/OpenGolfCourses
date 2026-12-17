@@ -1,0 +1,223 @@
+{
+  "id": "ie-k-club-palmer-south",
+  "name": "Palmer South",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    8,
+    10,
+    14,
+    4,
+    12,
+    18,
+    2,
+    11,
+    17,
+    15,
+    3,
+    7,
+    13,
+    1,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        447,
+        182,
+        605,
+        388,
+        405,
+        436,
+        609,
+        150,
+        467,
+        559,
+        364,
+        213,
+        457,
+        392,
+        408,
+        457,
+        198,
+        582
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.8,
+          "slopeRating": 137,
+          "group": "men",
+          "source": "https://www.golfcore.org/courses/k-club-the-palmer-south/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        424,
+        168,
+        574,
+        372,
+        369,
+        411,
+        561,
+        132,
+        445,
+        530,
+        336,
+        189,
+        423,
+        379,
+        388,
+        441,
+        184,
+        538
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://www.golfcore.org/courses/k-club-the-palmer-south/"
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        396,
+        168,
+        557,
+        372,
+        369,
+        411,
+        509,
+        132,
+        418,
+        530,
+        336,
+        189,
+        393,
+        379,
+        366,
+        422,
+        184,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://www.golfcore.org/courses/k-club-the-palmer-south/"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        396,
+        149,
+        557,
+        332,
+        329,
+        382,
+        509,
+        129,
+        418,
+        501,
+        304,
+        170,
+        393,
+        353,
+        366,
+        422,
+        171,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://www.golfcore.org/courses/k-club-the-palmer-south/"
+        },
+        {
+          "courseRating": 77.4,
+          "slopeRating": 139,
+          "group": "women",
+          "source": "https://www.golfcore.org/courses/k-club-the-palmer-south/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        361,
+        132,
+        425,
+        323,
+        278,
+        315,
+        449,
+        115,
+        355,
+        448,
+        287,
+        143,
+        327,
+        326,
+        279,
+        311,
+        133,
+        439
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 113,
+          "group": "men",
+          "source": "https://www.golfcore.org/courses/k-club-the-palmer-south/"
+        },
+        {
+          "courseRating": 72.2,
+          "slopeRating": 128,
+          "group": "women",
+          "source": "https://www.golfcore.org/courses/k-club-the-palmer-south/"
+        }
+      ]
+    }
+  ]
+}
