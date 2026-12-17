@@ -54,3 +54,41 @@ git status --short
 ## Interface and documentation changes
 
 English is the canonical documentation language. Keep translated summaries linked to their English source. For interface changes update all eight files in `locales/`, preserve placeholders and include every language in `tee-labels.json` for each color. Use [README.md](README.md#languages) for the language list. Never translate stable IDs or rewrite published club and tee names for display.
+
+## Source hierarchy and conflicts
+
+Prefer sources in this order, and record the URL actually opened for every value:
+
+1. The club's own published scorecard, WHS rating certificate or handicap table.
+2. The national association's WHS/course database (England Golf, Scottish Golf, Wales Golf, Golf Ireland).
+3. Aggregators with per-tee ratings (VPAR, TheGrint, Golfshake, Stymie, GolfCore, Hole19).
+
+When sources conflict, prefer the newest dated source and note the discarded value and its source in the PR description. A search-result excerpt alone is not evidence: open the page. If a page cannot be opened (rate limit, image-only table, login wall), leave the field unchanged and report it as a gap instead of copying the excerpt. An integer SSS (standard scratch score) without a decimal course rating is not a WHS rating: never enter it as `courseRating`, with or without an invented slope.
+
+## Permission wording
+
+State the basis truthfully; never claim a third party confirmed redistribution unless they did. A typical honest statement for compiled facts is:
+
+> Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed YYYY-MM-DD). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls.
+
+Append the OpenStreetMap ODbL sentence when coordinates come from OSM (see the location rule above). If the basis is weaker than this, say so in the record and flag it in the PR for the maintainer to decide.
+
+## What counts as a club
+
+- Do not add clubs that have permanently closed. If a club closed or merged, note it in the PR instead of adding a record; renamed clubs keep their stable ID with the new name.
+- A pitch & putt, par-3 or academy short course that is an annex of a listed club is a route of that club, not a separate club, unless it operates under its own name with its own scorecard. When in doubt, flag it in the PR rather than creating a duplicate club.
+- Before adding, check former names and neighbouring clubs: the same course often appears under a sponsor name, a hotel name and a members' club name. One physical course is one club record.
+
+## Tee names and renames
+
+Match ratings to tees by the tee's published name. If a source uses different tee names from the record (clubs rename tees, e.g. colours to numbers or lengths), do not silently apply the rating to a differently named tee. Either verify the rename from an official source and rename the tee (keeping its ID), or leave the rating out and report the candidate values in the PR. The same applies when a rating exists only for an 18-hole combination of two nine-hole loops, or only as a nine-hole rating for an 18-hole route: record it in the PR, do not attach it to the wrong layout.
+
+## Regions beyond the UK
+
+Ireland (Republic) uses code `ie` with region `l`, `m`, `c` or `u` (Leinster, Munster, Connacht, Ulster province initial) and the county in `district`. Northern Ireland clubs stay under `gb/nir`, including when expanding `ie/u` (which covers only Donegal, Cavan and Monaghan). `gb-postcodes.json` covers GB postcodes only; for Ireland rely on verified `location` coordinates.
+
+## Batch and pull-request workflow
+
+- Work in batches (about 20 clubs is a good research unit), validate after each batch, and accumulate locally. Open one larger PR per sweep rather than many small ones.
+- Always branch from current `main`. Never push new commits to a branch whose PR has already merged or that is far behind `main`; cherry-pick onto a fresh branch instead.
+- Merging is the maintainer's action. A PR description should state: clubs/routes/rated tees before and after, sources used, conflicts resolved and values discarded, and known gaps left for later.
