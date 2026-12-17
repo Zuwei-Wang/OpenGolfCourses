@@ -1,0 +1,193 @@
+{
+  "id": "gb-welshpool-golf-club-welshpool-18-holes",
+  "name": "Welshpool (18 holes)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    2,
+    8,
+    18,
+    6,
+    16,
+    4,
+    10,
+    13,
+    5,
+    1,
+    11,
+    7,
+    9,
+    3,
+    15,
+    17
+  ],
+  "tees": [
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        305,
+        170,
+        400,
+        295,
+        274,
+        385,
+        300,
+        194,
+        357,
+        511,
+        160,
+        460,
+        361,
+        495,
+        167,
+        312,
+        332,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        290,
+        165,
+        391,
+        287,
+        274,
+        385,
+        300,
+        169,
+        357,
+        504,
+        152,
+        453,
+        361,
+        490,
+        167,
+        312,
+        328,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        275,
+        157,
+        387,
+        280,
+        261,
+        382,
+        295,
+        164,
+        346,
+        495,
+        141,
+        448,
+        348,
+        484,
+        155,
+        296,
+        322,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        214,
+        148,
+        340,
+        269,
+        192,
+        378,
+        289,
+        158,
+        317,
+        437,
+        136,
+        373,
+        312,
+        433,
+        90,
+        289,
+        310,
+        255
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

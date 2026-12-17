@@ -1,0 +1,172 @@
+{
+  "id": "gb-loch-lomond-golf-club-loch-lomond-par-72-setup",
+  "name": "Loch Lomond (Par 72 setup)",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    7,
+    11,
+    15,
+    1,
+    3,
+    17,
+    13,
+    2,
+    18,
+    8,
+    4,
+    14,
+    10,
+    12,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        400,
+        410,
+        485,
+        370,
+        175,
+        580,
+        440,
+        150,
+        325,
+        425,
+        215,
+        380,
+        540,
+        330,
+        385,
+        515,
+        185,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        395,
+        465,
+        350,
+        150,
+        495,
+        410,
+        140,
+        305,
+        405,
+        190,
+        360,
+        520,
+        310,
+        360,
+        475,
+        170,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "blue-ladies",
+      "name": "Blue Ladies",
+      "color": "blue",
+      "yards": [
+        400,
+        410,
+        485,
+        370,
+        175,
+        580,
+        440,
+        150,
+        325,
+        425,
+        215,
+        380,
+        540,
+        330,
+        385,
+        515,
+        185,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white-ladies",
+      "name": "White Ladies",
+      "color": "white",
+      "yards": [
+        375,
+        395,
+        465,
+        350,
+        150,
+        495,
+        410,
+        140,
+        305,
+        405,
+        190,
+        360,
+        520,
+        310,
+        360,
+        475,
+        170,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "gb-bellshill-golf-club-main",
+  "name": "Bellshill",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    1,
+    17,
+    15,
+    3,
+    7,
+    11,
+    12,
+    8,
+    6,
+    18,
+    2,
+    14,
+    4,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        469,
+        353,
+        451,
+        412,
+        226,
+        294,
+        304,
+        162,
+        478,
+        393,
+        410,
+        361,
+        306,
+        391,
+        330,
+        386,
+        152,
+        362
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        324,
+        299,
+        341,
+        332,
+        170,
+        234,
+        240,
+        140,
+        337,
+        327,
+        303,
+        312,
+        219,
+        238,
+        273,
+        316,
+        100,
+        297
+      ],
+      "ratings": []
+    }
+  ]
+}

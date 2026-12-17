@@ -1,0 +1,157 @@
+{
+  "id": "gb-ruthin-pwllglas-golf-club-ruthin-pwllglas-18-holes",
+  "name": "Ruthin-Pwllglas (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    5,
+    9,
+    13,
+    3,
+    15,
+    17,
+    1,
+    11,
+    7,
+    6,
+    10,
+    14,
+    4,
+    16,
+    18,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        364,
+        374,
+        223,
+        313,
+        352,
+        304,
+        135,
+        413,
+        179,
+        377,
+        374,
+        227,
+        313,
+        352,
+        304,
+        125,
+        413,
+        176
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        357,
+        355,
+        216,
+        308,
+        335,
+        293,
+        121,
+        408,
+        175,
+        366,
+        355,
+        219,
+        308,
+        335,
+        293,
+        121,
+        408,
+        171
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        341,
+        320,
+        245,
+        305,
+        350,
+        278,
+        130,
+        404,
+        129,
+        341,
+        321,
+        245,
+        305,
+        330,
+        278,
+        118,
+        404,
+        137
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.3,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

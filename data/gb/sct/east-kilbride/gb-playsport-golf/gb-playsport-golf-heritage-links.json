@@ -1,0 +1,85 @@
+{
+  "id": "gb-playsport-golf-heritage-links",
+  "name": "Heritage Links",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        420,
+        189,
+        365,
+        200,
+        475,
+        136,
+        173,
+        392,
+        175
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.9,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        389,
+        162,
+        353,
+        171,
+        444,
+        121,
+        167,
+        383,
+        117
+      ],
+      "ratings": [
+        {
+          "courseRating": 32.1,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        346,
+        143,
+        335,
+        157,
+        408,
+        102,
+        159,
+        332,
+        105
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.5,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

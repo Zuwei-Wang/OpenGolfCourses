@@ -1,0 +1,147 @@
+{
+  "id": "gb-penmaenmawr-golf-club-penmaenmawr-18-holes",
+  "name": "Penmaenmawr (18 holes)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    15,
+    10,
+    12,
+    3,
+    5,
+    1,
+    13,
+    9,
+    11,
+    16,
+    14,
+    17,
+    2,
+    6,
+    4,
+    18,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        268,
+        371,
+        167,
+        355,
+        406,
+        369,
+        140,
+        329,
+        343,
+        148,
+        369,
+        156,
+        359,
+        410,
+        351,
+        98,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        369,
+        252,
+        369,
+        155,
+        339,
+        404,
+        363,
+        137,
+        329,
+        332,
+        148,
+        364,
+        144,
+        344,
+        408,
+        344,
+        99,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        350,
+        200,
+        367,
+        149,
+        349,
+        402,
+        284,
+        102,
+        243,
+        326,
+        147,
+        352,
+        139,
+        334,
+        374,
+        350,
+        99,
+        257
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.7,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

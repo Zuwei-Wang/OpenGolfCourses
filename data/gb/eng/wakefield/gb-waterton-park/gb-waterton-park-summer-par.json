@@ -1,0 +1,179 @@
+{
+  "id": "gb-waterton-park-summer-par",
+  "name": "Summer · Par 72",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    3,
+    15,
+    1,
+    7,
+    17,
+    5,
+    13,
+    12,
+    8,
+    18,
+    10,
+    2,
+    16,
+    6,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black 67",
+      "color": "black",
+      "yards": [
+        343,
+        180,
+        404,
+        605,
+        453,
+        395,
+        173,
+        543,
+        351,
+        502,
+        380,
+        258,
+        304,
+        441,
+        166,
+        517,
+        187,
+        454
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 137,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White 64",
+      "color": "white",
+      "yards": [
+        332,
+        167,
+        394,
+        560,
+        421,
+        387,
+        161,
+        534,
+        332,
+        485,
+        370,
+        258,
+        284,
+        415,
+        166,
+        495,
+        170,
+        440
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow 61",
+      "color": "yellow",
+      "yards": [
+        311,
+        154,
+        378,
+        508,
+        410,
+        354,
+        139,
+        504,
+        320,
+        476,
+        359,
+        258,
+        272,
+        407,
+        166,
+        484,
+        157,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 130,
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue 56",
+      "color": "blue",
+      "yards": [
+        292,
+        146,
+        317,
+        477,
+        370,
+        344,
+        133,
+        452,
+        287,
+        433,
+        337,
+        258,
+        256,
+        370,
+        145,
+        442,
+        141,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 123,
+          "group": "men"
+        },
+        {
+          "courseRating": 73.8,
+          "slopeRating": 130,
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

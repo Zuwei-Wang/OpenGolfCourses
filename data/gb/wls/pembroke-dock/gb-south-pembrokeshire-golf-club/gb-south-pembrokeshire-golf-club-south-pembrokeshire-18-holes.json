@@ -1,0 +1,154 @@
+{
+  "id": "gb-south-pembrokeshire-golf-club-south-pembrokeshire-18-holes",
+  "name": "South Pembrokeshire (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    14,
+    16,
+    2,
+    12,
+    8,
+    4,
+    18,
+    7,
+    11,
+    5,
+    15,
+    17,
+    1,
+    13,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        386,
+        400,
+        130,
+        473,
+        451,
+        200,
+        352,
+        454,
+        112,
+        344,
+        319,
+        372,
+        517,
+        142,
+        401,
+        253,
+        406,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        379,
+        330,
+        121,
+        448,
+        366,
+        200,
+        347,
+        454,
+        112,
+        346,
+        308,
+        358,
+        479,
+        133,
+        390,
+        253,
+        380,
+        368
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        388,
+        330,
+        112,
+        445,
+        287,
+        179,
+        346,
+        454,
+        105,
+        278,
+        308,
+        313,
+        462,
+        126,
+        386,
+        251,
+        303,
+        304
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

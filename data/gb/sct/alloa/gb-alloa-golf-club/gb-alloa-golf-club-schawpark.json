@@ -1,0 +1,140 @@
+{
+  "id": "gb-alloa-golf-club-schawpark",
+  "name": "Schawpark",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    17,
+    13,
+    7,
+    9,
+    11,
+    1,
+    5,
+    16,
+    10,
+    2,
+    18,
+    8,
+    14,
+    6,
+    4,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        333,
+        478,
+        325,
+        168,
+        508,
+        317,
+        162,
+        393,
+        467,
+        315,
+        346,
+        428,
+        313,
+        422,
+        173,
+        404,
+        493,
+        221
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        407,
+        288,
+        140,
+        459,
+        301,
+        100,
+        331,
+        441,
+        293,
+        332,
+        346,
+        277,
+        372,
+        155,
+        394,
+        413,
+        111
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

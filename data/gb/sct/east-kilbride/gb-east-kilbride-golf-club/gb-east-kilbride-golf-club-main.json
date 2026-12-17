@@ -1,0 +1,235 @@
+{
+  "id": "gb-east-kilbride-golf-club-main",
+  "name": "East Kilbride",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    13,
+    7,
+    9,
+    1,
+    15,
+    3,
+    12,
+    4,
+    8,
+    2,
+    16,
+    18,
+    10,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        411,
+        398,
+        131,
+        357,
+        335,
+        407,
+        529,
+        180,
+        397,
+        193,
+        424,
+        449,
+        496,
+        386,
+        255,
+        322,
+        179,
+        553
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white-w",
+      "name": "White (W)",
+      "color": "white",
+      "yards": [
+        411,
+        398,
+        131,
+        357,
+        335,
+        407,
+        529,
+        180,
+        397,
+        193,
+        424,
+        449,
+        496,
+        386,
+        255,
+        322,
+        179,
+        553
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow-w",
+      "name": "Yellow (W)",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red-w",
+      "name": "Red (W)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

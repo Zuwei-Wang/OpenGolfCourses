@@ -1,0 +1,62 @@
+{
+  "id": "gb-asta-golf-club-new",
+  "name": "New",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        363,
+        209,
+        265,
+        145,
+        325,
+        400,
+        309,
+        198,
+        106
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.0,
+          "slopeRating": 96
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        307,
+        177,
+        202,
+        145,
+        293,
+        355,
+        272,
+        198,
+        106
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 33.3,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

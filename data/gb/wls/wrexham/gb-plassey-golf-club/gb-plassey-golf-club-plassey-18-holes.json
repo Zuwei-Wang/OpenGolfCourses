@@ -1,0 +1,294 @@
+{
+  "id": "gb-plassey-golf-club-plassey-18-holes",
+  "name": "Plassey (18 holes)",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    17,
+    6,
+    11,
+    10,
+    13,
+    2,
+    1,
+    14,
+    8,
+    18,
+    4,
+    16,
+    7,
+    12,
+    3
+  ],
+  "tees": [
+    {
+      "id": "mens-white",
+      "name": "Mens White",
+      "yards": [
+        349,
+        283,
+        175,
+        301,
+        294,
+        165,
+        271,
+        164,
+        373,
+        384,
+        283,
+        175,
+        301,
+        332,
+        283,
+        173,
+        164,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "womens-white",
+      "name": "Womens White",
+      "yards": [
+        349,
+        283,
+        175,
+        301,
+        294,
+        165,
+        271,
+        164,
+        373,
+        384,
+        283,
+        175,
+        301,
+        332,
+        283,
+        173,
+        164,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.6,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "mens-yellow",
+      "name": "Mens Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.7,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "womens-yellow",
+      "name": "Womens Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.4,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "womens-red",
+      "name": "Womens Red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.2,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "mens-red",
+      "name": "Mens Red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.8,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "mens-winter",
+      "name": "Mens Winter",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.4,
+          "slopeRating": 106
+        }
+      ]
+    },
+    {
+      "id": "womens-winter",
+      "name": "Womens Winter",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.2,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

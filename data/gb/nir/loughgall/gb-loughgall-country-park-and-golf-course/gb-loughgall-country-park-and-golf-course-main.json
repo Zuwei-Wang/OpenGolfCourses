@@ -1,0 +1,203 @@
+{
+  "id": "gb-loughgall-country-park-and-golf-course-main",
+  "name": "Loughgall",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    9,
+    11,
+    3,
+    1,
+    13,
+    15,
+    5,
+    8,
+    16,
+    2,
+    14,
+    18,
+    12,
+    10,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        419,
+        302,
+        200,
+        524,
+        223,
+        553,
+        393,
+        319,
+        614,
+        311,
+        133,
+        546,
+        134,
+        256,
+        165,
+        281,
+        427,
+        481
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        410,
+        258,
+        195,
+        515,
+        174,
+        493,
+        340,
+        311,
+        548,
+        303,
+        127,
+        542,
+        132,
+        250,
+        147,
+        273,
+        423,
+        476
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        234,
+        118,
+        373,
+        163,
+        406,
+        319,
+        225,
+        538,
+        294,
+        118,
+        404,
+        126,
+        238,
+        128,
+        263,
+        419,
+        468
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        410,
+        258,
+        195,
+        515,
+        174,
+        493,
+        340,
+        311,
+        548,
+        303,
+        127,
+        542,
+        132,
+        250,
+        147,
+        273,
+        423,
+        476
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        336,
+        234,
+        118,
+        373,
+        163,
+        406,
+        319,
+        225,
+        538,
+        294,
+        118,
+        404,
+        126,
+        238,
+        128,
+        263,
+        419,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "gb-moss-valley-golf-club-moss-valley-18-holes",
+  "name": "Moss Valley (18 holes)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens-white",
+      "name": "Mens White",
+      "yards": [
+        160,
+        486,
+        347,
+        310,
+        388,
+        295,
+        192,
+        333,
+        135,
+        171,
+        518,
+        280,
+        344,
+        306,
+        315,
+        165,
+        464,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "mens-yellow",
+      "name": "Mens Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.1,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

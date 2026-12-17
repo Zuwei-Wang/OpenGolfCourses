@@ -1,0 +1,62 @@
+{
+  "id": "gb-asta-golf-club-classic",
+  "name": "Classic",
+  "pars": [
+    3,
+    5,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        214,
+        480,
+        317,
+        115,
+        170,
+        197,
+        58,
+        132,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.2,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        167,
+        384,
+        270,
+        115,
+        135,
+        197,
+        58,
+        132,
+        281
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.5,
+          "slopeRating": 94
+        }
+      ]
+    }
+  ]
+}
