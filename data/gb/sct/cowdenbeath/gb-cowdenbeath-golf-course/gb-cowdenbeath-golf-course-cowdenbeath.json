@@ -65,7 +65,18 @@
         425,
         327
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 117
+        }
+      ]
     },
     {
       "id": "gold",
@@ -90,7 +101,12 @@
         526,
         354
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ],
       "pars": [
         4,
         4,
@@ -135,7 +151,12 @@
         512,
         341
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 122
+        }
+      ],
       "pars": [
         4,
         4,

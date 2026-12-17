@@ -66,7 +66,12 @@
         320,
         219
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 65.7,
+          "slopeRating": 120
+        }
+      ]
     },
     {
       "id": "yellow",
@@ -92,7 +97,12 @@
         302,
         198
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 63.6,
+          "slopeRating": 115
+        }
+      ]
     },
     {
       "id": "red",
@@ -118,7 +128,13 @@
         295,
         169
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.9,
+          "slopeRating": 110
+        }
+      ]
     }
   ]
 }

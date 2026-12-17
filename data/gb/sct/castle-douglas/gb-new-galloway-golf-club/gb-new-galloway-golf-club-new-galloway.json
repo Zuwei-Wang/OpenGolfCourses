@@ -29,7 +29,13 @@
         367,
         377
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.9,
+          "slopeRating": 123
+        }
+      ]
     },
     {
       "id": "yellow",
@@ -46,7 +52,13 @@
         348,
         377
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 32.1,
+          "slopeRating": 121
+        }
+      ]
     },
     {
       "id": "red",
@@ -63,7 +75,13 @@
         367,
         377
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 34.2,
+          "slopeRating": 120
+        }
+      ]
     }
   ]
 }

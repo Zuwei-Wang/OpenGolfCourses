@@ -66,7 +66,13 @@
         470,
         407
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 146
+        }
+      ]
     },
     {
       "id": "medal",
@@ -92,7 +98,18 @@
         443,
         377
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 144
+        },
+        {
+          "group": "women",
+          "courseRating": 79.6,
+          "slopeRating": 144
+        }
+      ]
     },
     {
       "id": "standard",
@@ -118,7 +135,18 @@
         407,
         343
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 138
+        }
+      ]
     },
     {
       "id": "forward",
@@ -144,7 +172,18 @@
         399,
         287
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 131
+        }
+      ]
     }
   ]
 }
