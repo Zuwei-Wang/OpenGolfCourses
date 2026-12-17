@@ -1,4 +1,4 @@
-"""Refresh optional Great Britain postcode centroids. Never run during the site build."""
+"""Refresh optional Great Britain postcode centroids. Never run during catalog validation."""
 import json
 import re
 import subprocess

@@ -1,9 +1,5 @@
 # Open Golf Courses · クイックガイド
 
-[ゴルフ場一覧](https://opengolfcourses.airelane.com)でゴルフ場名や都市名を検索できます。地図上の地点を選ぶか、位置情報の利用を許可すると、直線距離で探せます。郵便番号に基づく位置は目安です。
+[English](../README.md) · [JSON Schema](../schema/catalog.json) · [CC BY 4.0](../DATA-LICENSE.md)
 
-ルートとティーを選ぶとスコアカードが表示されます。同じティーに複数のレーティングがある場合はグループを選びます。通常のダウンロードにはレーティングを含むデータが揃ったティーのみが含まれます。[開発者向けパッケージ](../DEVELOPERS.md)には未完成のデータも収録しています。
-
-[修正を提案](../CONTRIBUTING.md)する際は公開されている出典、日付、単位を明記し、再配布の権利を確認してください。個人情報やスコアカードのコピーは添付しないでください。
-
-[English](../README.md) · [AGENTS.md](../AGENTS.md) · [MIT](../LICENSE) · [CC BY 4.0](../DATA-LICENSE.md)
+[data](../data) の JSON を直接利用できます。各クラブの `club.json` には住所、出典、確認日を記録し、コースごとにスコアカードを保存しています。距離が不明な場合は `null` です。
