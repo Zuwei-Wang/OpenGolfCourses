@@ -1,0 +1,165 @@
+{
+  "id": "ie-clontarf-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    14,
+    12,
+    6,
+    18,
+    8,
+    4,
+    16,
+    7,
+    11,
+    1,
+    13,
+    3,
+    17,
+    5,
+    9,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        334,
+        448,
+        315,
+        152,
+        375,
+        142,
+        390,
+        386,
+        317,
+        397,
+        220,
+        376,
+        273,
+        348,
+        161,
+        385,
+        384,
+        492
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 119,
+          "group": "men",
+          "source": "https://vpar.com/courses/clontarf-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        325,
+        439,
+        307,
+        136,
+        365,
+        129,
+        351,
+        382,
+        305,
+        389,
+        192,
+        370,
+        270,
+        338,
+        148,
+        376,
+        375,
+        483
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 114,
+          "group": "men",
+          "source": "https://vpar.com/courses/clontarf-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        427,
+        303,
+        132,
+        338,
+        128,
+        336,
+        342,
+        285,
+        370,
+        183,
+        355,
+        270,
+        328,
+        144,
+        364,
+        365,
+        465
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 135,
+          "group": "women",
+          "source": "https://vpar.com/courses/clontarf-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "ie-wexford-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    12,
+    4,
+    14,
+    10,
+    6,
+    2,
+    18,
+    15,
+    7,
+    1,
+    17,
+    11,
+    9,
+    13,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        350,
+        312,
+        150,
+        539,
+        270,
+        185,
+        422,
+        541,
+        164,
+        510,
+        538,
+        436,
+        174,
+        411,
+        458,
+        176,
+        393,
+        478
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wexford-golf-club/wexford-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        332,
+        296,
+        142,
+        510,
+        247,
+        172,
+        402,
+        516,
+        153,
+        484,
+        511,
+        414,
+        170,
+        390,
+        432,
+        165,
+        373,
+        445
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wexford-golf-club/wexford-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        324,
+        290,
+        130,
+        480,
+        247,
+        164,
+        383,
+        484,
+        142,
+        455,
+        474,
+        388,
+        147,
+        367,
+        429,
+        153,
+        343,
+        413
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 122,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wexford-golf-club/wexford-golf-club"
+        },
+        {
+          "courseRating": 74.1,
+          "slopeRating": 130,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wexford-golf-club/wexford-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        276,
+        255,
+        142,
+        429,
+        211,
+        153,
+        339,
+        436,
+        135,
+        397,
+        430,
+        354,
+        153,
+        327,
+        430,
+        143,
+        307,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wexford-golf-club/wexford-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4
+      ]
+    }
+  ]
+}

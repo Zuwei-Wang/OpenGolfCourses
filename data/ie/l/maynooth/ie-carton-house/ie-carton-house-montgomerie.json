@@ -1,0 +1,190 @@
+{
+  "id": "ie-carton-house-montgomerie",
+  "name": "Montgomerie Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    3,
+    13,
+    1,
+    11,
+    7,
+    17,
+    15,
+    6,
+    2,
+    10,
+    14,
+    8,
+    16,
+    4,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        456,
+        414,
+        220,
+        605,
+        474,
+        394,
+        192,
+        552,
+        391,
+        465,
+        477,
+        210,
+        338,
+        408,
+        554,
+        462,
+        176,
+        513
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.1,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carton-house-golf-club/montgomerie-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        419,
+        386,
+        199,
+        559,
+        443,
+        365,
+        173,
+        514,
+        367,
+        438,
+        450,
+        194,
+        322,
+        380,
+        523,
+        430,
+        162,
+        497
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carton-house-golf-club/montgomerie-course"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        389,
+        356,
+        184,
+        529,
+        407,
+        336,
+        168,
+        484,
+        333,
+        407,
+        413,
+        173,
+        303,
+        353,
+        500,
+        400,
+        145,
+        485
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carton-house-golf-club/montgomerie-course"
+        },
+        {
+          "courseRating": 77.1,
+          "slopeRating": 131,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carton-house-golf-club/montgomerie-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        349,
+        324,
+        151,
+        480,
+        372,
+        295,
+        138,
+        439,
+        298,
+        360,
+        379,
+        156,
+        262,
+        315,
+        444,
+        348,
+        122,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 119,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carton-house-golf-club/montgomerie-course"
+        },
+        {
+          "courseRating": 73.2,
+          "slopeRating": 123,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carton-house-golf-club/montgomerie-course"
+        }
+      ]
+    }
+  ]
+}

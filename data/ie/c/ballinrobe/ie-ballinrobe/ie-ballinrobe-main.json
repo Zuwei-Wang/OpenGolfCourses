@@ -1,0 +1,198 @@
+{
+  "id": "ie-ballinrobe-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    9,
+    11,
+    7,
+    5,
+    13,
+    3,
+    17,
+    2,
+    8,
+    10,
+    12,
+    16,
+    6,
+    14,
+    4,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        378,
+        448,
+        197,
+        523,
+        394,
+        544,
+        179,
+        548,
+        330,
+        399,
+        406,
+        386,
+        177,
+        541,
+        388,
+        175,
+        437,
+        498
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://vpar.com/courses/ballinrobe-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        431,
+        191,
+        506,
+        383,
+        534,
+        164,
+        538,
+        326,
+        388,
+        378,
+        376,
+        170,
+        505,
+        371,
+        164,
+        410,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 122,
+          "group": "men",
+          "source": "https://vpar.com/courses/ballinrobe-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        355,
+        420,
+        166,
+        481,
+        367,
+        519,
+        148,
+        488,
+        323,
+        377,
+        362,
+        365,
+        155,
+        488,
+        361,
+        139,
+        388,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://vpar.com/courses/ballinrobe-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        350,
+        355,
+        152,
+        410,
+        317,
+        463,
+        129,
+        445,
+        281,
+        373,
+        313,
+        325,
+        124,
+        448,
+        350,
+        128,
+        315,
+        367
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 131,
+          "group": "women",
+          "source": "https://vpar.com/courses/ballinrobe-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "ie-craddockstown-standard",
+  "name": "Standard",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    15,
+    1,
+    3,
+    13,
+    7,
+    5,
+    11,
+    4,
+    18,
+    12,
+    8,
+    2,
+    14,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        519,
+        148,
+        348,
+        446,
+        397,
+        194,
+        419,
+        519,
+        429,
+        373,
+        194,
+        347,
+        355,
+        511,
+        205,
+        358,
+        393,
+        557
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://www.craddockstown.com/course-details"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        495,
+        137,
+        339,
+        401,
+        386,
+        180,
+        401,
+        492,
+        390,
+        354,
+        161,
+        338,
+        332,
+        497,
+        178,
+        331,
+        383,
+        514
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://www.craddockstown.com/course-details"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        470,
+        125,
+        329,
+        399,
+        344,
+        165,
+        406,
+        484,
+        382,
+        317,
+        151,
+        325,
+        315,
+        477,
+        161,
+        322,
+        365,
+        506
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://www.craddockstown.com/course-details"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        431,
+        90,
+        318,
+        385,
+        292,
+        109,
+        362,
+        442,
+        374,
+        278,
+        124,
+        255,
+        301,
+        439,
+        121,
+        299,
+        332,
+        499
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://www.craddockstown.com/course-details"
+        }
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5
+      ],
+      "strokeIndex": [
+        6,
+        18,
+        10,
+        14,
+        12,
+        16,
+        8,
+        2,
+        4,
+        7,
+        15,
+        13,
+        3,
+        5,
+        17,
+        11,
+        9,
+        1
+      ]
+    }
+  ]
+}

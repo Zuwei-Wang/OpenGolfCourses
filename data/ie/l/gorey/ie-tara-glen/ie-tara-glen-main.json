@@ -1,0 +1,132 @@
+{
+  "id": "ie-tara-glen-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    16,
+    10,
+    2,
+    12,
+    18,
+    6,
+    14,
+    1,
+    5,
+    17,
+    13,
+    3,
+    11,
+    15,
+    7,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        502,
+        341,
+        309,
+        384,
+        557,
+        347,
+        131,
+        391,
+        178,
+        407,
+        359,
+        305,
+        367,
+        562,
+        344,
+        138,
+        376,
+        208
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/tara-glen-golf-and-country-club/tara-glen-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        437,
+        336,
+        303,
+        326,
+        440,
+        341,
+        123,
+        342,
+        145,
+        463,
+        294,
+        276,
+        359,
+        436,
+        297,
+        133,
+        366,
+        149
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 128,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/tara-glen-golf-and-country-club/tara-glen-golf-and-country-club"
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "ie-the-island-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    16,
+    14,
+    6,
+    18,
+    12,
+    10,
+    2,
+    9,
+    13,
+    3,
+    7,
+    15,
+    17,
+    11,
+    5,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        435,
+        398,
+        505,
+        156,
+        428,
+        367,
+        336,
+        425,
+        409,
+        524,
+        421,
+        439,
+        208,
+        364,
+        553,
+        189,
+        421,
+        463
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-island-golf-club/the-island-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        422,
+        369,
+        495,
+        137,
+        375,
+        342,
+        329,
+        402,
+        400,
+        505,
+        396,
+        420,
+        215,
+        344,
+        518,
+        173,
+        388,
+        460
+      ],
+      "ratings": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        405,
+        339,
+        405,
+        126,
+        365,
+        334,
+        328,
+        394,
+        360,
+        492,
+        317,
+        361,
+        208,
+        328,
+        492,
+        142,
+        350,
+        405
+      ],
+      "ratings": []
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "ie-waterville-standard",
+  "name": "Waterville Golf Links Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    3,
+    17,
+    13,
+    15,
+    7,
+    9,
+    5,
+    2,
+    12,
+    14,
+    18,
+    4,
+    6,
+    10,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        445,
+        464,
+        425,
+        199,
+        586,
+        194,
+        424,
+        436,
+        445,
+        475,
+        498,
+        200,
+        504,
+        456,
+        428,
+        386,
+        194,
+        588
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.1,
+          "slopeRating": 131,
+          "source": "https://watervillegolflinks.ie/wp-content/uploads/2026/06/Waterville-Golf-Links-Scorecard.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        408,
+        430,
+        410,
+        185,
+        535,
+        174,
+        404,
+        414,
+        415,
+        450,
+        476,
+        170,
+        484,
+        416,
+        402,
+        352,
+        170,
+        556
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 127,
+          "source": "https://watervillegolflinks.ie/wp-content/uploads/2026/06/Waterville-Golf-Links-Scorecard.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        392,
+        405,
+        391,
+        172,
+        502,
+        166,
+        382,
+        402,
+        395,
+        435,
+        461,
+        160,
+        474,
+        396,
+        380,
+        345,
+        164,
+        534
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 123,
+          "source": "https://watervillegolflinks.ie/wp-content/uploads/2026/06/Waterville-Golf-Links-Scorecard.pdf"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        376,
+        389,
+        372,
+        154,
+        480,
+        150,
+        350,
+        395,
+        375,
+        415,
+        446,
+        144,
+        439,
+        385,
+        365,
+        338,
+        153,
+        526
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 120,
+          "source": "https://watervillegolflinks.ie/wp-content/uploads/2026/06/Waterville-Golf-Links-Scorecard.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        372,
+        322,
+        136,
+        445,
+        148,
+        330,
+        312,
+        329,
+        323,
+        368,
+        104,
+        388,
+        328,
+        316,
+        320,
+        120,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 125,
+          "source": "https://watervillegolflinks.ie/wp-content/uploads/2026/06/Waterville-Golf-Links-Scorecard.pdf"
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        5
+      ],
+      "strokeIndex": [
+        13,
+        17,
+        3,
+        15,
+        5,
+        11,
+        9,
+        7,
+        1,
+        6,
+        12,
+        16,
+        10,
+        4,
+        8,
+        2,
+        18,
+        14
+      ]
+    }
+  ]
+}

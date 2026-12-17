@@ -1,0 +1,190 @@
+{
+  "id": "ie-seapoint-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    11,
+    3,
+    1,
+    17,
+    5,
+    13,
+    9,
+    18,
+    10,
+    4,
+    2,
+    6,
+    14,
+    12,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        387,
+        159,
+        372,
+        440,
+        421,
+        517,
+        437,
+        552,
+        203,
+        536,
+        402,
+        458,
+        451,
+        431,
+        168,
+        374,
+        187,
+        546
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.5,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/seapoint-golf-club/seapoint-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        151,
+        364,
+        424,
+        386,
+        504,
+        420,
+        540,
+        186,
+        510,
+        376,
+        429,
+        405,
+        413,
+        151,
+        374,
+        171,
+        536
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/seapoint-golf-club/seapoint-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        341,
+        130,
+        357,
+        375,
+        370,
+        478,
+        396,
+        504,
+        186,
+        490,
+        359,
+        385,
+        375,
+        385,
+        145,
+        374,
+        149,
+        516
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/seapoint-golf-club/seapoint-golf-club"
+        },
+        {
+          "courseRating": 77.6,
+          "slopeRating": 136,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/seapoint-golf-club/seapoint-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        109,
+        357,
+        303,
+        292,
+        459,
+        334,
+        448,
+        136,
+        425,
+        306,
+        341,
+        330,
+        363,
+        127,
+        329,
+        149,
+        478
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/seapoint-golf-club/seapoint-golf-club"
+        },
+        {
+          "courseRating": 73.2,
+          "slopeRating": 128,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/seapoint-golf-club/seapoint-golf-club"
+        }
+      ]
+    }
+  ]
+}

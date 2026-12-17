@@ -1,0 +1,190 @@
+{
+  "id": "ie-lee-valley-standard",
+  "name": "Lee Valley Golf & Country Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    13,
+    9,
+    1,
+    17,
+    3,
+    11,
+    7,
+    18,
+    10,
+    14,
+    8,
+    6,
+    12,
+    16,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        359,
+        337,
+        203,
+        543,
+        476,
+        167,
+        458,
+        528,
+        322,
+        343,
+        543,
+        197,
+        386,
+        403,
+        536,
+        152,
+        397,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lee-valley-golf-and-country-club/lee-valley-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        343,
+        327,
+        171,
+        507,
+        460,
+        147,
+        436,
+        515,
+        310,
+        323,
+        520,
+        168,
+        366,
+        388,
+        528,
+        145,
+        390,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lee-valley-golf-and-country-club/lee-valley-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        335,
+        312,
+        153,
+        482,
+        454,
+        129,
+        404,
+        484,
+        294,
+        307,
+        507,
+        147,
+        336,
+        377,
+        506,
+        135,
+        362,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lee-valley-golf-and-country-club/lee-valley-golf-and-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lee-valley-golf-and-country-club/lee-valley-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        246,
+        144,
+        480,
+        409,
+        125,
+        363,
+        428,
+        255,
+        291,
+        429,
+        126,
+        328,
+        307,
+        469,
+        139,
+        313,
+        318
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lee-valley-golf-and-country-club/lee-valley-golf-and-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lee-valley-golf-and-country-club/lee-valley-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "ie-blarney-standard",
+  "name": "Blarney Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    10,
+    18,
+    14,
+    12,
+    6,
+    16,
+    2,
+    4,
+    15,
+    5,
+    9,
+    1,
+    17,
+    13,
+    7,
+    11,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        379,
+        169,
+        292,
+        301,
+        332,
+        400,
+        174,
+        393,
+        452,
+        168,
+        361,
+        396,
+        601,
+        509,
+        198,
+        413,
+        388,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/blarney-golf-club/blarney-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        162,
+        292,
+        301,
+        332,
+        397,
+        169,
+        354,
+        434,
+        162,
+        352,
+        386,
+        598,
+        504,
+        186,
+        404,
+        384,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/blarney-golf-club/blarney-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        344,
+        150,
+        263,
+        295,
+        312,
+        355,
+        151,
+        351,
+        434,
+        156,
+        338,
+        372,
+        507,
+        471,
+        143,
+        399,
+        379,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/blarney-golf-club/blarney-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        344,
+        145,
+        233,
+        250,
+        283,
+        303,
+        151,
+        287,
+        412,
+        100,
+        325,
+        302,
+        421,
+        465,
+        133,
+        336,
+        320,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/blarney-golf-club/blarney-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "ie-wicklow-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    18,
+    12,
+    16,
+    4,
+    10,
+    6,
+    14,
+    1,
+    17,
+    9,
+    3,
+    7,
+    5,
+    13,
+    11,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        522,
+        401,
+        269,
+        302,
+        301,
+        406,
+        137,
+        396,
+        144,
+        363,
+        170,
+        397,
+        348,
+        545,
+        347,
+        482,
+        161,
+        348
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wicklow-golf-club/wicklow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        515,
+        392,
+        258,
+        297,
+        296,
+        365,
+        119,
+        364,
+        143,
+        354,
+        164,
+        383,
+        341,
+        540,
+        318,
+        467,
+        143,
+        337
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wicklow-golf-club/wicklow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        446,
+        317,
+        218,
+        294,
+        271,
+        302,
+        102,
+        287,
+        131,
+        342,
+        136,
+        320,
+        316,
+        418,
+        261,
+        424,
+        104,
+        307
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/wicklow-golf-club/wicklow-golf-club"
+        }
+      ]
+    }
+  ]
+}

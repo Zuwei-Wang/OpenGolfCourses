@@ -1,0 +1,185 @@
+{
+  "id": "ie-waterford-standard",
+  "name": "Waterford Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    17,
+    1,
+    9,
+    3,
+    15,
+    5,
+    13,
+    14,
+    10,
+    6,
+    12,
+    2,
+    8,
+    18,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        413,
+        359,
+        130,
+        418,
+        401,
+        395,
+        186,
+        511,
+        178,
+        289,
+        483,
+        490,
+        186,
+        436,
+        479,
+        133,
+        271,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "source": "https://www.waterfordgolfclub.com/course-details-and-fly-over"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        405,
+        348,
+        125,
+        410,
+        395,
+        379,
+        170,
+        486,
+        160,
+        269,
+        476,
+        484,
+        183,
+        430,
+        474,
+        127,
+        268,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "source": "https://www.waterfordgolfclub.com/course-details-and-fly-over"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        416,
+        330,
+        121,
+        401,
+        393,
+        326,
+        151,
+        479,
+        136,
+        241,
+        425,
+        432,
+        175,
+        358,
+        432,
+        124,
+        271,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 125,
+          "source": "https://www.waterfordgolfclub.com/course-details-and-fly-over"
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        5,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4
+      ],
+      "strokeIndex": [
+        9,
+        5,
+        17,
+        7,
+        11,
+        3,
+        13,
+        1,
+        15,
+        18,
+        10,
+        2,
+        12,
+        6,
+        8,
+        16,
+        14,
+        4
+      ]
+    }
+  ]
+}

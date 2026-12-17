@@ -1,0 +1,131 @@
+{
+  "id": "ie-kilkenny-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    10,
+    5,
+    14,
+    17,
+    13,
+    8,
+    6,
+    12,
+    7,
+    1,
+    16,
+    4,
+    18,
+    9,
+    3,
+    11,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        410,
+        332,
+        427,
+        358,
+        301,
+        159,
+        398,
+        401,
+        484,
+        210,
+        436,
+        503,
+        424,
+        501,
+        198,
+        388,
+        177,
+        353
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://golfsherpa.co.uk/courses/ireland/kilkenny-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

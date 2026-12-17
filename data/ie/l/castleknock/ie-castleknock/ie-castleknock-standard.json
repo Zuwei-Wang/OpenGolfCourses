@@ -1,0 +1,184 @@
+{
+  "id": "ie-castleknock-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    8,
+    2,
+    18,
+    14,
+    10,
+    6,
+    12,
+    11,
+    15,
+    5,
+    13,
+    1,
+    17,
+    7,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        312,
+        591,
+        219,
+        442,
+        307,
+        479,
+        208,
+        596,
+        173,
+        521,
+        158,
+        382,
+        331,
+        467,
+        350,
+        506,
+        464,
+        197
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castleknock-golf-club/castleknock-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        297,
+        575,
+        197,
+        422,
+        297,
+        469,
+        198,
+        569,
+        151,
+        488,
+        151,
+        358,
+        322,
+        456,
+        328,
+        482,
+        437,
+        182
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castleknock-golf-club/castleknock-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        287,
+        553,
+        173,
+        402,
+        287,
+        444,
+        169,
+        540,
+        135,
+        478,
+        139,
+        348,
+        299,
+        414,
+        302,
+        456,
+        408,
+        140
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castleknock-golf-club/castleknock-golf-club"
+        },
+        {
+          "courseRating": 74.7,
+          "slopeRating": 132,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castleknock-golf-club/castleknock-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        276,
+        521,
+        151,
+        381,
+        272,
+        400,
+        96,
+        489,
+        121,
+        457,
+        111,
+        317,
+        275,
+        390,
+        276,
+        426,
+        362,
+        117
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castleknock-golf-club/castleknock-golf-club"
+        }
+      ]
+    }
+  ]
+}

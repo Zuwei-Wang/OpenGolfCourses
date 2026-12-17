@@ -1,0 +1,78 @@
+{
+  "id": "ie-berehaven-standard",
+  "name": "Berehaven Golf Club",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    9,
+    3,
+    17,
+    11,
+    1,
+    7,
+    13,
+    12,
+    2,
+    6,
+    18,
+    14,
+    16,
+    4,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "yellow-white",
+      "name": "Yellow/White",
+      "yards": [
+        341,
+        486,
+        386,
+        423,
+        320,
+        160,
+        422,
+        163,
+        182,
+        297,
+        396,
+        386,
+        451,
+        320,
+        160,
+        361,
+        148,
+        171
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 125,
+          "source": "https://golfsherpa.co.uk/courses/ireland/berehaven-golf-club-and-amenity-park"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "ie-clonmel-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    18,
+    12,
+    2,
+    6,
+    16,
+    8,
+    14,
+    7,
+    13,
+    17,
+    1,
+    3,
+    9,
+    11,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        420,
+        145,
+        511,
+        423,
+        404,
+        312,
+        208,
+        444,
+        172,
+        383,
+        486,
+        417,
+        185,
+        405,
+        418,
+        171,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 120,
+          "source": "https://vpar.com/courses/clonmel-golf-club",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        363,
+        384,
+        131,
+        478,
+        396,
+        383,
+        300,
+        195,
+        431,
+        162,
+        371,
+        468,
+        405,
+        178,
+        377,
+        406,
+        161,
+        465
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 120,
+          "source": "https://vpar.com/courses/clonmel-golf-club",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        410,
+        118,
+        399,
+        361,
+        402,
+        295,
+        161,
+        406,
+        150,
+        364,
+        384,
+        400,
+        149,
+        260,
+        383,
+        138,
+        416
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "source": "https://vpar.com/courses/clonmel-golf-club",
+          "group": "women"
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        4,
+        5,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        5,
+        3,
+        4,
+        4,
+        3,
+        5
+      ],
+      "strokeIndex": [
+        11,
+        7,
+        17,
+        9,
+        3,
+        15,
+        5,
+        13,
+        1,
+        8,
+        2,
+        16,
+        10,
+        6,
+        18,
+        4,
+        14,
+        12
+      ]
+    }
+  ]
+}

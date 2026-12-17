@@ -1,0 +1,190 @@
+{
+  "id": "ie-highfield-standard",
+  "name": "Standard",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    10,
+    16,
+    14,
+    6,
+    4,
+    2,
+    18,
+    12,
+    7,
+    1,
+    5,
+    13,
+    17,
+    3,
+    15,
+    9,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        210,
+        337,
+        285,
+        349,
+        493,
+        343,
+        513,
+        141,
+        324,
+        226,
+        415,
+        523,
+        149,
+        286,
+        513,
+        134,
+        377,
+        186
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/highfield-golf-club/highfield-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        202,
+        323,
+        278,
+        330,
+        473,
+        337,
+        493,
+        129,
+        302,
+        214,
+        401,
+        519,
+        140,
+        273,
+        507,
+        132,
+        369,
+        163
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.4,
+          "slopeRating": 116,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/highfield-golf-club/highfield-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        197,
+        316,
+        260,
+        298,
+        434,
+        313,
+        435,
+        120,
+        277,
+        170,
+        389,
+        493,
+        135,
+        261,
+        430,
+        120,
+        345,
+        158
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.2,
+          "slopeRating": 112,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/highfield-golf-club/highfield-golf-club"
+        },
+        {
+          "courseRating": 70.2,
+          "slopeRating": 117,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/highfield-golf-club/highfield-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        199,
+        273,
+        265,
+        235,
+        443,
+        302,
+        393,
+        112,
+        239,
+        128,
+        371,
+        428,
+        128,
+        259,
+        436,
+        97,
+        288,
+        116
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.0,
+          "slopeRating": 102,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/highfield-golf-club/highfield-golf-club"
+        },
+        {
+          "courseRating": 68.0,
+          "slopeRating": 114,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/highfield-golf-club/highfield-golf-club"
+        }
+      ]
+    }
+  ]
+}

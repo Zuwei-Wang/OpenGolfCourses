@@ -1,0 +1,145 @@
+{
+  "id": "ie-celbridge-elm-hall-18-tee",
+  "name": "18-Tee Course (9 greens)",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    3,
+    11,
+    1,
+    5,
+    7,
+    17,
+    15,
+    14,
+    2,
+    4,
+    12,
+    10,
+    6,
+    8,
+    18,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        161,
+        475,
+        407,
+        352,
+        419,
+        380,
+        361,
+        136,
+        315,
+        161,
+        424,
+        407,
+        352,
+        462,
+        380,
+        361,
+        136,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/celbridge-golf-club/celbridge-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        145,
+        459,
+        385,
+        331,
+        405,
+        364,
+        345,
+        120,
+        299,
+        145,
+        408,
+        385,
+        331,
+        448,
+        364,
+        345,
+        120,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/celbridge-golf-club/celbridge-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        133,
+        395,
+        357,
+        309,
+        381,
+        352,
+        333,
+        104,
+        286,
+        133,
+        395,
+        357,
+        309,
+        381,
+        352,
+        333,
+        104,
+        287
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/celbridge-golf-club/celbridge-golf-club"
+        }
+      ]
+    }
+  ]
+}

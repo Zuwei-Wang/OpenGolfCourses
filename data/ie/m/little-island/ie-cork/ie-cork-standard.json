@@ -1,0 +1,198 @@
+{
+  "id": "ie-cork-standard",
+  "name": "Cork Golf Club",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    17,
+    1,
+    5,
+    13,
+    7,
+    3,
+    11,
+    2,
+    18,
+    12,
+    14,
+    10,
+    6,
+    16,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        373,
+        507,
+        312,
+        449,
+        578,
+        330,
+        215,
+        433,
+        197,
+        422,
+        498,
+        328,
+        171,
+        434,
+        412,
+        338,
+        396,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/cork-golf-club/cork-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        368,
+        484,
+        289,
+        440,
+        552,
+        312,
+        175,
+        428,
+        174,
+        404,
+        489,
+        322,
+        163,
+        416,
+        406,
+        322,
+        384,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/cork-golf-club/cork-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        362,
+        466,
+        277,
+        420,
+        510,
+        284,
+        170,
+        410,
+        159,
+        383,
+        485,
+        312,
+        151,
+        407,
+        388,
+        300,
+        359,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/cork-golf-club/cork-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        357,
+        442,
+        264,
+        349,
+        518,
+        241,
+        164,
+        372,
+        149,
+        345,
+        469,
+        298,
+        114,
+        324,
+        392,
+        265,
+        305,
+        304
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/cork-golf-club/cork-golf-club"
+        }
+      ],
+      "pars": [
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

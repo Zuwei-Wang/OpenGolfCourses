@@ -1,0 +1,145 @@
+{
+  "id": "ie-ballybofey-and-stranorlar-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    14,
+    16,
+    4,
+    10,
+    8,
+    18,
+    2,
+    5,
+    7,
+    15,
+    11,
+    13,
+    3,
+    1,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        429,
+        165,
+        304,
+        350,
+        369,
+        202,
+        492,
+        153,
+        423,
+        420,
+        393,
+        309,
+        347,
+        172,
+        378,
+        460,
+        150,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 105,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/ballybofey-and-stranorlar-golf-club/ballybofey-and-stranorlar-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        423,
+        154,
+        297,
+        350,
+        358,
+        191,
+        476,
+        142,
+        407,
+        411,
+        382,
+        299,
+        328,
+        164,
+        370,
+        449,
+        142,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 104,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/ballybofey-and-stranorlar-golf-club/ballybofey-and-stranorlar-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        419,
+        124,
+        290,
+        350,
+        352,
+        144,
+        418,
+        140,
+        294,
+        412,
+        390,
+        284,
+        318,
+        155,
+        335,
+        350,
+        138,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/ballybofey-and-stranorlar-golf-club/ballybofey-and-stranorlar-golf-club"
+        }
+      ]
+    }
+  ]
+}

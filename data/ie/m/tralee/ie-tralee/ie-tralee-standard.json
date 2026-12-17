@@ -1,0 +1,195 @@
+{
+  "id": "ie-tralee-standard",
+  "name": "Tralee Golf Club Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    2,
+    12,
+    6,
+    8,
+    10,
+    16,
+    4,
+    18,
+    7,
+    5,
+    1,
+    15,
+    13,
+    11,
+    9,
+    3,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        417,
+        583,
+        194,
+        422,
+        425,
+        422,
+        150,
+        387,
+        529,
+        458,
+        600,
+        456,
+        157,
+        393,
+        300,
+        197,
+        360,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.1,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/tralee-golf-club/tralee-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        394,
+        559,
+        155,
+        403,
+        417,
+        410,
+        139,
+        375,
+        516,
+        425,
+        559,
+        435,
+        146,
+        389,
+        290,
+        182,
+        332,
+        481
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/tralee-golf-club/tralee-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        374,
+        536,
+        134,
+        378,
+        396,
+        392,
+        121,
+        358,
+        469,
+        389,
+        530,
+        401,
+        131,
+        378,
+        264,
+        138,
+        314,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/tralee-golf-club/tralee-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        354,
+        476,
+        120,
+        313,
+        344,
+        343,
+        103,
+        312,
+        446,
+        351,
+        460,
+        377,
+        103,
+        293,
+        232,
+        119,
+        254,
+        411
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/tralee-golf-club/tralee-golf-club",
+          "group": "women"
+        }
+      ],
+      "strokeIndex": [
+        6,
+        2,
+        16,
+        14,
+        12,
+        4,
+        18,
+        8,
+        10,
+        3,
+        7,
+        1,
+        17,
+        15,
+        9,
+        13,
+        5,
+        11
+      ]
+    }
+  ]
+}

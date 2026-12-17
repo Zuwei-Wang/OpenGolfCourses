@@ -1,0 +1,171 @@
+{
+  "id": "ie-macroom-standard",
+  "name": "Macroom Golf Club",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    3,
+    17,
+    13,
+    5,
+    1,
+    9,
+    7,
+    14,
+    12,
+    8,
+    6,
+    4,
+    16,
+    18,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        483,
+        130,
+        411,
+        328,
+        334,
+        202,
+        468,
+        393,
+        403,
+        485,
+        149,
+        322,
+        180,
+        344,
+        273,
+        304,
+        503,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 128,
+          "source": "https://vpar.com/courses/macroom-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        472,
+        129,
+        402,
+        321,
+        328,
+        193,
+        422,
+        391,
+        390,
+        480,
+        139,
+        311,
+        170,
+        328,
+        261,
+        298,
+        492,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 126,
+          "source": "https://vpar.com/courses/macroom-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 136,
+          "source": "https://vpar.com/courses/macroom-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        411,
+        112,
+        330,
+        321,
+        275,
+        153,
+        409,
+        284,
+        331,
+        366,
+        139,
+        275,
+        152,
+        256,
+        259,
+        290,
+        401,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "source": "https://vpar.com/courses/macroom-golf-club"
+        }
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4
+      ]
+    }
+  ]
+}

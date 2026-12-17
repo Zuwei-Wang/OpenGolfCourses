@@ -1,0 +1,112 @@
+{
+  "id": "ie-ballinamore-composite-18",
+  "name": "Composite 18",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    3,
+    9,
+    13,
+    17,
+    15,
+    1,
+    11,
+    8,
+    6,
+    4,
+    10,
+    14,
+    18,
+    16,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        346,
+        194,
+        396,
+        361,
+        348,
+        474,
+        154,
+        401,
+        364,
+        346,
+        194,
+        396,
+        361,
+        348,
+        474,
+        154,
+        401,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://vpar.com/courses/ballinamore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        131,
+        318,
+        330,
+        301,
+        397,
+        129,
+        322,
+        314,
+        307,
+        131,
+        318,
+        330,
+        301,
+        397,
+        129,
+        322,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 122,
+          "group": "women",
+          "source": "https://vpar.com/courses/ballinamore-golf-club"
+        }
+      ]
+    }
+  ]
+}

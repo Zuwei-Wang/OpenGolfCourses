@@ -1,0 +1,178 @@
+{
+  "id": "ie-baltinglass-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    13,
+    6,
+    16,
+    17,
+    8,
+    3,
+    5,
+    12,
+    7,
+    14,
+    18,
+    4,
+    11,
+    1,
+    9,
+    10,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        152,
+        454,
+        295,
+        147,
+        344,
+        403,
+        538,
+        318,
+        456,
+        347,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://vpar.com/courses/baltinglass-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://vpar.com/courses/baltinglass-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 116,
+          "group": "men",
+          "source": "https://vpar.com/courses/baltinglass-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 122,
+          "group": "women",
+          "source": "https://vpar.com/courses/baltinglass-golf-club"
+        }
+      ]
+    }
+  ]
+}

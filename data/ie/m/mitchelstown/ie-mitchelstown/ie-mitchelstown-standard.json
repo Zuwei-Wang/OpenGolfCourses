@@ -1,0 +1,79 @@
+{
+  "id": "ie-mitchelstown-standard",
+  "name": "Mitchelstown Golf Club",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    1,
+    7,
+    15,
+    3,
+    9,
+    13,
+    4,
+    12,
+    2,
+    8,
+    18,
+    6,
+    16,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        493,
+        381,
+        150,
+        390,
+        411,
+        527,
+        399,
+        536,
+        166,
+        530,
+        178,
+        393,
+        386,
+        156,
+        311,
+        355,
+        191,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 129,
+          "source": "https://membership.golfpass.com/courses/-356-mitchelstown-golf-club-details"
+        }
+      ]
+    }
+  ]
+}

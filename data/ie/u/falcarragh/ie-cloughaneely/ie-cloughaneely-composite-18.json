@@ -1,0 +1,112 @@
+{
+  "id": "ie-cloughaneely-composite-18",
+  "name": "Composite 18",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    13,
+    9,
+    11,
+    5,
+    17,
+    7,
+    3,
+    2,
+    16,
+    14,
+    10,
+    12,
+    6,
+    18,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        446,
+        213,
+        366,
+        378,
+        417,
+        396,
+        161,
+        548,
+        406,
+        446,
+        213,
+        366,
+        378,
+        417,
+        396,
+        161,
+        548,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://vpar.com/courses/cloughaneely-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        437,
+        142,
+        330,
+        331,
+        375,
+        350,
+        116,
+        459,
+        341,
+        437,
+        142,
+        330,
+        331,
+        375,
+        350,
+        116,
+        459,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://vpar.com/courses/cloughaneely-golf-club"
+        }
+      ]
+    }
+  ]
+}

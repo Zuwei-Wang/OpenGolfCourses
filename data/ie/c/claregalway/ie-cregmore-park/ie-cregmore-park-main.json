@@ -1,0 +1,198 @@
+{
+  "id": "ie-cregmore-park-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    16,
+    12,
+    6,
+    10,
+    18,
+    8,
+    2,
+    4,
+    15,
+    11,
+    17,
+    7,
+    1,
+    9,
+    5,
+    13,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        531,
+        190,
+        557,
+        424,
+        414,
+        169,
+        426,
+        454,
+        427,
+        535,
+        387,
+        183,
+        381,
+        434,
+        413,
+        178,
+        529,
+        455
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 116,
+          "group": "men",
+          "source": "https://vpar.com/courses/cregmore-park-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        498,
+        167,
+        517,
+        391,
+        398,
+        145,
+        401,
+        416,
+        383,
+        483,
+        371,
+        163,
+        349,
+        409,
+        393,
+        151,
+        514,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 114,
+          "group": "men",
+          "source": "https://vpar.com/courses/cregmore-park-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        485,
+        161,
+        504,
+        378,
+        394,
+        140,
+        386,
+        401,
+        372,
+        472,
+        364,
+        149,
+        323,
+        401,
+        380,
+        138,
+        503,
+        410
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 111,
+          "group": "men",
+          "source": "https://vpar.com/courses/cregmore-park-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        413,
+        145,
+        441,
+        317,
+        364,
+        115,
+        346,
+        352,
+        350,
+        405,
+        338,
+        140,
+        281,
+        375,
+        361,
+        120,
+        417,
+        355
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://vpar.com/courses/cregmore-park-golf-club"
+        }
+      ],
+      "strokeIndex": [
+        15,
+        13,
+        11,
+        9,
+        3,
+        17,
+        5,
+        1,
+        7,
+        16,
+        8,
+        18,
+        14,
+        4,
+        6,
+        10,
+        12,
+        2
+      ]
+    }
+  ]
+}

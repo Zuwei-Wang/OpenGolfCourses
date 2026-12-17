@@ -1,0 +1,145 @@
+{
+  "id": "ie-waterford-castle-standard",
+  "name": "Waterford Castle Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    16,
+    2,
+    8,
+    18,
+    12,
+    10,
+    14,
+    4,
+    13,
+    11,
+    1,
+    17,
+    7,
+    15,
+    5,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        421,
+        192,
+        407,
+        389,
+        521,
+        369,
+        211,
+        494,
+        417,
+        175,
+        378,
+        454,
+        506,
+        375,
+        512,
+        205,
+        402,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/waterford-castle-golf-club/waterford-castle-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        395,
+        168,
+        378,
+        370,
+        472,
+        350,
+        192,
+        484,
+        394,
+        166,
+        348,
+        434,
+        467,
+        335,
+        497,
+        189,
+        376,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/waterford-castle-golf-club/waterford-castle-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        374,
+        149,
+        323,
+        334,
+        453,
+        328,
+        126,
+        453,
+        357,
+        119,
+        287,
+        367,
+        423,
+        308,
+        396,
+        170,
+        287,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/waterford-castle-golf-club/waterford-castle-golf-club"
+        }
+      ]
+    }
+  ]
+}

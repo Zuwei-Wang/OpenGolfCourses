@@ -1,0 +1,171 @@
+{
+  "id": "ie-woodenbridge-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    11,
+    9,
+    5,
+    1,
+    15,
+    17,
+    13,
+    2,
+    4,
+    16,
+    8,
+    18,
+    12,
+    14,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        355,
+        411,
+        372,
+        187,
+        407,
+        436,
+        321,
+        125,
+        501,
+        452,
+        191,
+        337,
+        382,
+        294,
+        500,
+        350,
+        167,
+        553
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/woodenbridge-golf-club/woodenbridge-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        335,
+        397,
+        340,
+        179,
+        382,
+        424,
+        311,
+        117,
+        484,
+        432,
+        191,
+        324,
+        358,
+        285,
+        478,
+        336,
+        150,
+        537
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/woodenbridge-golf-club/woodenbridge-golf-club"
+        },
+        {
+          "courseRating": 75.7,
+          "slopeRating": 135,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/woodenbridge-golf-club/woodenbridge-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        380,
+        319,
+        163,
+        352,
+        416,
+        285,
+        107,
+        463,
+        376,
+        156,
+        275,
+        313,
+        256,
+        453,
+        298,
+        135,
+        455
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 127,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/woodenbridge-golf-club/woodenbridge-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "ie-gowran-park-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    8,
+    6,
+    2,
+    16,
+    12,
+    4,
+    14,
+    10,
+    17,
+    7,
+    1,
+    13,
+    11,
+    3,
+    9,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        482,
+        350,
+        383,
+        403,
+        160,
+        334,
+        356,
+        447,
+        147,
+        174,
+        368,
+        540,
+        150,
+        482,
+        360,
+        193,
+        377,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/gowran-park-golf-and-leisure/gowran-park-golf-and-leisure"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        462,
+        329,
+        357,
+        383,
+        152,
+        316,
+        336,
+        424,
+        140,
+        164,
+        354,
+        511,
+        143,
+        457,
+        337,
+        183,
+        356,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/gowran-park-golf-and-leisure/gowran-park-golf-and-leisure"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        436,
+        318,
+        335,
+        362,
+        143,
+        298,
+        313,
+        402,
+        132,
+        155,
+        338,
+        485,
+        135,
+        433,
+        300,
+        173,
+        334,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/gowran-park-golf-and-leisure/gowran-park-golf-and-leisure"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        386,
+        281,
+        303,
+        336,
+        111,
+        279,
+        282,
+        353,
+        130,
+        127,
+        294,
+        428,
+        116,
+        389,
+        267,
+        170,
+        300,
+        326
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/gowran-park-golf-and-leisure/gowran-park-golf-and-leisure"
+        }
+      ]
+    }
+  ]
+}

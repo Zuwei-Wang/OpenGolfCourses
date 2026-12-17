@@ -1,0 +1,151 @@
+{
+  "id": "ie-grange-castle-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    5,
+    3,
+    17,
+    9,
+    13,
+    11,
+    7,
+    8,
+    10,
+    14,
+    4,
+    12,
+    6,
+    2,
+    18,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        451,
+        478,
+        432,
+        422,
+        177,
+        386,
+        494,
+        184,
+        397,
+        381,
+        191,
+        524,
+        405,
+        376,
+        427,
+        409,
+        159,
+        478
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/grange-castle-golf-club/grange-castle-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        430,
+        457,
+        414,
+        390,
+        152,
+        364,
+        490,
+        162,
+        376,
+        335,
+        170,
+        511,
+        397,
+        370,
+        416,
+        395,
+        148,
+        446
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/grange-castle-golf-club/grange-castle-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        400,
+        360,
+        366,
+        352,
+        136,
+        294,
+        414,
+        139,
+        359,
+        309,
+        126,
+        417,
+        334,
+        330,
+        340,
+        326,
+        131,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 111,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/grange-castle-golf-club/grange-castle-golf-club"
+        },
+        {
+          "courseRating": 72.4,
+          "slopeRating": 120,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/grange-castle-golf-club/grange-castle-golf-club"
+        }
+      ]
+    }
+  ]
+}

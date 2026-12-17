@@ -1,0 +1,198 @@
+{
+  "id": "ie-gort-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    3,
+    11,
+    15,
+    17,
+    1,
+    9,
+    7,
+    10,
+    2,
+    14,
+    6,
+    16,
+    8,
+    18,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        378,
+        457,
+        407,
+        364,
+        169,
+        319,
+        456,
+        176,
+        564,
+        347,
+        415,
+        331,
+        183,
+        541,
+        341,
+        170,
+        516,
+        391
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://vpar.com/courses/gort-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        434,
+        404,
+        355,
+        137,
+        296,
+        445,
+        165,
+        522,
+        336,
+        393,
+        322,
+        174,
+        527,
+        331,
+        165,
+        481,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://vpar.com/courses/gort-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        359,
+        406,
+        399,
+        347,
+        121,
+        283,
+        437,
+        154,
+        506,
+        331,
+        375,
+        311,
+        164,
+        494,
+        322,
+        155,
+        466,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://vpar.com/courses/gort-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        271,
+        394,
+        296,
+        347,
+        94,
+        281,
+        439,
+        127,
+        411,
+        329,
+        375,
+        279,
+        127,
+        423,
+        317,
+        155,
+        416,
+        258
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 120,
+          "group": "women",
+          "source": "https://vpar.com/courses/gort-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4
+      ]
+    }
+  ]
+}
