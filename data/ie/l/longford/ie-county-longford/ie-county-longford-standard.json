@@ -1,0 +1,184 @@
+{
+  "id": "ie-county-longford-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    13,
+    15,
+    5,
+    1,
+    9,
+    17,
+    3,
+    4,
+    16,
+    2,
+    14,
+    6,
+    18,
+    10,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        413,
+        336,
+        343,
+        173,
+        394,
+        381,
+        519,
+        131,
+        433,
+        405,
+        457,
+        330,
+        514,
+        201,
+        373,
+        392,
+        177,
+        505
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/county-longford-golf-club/county-longford-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        332,
+        315,
+        153,
+        384,
+        362,
+        506,
+        131,
+        386,
+        401,
+        444,
+        306,
+        506,
+        185,
+        338,
+        347,
+        157,
+        498
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/county-longford-golf-club/county-longford-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        353,
+        290,
+        308,
+        143,
+        378,
+        360,
+        477,
+        131,
+        386,
+        359,
+        432,
+        295,
+        494,
+        177,
+        334,
+        346,
+        153,
+        458
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/county-longford-golf-club/county-longford-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        318,
+        287,
+        288,
+        138,
+        301,
+        280,
+        455,
+        131,
+        386,
+        343,
+        386,
+        249,
+        469,
+        172,
+        316,
+        330,
+        119,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.8,
+          "slopeRating": 115,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/county-longford-golf-club/county-longford-golf-club"
+        },
+        {
+          "courseRating": 71.6,
+          "slopeRating": 117,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/county-longford-golf-club/county-longford-golf-club"
+        }
+      ]
+    }
+  ]
+}

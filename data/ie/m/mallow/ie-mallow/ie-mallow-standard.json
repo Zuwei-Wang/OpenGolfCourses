@@ -1,0 +1,184 @@
+{
+  "id": "ie-mallow-standard",
+  "name": "Mallow Golf Club",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    15,
+    17,
+    3,
+    5,
+    1,
+    13,
+    7,
+    4,
+    12,
+    6,
+    2,
+    16,
+    8,
+    18,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        397,
+        187,
+        488,
+        114,
+        374,
+        538,
+        453,
+        480,
+        370,
+        440,
+        168,
+        553,
+        410,
+        307,
+        384,
+        122,
+        483,
+        191
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mallow-golf-club/mallow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        393,
+        178,
+        474,
+        112,
+        371,
+        482,
+        428,
+        472,
+        362,
+        413,
+        157,
+        536,
+        388,
+        293,
+        379,
+        115,
+        480,
+        187
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mallow-golf-club/mallow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        382,
+        171,
+        464,
+        109,
+        360,
+        457,
+        416,
+        447,
+        352,
+        404,
+        144,
+        528,
+        375,
+        287,
+        374,
+        103,
+        477,
+        179
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mallow-golf-club/mallow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        347,
+        148,
+        427,
+        109,
+        328,
+        337,
+        327,
+        434,
+        296,
+        404,
+        132,
+        444,
+        328,
+        279,
+        293,
+        101,
+        417,
+        151
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 112,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mallow-golf-club/mallow-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mallow-golf-club/mallow-golf-club"
+        }
+      ]
+    }
+  ]
+}

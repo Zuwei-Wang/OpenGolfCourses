@@ -1,0 +1,190 @@
+{
+  "id": "ie-glasson-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    16,
+    4,
+    18,
+    12,
+    2,
+    14,
+    6,
+    15,
+    11,
+    9,
+    7,
+    1,
+    17,
+    3,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        395,
+        548,
+        219,
+        404,
+        197,
+        561,
+        407,
+        428,
+        407,
+        510,
+        179,
+        417,
+        352,
+        453,
+        309,
+        400,
+        184,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/glasson-golf-club/glasson-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        378,
+        531,
+        191,
+        379,
+        177,
+        535,
+        383,
+        400,
+        375,
+        503,
+        172,
+        390,
+        341,
+        433,
+        293,
+        385,
+        172,
+        341
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 133,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/glasson-golf-club/glasson-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        358,
+        489,
+        179,
+        370,
+        156,
+        498,
+        354,
+        381,
+        335,
+        471,
+        159,
+        383,
+        329,
+        407,
+        272,
+        370,
+        124,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/glasson-golf-club/glasson-golf-club"
+        },
+        {
+          "courseRating": 75.4,
+          "slopeRating": 131,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/glasson-golf-club/glasson-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        326,
+        440,
+        154,
+        324,
+        139,
+        436,
+        314,
+        348,
+        290,
+        412,
+        132,
+        366,
+        293,
+        388,
+        259,
+        350,
+        112,
+        292
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 115,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/glasson-golf-club/glasson-golf-club"
+        },
+        {
+          "courseRating": 72.5,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/glasson-golf-club/glasson-golf-club"
+        }
+      ]
+    }
+  ]
+}

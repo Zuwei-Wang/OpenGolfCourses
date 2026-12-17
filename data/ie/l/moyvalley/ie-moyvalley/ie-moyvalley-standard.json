@@ -1,0 +1,184 @@
+{
+  "id": "ie-moyvalley-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    16,
+    4,
+    8,
+    18,
+    6,
+    2,
+    14,
+    12,
+    15,
+    7,
+    5,
+    9,
+    13,
+    17,
+    3,
+    11,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        385,
+        229,
+        442,
+        408,
+        170,
+        575,
+        474,
+        546,
+        428,
+        368,
+        434,
+        480,
+        621,
+        210,
+        323,
+        476,
+        199,
+        602
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.0,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/moyvalley-golf-resort/moyvalley-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        187,
+        398,
+        362,
+        153,
+        534,
+        444,
+        516,
+        364,
+        345,
+        405,
+        441,
+        535,
+        176,
+        301,
+        407,
+        168,
+        567
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/moyvalley-golf-resort/moyvalley-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        321,
+        183,
+        365,
+        354,
+        140,
+        504,
+        410,
+        484,
+        333,
+        324,
+        376,
+        414,
+        508,
+        160,
+        260,
+        385,
+        154,
+        505
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/moyvalley-golf-resort/moyvalley-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        289,
+        158,
+        348,
+        289,
+        127,
+        480,
+        401,
+        444,
+        313,
+        302,
+        350,
+        379,
+        457,
+        131,
+        237,
+        360,
+        127,
+        466
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 119,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/moyvalley-golf-resort/moyvalley-golf-resort"
+        },
+        {
+          "courseRating": 73.6,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/moyvalley-golf-resort/moyvalley-golf-resort"
+        }
+      ]
+    }
+  ]
+}

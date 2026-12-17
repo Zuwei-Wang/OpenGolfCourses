@@ -1,0 +1,79 @@
+{
+  "id": "ie-edmondstown-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    7,
+    1,
+    5,
+    13,
+    17,
+    11,
+    14,
+    10,
+    4,
+    16,
+    6,
+    18,
+    12,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        411,
+        389,
+        167,
+        540,
+        456,
+        418,
+        510,
+        187,
+        388,
+        339,
+        370,
+        522,
+        153,
+        392,
+        301,
+        366,
+        214,
+        451
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://www.egc.ie/files/632/Mens_Blue_Course.pdf"
+        }
+      ]
+    }
+  ]
+}

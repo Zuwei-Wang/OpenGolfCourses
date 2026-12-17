@@ -1,0 +1,204 @@
+{
+  "id": "ie-the-heath-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    4,
+    10,
+    14,
+    6,
+    8,
+    2,
+    18,
+    7,
+    17,
+    13,
+    1,
+    9,
+    3,
+    15,
+    11,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        515,
+        184,
+        399,
+        506,
+        332,
+        411,
+        411,
+        419,
+        188,
+        382,
+        179,
+        395,
+        436,
+        394,
+        414,
+        542,
+        194,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-heath-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        492,
+        175,
+        383,
+        501,
+        313,
+        393,
+        379,
+        384,
+        183,
+        373,
+        173,
+        373,
+        424,
+        385,
+        401,
+        527,
+        187,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 118,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-heath-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        483,
+        164,
+        371,
+        494,
+        313,
+        363,
+        373,
+        361,
+        162,
+        361,
+        144,
+        363,
+        417,
+        378,
+        376,
+        517,
+        159,
+        366
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 116,
+          "group": "men",
+          "source": "https://vpar.com/courses/the-heath-golf-club"
+        },
+        {
+          "courseRating": 75.3,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://vpar.com/courses/the-heath-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        424,
+        170,
+        314,
+        398,
+        311,
+        305,
+        311,
+        317,
+        147,
+        342,
+        130,
+        328,
+        408,
+        344,
+        348,
+        459,
+        142,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 117,
+          "group": "women",
+          "source": "https://vpar.com/courses/the-heath-golf-club"
+        }
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4
+      ]
+    }
+  ]
+}

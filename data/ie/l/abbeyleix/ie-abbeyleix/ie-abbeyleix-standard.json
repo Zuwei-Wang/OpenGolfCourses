@@ -1,0 +1,151 @@
+{
+  "id": "ie-abbeyleix-standard",
+  "name": "Standard",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    11,
+    3,
+    17,
+    7,
+    1,
+    13,
+    4,
+    6,
+    16,
+    10,
+    14,
+    18,
+    12,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        514,
+        494,
+        119,
+        296,
+        386,
+        149,
+        253,
+        403,
+        338,
+        389,
+        349,
+        275,
+        359,
+        139,
+        489,
+        560,
+        204,
+        418
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://clubv1clubdocuments.blob.core.windows.net/2335/19cbe863-2738-4691-8cbf-50e0bf503ee1"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://clubv1clubdocuments.blob.core.windows.net/2335/19cbe863-2738-4691-8cbf-50e0bf503ee1"
+        },
+        {
+          "courseRating": 75.5,
+          "slopeRating": 132,
+          "group": "women",
+          "source": "https://clubv1clubdocuments.blob.core.windows.net/2335/19cbe863-2738-4691-8cbf-50e0bf503ee1"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://clubv1clubdocuments.blob.core.windows.net/2335/19cbe863-2738-4691-8cbf-50e0bf503ee1"
+        }
+      ]
+    }
+  ]
+}

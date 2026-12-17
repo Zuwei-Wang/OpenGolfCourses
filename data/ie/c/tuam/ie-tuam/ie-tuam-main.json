@@ -1,0 +1,178 @@
+{
+  "id": "ie-tuam-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    12,
+    8,
+    14,
+    4,
+    18,
+    2,
+    16,
+    5,
+    13,
+    11,
+    1,
+    7,
+    9,
+    3,
+    15,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        398,
+        514,
+        517,
+        412,
+        190,
+        424,
+        147,
+        387,
+        365,
+        409,
+        203,
+        511,
+        411,
+        371,
+        165,
+        413,
+        340,
+        534
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://vpar.com/courses/tuam-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        390,
+        509,
+        493,
+        400,
+        184,
+        397,
+        141,
+        384,
+        336,
+        365,
+        198,
+        504,
+        393,
+        355,
+        157,
+        402,
+        334,
+        495
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://vpar.com/courses/tuam-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        481,
+        480,
+        363,
+        161,
+        382,
+        137,
+        374,
+        325,
+        354,
+        190,
+        428,
+        375,
+        348,
+        128,
+        390,
+        327,
+        489
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://vpar.com/courses/tuam-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        308,
+        422,
+        432,
+        330,
+        147,
+        312,
+        118,
+        319,
+        301,
+        336,
+        145,
+        443,
+        327,
+        327,
+        128,
+        288,
+        292,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "group": "women",
+          "source": "https://vpar.com/courses/tuam-golf-club"
+        }
+      ]
+    }
+  ]
+}

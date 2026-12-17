@@ -1,0 +1,151 @@
+{
+  "id": "ie-mahon-standard",
+  "name": "Mahon Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    8,
+    18,
+    2,
+    16,
+    12,
+    14,
+    6,
+    3,
+    11,
+    9,
+    5,
+    15,
+    17,
+    1,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        371,
+        420,
+        371,
+        143,
+        364,
+        130,
+        454,
+        162,
+        176,
+        353,
+        477,
+        399,
+        360,
+        305,
+        259,
+        382,
+        487,
+        159
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mahon-golf-course/mahon-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        350,
+        421,
+        355,
+        109,
+        355,
+        117,
+        456,
+        153,
+        161,
+        339,
+        470,
+        361,
+        346,
+        295,
+        241,
+        371,
+        481,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mahon-golf-course/mahon-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        328,
+        402,
+        363,
+        109,
+        256,
+        121,
+        432,
+        138,
+        140,
+        328,
+        388,
+        351,
+        331,
+        276,
+        224,
+        343,
+        428,
+        109
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.3,
+          "slopeRating": 113,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mahon-golf-course/mahon-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mahon-golf-course/mahon-golf-course"
+        }
+      ]
+    }
+  ]
+}

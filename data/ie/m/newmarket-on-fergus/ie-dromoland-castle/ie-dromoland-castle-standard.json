@@ -1,0 +1,231 @@
+{
+  "id": "ie-dromoland-castle-standard",
+  "name": "Dromoland Castle Golf Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    10,
+    18,
+    12,
+    2,
+    14,
+    6,
+    16,
+    13,
+    5,
+    11,
+    15,
+    3,
+    17,
+    1,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        378,
+        457,
+        197,
+        469,
+        412,
+        593,
+        179,
+        407,
+        323,
+        355,
+        543,
+        411,
+        158,
+        442,
+        273,
+        439,
+        225,
+        563
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 129,
+          "source": "https://www.dromoland.ie/wp-content/uploads/pdf/Dromoland-Golf-Course-Map-Scorecard.pdf",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        426,
+        192,
+        428,
+        403,
+        569,
+        157,
+        397,
+        306,
+        262,
+        515,
+        346,
+        139,
+        386,
+        266,
+        406,
+        198,
+        528
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "source": "https://www.dromoland.ie/wp-content/uploads/pdf/Dromoland-Golf-Course-Map-Scorecard.pdf",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        358,
+        419,
+        186,
+        415,
+        399,
+        558,
+        151,
+        392,
+        302,
+        257,
+        502,
+        311,
+        132,
+        351,
+        248,
+        401,
+        156,
+        515
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "source": "https://www.dromoland.ie/wp-content/uploads/pdf/Dromoland-Golf-Course-Map-Scorecard.pdf",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        358,
+        390,
+        141,
+        415,
+        375,
+        459,
+        126,
+        303,
+        302,
+        257,
+        463,
+        311,
+        132,
+        351,
+        248,
+        332,
+        156,
+        467
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.0,
+          "slopeRating": 117,
+          "source": "https://www.dromoland.ie/wp-content/uploads/pdf/Dromoland-Golf-Course-Map-Scorecard.pdf",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        299,
+        390,
+        141,
+        373,
+        375,
+        459,
+        126,
+        303,
+        274,
+        248,
+        463,
+        256,
+        107,
+        298,
+        234,
+        332,
+        97,
+        467
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "source": "https://www.dromoland.ie/wp-content/uploads/pdf/Dromoland-Golf-Course-Map-Scorecard.pdf",
+          "group": "women"
+        }
+      ],
+      "strokeIndex": [
+        8,
+        4,
+        10,
+        14,
+        6,
+        2,
+        18,
+        12,
+        16,
+        9,
+        5,
+        11,
+        15,
+        3,
+        17,
+        1,
+        13,
+        7
+      ]
+    }
+  ]
+}

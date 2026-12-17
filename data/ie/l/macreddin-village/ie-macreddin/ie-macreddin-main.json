@@ -1,0 +1,184 @@
+{
+  "id": "ie-macreddin-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    8,
+    10,
+    16,
+    4,
+    18,
+    14,
+    12,
+    2,
+    13,
+    17,
+    1,
+    11,
+    15,
+    5,
+    3,
+    9,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        407,
+        556,
+        434,
+        178,
+        433,
+        317,
+        209,
+        615,
+        449,
+        316,
+        339,
+        442,
+        535,
+        186,
+        552,
+        481,
+        190,
+        440
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.0,
+          "slopeRating": 135,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/macreddin-golf-club/macreddin-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        513,
+        396,
+        173,
+        402,
+        299,
+        177,
+        564,
+        412,
+        302,
+        292,
+        398,
+        499,
+        162,
+        514,
+        451,
+        165,
+        411
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/macreddin-golf-club/macreddin-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        338,
+        482,
+        361,
+        159,
+        354,
+        287,
+        157,
+        529,
+        378,
+        294,
+        265,
+        360,
+        466,
+        127,
+        480,
+        419,
+        137,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/macreddin-golf-club/macreddin-golf-club"
+        },
+        {
+          "courseRating": 75.8,
+          "slopeRating": 132,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/macreddin-golf-club/macreddin-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        427,
+        332,
+        148,
+        328,
+        242,
+        112,
+        480,
+        329,
+        242,
+        208,
+        316,
+        409,
+        94,
+        430,
+        384,
+        106,
+        348
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/macreddin-golf-club/macreddin-golf-club"
+        }
+      ]
+    }
+  ]
+}

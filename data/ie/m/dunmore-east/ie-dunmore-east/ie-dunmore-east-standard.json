@@ -1,0 +1,112 @@
+{
+  "id": "ie-dunmore-east-standard",
+  "name": "Dunmore East Golf Club",
+  "pars": [
+    3,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    3,
+    1,
+    14,
+    15,
+    10,
+    9,
+    18,
+    5,
+    11,
+    7,
+    4,
+    16,
+    13,
+    12,
+    6,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        188,
+        170,
+        456,
+        527,
+        254,
+        260,
+        130,
+        313,
+        236,
+        186,
+        164,
+        452,
+        525,
+        233,
+        254,
+        118,
+        305,
+        247
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.8,
+          "slopeRating": 104,
+          "source": "https://golfandtravel.com/golf-courses/waterford/dunmore-east/dunmore-east-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        172,
+        159,
+        382,
+        436,
+        225,
+        248,
+        105,
+        294,
+        246,
+        172,
+        159,
+        382,
+        436,
+        225,
+        248,
+        105,
+        294,
+        246
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.8,
+          "slopeRating": 113,
+          "source": "https://golfandtravel.com/golf-courses/waterford/dunmore-east/dunmore-east-golf-club/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "ie-rush-alternate-tees",
+  "name": "Alternate Tees",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    2,
+    8,
+    12,
+    9,
+    4,
+    17,
+    18,
+    13,
+    1,
+    3,
+    11,
+    7,
+    10,
+    5,
+    16,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        309,
+        372,
+        585,
+        385,
+        361,
+        210,
+        405,
+        131,
+        266,
+        323,
+        397,
+        576,
+        379,
+        400,
+        184,
+        397,
+        154,
+        293
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 116,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rush-golf-club/rush-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        305,
+        364,
+        571,
+        381,
+        359,
+        206,
+        400,
+        120,
+        252,
+        320,
+        392,
+        568,
+        375,
+        390,
+        173,
+        393,
+        147,
+        290
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 115,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rush-golf-club/rush-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        300,
+        359,
+        568,
+        375,
+        355,
+        200,
+        395,
+        120,
+        248,
+        317,
+        388,
+        563,
+        370,
+        387,
+        162,
+        387,
+        143,
+        285
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 113,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rush-golf-club/rush-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        269,
+        309,
+        409,
+        362,
+        326,
+        154,
+        297,
+        119,
+        254,
+        287,
+        313,
+        410,
+        340,
+        326,
+        154,
+        290,
+        137,
+        254
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 120,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rush-golf-club/rush-golf-club"
+        }
+      ]
+    }
+  ]
+}

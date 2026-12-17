@@ -1,0 +1,178 @@
+{
+  "id": "ie-esker-hills-standard",
+  "name": "Standard",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    14,
+    1,
+    5,
+    15,
+    9,
+    3,
+    13,
+    7,
+    18,
+    4,
+    12,
+    16,
+    10,
+    11,
+    8,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        489,
+        357,
+        480,
+        396,
+        175,
+        523,
+        430,
+        346,
+        176,
+        303,
+        408,
+        397,
+        197,
+        347,
+        188,
+        415,
+        445,
+        389
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/esker-hills-golf-club/esker-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        470,
+        339,
+        457,
+        363,
+        165,
+        500,
+        394,
+        335,
+        162,
+        280,
+        387,
+        351,
+        162,
+        337,
+        171,
+        400,
+        420,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/esker-hills-golf-club/esker-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        428,
+        326,
+        422,
+        351,
+        153,
+        482,
+        381,
+        326,
+        135,
+        271,
+        375,
+        338,
+        139,
+        319,
+        158,
+        400,
+        404,
+        358
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/esker-hills-golf-club/esker-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        404,
+        317,
+        393,
+        283,
+        133,
+        425,
+        308,
+        283,
+        121,
+        232,
+        327,
+        284,
+        98,
+        301,
+        109,
+        388,
+        337,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/esker-hills-golf-club/esker-hills-golf-club"
+        }
+      ]
+    }
+  ]
+}

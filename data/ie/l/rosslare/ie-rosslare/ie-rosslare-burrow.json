@@ -1,0 +1,145 @@
+{
+  "id": "ie-rosslare-burrow",
+  "name": "Burrow Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    6,
+    2,
+    12,
+    14,
+    16,
+    18,
+    8,
+    3,
+    9,
+    5,
+    1,
+    11,
+    13,
+    15,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        385,
+        171,
+        325,
+        387,
+        301,
+        147,
+        347,
+        363,
+        142,
+        406,
+        531,
+        383,
+        385,
+        171,
+        325,
+        387,
+        301,
+        147
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 105,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rosslare-golf-club/burrow-course"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        315,
+        171,
+        325,
+        387,
+        301,
+        147,
+        254,
+        363,
+        142,
+        357,
+        531,
+        383,
+        315,
+        171,
+        325,
+        387,
+        301,
+        147
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.4,
+          "slopeRating": 100,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rosslare-golf-club/burrow-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        159,
+        319,
+        355,
+        284,
+        132,
+        254,
+        348,
+        132,
+        357,
+        431,
+        328,
+        315,
+        159,
+        319,
+        355,
+        284,
+        132
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 103,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rosslare-golf-club/burrow-course"
+        }
+      ]
+    }
+  ]
+}

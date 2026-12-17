@@ -1,0 +1,178 @@
+{
+  "id": "ie-greenore-standard",
+  "name": "Standard",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    3,
+    9,
+    5,
+    15,
+    1,
+    7,
+    17,
+    18,
+    14,
+    4,
+    6,
+    12,
+    8,
+    2,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        218,
+        562,
+        409,
+        409,
+        420,
+        130,
+        419,
+        412,
+        323,
+        154,
+        523,
+        424,
+        436,
+        149,
+        360,
+        438,
+        492,
+        369
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 132,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/greenore-golf-club/greenore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        204,
+        548,
+        401,
+        400,
+        410,
+        123,
+        407,
+        399,
+        320,
+        151,
+        513,
+        363,
+        419,
+        144,
+        351,
+        433,
+        484,
+        360
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/greenore-golf-club/greenore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        199,
+        547,
+        393,
+        396,
+        403,
+        115,
+        393,
+        398,
+        316,
+        147,
+        506,
+        359,
+        418,
+        140,
+        342,
+        429,
+        478,
+        358
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/greenore-golf-club/greenore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        180,
+        465,
+        364,
+        388,
+        372,
+        88,
+        353,
+        266,
+        310,
+        130,
+        440,
+        345,
+        403,
+        130,
+        313,
+        420,
+        417,
+        347
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 129,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/greenore-golf-club/greenore-golf-club"
+        }
+      ]
+    }
+  ]
+}

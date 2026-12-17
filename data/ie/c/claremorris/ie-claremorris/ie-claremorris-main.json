@@ -1,0 +1,178 @@
+{
+  "id": "ie-claremorris-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    9,
+    5,
+    13,
+    1,
+    11,
+    3,
+    15,
+    18,
+    12,
+    2,
+    6,
+    8,
+    14,
+    10,
+    4,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        350,
+        142,
+        472,
+        377,
+        533,
+        440,
+        195,
+        398,
+        339,
+        153,
+        378,
+        376,
+        394,
+        350,
+        361,
+        514,
+        416,
+        530
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.1,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/claremorris-golf-club/claremorris-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        350,
+        142,
+        443,
+        344,
+        494,
+        405,
+        173,
+        367,
+        339,
+        149,
+        378,
+        376,
+        394,
+        328,
+        361,
+        488,
+        378,
+        492
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/claremorris-golf-club/claremorris-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        337,
+        135,
+        421,
+        344,
+        489,
+        370,
+        161,
+        362,
+        339,
+        149,
+        367,
+        365,
+        394,
+        323,
+        317,
+        477,
+        352,
+        492
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/claremorris-golf-club/claremorris-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        287,
+        109,
+        384,
+        301,
+        362,
+        357,
+        138,
+        300,
+        292,
+        120,
+        314,
+        341,
+        288,
+        304,
+        274,
+        405,
+        305,
+        428
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 115,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/claremorris-golf-club/claremorris-golf-club"
+        }
+      ]
+    }
+  ]
+}

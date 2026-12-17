@@ -1,0 +1,210 @@
+{
+  "id": "ie-arklow-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    18,
+    7,
+    10,
+    3,
+    4,
+    16,
+    14,
+    13,
+    6,
+    17,
+    5,
+    12,
+    15,
+    2,
+    9,
+    1,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        406,
+        446,
+        198,
+        370,
+        437,
+        437,
+        156,
+        343,
+        192,
+        432,
+        158,
+        412,
+        202,
+        364,
+        450,
+        515,
+        444,
+        554
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://vpar.com/courses/arklow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        446,
+        179,
+        345,
+        421,
+        387,
+        143,
+        331,
+        179,
+        418,
+        147,
+        397,
+        167,
+        353,
+        418,
+        495,
+        431,
+        535
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://vpar.com/courses/arklow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        371,
+        438,
+        171,
+        333,
+        395,
+        374,
+        127,
+        325,
+        170,
+        418,
+        144,
+        390,
+        144,
+        347,
+        403,
+        487,
+        424,
+        517
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 119,
+          "group": "men",
+          "source": "https://vpar.com/courses/arklow-golf-club"
+        },
+        {
+          "courseRating": 76.5,
+          "slopeRating": 137,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/arklow-golf-club/arklow-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        362,
+        406,
+        157,
+        315,
+        404,
+        323,
+        115,
+        323,
+        165,
+        336,
+        140,
+        340,
+        106,
+        339,
+        401,
+        474,
+        322,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 115,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/arklow-golf-club/arklow-golf-club"
+        },
+        {
+          "courseRating": 73.7,
+          "slopeRating": 127,
+          "group": "women",
+          "source": "https://vpar.com/courses/arklow-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        5
+      ]
+    }
+  ]
+}

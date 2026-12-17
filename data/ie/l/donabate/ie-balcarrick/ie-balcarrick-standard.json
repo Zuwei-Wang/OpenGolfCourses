@@ -1,0 +1,184 @@
+{
+  "id": "ie-balcarrick-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    3,
+    13,
+    11,
+    5,
+    15,
+    9,
+    1,
+    18,
+    2,
+    12,
+    10,
+    4,
+    8,
+    16,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        259,
+        407,
+        396,
+        362,
+        192,
+        534,
+        148,
+        544,
+        449,
+        277,
+        409,
+        396,
+        385,
+        418,
+        548,
+        167,
+        497,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.4,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/balcarrick-golf-club/balcarrick-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        254,
+        398,
+        387,
+        355,
+        173,
+        527,
+        132,
+        513,
+        436,
+        271,
+        390,
+        378,
+        375,
+        394,
+        515,
+        153,
+        491,
+        407
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/balcarrick-golf-club/balcarrick-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        243,
+        376,
+        351,
+        338,
+        152,
+        501,
+        117,
+        502,
+        421,
+        246,
+        376,
+        367,
+        364,
+        367,
+        500,
+        127,
+        478,
+        371
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/balcarrick-golf-club/balcarrick-golf-club"
+        },
+        {
+          "courseRating": 77.0,
+          "slopeRating": 140,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/balcarrick-golf-club/balcarrick-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        217,
+        344,
+        331,
+        329,
+        115,
+        454,
+        96,
+        464,
+        351,
+        241,
+        335,
+        343,
+        336,
+        341,
+        460,
+        116,
+        437,
+        328
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 128,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/balcarrick-golf-club/balcarrick-golf-club"
+        }
+      ]
+    }
+  ]
+}

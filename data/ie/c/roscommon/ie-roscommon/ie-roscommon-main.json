@@ -1,0 +1,79 @@
+{
+  "id": "ie-roscommon-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    12,
+    16,
+    2,
+    14,
+    18,
+    4,
+    8,
+    3,
+    15,
+    9,
+    5,
+    7,
+    11,
+    17,
+    13,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        336,
+        393,
+        339,
+        518,
+        408,
+        171,
+        446,
+        431,
+        186,
+        448,
+        510,
+        166,
+        436,
+        402,
+        522,
+        133,
+        366,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://vpar.com/courses/roscommon-golf-club"
+        }
+      ]
+    }
+  ]
+}

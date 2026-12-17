@@ -1,0 +1,157 @@
+{
+  "id": "ie-elmgreen-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    15,
+    5,
+    13,
+    17,
+    9,
+    7,
+    1,
+    10,
+    18,
+    12,
+    2,
+    8,
+    14,
+    4,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        401,
+        475,
+        302,
+        395,
+        189,
+        284,
+        212,
+        373,
+        434,
+        329,
+        148,
+        347,
+        399,
+        329,
+        335,
+        511,
+        173,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/elmgreen-golf-centre/elmgreen-golf-centre"
+        },
+        {
+          "courseRating": 76.9,
+          "slopeRating": 133,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/elmgreen-golf-centre/elmgreen-golf-centre"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        382,
+        459,
+        284,
+        378,
+        153,
+        276,
+        202,
+        355,
+        421,
+        295,
+        118,
+        334,
+        388,
+        315,
+        319,
+        492,
+        173,
+        383
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 115,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/elmgreen-golf-centre/elmgreen-golf-centre"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        358,
+        408,
+        267,
+        342,
+        149,
+        258,
+        162,
+        296,
+        387,
+        269,
+        118,
+        303,
+        371,
+        272,
+        274,
+        388,
+        140,
+        330
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.0,
+          "slopeRating": 114,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/elmgreen-golf-centre/elmgreen-golf-centre"
+        },
+        {
+          "courseRating": 71.2,
+          "slopeRating": 122,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/elmgreen-golf-centre/elmgreen-golf-centre"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "ie-greencastle-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    15,
+    11,
+    5,
+    13,
+    17,
+    9,
+    3,
+    8,
+    10,
+    6,
+    16,
+    4,
+    18,
+    2,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        425,
+        491,
+        318,
+        199,
+        324,
+        144,
+        376,
+        360,
+        540,
+        181,
+        375,
+        482,
+        398,
+        116,
+        410,
+        304,
+        187
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 109,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/greencastle-golf-club/greencastle-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        342,
+        414,
+        460,
+        307,
+        188,
+        311,
+        144,
+        365,
+        349,
+        529,
+        170,
+        334,
+        471,
+        396,
+        116,
+        399,
+        293,
+        176
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 108,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/greencastle-golf-club/greencastle-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        335,
+        417,
+        285,
+        154,
+        244,
+        126,
+        349,
+        332,
+        467,
+        144,
+        326,
+        455,
+        360,
+        108,
+        371,
+        281,
+        175
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 115,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/greencastle-golf-club/greencastle-golf-club"
+        }
+      ]
+    }
+  ]
+}

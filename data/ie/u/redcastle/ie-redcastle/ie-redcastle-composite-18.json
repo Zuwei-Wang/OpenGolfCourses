@@ -1,0 +1,143 @@
+{
+  "id": "ie-redcastle-composite-18",
+  "name": "Composite 18",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    3,
+    11,
+    9,
+    17,
+    13,
+    5,
+    7,
+    15,
+    2,
+    4,
+    12,
+    10,
+    18,
+    14,
+    6,
+    8,
+    16
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        383,
+        516,
+        350,
+        125,
+        307,
+        494,
+        174,
+        334,
+        381,
+        383,
+        516,
+        350,
+        125,
+        307,
+        494,
+        174,
+        334
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/redcastle-golf-course-and-club/redcastle-hotel"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        342,
+        340,
+        486,
+        328,
+        130,
+        290,
+        469,
+        131,
+        330,
+        342,
+        340,
+        486,
+        328,
+        130,
+        290,
+        469,
+        131,
+        330
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/redcastle-golf-course-and-club/redcastle-hotel"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        334,
+        476,
+        324,
+        125,
+        226,
+        417,
+        150,
+        236,
+        314,
+        334,
+        476,
+        324,
+        125,
+        226,
+        417,
+        150,
+        236
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 120,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/redcastle-golf-course-and-club/redcastle-hotel"
+        }
+      ]
+    }
+  ]
+}

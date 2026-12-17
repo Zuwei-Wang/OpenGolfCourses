@@ -1,0 +1,198 @@
+{
+  "id": "ie-bearna-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    9,
+    15,
+    7,
+    1,
+    13,
+    17,
+    5,
+    8,
+    6,
+    12,
+    18,
+    14,
+    2,
+    4,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        389,
+        383,
+        214,
+        442,
+        387,
+        443,
+        558,
+        197,
+        440,
+        396,
+        383,
+        492,
+        131,
+        361,
+        377,
+        383,
+        503,
+        186
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://vpar.com/courses/bearna-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        377,
+        372,
+        191,
+        441,
+        377,
+        377,
+        514,
+        184,
+        399,
+        344,
+        359,
+        481,
+        126,
+        334,
+        370,
+        367,
+        465,
+        173
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://vpar.com/courses/bearna-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        350,
+        323,
+        182,
+        397,
+        369,
+        323,
+        437,
+        177,
+        390,
+        334,
+        328,
+        433,
+        120,
+        301,
+        341,
+        357,
+        437,
+        149
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 114,
+          "group": "men",
+          "source": "https://vpar.com/courses/bearna-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        352,
+        327,
+        150,
+        390,
+        330,
+        315,
+        478,
+        141,
+        332,
+        309,
+        287,
+        402,
+        115,
+        276,
+        300,
+        342,
+        394,
+        137
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://vpar.com/courses/bearna-golf-club"
+        }
+      ],
+      "strokeIndex": [
+        7,
+        5,
+        13,
+        3,
+        17,
+        1,
+        9,
+        15,
+        11,
+        8,
+        6,
+        12,
+        18,
+        14,
+        2,
+        4,
+        16,
+        10
+      ]
+    }
+  ]
+}

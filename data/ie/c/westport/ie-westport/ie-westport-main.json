@@ -1,0 +1,198 @@
+{
+  "id": "ie-westport-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    10,
+    16,
+    18,
+    12,
+    4,
+    6,
+    2,
+    8,
+    13,
+    3,
+    7,
+    1,
+    11,
+    5,
+    17,
+    15,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        377,
+        378,
+        179,
+        541,
+        388,
+        498,
+        569,
+        513,
+        219,
+        581,
+        475,
+        253,
+        490,
+        208,
+        641,
+        376,
+        367,
+        619
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 135,
+          "group": "men",
+          "source": "https://vpar.com/courses/westport-golf-club-ireland"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        373,
+        174,
+        526,
+        381,
+        487,
+        562,
+        476,
+        202,
+        544,
+        463,
+        241,
+        478,
+        199,
+        617,
+        371,
+        359,
+        607
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://vpar.com/courses/westport-golf-club-ireland"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        363,
+        361,
+        170,
+        516,
+        372,
+        457,
+        540,
+        434,
+        194,
+        535,
+        449,
+        224,
+        460,
+        172,
+        572,
+        355,
+        339,
+        570
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://vpar.com/courses/westport-golf-club-ireland"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        344,
+        339,
+        150,
+        459,
+        359,
+        395,
+        449,
+        468,
+        145,
+        483,
+        369,
+        218,
+        361,
+        148,
+        446,
+        334,
+        319,
+        459
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.5,
+          "slopeRating": 129,
+          "group": "women",
+          "source": "https://vpar.com/courses/westport-golf-club-ireland"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5
+      ]
+    }
+  ]
+}

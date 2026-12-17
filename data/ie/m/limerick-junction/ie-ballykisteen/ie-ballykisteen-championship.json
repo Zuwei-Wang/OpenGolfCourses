@@ -1,0 +1,175 @@
+{
+  "id": "ie-ballykisteen-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    17,
+    15,
+    5,
+    3,
+    9,
+    11,
+    10,
+    16,
+    8,
+    18,
+    12,
+    2,
+    14,
+    6,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        390,
+        411,
+        512,
+        168,
+        394,
+        223,
+        401,
+        378,
+        510,
+        385,
+        331,
+        166,
+        340,
+        441,
+        166,
+        531,
+        429,
+        537
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/ballykisteen-golf-and-country-club/ballykisteen-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        398,
+        493,
+        151,
+        354,
+        184,
+        386,
+        363,
+        484,
+        348,
+        326,
+        146,
+        340,
+        401,
+        158,
+        507,
+        387,
+        506
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/ballykisteen-golf-and-country-club/ballykisteen-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        350,
+        391,
+        490,
+        147,
+        347,
+        158,
+        330,
+        359,
+        476,
+        344,
+        318,
+        133,
+        330,
+        391,
+        158,
+        502,
+        337,
+        499
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/ballykisteen-golf-and-country-club/ballykisteen-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        333,
+        384,
+        436,
+        134,
+        337,
+        134,
+        296,
+        318,
+        418,
+        321,
+        297,
+        121,
+        318,
+        336,
+        158,
+        463,
+        298,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/ballykisteen-golf-and-country-club/ballykisteen-golf-and-country-club",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}
