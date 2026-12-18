@@ -1,0 +1,123 @@
+{
+  "id": "kr-gumi-geobuk-baekho",
+  "name": "Geobuk / Baekho",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        385,
+        392,
+        573,
+        411,
+        188,
+        540,
+        357,
+        186,
+        405,
+        417,
+        520,
+        394,
+        369,
+        153,
+        545,
+        154,
+        347,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        342,
+        359,
+        570,
+        390,
+        176,
+        538,
+        333,
+        165,
+        350,
+        383,
+        488,
+        362,
+        339,
+        133,
+        521,
+        132,
+        316,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        308,
+        232,
+        509,
+        331,
+        126,
+        502,
+        268,
+        107,
+        276,
+        342,
+        373,
+        316,
+        278,
+        103,
+        425,
+        112,
+        199,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 117,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

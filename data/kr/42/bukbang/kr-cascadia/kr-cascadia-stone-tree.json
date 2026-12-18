@@ -1,0 +1,215 @@
+{
+  "id": "kr-cascadia-stone-tree",
+  "name": "Stone / Tree",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    3,
+    17,
+    5,
+    7,
+    15,
+    9,
+    13,
+    12,
+    2,
+    4,
+    18,
+    6,
+    8,
+    16,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        425,
+        457,
+        566,
+        183,
+        423,
+        186,
+        350,
+        405,
+        554,
+        421,
+        593,
+        236,
+        482,
+        434,
+        576,
+        401,
+        224,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        407,
+        427,
+        535,
+        183,
+        400,
+        186,
+        350,
+        371,
+        529,
+        398,
+        562,
+        201,
+        451,
+        414,
+        547,
+        372,
+        219,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        404,
+        482,
+        154,
+        379,
+        176,
+        330,
+        330,
+        503,
+        362,
+        534,
+        175,
+        421,
+        383,
+        507,
+        332,
+        208,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "yards": [
+        342,
+        350,
+        440,
+        131,
+        306,
+        143,
+        303,
+        301,
+        471,
+        323,
+        506,
+        149,
+        361,
+        365,
+        482,
+        297,
+        172,
+        327
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 122,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        319,
+        332,
+        397,
+        110,
+        288,
+        143,
+        267,
+        273,
+        423,
+        242,
+        435,
+        112,
+        304,
+        320,
+        423,
+        246,
+        103,
+        253
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

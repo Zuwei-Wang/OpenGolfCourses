@@ -1,0 +1,178 @@
+{
+  "id": "kr-lotte-skyhill-buyeo-sky-hill",
+  "name": "Sky / Hill",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    13,
+    1,
+    9,
+    11,
+    7,
+    17,
+    3,
+    12,
+    14,
+    16,
+    4,
+    18,
+    8,
+    10,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        427,
+        405,
+        389,
+        435,
+        203,
+        540,
+        371,
+        180,
+        523,
+        363,
+        406,
+        182,
+        545,
+        314,
+        200,
+        554,
+        413,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        399,
+        366,
+        343,
+        405,
+        174,
+        513,
+        330,
+        160,
+        500,
+        334,
+        376,
+        144,
+        513,
+        284,
+        171,
+        524,
+        384,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        366,
+        343,
+        389,
+        174,
+        487,
+        330,
+        160,
+        477,
+        334,
+        355,
+        135,
+        488,
+        269,
+        144,
+        509,
+        306,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        313,
+        293,
+        328,
+        127,
+        447,
+        290,
+        126,
+        441,
+        307,
+        315,
+        109,
+        449,
+        230,
+        120,
+        410,
+        252,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

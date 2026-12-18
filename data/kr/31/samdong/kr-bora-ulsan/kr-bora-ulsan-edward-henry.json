@@ -1,0 +1,165 @@
+{
+  "id": "kr-bora-ulsan-edward-henry",
+  "name": "Edward / Henry",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        394,
+        195,
+        526,
+        358,
+        404,
+        560,
+        183,
+        476,
+        358,
+        437,
+        620,
+        392,
+        223,
+        412,
+        549,
+        176,
+        355,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        180,
+        512,
+        331,
+        373,
+        537,
+        160,
+        449,
+        324,
+        411,
+        597,
+        363,
+        194,
+        382,
+        511,
+        166,
+        323,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.8,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        352,
+        157,
+        489,
+        305,
+        348,
+        502,
+        147,
+        421,
+        302,
+        384,
+        572,
+        334,
+        170,
+        352,
+        507,
+        150,
+        293,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        128,
+        463,
+        284,
+        306,
+        487,
+        128,
+        395,
+        285,
+        358,
+        529,
+        314,
+        149,
+        328,
+        480,
+        128,
+        246,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

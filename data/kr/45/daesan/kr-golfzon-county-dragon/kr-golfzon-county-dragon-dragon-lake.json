@@ -1,0 +1,145 @@
+{
+  "id": "kr-golfzon-county-dragon-dragon-lake",
+  "name": "Dragon / Lake",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    5,
+    17,
+    1,
+    11,
+    9,
+    15,
+    3,
+    16,
+    14,
+    4,
+    6,
+    10,
+    12,
+    8,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "color": "black",
+      "yards": [
+        399,
+        556,
+        383,
+        194,
+        407,
+        388,
+        634,
+        175,
+        416,
+        432,
+        401,
+        219,
+        515,
+        437,
+        175,
+        397,
+        411,
+        604
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 115,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

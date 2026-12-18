@@ -1,0 +1,211 @@
+{
+  "id": "kr-the-players-chuncheon-mountain-valley",
+  "name": "Mountain / Valley",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    1,
+    3,
+    17,
+    5,
+    13,
+    7,
+    9,
+    2,
+    4,
+    12,
+    16,
+    6,
+    8,
+    18,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        376,
+        186,
+        551,
+        416,
+        213,
+        402,
+        587,
+        388,
+        428,
+        446,
+        385,
+        528,
+        197,
+        561,
+        433,
+        206,
+        385,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 146,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        364,
+        177,
+        534,
+        383,
+        198,
+        367,
+        560,
+        377,
+        392,
+        422,
+        373,
+        503,
+        180,
+        546,
+        411,
+        197,
+        363,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        170,
+        521,
+        372,
+        182,
+        343,
+        534,
+        363,
+        363,
+        404,
+        358,
+        500,
+        156,
+        521,
+        378,
+        167,
+        354,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        307,
+        126,
+        505,
+        340,
+        121,
+        329,
+        502,
+        338,
+        338,
+        378,
+        327,
+        470,
+        138,
+        486,
+        358,
+        140,
+        311,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        246,
+        115,
+        422,
+        338,
+        119,
+        297,
+        486,
+        280,
+        306,
+        335,
+        308,
+        441,
+        92,
+        433,
+        323,
+        115,
+        278,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

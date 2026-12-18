@@ -1,0 +1,317 @@
+{
+  "id": "kr-clubd-geumgang-west-east",
+  "name": "West / East",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        437,
+        410,
+        596,
+        205,
+        441,
+        474,
+        488,
+        154,
+        560,
+        589,
+        411,
+        441,
+        481,
+        208,
+        411,
+        479,
+        210,
+        541
+      ],
+      "ratings": []
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        409,
+        397,
+        553,
+        185,
+        381,
+        457,
+        466,
+        142,
+        541,
+        534,
+        392,
+        422,
+        463,
+        183,
+        336,
+        456,
+        199,
+        529
+      ],
+      "ratings": []
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        390,
+        374,
+        517,
+        166,
+        340,
+        436,
+        430,
+        139,
+        522,
+        475,
+        370,
+        395,
+        439,
+        167,
+        307,
+        420,
+        185,
+        511
+      ],
+      "ratings": []
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "yards": [
+        367,
+        350,
+        487,
+        165,
+        299,
+        423,
+        400,
+        106,
+        469,
+        451,
+        346,
+        364,
+        411,
+        154,
+        307,
+        395,
+        170,
+        490
+      ],
+      "ratings": []
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        342,
+        319,
+        449,
+        120,
+        245,
+        375,
+        374,
+        97,
+        423,
+        398,
+        319,
+        341,
+        271,
+        140,
+        248,
+        362,
+        136,
+        384
+      ],
+      "ratings": []
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 79.5,
+          "slopeRating": 154,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.3,
+          "slopeRating": 148,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

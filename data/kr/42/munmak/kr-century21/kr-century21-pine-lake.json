@@ -1,0 +1,91 @@
+{
+  "id": "kr-century21-pine-lake",
+  "name": "Pine / Lake",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        399,
+        208,
+        603,
+        309,
+        470,
+        219,
+        510,
+        367,
+        419,
+        461,
+        581,
+        205,
+        353,
+        394,
+        208,
+        527,
+        396,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        324,
+        162,
+        524,
+        288,
+        430,
+        168,
+        440,
+        314,
+        343,
+        402,
+        529,
+        162,
+        277,
+        308,
+        146,
+        515,
+        335,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

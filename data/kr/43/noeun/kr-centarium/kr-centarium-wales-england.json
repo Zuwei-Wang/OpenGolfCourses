@@ -1,0 +1,170 @@
+{
+  "id": "kr-centarium-wales-england",
+  "name": "Wales / England",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    9,
+    5,
+    3,
+    13,
+    15,
+    17,
+    1,
+    10,
+    12,
+    6,
+    14,
+    16,
+    2,
+    18,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        328,
+        235,
+        344,
+        457,
+        585,
+        182,
+        385,
+        519,
+        467,
+        474,
+        576,
+        360,
+        410,
+        156,
+        564,
+        369,
+        156,
+        441
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        299,
+        208,
+        213,
+        427,
+        559,
+        144,
+        364,
+        491,
+        422,
+        442,
+        553,
+        334,
+        371,
+        152,
+        542,
+        351,
+        135,
+        400
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        272,
+        187,
+        293,
+        394,
+        535,
+        113,
+        347,
+        454,
+        386,
+        409,
+        519,
+        301,
+        341,
+        138,
+        521,
+        316,
+        120,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        250,
+        164,
+        267,
+        364,
+        504,
+        89,
+        283,
+        379,
+        357,
+        378,
+        491,
+        273,
+        311,
+        118,
+        498,
+        284,
+        97,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

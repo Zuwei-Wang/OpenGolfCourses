@@ -1,0 +1,145 @@
+{
+  "id": "kr-kings-rock-south-east",
+  "name": "South / East",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    1,
+    17,
+    9,
+    5,
+    7,
+    13,
+    15,
+    2,
+    6,
+    18,
+    4,
+    16,
+    8,
+    12,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        374,
+        380,
+        579,
+        177,
+        352,
+        358,
+        482,
+        190,
+        407,
+        399,
+        514,
+        206,
+        577,
+        171,
+        385,
+        311,
+        383,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        353,
+        343,
+        551,
+        150,
+        331,
+        335,
+        462,
+        172,
+        381,
+        385,
+        485,
+        182,
+        556,
+        150,
+        363,
+        289,
+        358,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        269,
+        252,
+        437,
+        100,
+        284,
+        278,
+        382,
+        104,
+        289,
+        318,
+        381,
+        100,
+        474,
+        97,
+        279,
+        212,
+        299,
+        253
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.1,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

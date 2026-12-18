@@ -1,0 +1,119 @@
+{
+  "id": "kr-yongwon-baekgu-baengno",
+  "name": "Baekgu / Baengno",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 141,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        596,
+        367,
+        569,
+        312,
+        302,
+        191,
+        392,
+        211,
+        304,
+        329,
+        361,
+        189,
+        500,
+        184,
+        556,
+        386,
+        313,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        397,
+        344,
+        514,
+        273,
+        270,
+        175,
+        341,
+        180,
+        265,
+        276,
+        292,
+        161,
+        470,
+        142,
+        429,
+        335,
+        273,
+        265
+      ],
+      "ratings": []
+    }
+  ]
+}

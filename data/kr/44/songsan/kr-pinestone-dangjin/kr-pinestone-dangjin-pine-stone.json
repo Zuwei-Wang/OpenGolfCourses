@@ -1,0 +1,178 @@
+{
+  "id": "kr-pinestone-dangjin-pine-stone",
+  "name": "Pine / Stone",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    1,
+    7,
+    9,
+    5,
+    17,
+    3,
+    11,
+    8,
+    12,
+    14,
+    2,
+    10,
+    16,
+    4,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        456,
+        213,
+        459,
+        541,
+        412,
+        454,
+        192,
+        565,
+        432,
+        437,
+        424,
+        202,
+        572,
+        421,
+        406,
+        439,
+        168,
+        542
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        418,
+        194,
+        429,
+        509,
+        378,
+        404,
+        167,
+        527,
+        399,
+        407,
+        396,
+        171,
+        534,
+        390,
+        376,
+        405,
+        141,
+        512
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        166,
+        389,
+        476,
+        336,
+        358,
+        167,
+        484,
+        364,
+        379,
+        349,
+        171,
+        495,
+        357,
+        343,
+        362,
+        120,
+        474
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 123,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        140,
+        315,
+        446,
+        308,
+        292,
+        128,
+        460,
+        317,
+        354,
+        294,
+        125,
+        457,
+        277,
+        284,
+        325,
+        106,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 119,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

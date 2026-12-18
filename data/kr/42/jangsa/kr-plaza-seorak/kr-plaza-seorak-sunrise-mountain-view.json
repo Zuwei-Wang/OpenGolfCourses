@@ -1,0 +1,144 @@
+{
+  "id": "kr-plaza-seorak-sunrise-mountain-view",
+  "name": "Sunrise / Mountain View",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    3,
+    13,
+    11,
+    15,
+    17,
+    1,
+    7,
+    16,
+    18,
+    6,
+    2,
+    14,
+    4,
+    10,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        383,
+        416,
+        427,
+        208,
+        549,
+        383,
+        186,
+        424,
+        564,
+        351,
+        132,
+        564,
+        394,
+        392,
+        536,
+        440,
+        210,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        364,
+        388,
+        398,
+        192,
+        497,
+        366,
+        173,
+        410,
+        536,
+        334,
+        122,
+        542,
+        369,
+        372,
+        522,
+        413,
+        192,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        296,
+        318,
+        325,
+        145,
+        446,
+        312,
+        119,
+        307,
+        428,
+        300,
+        90,
+        419,
+        328,
+        331,
+        394,
+        350,
+        153,
+        315
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "kr-jeonju-shangri-la-dream-lake",
+  "name": "Dream / Lake",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        408,
+        579,
+        166,
+        413,
+        548,
+        198,
+        404,
+        148,
+        581,
+        420,
+        172,
+        384,
+        370,
+        222,
+        584,
+        370,
+        448,
+        554
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        569,
+        146,
+        387,
+        501,
+        172,
+        377,
+        135,
+        542,
+        395,
+        163,
+        370,
+        352,
+        192,
+        538,
+        341,
+        423,
+        526
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 117,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        360,
+        550,
+        121,
+        364,
+        474,
+        146,
+        357,
+        118,
+        501,
+        339,
+        148,
+        349,
+        300,
+        167,
+        494,
+        322,
+        389,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "yards": [
+        340,
+        523,
+        115,
+        340,
+        446,
+        146,
+        318,
+        105,
+        472,
+        307,
+        132,
+        326,
+        271,
+        130,
+        460,
+        276,
+        328,
+        467
+      ],
+      "ratings": []
+    }
+  ]
+}

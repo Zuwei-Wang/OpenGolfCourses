@@ -1,0 +1,161 @@
+{
+  "id": "kr-acro-yeongam-master-challenge",
+  "name": "Master / Challenge",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        422,
+        215,
+        575,
+        343,
+        189,
+        406,
+        444,
+        435,
+        531,
+        547,
+        437,
+        435,
+        162,
+        419,
+        336,
+        168,
+        382,
+        568
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        388,
+        190,
+        541,
+        311,
+        170,
+        377,
+        411,
+        401,
+        503,
+        518,
+        402,
+        414,
+        142,
+        392,
+        315,
+        151,
+        357,
+        528
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        372,
+        151,
+        523,
+        285,
+        153,
+        348,
+        383,
+        382,
+        466,
+        481,
+        367,
+        389,
+        102,
+        370,
+        291,
+        131,
+        338,
+        501
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        317,
+        135,
+        495,
+        252,
+        137,
+        314,
+        352,
+        365,
+        405,
+        451,
+        290,
+        357,
+        102,
+        346,
+        266,
+        108,
+        291,
+        463
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 122,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

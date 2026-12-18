@@ -1,0 +1,129 @@
+{
+  "id": "kr-gwangju-gokseong-seomjin-seolsan",
+  "name": "Seomjin / Seolsan",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        406,
+        359,
+        202,
+        594,
+        433,
+        537,
+        343,
+        192,
+        410,
+        406,
+        432,
+        173,
+        536,
+        430,
+        168,
+        548,
+        361,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        390,
+        338,
+        189,
+        576,
+        414,
+        512,
+        329,
+        183,
+        387,
+        387,
+        416,
+        147,
+        518,
+        416,
+        155,
+        536,
+        330,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.5,
+          "slopeRating": 143,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        352,
+        276,
+        162,
+        489,
+        332,
+        445,
+        276,
+        150,
+        296,
+        338,
+        365,
+        116,
+        456,
+        361,
+        126,
+        419,
+        261,
+        232
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

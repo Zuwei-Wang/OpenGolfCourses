@@ -1,0 +1,182 @@
+{
+  "id": "kr-podo-shine-podo",
+  "name": "Shine / Podo",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        582,
+        364,
+        435,
+        195,
+        375,
+        359,
+        536,
+        151,
+        424,
+        487,
+        440,
+        205,
+        599,
+        471,
+        238,
+        585,
+        439,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.1,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        565,
+        353,
+        416,
+        188,
+        363,
+        351,
+        509,
+        141,
+        397,
+        463,
+        408,
+        186,
+        570,
+        446,
+        213,
+        569,
+        410,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        527,
+        344,
+        405,
+        162,
+        341,
+        339,
+        475,
+        133,
+        387,
+        425,
+        394,
+        159,
+        550,
+        413,
+        186,
+        536,
+        378,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        469,
+        330,
+        394,
+        130,
+        318,
+        311,
+        451,
+        114,
+        369,
+        361,
+        362,
+        131,
+        526,
+        378,
+        140,
+        487,
+        355,
+        355
+      ],
+      "ratings": []
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        400,
+        312,
+        312,
+        104,
+        288,
+        277,
+        386,
+        103,
+        332,
+        355,
+        293,
+        82,
+        470,
+        279,
+        124,
+        427,
+        245,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 119,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

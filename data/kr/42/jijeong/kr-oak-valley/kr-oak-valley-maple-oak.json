@@ -1,0 +1,171 @@
+{
+  "id": "kr-oak-valley-maple-oak",
+  "name": "Maple / Oak",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    17,
+    15,
+    7,
+    3,
+    5,
+    11,
+    13,
+    6,
+    8,
+    16,
+    4,
+    18,
+    2,
+    12,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        375,
+        455,
+        164,
+        374,
+        417,
+        563,
+        335,
+        249,
+        561,
+        397,
+        550,
+        397,
+        568,
+        186,
+        483,
+        232,
+        433,
+        435
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        346,
+        436,
+        142,
+        315,
+        382,
+        542,
+        317,
+        219,
+        508,
+        371,
+        535,
+        364,
+        531,
+        165,
+        460,
+        208,
+        407,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        300,
+        418,
+        112,
+        277,
+        352,
+        507,
+        298,
+        194,
+        480,
+        346,
+        514,
+        332,
+        501,
+        165,
+        432,
+        184,
+        369,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        260,
+        349,
+        90,
+        252,
+        267,
+        445,
+        282,
+        139,
+        415,
+        308,
+        458,
+        320,
+        446,
+        134,
+        384,
+        141,
+        305,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "kr-hwasun-autumn-spring",
+  "name": "Autumn / Spring",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        534,
+        367,
+        427,
+        402,
+        176,
+        341,
+        556,
+        175,
+        372,
+        413,
+        564,
+        221,
+        457,
+        188,
+        424,
+        409,
+        444,
+        536
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        518,
+        353,
+        399,
+        378,
+        161,
+        317,
+        537,
+        153,
+        352,
+        396,
+        534,
+        195,
+        421,
+        163,
+        408,
+        392,
+        422,
+        525
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        492,
+        337,
+        378,
+        352,
+        140,
+        297,
+        523,
+        140,
+        337,
+        377,
+        516,
+        164,
+        405,
+        155,
+        400,
+        375,
+        406,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        464,
+        308,
+        371,
+        338,
+        133,
+        281,
+        506,
+        138,
+        319,
+        362,
+        505,
+        133,
+        381,
+        132,
+        386,
+        359,
+        386,
+        491
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        456,
+        299,
+        341,
+        313,
+        107,
+        253,
+        432,
+        119,
+        303,
+        351,
+        353,
+        117,
+        353,
+        115,
+        376,
+        320,
+        349,
+        470
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 117,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "kr-pine-ridge-goseong-pine-lake",
+  "name": "Pine / Lake",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    11,
+    13,
+    7,
+    1,
+    15,
+    17,
+    3,
+    10,
+    4,
+    2,
+    8,
+    12,
+    6,
+    14,
+    16,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        393,
+        592,
+        235,
+        407,
+        420,
+        595,
+        164,
+        419,
+        416,
+        338,
+        440,
+        434,
+        186,
+        392,
+        591,
+        220,
+        446,
+        689
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.1,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        533,
+        192,
+        341,
+        347,
+        548,
+        130,
+        354,
+        342,
+        319,
+        412,
+        411,
+        140,
+        369,
+        561,
+        192,
+        420,
+        659
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        475,
+        129,
+        295,
+        299,
+        503,
+        90,
+        323,
+        305,
+        272,
+        339,
+        343,
+        130,
+        330,
+        443,
+        141,
+        348,
+        617
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

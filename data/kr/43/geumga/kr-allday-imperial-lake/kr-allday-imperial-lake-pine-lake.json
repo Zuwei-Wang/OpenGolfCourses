@@ -1,0 +1,168 @@
+{
+  "id": "kr-allday-imperial-lake-pine-lake",
+  "name": "Pine / Lake",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    16,
+    6,
+    12,
+    4,
+    8,
+    10,
+    2,
+    14,
+    9,
+    17,
+    1,
+    5,
+    13,
+    7,
+    3,
+    15,
+    11
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        373,
+        383,
+        405,
+        218,
+        547,
+        186,
+        537,
+        423,
+        382,
+        431,
+        163,
+        434,
+        612,
+        354,
+        531,
+        385,
+        174,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        351,
+        362,
+        388,
+        185,
+        533,
+        171,
+        517,
+        399,
+        360,
+        398,
+        154,
+        411,
+        559,
+        344,
+        516,
+        375,
+        167,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        337,
+        338,
+        370,
+        173,
+        516,
+        153,
+        500,
+        376,
+        349,
+        344,
+        142,
+        393,
+        531,
+        338,
+        497,
+        361,
+        152,
+        348
+      ],
+      "ratings": []
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

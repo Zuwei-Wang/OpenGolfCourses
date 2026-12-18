@@ -1,0 +1,206 @@
+{
+  "id": "kr-golfzon-county-muju-lake-mountain",
+  "name": "Lake / Mountain",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    9,
+    7,
+    15,
+    13,
+    1,
+    11,
+    17,
+    8,
+    4,
+    16,
+    6,
+    10,
+    12,
+    18,
+    2,
+    14
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        447,
+        566,
+        175,
+        398,
+        419,
+        300,
+        148,
+        516,
+        389,
+        422,
+        488,
+        200,
+        421,
+        395,
+        186,
+        537,
+        393,
+        367
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 146,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champ",
+      "name": "Champ",
+      "yards": [
+        439,
+        548,
+        164,
+        398,
+        396,
+        291,
+        135,
+        496,
+        373,
+        407,
+        467,
+        178,
+        412,
+        374,
+        165,
+        522,
+        287,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        404,
+        505,
+        163,
+        385,
+        344,
+        273,
+        120,
+        475,
+        349,
+        396,
+        449,
+        132,
+        400,
+        344,
+        144,
+        499,
+        270,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "yards": [
+        376,
+        441,
+        138,
+        367,
+        327,
+        235,
+        103,
+        452,
+        326,
+        349,
+        435,
+        130,
+        327,
+        318,
+        125,
+        458,
+        266,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 115,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        355,
+        428,
+        131,
+        343,
+        327,
+        230,
+        86,
+        447,
+        293,
+        319,
+        364,
+        109,
+        309,
+        246,
+        103,
+        439,
+        180,
+        266
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 122,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

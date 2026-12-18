@@ -1,0 +1,184 @@
+{
+  "id": "kr-rainbow-hills-west-south",
+  "name": "West / South",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    9,
+    11,
+    13,
+    15,
+    5,
+    17,
+    7,
+    6,
+    14,
+    10,
+    16,
+    8,
+    12,
+    18,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        424,
+        135,
+        346,
+        443,
+        517,
+        162,
+        344,
+        447,
+        577,
+        573,
+        448,
+        237,
+        377,
+        451,
+        161,
+        623,
+        338,
+        491
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        399,
+        120,
+        313,
+        422,
+        482,
+        139,
+        329,
+        419,
+        548,
+        537,
+        396,
+        211,
+        351,
+        418,
+        151,
+        592,
+        306,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        113,
+        276,
+        395,
+        453,
+        120,
+        306,
+        393,
+        517,
+        502,
+        366,
+        179,
+        301,
+        383,
+        122,
+        561,
+        276,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        353,
+        103,
+        223,
+        314,
+        424,
+        106,
+        272,
+        351,
+        492,
+        458,
+        338,
+        124,
+        271,
+        354,
+        106,
+        488,
+        243,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}
