@@ -47,24 +47,24 @@
       "name": "Red",
       "color": "red",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        272,
+        217,
+        286,
+        150,
+        348,
+        110,
+        349,
+        139,
+        454,
+        333,
+        411,
+        281,
+        470,
+        140,
+        362,
+        326,
+        136,
+        398
       ],
       "ratings": [
         {
@@ -72,6 +72,26 @@
           "courseRating": 70.3,
           "slopeRating": 128
         }
+      ],
+      "strokeIndex": [
+        8,
+        12,
+        14,
+        16,
+        6,
+        18,
+        2,
+        10,
+        4,
+        13,
+        11,
+        7,
+        1,
+        15,
+        3,
+        5,
+        17,
+        9
       ]
     },
     {
@@ -79,26 +99,57 @@
       "name": "Blue",
       "color": "blue",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        171,
+        216,
+        277,
+        139,
+        260,
+        94,
+        270,
+        135,
+        388,
+        259,
+        343,
+        221,
+        324,
+        129,
+        298,
+        250,
+        131,
+        342
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.6,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 124
+        }
+      ],
+      "strokeIndex": [
+        8,
+        12,
+        14,
+        16,
+        6,
+        18,
+        2,
+        10,
+        4,
+        13,
+        11,
+        7,
+        1,
+        15,
+        3,
+        5,
+        17,
+        9
+      ]
     }
   ]
 }

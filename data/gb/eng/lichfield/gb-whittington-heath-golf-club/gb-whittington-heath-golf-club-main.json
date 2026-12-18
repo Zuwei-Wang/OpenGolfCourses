@@ -68,9 +68,30 @@
       ],
       "ratings": [
         {
+          "group": "men",
           "courseRating": 73.2,
           "slopeRating": 130
         }
+      ],
+      "strokeIndex": [
+        4,
+        18,
+        12,
+        2,
+        6,
+        10,
+        16,
+        14,
+        8,
+        5,
+        17,
+        1,
+        9,
+        13,
+        7,
+        15,
+        11,
+        3
       ]
     },
     {
@@ -78,30 +99,51 @@
       "name": "Yellow",
       "color": "yellow",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        390,
+        500,
+        368,
+        181,
+        522,
+        329,
+        156,
+        334,
+        355,
+        378,
+        132,
+        423,
+        193,
+        372,
+        369,
+        339,
+        504,
+        462
       ],
       "ratings": [
         {
+          "group": "men",
           "courseRating": 71.5,
           "slopeRating": 130
         }
+      ],
+      "strokeIndex": [
+        4,
+        18,
+        12,
+        2,
+        6,
+        10,
+        16,
+        14,
+        8,
+        5,
+        17,
+        1,
+        9,
+        13,
+        7,
+        15,
+        11,
+        3
       ]
     },
     {
@@ -109,30 +151,51 @@
       "name": "Red",
       "color": "red",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        349,
+        428,
+        344,
+        157,
+        468,
+        312,
+        151,
+        307,
+        343,
+        370,
+        123,
+        404,
+        173,
+        330,
+        334,
+        326,
+        441,
+        442
       ],
       "ratings": [
         {
+          "group": "women",
           "courseRating": 74.5,
           "slopeRating": 129
         }
+      ],
+      "strokeIndex": [
+        4,
+        18,
+        12,
+        2,
+        6,
+        10,
+        16,
+        14,
+        8,
+        5,
+        17,
+        1,
+        9,
+        13,
+        7,
+        15,
+        11,
+        3
       ]
     },
     {
@@ -140,26 +203,57 @@
       "name": "Green",
       "color": "green",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        291,
+        391,
+        280,
+        138,
+        402,
+        254,
+        140,
+        248,
+        325,
+        315,
+        82,
+        377,
+        91,
+        308,
+        343,
+        304,
+        387,
+        360
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.6,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 121
+        }
+      ],
+      "strokeIndex": [
+        6,
+        18,
+        2,
+        14,
+        4,
+        8,
+        12,
+        16,
+        10,
+        1,
+        17,
+        3,
+        9,
+        11,
+        5,
+        13,
+        7,
+        15
+      ]
     }
   ]
 }
