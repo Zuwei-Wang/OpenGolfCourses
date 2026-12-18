@@ -29,15 +29,15 @@
       "name": "White",
       "color": "white",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        88,
+        442,
+        336,
+        130,
+        325,
+        370,
+        231,
+        242,
+        238
       ],
       "ratings": [
         {
@@ -51,17 +51,24 @@
       "name": "Yellow",
       "color": "yellow",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        88,
+        432,
+        322,
+        120,
+        319,
+        360,
+        221,
+        232,
+        234
       ],
-      "ratings": []
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 33.2,
+          "slopeRating": 112
+        }
+      ]
     },
     {
       "id": "red",
@@ -78,7 +85,25 @@
         208,
         210
       ],
-      "ratings": []
+      "ratings": [],
+      "strokeIndex": [
+        9,
+        2,
+        3,
+        8,
+        5,
+        1,
+        6,
+        4,
+        7
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 35.6,
+          "slopeRating": 124
+        }
+      ]
     }
   ]
 }
