@@ -47,10 +47,16 @@ def response(commit, paths, updated):
             club = item
         else:
             routes.append(item)
+    body = detail_bytes(club, routes, updated)
+    return body, '"' + hashlib.sha256(body).hexdigest() + '"'
+
+
+def detail_bytes(club, routes, updated):
+    """Serialize a complete detail without changing the source record."""
+    club = club.copy()
     del club["reviewed"]
     club.update(updatedAt=updated, routes=routes)
-    body = json.dumps(club, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()
-    return body, '"' + hashlib.sha256(body).hexdigest() + '"'
+    return json.dumps(club, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()
 
 
 if __name__ == "__main__":

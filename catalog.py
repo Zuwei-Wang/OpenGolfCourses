@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 
 from jsonschema import Draft202012Validator, FormatChecker
 
+from scripts.club_updates import detail_bytes
 from scripts.postcodes import postcode
 
 ROOT = Path("data")
@@ -90,6 +91,20 @@ def location_kind(club, centroids):
     return "unmapped"
 
 
+DETAIL_SQL_BUDGET = 90_000
+
+
+def check_detail_size(club, routes):
+    # Both dates have the same encoded length. Unmerged clubs have no update date.
+    body = detail_bytes(club, routes, club["reviewed"])
+    # IDs are ASCII slugs. SQL string literals double embedded apostrophes.
+    prefix = f"INSERT INTO details VALUES ('{club['id']}','".encode()
+    size = len(prefix) + len(body) + body.count(b"'") + len(b"');")
+    require(size <= DETAIL_SQL_BUDGET,
+            f"{club['id']}: detail INSERT needs {size} bytes (budget {DETAIL_SQL_BUDGET}). "
+            "Check for duplicated data or request a change to the importer.")
+
+
 def catalog(root=ROOT):
     stats = {}
     centroids = json.loads(Path("gb-postcodes.json").read_text(encoding="utf8"))
@@ -125,8 +140,10 @@ def catalog(root=ROOT):
         counts["clubs"] += 1
         counts[location_kind(club, centroids)] += 1
         rated = False
+        layouts = []
         for card in cards:
             route = read(card,"route")
+            layouts.append(route)
             files.remove(card)
             key = route["id"]
             require(key==card.stem and key not in routes and key!="all", f"bad route ID {card}")
@@ -140,6 +157,7 @@ def catalog(root=ROOT):
                 rated = True
                 counts["rated_routes"] += 1
                 counts["rated_tees"] += len(tees)
+        check_detail_size(club, layouts)
         counts["rated_clubs"] += int(rated)
     require(not files, f"unrecognized JSON: {sorted(files)[:3]}")
     require(any(c["rated_routes"] for c in stats.values()), "No complete routes")
