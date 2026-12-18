@@ -1,0 +1,151 @@
+{
+  "id": "kr-suwon-yongin-old",
+  "name": "Old",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    9,
+    13,
+    17,
+    5,
+    11,
+    3,
+    7,
+    16,
+    18,
+    2,
+    4,
+    10,
+    6,
+    14,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        572,
+        440,
+        224,
+        360,
+        200,
+        433,
+        500,
+        456,
+        359,
+        392,
+        154,
+        404,
+        600,
+        354,
+        388,
+        187,
+        522,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        553,
+        419,
+        195,
+        339,
+        172,
+        402,
+        480,
+        426,
+        349,
+        351,
+        140,
+        379,
+        588,
+        340,
+        370,
+        167,
+        500,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        525,
+        388,
+        149,
+        334,
+        166,
+        398,
+        474,
+        393,
+        344,
+        331,
+        136,
+        348,
+        577,
+        324,
+        346,
+        167,
+        438,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

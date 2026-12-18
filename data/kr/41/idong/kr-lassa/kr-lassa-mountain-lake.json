@@ -1,0 +1,171 @@
+{
+  "id": "kr-lassa-mountain-lake",
+  "name": "Mountain / Lake",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        388,
+        410,
+        583,
+        459,
+        230,
+        420,
+        180,
+        489,
+        558,
+        480,
+        413,
+        167,
+        547,
+        186,
+        552,
+        455,
+        277,
+        623
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        343,
+        382,
+        556,
+        437,
+        206,
+        392,
+        156,
+        478,
+        542,
+        446,
+        390,
+        153,
+        513,
+        164,
+        522,
+        429,
+        243,
+        597
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        317,
+        353,
+        515,
+        424,
+        184,
+        352,
+        132,
+        454,
+        518,
+        413,
+        366,
+        132,
+        493,
+        156,
+        504,
+        409,
+        212,
+        566
+      ],
+      "ratings": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        306,
+        344,
+        504,
+        379,
+        173,
+        316,
+        104,
+        437,
+        512,
+        371,
+        328,
+        108,
+        449,
+        119,
+        453,
+        367,
+        202,
+        482
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        269,
+        304,
+        434,
+        315,
+        129,
+        290,
+        80,
+        344,
+        445,
+        341,
+        242,
+        92,
+        394,
+        113,
+        437,
+        330,
+        131,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 119,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

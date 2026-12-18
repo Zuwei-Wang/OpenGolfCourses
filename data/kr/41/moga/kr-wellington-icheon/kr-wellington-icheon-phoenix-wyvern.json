@@ -1,0 +1,250 @@
+{
+  "id": "kr-wellington-icheon-phoenix-wyvern",
+  "name": "Phoenix / Wyvern",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    17,
+    11,
+    3,
+    15,
+    1,
+    5,
+    9,
+    6,
+    4,
+    14,
+    8,
+    2,
+    18,
+    10,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        395,
+        408,
+        243,
+        472,
+        530,
+        188,
+        429,
+        386,
+        514,
+        477,
+        679,
+        230,
+        372,
+        553,
+        473,
+        195,
+        340,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.4,
+          "slopeRating": 154,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        395,
+        382,
+        243,
+        451,
+        512,
+        188,
+        429,
+        364,
+        503,
+        469,
+        665,
+        225,
+        372,
+        541,
+        465,
+        195,
+        340,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.7,
+          "slopeRating": 153,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        377,
+        364,
+        225,
+        426,
+        502,
+        172,
+        413,
+        355,
+        490,
+        442,
+        614,
+        205,
+        355,
+        518,
+        443,
+        172,
+        329,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 151,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        351,
+        350,
+        187,
+        412,
+        479,
+        161,
+        392,
+        336,
+        477,
+        402,
+        590,
+        178,
+        322,
+        493,
+        379,
+        145,
+        296,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 147,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        318,
+        313,
+        170,
+        363,
+        435,
+        141,
+        367,
+        320,
+        464,
+        367,
+        530,
+        149,
+        229,
+        453,
+        335,
+        123,
+        266,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 149,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        299,
+        294,
+        148,
+        341,
+        409,
+        120,
+        343,
+        258,
+        375,
+        357,
+        521,
+        124,
+        229,
+        425,
+        313,
+        96,
+        249,
+        283
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 141,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

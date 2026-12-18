@@ -1,0 +1,144 @@
+{
+  "id": "kr-nam-seoul-main",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    5,
+    11,
+    17,
+    9,
+    7,
+    1,
+    15,
+    13,
+    10,
+    8,
+    14,
+    6,
+    16,
+    12,
+    18,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        402,
+        475,
+        187,
+        534,
+        413,
+        235,
+        412,
+        416,
+        515,
+        416,
+        201,
+        363,
+        390,
+        482,
+        338,
+        548,
+        229,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.8,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        421,
+        176,
+        517,
+        384,
+        213,
+        390,
+        397,
+        492,
+        390,
+        179,
+        350,
+        360,
+        454,
+        311,
+        517,
+        203,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.7,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        406,
+        161,
+        442,
+        350,
+        190,
+        342,
+        362,
+        423,
+        370,
+        166,
+        309,
+        324,
+        387,
+        296,
+        417,
+        175,
+        343
+      ],
+      "ratings": []
+    }
+  ]
+}

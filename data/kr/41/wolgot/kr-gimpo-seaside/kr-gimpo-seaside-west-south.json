@@ -1,0 +1,142 @@
+{
+  "id": "kr-gimpo-seaside-west-south",
+  "name": "West / South",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    4,
+    8,
+    10,
+    6,
+    16,
+    12,
+    2,
+    17,
+    3,
+    13,
+    7,
+    11,
+    15,
+    5,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        375,
+        192,
+        416,
+        544,
+        397,
+        441,
+        186,
+        546,
+        439,
+        534,
+        396,
+        213,
+        416,
+        372,
+        207,
+        418,
+        577,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        359,
+        156,
+        383,
+        522,
+        364,
+        408,
+        171,
+        522,
+        417,
+        512,
+        379,
+        188,
+        372,
+        336,
+        187,
+        396,
+        545,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        339,
+        129,
+        361,
+        502,
+        338,
+        381,
+        149,
+        502,
+        378,
+        481,
+        358,
+        140,
+        350,
+        319,
+        166,
+        370,
+        521,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

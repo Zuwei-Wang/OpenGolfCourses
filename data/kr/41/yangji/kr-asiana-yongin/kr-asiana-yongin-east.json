@@ -1,0 +1,259 @@
+{
+  "id": "kr-asiana-yongin-east",
+  "name": "East",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    1,
+    7,
+    17,
+    3,
+    13,
+    9,
+    8,
+    14,
+    4,
+    16,
+    6,
+    2,
+    18,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        400,
+        360,
+        410,
+        535,
+        395,
+        175,
+        500,
+        160,
+        370,
+        510,
+        195,
+        455,
+        285,
+        445,
+        590,
+        155,
+        410,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        345,
+        395,
+        515,
+        370,
+        155,
+        470,
+        160,
+        335,
+        485,
+        180,
+        415,
+        255,
+        415,
+        575,
+        135,
+        385,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular-ii",
+      "name": "Regular II",
+      "yards": [
+        345,
+        325,
+        375,
+        485,
+        345,
+        135,
+        470,
+        160,
+        335,
+        460,
+        170,
+        340,
+        255,
+        400,
+        545,
+        135,
+        355,
+        285
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular-iii",
+      "name": "Regular III",
+      "yards": [
+        330,
+        325,
+        365,
+        455,
+        345,
+        135,
+        470,
+        160,
+        335,
+        460,
+        145,
+        340,
+        255,
+        375,
+        545,
+        135,
+        355,
+        285
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular-iv",
+      "name": "Regular IV",
+      "yards": [
+        305,
+        325,
+        365,
+        455,
+        345,
+        135,
+        470,
+        160,
+        335,
+        460,
+        145,
+        340,
+        255,
+        375,
+        545,
+        135,
+        355,
+        285
+      ],
+      "ratings": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        285,
+        300,
+        355,
+        395,
+        325,
+        115,
+        450,
+        125,
+        300,
+        435,
+        135,
+        330,
+        230,
+        355,
+        515,
+        120,
+        340,
+        280
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 123,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        290,
+        340,
+        335,
+        295,
+        105,
+        425,
+        105,
+        275,
+        405,
+        120,
+        310,
+        195,
+        340,
+        480,
+        105,
+        300,
+        275
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

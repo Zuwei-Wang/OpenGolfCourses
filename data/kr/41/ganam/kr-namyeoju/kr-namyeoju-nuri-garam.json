@@ -1,0 +1,143 @@
+{
+  "id": "kr-namyeoju-nuri-garam",
+  "name": "Nuri / Garam",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    1,
+    11,
+    13,
+    15,
+    3,
+    17,
+    9,
+    12,
+    16,
+    8,
+    2,
+    14,
+    4,
+    18,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        359,
+        303,
+        180,
+        548,
+        363,
+        190,
+        349,
+        537,
+        387,
+        416,
+        361,
+        525,
+        394,
+        164,
+        373,
+        178,
+        404,
+        579
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        335,
+        287,
+        144,
+        524,
+        338,
+        159,
+        334,
+        509,
+        360,
+        399,
+        335,
+        514,
+        377,
+        144,
+        347,
+        152,
+        364,
+        557
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        302,
+        264,
+        129,
+        476,
+        272,
+        131,
+        304,
+        425,
+        320,
+        339,
+        291,
+        427,
+        320,
+        104,
+        304,
+        129,
+        342,
+        517
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

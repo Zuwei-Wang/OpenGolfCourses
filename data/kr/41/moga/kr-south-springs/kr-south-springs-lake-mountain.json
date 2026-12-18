@@ -1,0 +1,222 @@
+{
+  "id": "kr-south-springs-lake-mountain",
+  "name": "Lake / Mountain",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    18,
+    16,
+    14,
+    8,
+    2,
+    10,
+    4,
+    15,
+    5,
+    7,
+    11,
+    17,
+    1,
+    13,
+    9,
+    3
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        394,
+        554,
+        374,
+        365,
+        217,
+        435,
+        621,
+        195,
+        383,
+        363,
+        418,
+        571,
+        406,
+        174,
+        585,
+        429,
+        235,
+        507
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.9,
+          "slopeRating": 151,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        378,
+        534,
+        365,
+        342,
+        174,
+        405,
+        580,
+        174,
+        366,
+        344,
+        395,
+        550,
+        390,
+        156,
+        563,
+        408,
+        219,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 148,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        489,
+        348,
+        314,
+        156,
+        385,
+        551,
+        149,
+        343,
+        318,
+        369,
+        531,
+        361,
+        141,
+        537,
+        376,
+        203,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 149,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "yards": [
+        353,
+        426,
+        327,
+        300,
+        133,
+        359,
+        506,
+        128,
+        326,
+        297,
+        281,
+        506,
+        319,
+        129,
+        498,
+        346,
+        183,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        326,
+        409,
+        296,
+        261,
+        122,
+        308,
+        437,
+        102,
+        235,
+        271,
+        267,
+        434,
+        294,
+        114,
+        463,
+        323,
+        156,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

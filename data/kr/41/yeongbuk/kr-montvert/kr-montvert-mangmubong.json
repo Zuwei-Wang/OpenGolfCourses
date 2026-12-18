@@ -1,0 +1,190 @@
+{
+  "id": "kr-montvert-mangmubong",
+  "name": "Mangmubong (Automne / Hiver)",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    7,
+    9,
+    1,
+    15,
+    3,
+    13,
+    11,
+    2,
+    10,
+    16,
+    4,
+    12,
+    14,
+    18,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        388,
+        400,
+        584,
+        186,
+        443,
+        197,
+        377,
+        393,
+        522,
+        439,
+        361,
+        198,
+        443,
+        383,
+        539,
+        209,
+        399,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        378,
+        384,
+        566,
+        165,
+        427,
+        182,
+        362,
+        372,
+        507,
+        417,
+        348,
+        166,
+        411,
+        352,
+        519,
+        189,
+        382,
+        358
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        351,
+        344,
+        530,
+        145,
+        393,
+        149,
+        335,
+        354,
+        480,
+        363,
+        303,
+        130,
+        411,
+        328,
+        499,
+        144,
+        364,
+        343
+      ],
+      "ratings": []
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        316,
+        315,
+        507,
+        145,
+        393,
+        149,
+        301,
+        325,
+        480,
+        331,
+        289,
+        130,
+        411,
+        328,
+        446,
+        122,
+        338,
+        315
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        281,
+        296,
+        481,
+        133,
+        361,
+        126,
+        269,
+        300,
+        451,
+        295,
+        267,
+        77,
+        381,
+        290,
+        419,
+        104,
+        292,
+        266
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.7,
+          "slopeRating": 117,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

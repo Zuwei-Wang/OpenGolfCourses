@@ -1,0 +1,173 @@
+{
+  "id": "kr-blue-one-yongin-west-middle",
+  "name": "West / Middle",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    5,
+    15,
+    7,
+    13,
+    11,
+    17,
+    1,
+    10,
+    4,
+    6,
+    16,
+    8,
+    14,
+    12,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        577,
+        408,
+        208,
+        371,
+        396,
+        360,
+        192,
+        509,
+        469,
+        410,
+        430,
+        190,
+        566,
+        371,
+        199,
+        405,
+        370,
+        550
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        558,
+        389,
+        188,
+        336,
+        374,
+        346,
+        163,
+        492,
+        437,
+        385,
+        414,
+        177,
+        537,
+        357,
+        187,
+        379,
+        357,
+        517
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        541,
+        375,
+        166,
+        311,
+        351,
+        334,
+        145,
+        470,
+        413,
+        365,
+        392,
+        163,
+        515,
+        335,
+        157,
+        358,
+        341,
+        501
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        480,
+        324,
+        127,
+        287,
+        312,
+        306,
+        125,
+        421,
+        300,
+        319,
+        316,
+        136,
+        428,
+        290,
+        148,
+        334,
+        314,
+        444
+      ],
+      "ratings": []
+    }
+  ]
+}

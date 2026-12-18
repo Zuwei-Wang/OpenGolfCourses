@@ -1,0 +1,142 @@
+{
+  "id": "kr-plaza-yongin-lion",
+  "name": "Lion",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    6,
+    10,
+    8,
+    4,
+    18,
+    14,
+    2,
+    7,
+    13,
+    17,
+    1,
+    5,
+    15,
+    9,
+    11,
+    3
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        407,
+        329,
+        474,
+        175,
+        541,
+        369,
+        187,
+        359,
+        418,
+        589,
+        422,
+        161,
+        547,
+        432,
+        335,
+        188,
+        314,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        394,
+        315,
+        457,
+        163,
+        515,
+        357,
+        167,
+        327,
+        400,
+        572,
+        393,
+        153,
+        533,
+        410,
+        320,
+        171,
+        295,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        355,
+        280,
+        401,
+        130,
+        477,
+        328,
+        129,
+        302,
+        271,
+        462,
+        274,
+        124,
+        399,
+        291,
+        241,
+        140,
+        268,
+        318
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 122,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

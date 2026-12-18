@@ -1,0 +1,143 @@
+{
+  "id": "kr-lakeside-yongin-east",
+  "name": "East",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    10,
+    2,
+    4,
+    8,
+    14,
+    6,
+    16,
+    12,
+    13,
+    3,
+    11,
+    1,
+    5,
+    7,
+    17,
+    9,
+    15
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        406,
+        563,
+        454,
+        212,
+        445,
+        460,
+        574,
+        203,
+        429,
+        442,
+        457,
+        241,
+        433,
+        643,
+        460,
+        215,
+        453,
+        576
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 78.0,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        383,
+        505,
+        375,
+        172,
+        402,
+        395,
+        540,
+        173,
+        390,
+        394,
+        400,
+        194,
+        411,
+        511,
+        393,
+        191,
+        375,
+        519
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        328,
+        435,
+        342,
+        124,
+        318,
+        292,
+        472,
+        120,
+        312,
+        350,
+        284,
+        140,
+        357,
+        395,
+        332,
+        160,
+        316,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

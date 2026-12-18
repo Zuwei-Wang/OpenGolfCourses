@@ -1,0 +1,217 @@
+{
+  "id": "kr-bears-best-cheongna-usa-australia",
+  "name": "USA / Australia",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    13,
+    11,
+    1,
+    9,
+    5,
+    7,
+    15,
+    18,
+    4,
+    14,
+    12,
+    2,
+    10,
+    6,
+    8,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        432,
+        535,
+        217,
+        422,
+        436,
+        563,
+        192,
+        465,
+        435,
+        550,
+        388,
+        201,
+        452,
+        363,
+        439,
+        186,
+        418,
+        585
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        407,
+        495,
+        189,
+        395,
+        343,
+        548,
+        162,
+        445,
+        386,
+        524,
+        352,
+        170,
+        445,
+        349,
+        396,
+        155,
+        388,
+        560
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        495,
+        189,
+        364,
+        322,
+        514,
+        162,
+        417,
+        352,
+        494,
+        352,
+        153,
+        328,
+        330,
+        396,
+        140,
+        376,
+        536
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        339,
+        451,
+        141,
+        306,
+        292,
+        483,
+        110,
+        369,
+        247,
+        467,
+        271,
+        135,
+        296,
+        302,
+        340,
+        97,
+        343,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        300,
+        390,
+        141,
+        306,
+        267,
+        483,
+        110,
+        335,
+        247,
+        444,
+        224,
+        135,
+        296,
+        261,
+        267,
+        97,
+        343,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

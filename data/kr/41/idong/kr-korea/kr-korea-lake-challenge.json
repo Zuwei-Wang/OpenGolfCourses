@@ -1,0 +1,145 @@
+{
+  "id": "kr-korea-lake-challenge",
+  "name": "Lake/Challenge",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    11,
+    5,
+    7,
+    3,
+    17,
+    15,
+    9,
+    16,
+    12,
+    4,
+    2,
+    6,
+    8,
+    18,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        558,
+        443,
+        197,
+        306,
+        383,
+        388,
+        530,
+        170,
+        361,
+        410,
+        170,
+        530,
+        427,
+        596,
+        219,
+        405,
+        416,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        536,
+        427,
+        164,
+        295,
+        344,
+        388,
+        514,
+        137,
+        350,
+        383,
+        148,
+        498,
+        416,
+        558,
+        202,
+        383,
+        394,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        437,
+        339,
+        153,
+        219,
+        328,
+        339,
+        470,
+        126,
+        334,
+        350,
+        137,
+        476,
+        284,
+        481,
+        159,
+        339,
+        372,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}
