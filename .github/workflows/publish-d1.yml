@@ -24,7 +24,8 @@ jobs:
           repo="repos/$GITHUB_REPOSITORY"
           for workflow in validate-data.yml test-catalog.yml; do
             while true; do
-              if [[ "$(gh api "$repo/commits/main" --jq .sha)" != "$GITHUB_SHA" ]]; then
+              latest=$(gh api "$repo/commits/main" --jq .sha)
+              if [[ "$latest" != "$GITHUB_SHA" ]]; then
                 echo 'Superseded by newer main'
                 exit 0
               fi
@@ -62,7 +63,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [[ "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" == "$GITHUB_SHA" ]]; then
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$latest" == "$GITHUB_SHA" ]]; then
             echo 'current=true' >> "$GITHUB_OUTPUT"
           fi
       - name: Reconcile and verify D1

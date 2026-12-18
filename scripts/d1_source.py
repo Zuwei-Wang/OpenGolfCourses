@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-from club_updates import snapshot
+from club_updates import detail_bytes, snapshot
 from postcodes import postcode
 
 
@@ -23,10 +23,8 @@ def emit():
         registry = places[club["code"]]
         region = registry["regions"].get(club["region"], registry["name"])
         code = postcode(club["address"], include_bt=True) if club["code"] == "gb" else None
-        del club["reviewed"]
-        club["updatedAt"] = dates[key]
-        club["routes"] = [read(p) for p in files if not p.endswith("/club.json")]
-        payload = json.dumps(club, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+        routes = [read(p) for p in files if not p.endswith("/club.json")]
+        payload = detail_bytes(club, routes, dates[key]).decode("utf8")
         print(json.dumps([payload, registry["name"], region, code,
                           points.get(postcode(club["address"])) if code else None], ensure_ascii=False))
 
