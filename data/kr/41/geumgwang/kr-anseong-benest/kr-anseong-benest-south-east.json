@@ -1,0 +1,126 @@
+{
+  "id": "kr-anseong-benest-south-east",
+  "name": "South / East",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        540,
+        178,
+        395,
+        404,
+        366,
+        367,
+        389,
+        159,
+        553,
+        352,
+        186,
+        363,
+        480,
+        503,
+        392,
+        206,
+        364,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        512,
+        166,
+        364,
+        374,
+        351,
+        334,
+        372,
+        139,
+        538,
+        326,
+        164,
+        344,
+        465,
+        481,
+        372,
+        186,
+        350,
+        322
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        444,
+        109,
+        274,
+        295,
+        246,
+        265,
+        293,
+        105,
+        492,
+        254,
+        131,
+        300,
+        430,
+        424,
+        256,
+        164,
+        323,
+        262
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

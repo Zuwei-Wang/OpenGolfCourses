@@ -1,0 +1,253 @@
+{
+  "id": "kr-seowon-hills-south-east",
+  "name": "South / East",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        442,
+        594,
+        426,
+        394,
+        215,
+        554,
+        191,
+        450,
+        416,
+        397,
+        185,
+        362,
+        417,
+        593,
+        410,
+        375,
+        212,
+        572
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        416,
+        561,
+        397,
+        370,
+        196,
+        518,
+        171,
+        422,
+        388,
+        372,
+        160,
+        333,
+        391,
+        572,
+        389,
+        347,
+        189,
+        542
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        391,
+        519,
+        365,
+        316,
+        164,
+        480,
+        137,
+        395,
+        345,
+        347,
+        132,
+        317,
+        362,
+        533,
+        354,
+        313,
+        158,
+        508
+      ],
+      "ratings": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        313,
+        473,
+        327,
+        264,
+        136,
+        437,
+        97,
+        356,
+        303,
+        318,
+        132,
+        290,
+        323,
+        485,
+        310,
+        281,
+        123,
+        474
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        313,
+        473,
+        291,
+        264,
+        136,
+        437,
+        97,
+        356,
+        303,
+        318,
+        132,
+        290,
+        323,
+        485,
+        310,
+        281,
+        123,
+        474
+      ],
+      "ratings": []
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 114,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

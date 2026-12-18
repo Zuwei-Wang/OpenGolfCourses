@@ -1,0 +1,129 @@
+{
+  "id": "kr-gapyeong-benest-maple-birch",
+  "name": "Maple / Birch",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        505,
+        315,
+        200,
+        460,
+        398,
+        191,
+        537,
+        387,
+        371,
+        539,
+        200,
+        428,
+        319,
+        132,
+        467,
+        515,
+        162,
+        556
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        476,
+        280,
+        182,
+        424,
+        367,
+        121,
+        516,
+        344,
+        324,
+        493,
+        177,
+        398,
+        300,
+        126,
+        444,
+        482,
+        150,
+        530
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        395,
+        256,
+        152,
+        322,
+        301,
+        117,
+        413,
+        289,
+        288,
+        408,
+        143,
+        339,
+        256,
+        114,
+        376,
+        422,
+        137,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

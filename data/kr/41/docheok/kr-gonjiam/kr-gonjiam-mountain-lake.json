@@ -1,0 +1,174 @@
+{
+  "id": "kr-gonjiam-mountain-lake",
+  "name": "Mountain / Lake",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    2,
+    8,
+    12,
+    4,
+    14,
+    6,
+    10,
+    18,
+    17,
+    3,
+    11,
+    1,
+    9,
+    13,
+    7,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "yards": [
+        490,
+        430,
+        399,
+        340,
+        388,
+        185,
+        427,
+        202,
+        554,
+        579,
+        463,
+        180,
+        476,
+        380,
+        183,
+        410,
+        566,
+        450
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 143,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        472,
+        404,
+        363,
+        332,
+        366,
+        163,
+        393,
+        183,
+        522,
+        548,
+        450,
+        160,
+        450,
+        350,
+        168,
+        383,
+        542,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        440,
+        366,
+        344,
+        308,
+        347,
+        144,
+        368,
+        162,
+        480,
+        506,
+        412,
+        143,
+        400,
+        330,
+        147,
+        354,
+        512,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        388,
+        298,
+        318,
+        234,
+        310,
+        124,
+        323,
+        120,
+        418,
+        449,
+        309,
+        126,
+        335,
+        272,
+        116,
+        296,
+        447,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "kr-yangpyeong-tpc-lunar-stellar",
+  "name": "Lunar / Stellar",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    7,
+    11,
+    5,
+    13,
+    3,
+    1,
+    17,
+    16,
+    10,
+    8,
+    12,
+    6,
+    14,
+    4,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "t1",
+      "name": "T1",
+      "yards": [
+        407,
+        428,
+        372,
+        190,
+        609,
+        385,
+        235,
+        608,
+        377,
+        390,
+        528,
+        381,
+        537,
+        193,
+        388,
+        399,
+        156,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "T2",
+      "yards": [
+        365,
+        383,
+        336,
+        145,
+        536,
+        340,
+        198,
+        564,
+        330,
+        355,
+        439,
+        356,
+        493,
+        160,
+        353,
+        343,
+        110,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "name": "T3",
+      "yards": [
+        345,
+        359,
+        315,
+        122,
+        507,
+        323,
+        180,
+        529,
+        304,
+        336,
+        422,
+        340,
+        474,
+        145,
+        337,
+        326,
+        94,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 126,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        320,
+        330,
+        291,
+        97,
+        441,
+        293,
+        164,
+        473,
+        286,
+        316,
+        390,
+        304,
+        425,
+        130,
+        303,
+        310,
+        91,
+        315
+      ],
+      "ratings": []
+    }
+  ]
+}

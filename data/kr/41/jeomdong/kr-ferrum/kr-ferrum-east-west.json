@@ -1,0 +1,223 @@
+{
+  "id": "kr-ferrum-east-west",
+  "name": "East / West",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    11,
+    1,
+    7,
+    5,
+    17,
+    9,
+    13,
+    8,
+    18,
+    4,
+    16,
+    14,
+    2,
+    12,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        428,
+        384,
+        234,
+        447,
+        586,
+        405,
+        364,
+        214,
+        565,
+        411,
+        364,
+        582,
+        384,
+        186,
+        454,
+        186,
+        436,
+        605
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.1,
+          "slopeRating": 147,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        402,
+        350,
+        211,
+        433,
+        566,
+        370,
+        342,
+        195,
+        523,
+        378,
+        346,
+        557,
+        353,
+        167,
+        435,
+        160,
+        420,
+        595
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 147,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        380,
+        327,
+        192,
+        407,
+        540,
+        353,
+        321,
+        173,
+        496,
+        355,
+        327,
+        531,
+        338,
+        152,
+        407,
+        151,
+        391,
+        567
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 146,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        361,
+        304,
+        173,
+        370,
+        520,
+        332,
+        306,
+        150,
+        474,
+        344,
+        291,
+        487,
+        309,
+        132,
+        384,
+        132,
+        381,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        274,
+        137,
+        291,
+        460,
+        277,
+        260,
+        131,
+        430,
+        289,
+        252,
+        438,
+        261,
+        104,
+        368,
+        103,
+        331,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

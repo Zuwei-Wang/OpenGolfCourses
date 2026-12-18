@@ -1,0 +1,112 @@
+{
+  "id": "kr-88-east",
+  "name": "East",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    15,
+    5,
+    1,
+    11,
+    9,
+    17,
+    7,
+    18,
+    4,
+    12,
+    10,
+    2,
+    16,
+    14,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        433,
+        365,
+        558,
+        213,
+        462,
+        182,
+        389,
+        540,
+        418,
+        523,
+        424,
+        155,
+        397,
+        449,
+        396,
+        585,
+        192,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        394,
+        330,
+        502,
+        177,
+        420,
+        156,
+        354,
+        447,
+        381,
+        486,
+        394,
+        137,
+        358,
+        404,
+        363,
+        537,
+        163,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

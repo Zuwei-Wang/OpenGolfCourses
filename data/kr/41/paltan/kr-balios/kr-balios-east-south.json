@@ -1,0 +1,116 @@
+{
+  "id": "kr-balios-east-south",
+  "name": "East/South",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    3,
+    15,
+    1,
+    13,
+    11,
+    17,
+    9,
+    12,
+    18,
+    2,
+    6,
+    10,
+    14,
+    16,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        437,
+        572,
+        393,
+        172,
+        468,
+        478,
+        366,
+        156,
+        367,
+        389,
+        156,
+        383,
+        512,
+        382,
+        357,
+        138,
+        500,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        414,
+        549,
+        374,
+        151,
+        453,
+        457,
+        323,
+        143,
+        343,
+        369,
+        138,
+        358,
+        497,
+        370,
+        335,
+        119,
+        480,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

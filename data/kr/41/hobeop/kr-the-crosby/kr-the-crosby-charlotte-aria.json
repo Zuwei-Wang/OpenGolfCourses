@@ -1,0 +1,185 @@
+{
+  "id": "kr-the-crosby-charlotte-aria",
+  "name": "Charlotte / Aria",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        385,
+        393,
+        207,
+        343,
+        512,
+        318,
+        190,
+        402,
+        531,
+        381,
+        165,
+        320,
+        550,
+        405,
+        552,
+        244,
+        374,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        372,
+        186,
+        296,
+        489,
+        283,
+        163,
+        381,
+        472,
+        352,
+        131,
+        283,
+        513,
+        371,
+        517,
+        221,
+        337,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        324,
+        318,
+        142,
+        248,
+        436,
+        248,
+        104,
+        340,
+        367,
+        293,
+        118,
+        248,
+        480,
+        326,
+        486,
+        138,
+        308,
+        351
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        307,
+        122,
+        219,
+        399,
+        240,
+        92,
+        270,
+        357,
+        282,
+        103,
+        237,
+        410,
+        238,
+        412,
+        124,
+        294,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 118,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

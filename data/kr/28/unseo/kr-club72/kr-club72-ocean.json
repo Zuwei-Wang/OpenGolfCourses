@@ -1,0 +1,206 @@
+{
+  "id": "kr-club72-ocean",
+  "name": "Ocean",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    14,
+    18,
+    10,
+    6,
+    8,
+    12,
+    2,
+    5,
+    13,
+    9,
+    7,
+    3,
+    15,
+    1,
+    17,
+    11
+  ],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "yards": [
+        405,
+        432,
+        191,
+        350,
+        530,
+        388,
+        558,
+        219,
+        443,
+        448,
+        388,
+        252,
+        596,
+        448,
+        361,
+        470,
+        175,
+        620
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.7,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        383,
+        388,
+        180,
+        317,
+        503,
+        361,
+        525,
+        191,
+        399,
+        405,
+        355,
+        235,
+        574,
+        427,
+        317,
+        454,
+        159,
+        587
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        361,
+        328,
+        170,
+        295,
+        487,
+        328,
+        498,
+        175,
+        383,
+        383,
+        344,
+        202,
+        547,
+        399,
+        284,
+        432,
+        137,
+        558
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "honors",
+      "name": "Honors",
+      "yards": [
+        334,
+        306,
+        148,
+        279,
+        470,
+        312,
+        437,
+        164,
+        334,
+        366,
+        323,
+        191,
+        465,
+        372,
+        262,
+        410,
+        120,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        301,
+        290,
+        126,
+        273,
+        405,
+        279,
+        432,
+        148,
+        301,
+        328,
+        279,
+        175,
+        459,
+        323,
+        235,
+        372,
+        109,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

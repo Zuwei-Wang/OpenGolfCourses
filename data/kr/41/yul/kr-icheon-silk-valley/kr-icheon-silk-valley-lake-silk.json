@@ -1,0 +1,217 @@
+{
+  "id": "kr-icheon-silk-valley-lake-silk",
+  "name": "Lake / Silk",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    5,
+    11,
+    7,
+    9,
+    3,
+    15,
+    13,
+    16,
+    2,
+    18,
+    4,
+    10,
+    8,
+    14,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        416,
+        410,
+        547,
+        208,
+        394,
+        235,
+        574,
+        372,
+        421,
+        569,
+        438,
+        197,
+        416,
+        361,
+        520,
+        241,
+        394,
+        449
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.1,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        394,
+        392,
+        521,
+        187,
+        359,
+        217,
+        561,
+        347,
+        397,
+        545,
+        414,
+        167,
+        400,
+        342,
+        491,
+        219,
+        370,
+        426
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        362,
+        489,
+        152,
+        326,
+        186,
+        542,
+        317,
+        365,
+        512,
+        384,
+        131,
+        384,
+        324,
+        459,
+        191,
+        348,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        336,
+        342,
+        458,
+        133,
+        277,
+        155,
+        520,
+        291,
+        335,
+        468,
+        359,
+        107,
+        370,
+        311,
+        422,
+        166,
+        315,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 122,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        323,
+        317,
+        431,
+        100,
+        251,
+        123,
+        452,
+        265,
+        314,
+        433,
+        335,
+        88,
+        353,
+        272,
+        383,
+        142,
+        288,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

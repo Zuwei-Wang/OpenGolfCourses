@@ -1,0 +1,238 @@
+{
+  "id": "kr-haesley-nine-bridges-haesley-pga",
+  "name": "Haesley / PGA",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    12,
+    14,
+    16,
+    10,
+    8,
+    6,
+    2,
+    4,
+    11,
+    15,
+    7,
+    17,
+    13,
+    9,
+    5,
+    3,
+    1
+  ],
+  "tees": [
+    {
+      "id": "pga-tour",
+      "name": "PGA TOUR",
+      "yards": [
+        355,
+        202,
+        541,
+        388,
+        560,
+        230,
+        443,
+        498,
+        437,
+        350,
+        566,
+        459,
+        361,
+        186,
+        394,
+        563,
+        252,
+        470
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.8,
+          "slopeRating": 154,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champ",
+      "name": "Champ",
+      "yards": [
+        334,
+        180,
+        530,
+        366,
+        541,
+        202,
+        424,
+        481,
+        416,
+        312,
+        550,
+        437,
+        361,
+        164,
+        366,
+        563,
+        230,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 152,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "medal",
+      "name": "Medal",
+      "yards": [
+        323,
+        153,
+        500,
+        339,
+        489,
+        180,
+        399,
+        465,
+        399,
+        290,
+        527,
+        394,
+        339,
+        137,
+        347,
+        518,
+        197,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 148,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "members",
+      "name": "Members",
+      "yards": [
+        323,
+        153,
+        500,
+        339,
+        489,
+        180,
+        383,
+        427,
+        372,
+        290,
+        527,
+        394,
+        339,
+        137,
+        347,
+        518,
+        197,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 146,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "yards": [
+        301,
+        131,
+        459,
+        312,
+        462,
+        153,
+        372,
+        405,
+        339,
+        268,
+        498,
+        366,
+        312,
+        131,
+        319,
+        492,
+        170,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        273,
+        131,
+        416,
+        290,
+        432,
+        131,
+        230,
+        328,
+        306,
+        241,
+        465,
+        339,
+        252,
+        115,
+        290,
+        459,
+        170,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

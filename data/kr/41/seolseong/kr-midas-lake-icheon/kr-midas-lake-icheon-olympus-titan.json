@@ -1,0 +1,190 @@
+{
+  "id": "kr-midas-lake-icheon-olympus-titan",
+  "name": "Olympus / Titan",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    13,
+    1,
+    15,
+    7,
+    5,
+    9,
+    17,
+    10,
+    8,
+    12,
+    2,
+    14,
+    6,
+    16,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        570,
+        413,
+        230,
+        454,
+        382,
+        197,
+        554,
+        357,
+        440,
+        416,
+        394,
+        437,
+        563,
+        199,
+        406,
+        459,
+        180,
+        556
+      ],
+      "ratings": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        548,
+        397,
+        206,
+        443,
+        354,
+        191,
+        545,
+        330,
+        417,
+        371,
+        387,
+        408,
+        546,
+        182,
+        377,
+        425,
+        161,
+        535
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        504,
+        367,
+        188,
+        405,
+        339,
+        171,
+        516,
+        314,
+        373,
+        346,
+        352,
+        372,
+        525,
+        160,
+        341,
+        413,
+        138,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        460,
+        327,
+        140,
+        371,
+        305,
+        153,
+        471,
+        249,
+        340,
+        317,
+        311,
+        325,
+        463,
+        129,
+        305,
+        393,
+        108,
+        488
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        442,
+        287,
+        122,
+        332,
+        249,
+        110,
+        423,
+        241,
+        330,
+        278,
+        287,
+        290,
+        444,
+        113,
+        285,
+        342,
+        101,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.6,
+          "slopeRating": 123,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

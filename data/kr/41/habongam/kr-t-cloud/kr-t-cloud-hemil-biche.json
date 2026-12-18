@@ -1,0 +1,135 @@
+{
+  "id": "kr-t-cloud-hemil-biche",
+  "name": "Hemil / Biche",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    15,
+    11,
+    13,
+    9,
+    7,
+    5,
+    3,
+    2,
+    10,
+    12,
+    4,
+    6,
+    8,
+    14,
+    16,
+    18
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        339,
+        385,
+        523,
+        197,
+        361,
+        584,
+        398,
+        243,
+        427,
+        448,
+        173,
+        399,
+        564,
+        410,
+        388,
+        501,
+        186,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        314,
+        352,
+        499,
+        186,
+        339,
+        560,
+        372,
+        164,
+        399,
+        421,
+        159,
+        355,
+        514,
+        361,
+        350,
+        476,
+        170,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        279,
+        317,
+        392,
+        115,
+        290,
+        468,
+        257,
+        115,
+        312,
+        361,
+        126,
+        290,
+        432,
+        284,
+        301,
+        432,
+        144,
+        332
+      ],
+      "ratings": []
+    }
+  ]
+}

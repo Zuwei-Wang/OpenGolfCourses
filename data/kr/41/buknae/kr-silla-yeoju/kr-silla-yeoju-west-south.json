@@ -1,0 +1,177 @@
+{
+  "id": "kr-silla-yeoju-west-south",
+  "name": "West / South",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    9,
+    15,
+    11,
+    3,
+    7,
+    17,
+    1,
+    14,
+    6,
+    10,
+    16,
+    12,
+    4,
+    8,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        533,
+        425,
+        407,
+        372,
+        209,
+        411,
+        371,
+        188,
+        597,
+        382,
+        506,
+        330,
+        448,
+        180,
+        370,
+        603,
+        203,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        474,
+        407,
+        391,
+        337,
+        178,
+        380,
+        355,
+        166,
+        583,
+        350,
+        481,
+        320,
+        443,
+        174,
+        335,
+        576,
+        176,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        443,
+        375,
+        365,
+        300,
+        150,
+        352,
+        342,
+        166,
+        554,
+        316,
+        449,
+        308,
+        410,
+        174,
+        312,
+        548,
+        176,
+        414
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        408,
+        339,
+        279,
+        268,
+        126,
+        319,
+        286,
+        131,
+        448,
+        288,
+        402,
+        239,
+        339,
+        152,
+        288,
+        457,
+        147,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 120,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

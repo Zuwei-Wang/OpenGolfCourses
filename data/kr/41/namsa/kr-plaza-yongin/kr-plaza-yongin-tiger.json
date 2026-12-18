@@ -1,0 +1,137 @@
+{
+  "id": "kr-plaza-yongin-tiger",
+  "name": "Tiger",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    18,
+    6,
+    10,
+    14,
+    2,
+    16,
+    12,
+    4,
+    15,
+    5,
+    9,
+    13,
+    11,
+    17,
+    7,
+    3,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        564,
+        364,
+        209,
+        429,
+        398,
+        430,
+        173,
+        436,
+        589,
+        379,
+        418,
+        394,
+        188,
+        392,
+        470,
+        195,
+        634,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        547,
+        329,
+        184,
+        398,
+        381,
+        407,
+        165,
+        422,
+        557,
+        369,
+        400,
+        375,
+        168,
+        379,
+        458,
+        177,
+        622,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        528,
+        322,
+        145,
+        375,
+        289,
+        326,
+        159,
+        372,
+        511,
+        363,
+        330,
+        325,
+        157,
+        362,
+        453,
+        161,
+        569,
+        268
+      ],
+      "ratings": []
+    }
+  ]
+}

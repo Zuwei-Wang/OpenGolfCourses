@@ -1,0 +1,192 @@
+{
+  "id": "kr-hwaseong-sangnok-east-west",
+  "name": "East/West",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    13,
+    7,
+    5,
+    9,
+    17,
+    1,
+    11,
+    8,
+    10,
+    16,
+    12,
+    14,
+    18,
+    4,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "champions",
+      "name": "Champions",
+      "yards": [
+        437,
+        372,
+        175,
+        569,
+        448,
+        175,
+        432,
+        492,
+        448,
+        407,
+        553,
+        168,
+        369,
+        389,
+        172,
+        582,
+        423,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 146,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        437,
+        372,
+        175,
+        547,
+        448,
+        164,
+        432,
+        492,
+        421,
+        407,
+        553,
+        168,
+        369,
+        389,
+        172,
+        582,
+        423,
+        362
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        416,
+        339,
+        167,
+        530,
+        432,
+        148,
+        410,
+        470,
+        388,
+        377,
+        529,
+        165,
+        343,
+        366,
+        148,
+        549,
+        354,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        388,
+        290,
+        167,
+        514,
+        377,
+        129,
+        388,
+        432,
+        355,
+        340,
+        494,
+        143,
+        312,
+        342,
+        148,
+        512,
+        335,
+        324
+      ],
+      "ratings": []
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        353,
+        252,
+        135,
+        432,
+        295,
+        98,
+        344,
+        394,
+        328,
+        250,
+        449,
+        120,
+        282,
+        313,
+        121,
+        433,
+        312,
+        276
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

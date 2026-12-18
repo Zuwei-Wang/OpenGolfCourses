@@ -1,0 +1,79 @@
+{
+  "id": "kr-glen-ross-out-in",
+  "name": "Out/In",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    5,
+    3,
+    17,
+    15,
+    9,
+    7,
+    11,
+    14,
+    2,
+    6,
+    4,
+    18,
+    16,
+    10,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        342,
+        364,
+        156,
+        321,
+        260,
+        313,
+        123,
+        324,
+        401,
+        411,
+        297,
+        159,
+        333,
+        267,
+        233,
+        155,
+        297,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 122,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

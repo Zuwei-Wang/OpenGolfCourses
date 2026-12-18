@@ -1,0 +1,145 @@
+{
+  "id": "kr-new-seoul-art",
+  "name": "Art",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    10,
+    14,
+    8,
+    2,
+    4,
+    16,
+    18,
+    5,
+    15,
+    11,
+    17,
+    7,
+    1,
+    9,
+    13,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        385,
+        556,
+        176,
+        357,
+        397,
+        569,
+        429,
+        199,
+        339,
+        562,
+        355,
+        317,
+        164,
+        481,
+        412,
+        382,
+        206,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        518,
+        164,
+        314,
+        363,
+        536,
+        386,
+        173,
+        313,
+        540,
+        334,
+        289,
+        142,
+        449,
+        384,
+        362,
+        180,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        487,
+        128,
+        290,
+        306,
+        483,
+        340,
+        142,
+        295,
+        469,
+        284,
+        250,
+        120,
+        414,
+        296,
+        342,
+        142,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

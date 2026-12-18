@@ -1,0 +1,204 @@
+{
+  "id": "kr-jayuro-tongil-daehan",
+  "name": "Tongil / Daehan",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    15,
+    9,
+    3,
+    17,
+    7,
+    5,
+    13,
+    14,
+    10,
+    12,
+    18,
+    2,
+    16,
+    8,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        540,
+        442,
+        189,
+        604,
+        465,
+        348,
+        224,
+        381,
+        417,
+        577,
+        401,
+        202,
+        349,
+        447,
+        184,
+        453,
+        584,
+        469
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.7,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        511,
+        417,
+        171,
+        581,
+        452,
+        348,
+        206,
+        366,
+        396,
+        562,
+        383,
+        186,
+        330,
+        428,
+        162,
+        424,
+        568,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        481,
+        404,
+        154,
+        553,
+        425,
+        332,
+        191,
+        342,
+        370,
+        537,
+        369,
+        165,
+        313,
+        400,
+        142,
+        398,
+        546,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        398,
+        339,
+        126,
+        490,
+        379,
+        285,
+        147,
+        295,
+        342,
+        480,
+        341,
+        140,
+        292,
+        364,
+        125,
+        373,
+        527,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 116,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        363,
+        277,
+        110,
+        456,
+        318,
+        277,
+        119,
+        224,
+        305,
+        394,
+        315,
+        113,
+        276,
+        335,
+        105,
+        325,
+        441,
+        282
+      ],
+      "ratings": []
+    }
+  ]
+}

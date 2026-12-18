@@ -1,0 +1,217 @@
+{
+  "id": "kr-golfzon-county-songdo-east-west",
+  "name": "East / West",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    5,
+    1,
+    3,
+    15,
+    9,
+    7,
+    13,
+    12,
+    18,
+    6,
+    2,
+    4,
+    16,
+    10,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        433,
+        171,
+        550,
+        390,
+        405,
+        215,
+        360,
+        440,
+        554,
+        365,
+        390,
+        599,
+        200,
+        465,
+        431,
+        386,
+        206,
+        463
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        419,
+        159,
+        536,
+        383,
+        394,
+        200,
+        349,
+        427,
+        545,
+        354,
+        376,
+        589,
+        191,
+        451,
+        420,
+        363,
+        197,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        384,
+        144,
+        506,
+        364,
+        376,
+        185,
+        328,
+        387,
+        517,
+        342,
+        347,
+        572,
+        183,
+        400,
+        404,
+        347,
+        184,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        328,
+        119,
+        483,
+        325,
+        344,
+        164,
+        292,
+        346,
+        479,
+        315,
+        300,
+        538,
+        164,
+        346,
+        371,
+        309,
+        165,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 115,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 123,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        289,
+        102,
+        416,
+        270,
+        317,
+        141,
+        240,
+        323,
+        418,
+        276,
+        261,
+        462,
+        137,
+        304,
+        313,
+        274,
+        149,
+        323
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 117,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

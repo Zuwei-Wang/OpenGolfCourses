@@ -1,0 +1,210 @@
+{
+  "id": "kr-bear-creek-pocheon-creek",
+  "name": "Creek",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    17,
+    9,
+    1,
+    11,
+    7,
+    15,
+    3,
+    16,
+    10,
+    14,
+    8,
+    18,
+    6,
+    2,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        434,
+        410,
+        167,
+        594,
+        470,
+        214,
+        376,
+        559,
+        437,
+        596,
+        394,
+        197,
+        377,
+        372,
+        180,
+        410,
+        418,
+        623
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.8,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        419,
+        395,
+        144,
+        570,
+        454,
+        203,
+        347,
+        536,
+        396,
+        585,
+        370,
+        182,
+        353,
+        349,
+        164,
+        393,
+        385,
+        585
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        396,
+        382,
+        124,
+        527,
+        411,
+        183,
+        327,
+        488,
+        371,
+        549,
+        344,
+        163,
+        324,
+        332,
+        147,
+        370,
+        347,
+        549
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        363,
+        332,
+        117,
+        495,
+        357,
+        155,
+        311,
+        448,
+        309,
+        505,
+        336,
+        145,
+        324,
+        278,
+        130,
+        324,
+        347,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        300,
+        106,
+        468,
+        314,
+        96,
+        265,
+        397,
+        272,
+        479,
+        245,
+        117,
+        271,
+        253,
+        112,
+        252,
+        305,
+        460
+      ],
+      "ratings": []
+    }
+  ]
+}
