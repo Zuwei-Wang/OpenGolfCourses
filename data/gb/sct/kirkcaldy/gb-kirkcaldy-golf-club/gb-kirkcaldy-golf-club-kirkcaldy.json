@@ -73,26 +73,32 @@
       "name": "White",
       "color": "white",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        330,
+        230,
+        332,
+        390,
+        540,
+        345,
+        130,
+        329,
+        307,
+        278,
+        382,
+        536,
+        153,
+        430,
+        319,
+        392,
+        518,
+        145
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 128
+        }
+      ]
     },
     {
       "id": "yellow",

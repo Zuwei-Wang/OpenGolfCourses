@@ -72,6 +72,26 @@
           "courseRating": 69.5,
           "slopeRating": 120
         }
+      ],
+      "strokeIndex": [
+        3,
+        9,
+        15,
+        17,
+        13,
+        1,
+        5,
+        7,
+        11,
+        16,
+        12,
+        10,
+        4,
+        2,
+        8,
+        14,
+        18,
+        6
       ]
     },
     {
@@ -79,52 +99,104 @@
       "name": "Yellow",
       "color": "yellow",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        399,
+        185,
+        467,
+        274,
+        150,
+        427,
+        414,
+        312,
+        466,
+        124,
+        317,
+        346,
+        404,
+        428,
+        332,
+        139,
+        253,
+        326
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 116
+        }
+      ],
+      "strokeIndex": [
+        3,
+        9,
+        15,
+        17,
+        13,
+        1,
+        5,
+        7,
+        11,
+        16,
+        12,
+        10,
+        4,
+        2,
+        8,
+        14,
+        18,
+        6
+      ]
     },
     {
       "id": "red",
       "name": "Red",
       "color": "red",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        345,
+        172,
+        413,
+        271,
+        134,
+        400,
+        358,
+        265,
+        422,
+        120,
+        267,
+        340,
+        367,
+        317,
+        308,
+        136,
+        243,
+        310
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 125
+        }
+      ],
+      "strokeIndex": [
+        3,
+        9,
+        15,
+        17,
+        13,
+        1,
+        5,
+        7,
+        11,
+        16,
+        12,
+        10,
+        4,
+        2,
+        8,
+        14,
+        18,
+        6
+      ]
     }
   ]
 }

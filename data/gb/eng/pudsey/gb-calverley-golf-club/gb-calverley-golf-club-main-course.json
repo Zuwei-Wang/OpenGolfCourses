@@ -98,7 +98,13 @@
         null,
         null
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 121
+        }
+      ]
     },
     {
       "id": "red",
@@ -124,7 +130,13 @@
         null,
         null
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 126
+        }
+      ]
     }
   ]
 }

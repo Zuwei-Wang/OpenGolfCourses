@@ -27,26 +27,57 @@
       "id": "northcliffe",
       "name": "Northcliffe",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        111,
+        126,
+        83,
+        115,
+        52,
+        103,
+        80,
+        101,
+        107,
+        107,
+        45,
+        121,
+        91,
+        102,
+        71,
+        60,
+        111,
+        76
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 51.4,
+          "slopeRating": 71
+        },
+        {
+          "group": "women",
+          "courseRating": 54.0,
+          "slopeRating": 77
+        }
+      ],
+      "strokeIndex": [
+        12,
+        14,
+        2,
+        6,
+        18,
+        10,
+        16,
+        4,
+        8,
+        11,
+        17,
+        3,
+        1,
+        13,
+        9,
+        7,
+        5,
+        15
+      ]
     }
   ]
 }
