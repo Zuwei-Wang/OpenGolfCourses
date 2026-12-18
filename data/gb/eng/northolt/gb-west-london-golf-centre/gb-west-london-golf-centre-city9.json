@@ -29,18 +29,19 @@
       "name": "White",
       "color": "white",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        480,
+        181,
+        344,
+        339,
+        167,
+        476,
+        296,
+        359,
+        395
       ],
       "ratings": [
         {
+          "group": "men",
           "courseRating": 70.7,
           "slopeRating": 129
         }
@@ -51,17 +52,28 @@
       "name": "Blue",
       "color": "blue",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        408,
+        140,
+        292,
+        281,
+        125,
+        411,
+        245,
+        304,
+        344
       ],
-      "ratings": []
+      "ratings": [],
+      "strokeIndex": [
+        8,
+        4,
+        6,
+        5,
+        2,
+        7,
+        9,
+        1,
+        3
+      ]
     }
   ]
 }

@@ -68,9 +68,30 @@
       ],
       "ratings": [
         {
+          "group": "women",
           "courseRating": 72.7,
           "slopeRating": 124
         }
+      ],
+      "strokeIndex": [
+        3,
+        13,
+        1,
+        5,
+        11,
+        9,
+        17,
+        7,
+        15,
+        12,
+        6,
+        10,
+        18,
+        2,
+        4,
+        14,
+        16,
+        8
       ]
     },
     {
@@ -99,6 +120,7 @@
       ],
       "ratings": [
         {
+          "group": "men",
           "courseRating": 70.7,
           "slopeRating": 126
         }
@@ -168,7 +190,13 @@
         277,
         586
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 122
+        }
+      ],
       "pars": [
         4,
         3,
