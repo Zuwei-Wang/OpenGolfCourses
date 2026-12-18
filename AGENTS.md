@@ -39,6 +39,12 @@ These instructions apply to the entire repository. Read [CONTRIBUTING.md](CONTRI
 
 Cross-check front, back and total par and distance against the published card. Investigate discrepancies and preserve unknowns. For example, when only hole 5 is confirmed, update index 4 of that tee's yards and leave the other holes and ratings alone. Keep incomplete cards in the catalog. A rated tee option requires an explicit group, full-layout rating, complete yardages and a valid stroke index for every hole.
 
+## D1 import size
+
+- Run `python catalog.py` after each batch. The project budget is **90,000 UTF-8 bytes per single-club detail INSERT**, including the ID, compact JSON with all routes and the application date, SQL syntax and escaped apostrophes. The validator uses the fixed-width review date for sizing only. The budget leaves room below the [D1 statement limit](https://developers.cloudflare.com/d1/platform/limits/) of 100,000 bytes. It applies to additions and edits, regardless of PR size.
+- If a club exceeds the budget, check for duplicate layouts or repeated text. Preserve valid routes, attribution and evidence. Flag the club ID and measured bytes for the maintainer to adjust the import strategy. Splitting a PR cannot fix an oversized record.
+- For publication, measure actual generated SQL including search and region metadata. Split multi-row statements at row boundaries before 100,000 bytes and keep each string, blob and row below 2,000,000 bytes. Check projected database size including indexes and full-text search against remaining capacity (Free plan targets of 500 MB per database and 5 GB per account). Source file sizes and PR diffs do not measure database usage. Keep production access outside contribution checks.
+
 ## Verify and hand off
 
 Use the [Python 3.13 environment](README.md#validate-and-inspect-coverage) from the repository root. Run `python catalog.py` before editing data to capture the baseline. Run all checks after editing.

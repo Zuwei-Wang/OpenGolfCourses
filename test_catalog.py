@@ -4,10 +4,20 @@ from copy import deepcopy
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from catalog import VALIDATORS, rated_tees, read
+from catalog import DETAIL_SQL_BUDGET, VALIDATORS, check_detail_size, rated_tees, read
 
 
 class ValidationTest(unittest.TestCase):
+    def test_detail_sql_budget(self):
+        club = dict(id="demo", reviewed="2026-01-01")
+        routes = [dict(name="海'湾"), dict(name="")]
+        statement = """INSERT INTO details VALUES ('demo','{"id":"demo","routes":[{"name":"海''湾"},{"name":""}],"updatedAt":"2026-01-01"}');"""
+        routes[1]["name"] = "x" * (DETAIL_SQL_BUDGET - len(statement.encode()))
+        check_detail_size(club, routes)
+        routes[1]["name"] += "x"
+        with self.assertRaisesRegex(ValueError, "demo: detail INSERT needs 90001 bytes"):
+            check_detail_size(club, routes)
+
     def test_ambiguous_json(self):
         with TemporaryDirectory() as folder:
             path = Path(folder) / "route.json"
