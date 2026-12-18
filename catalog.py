@@ -51,19 +51,24 @@ def tee_options(route):
             ratings.extend(tee.get("nineHoleRatings", []))
         full = [rating for rating in ratings if "segment" not in rating]
         for rating in full or [{}]:
-            yield {**{k:tee[k] for k in ("id","name","color","yards","strokeIndex","pars") if k in tee}, **rating}
+            yield {**{k:tee[k] for k in ("id","name","color","yards","strokeIndex","strokeIndex18","pars") if k in tee}, **rating}
 
 
 def rated_tees(route):
     n = len(route["pars"])
     si = route["strokeIndex"]
     require(not si or sorted(si) == list(range(1,n+1)), "invalid strokeIndex")
+    si18 = route.get("strokeIndex18")
+    if si18 is not None:
+        require(n == 9 and sorted(si18) == list(range(1,19)), "invalid strokeIndex18")
     ids, pairs = set(), set()
     for tee in route["tees"]:
         require(tee["id"] not in ids, "duplicate tee ID")
         ids.add(tee["id"])
         if "strokeIndex" in tee:
             require(sorted(tee["strokeIndex"])==list(range(1,n+1)),tee["id"]+" strokeIndex")
+        if "strokeIndex18" in tee:
+            require(n == 9 and sorted(tee["strokeIndex18"])==list(range(1,19)),tee["id"]+" strokeIndex18")
         require(len(tee["yards"]) == n, tee["id"]+" yard count")
         require(len(tee.get("pars", route["pars"])) == n, tee["id"]+" par count")
     for tee in tee_options(route):
@@ -73,6 +78,8 @@ def rated_tees(route):
         require(pair not in pairs, f"duplicate tee/group {pair}")
         pairs.add(pair)
         effective = tee.pop("strokeIndex",si)
+        if "strokeIndex18" not in tee and si18 is not None:
+            tee["strokeIndex18"] = si18
         if not effective or None in tee["yards"]:
             continue
         yards = tee.pop("yards")
