@@ -69,3 +69,42 @@ class ValidationTest(unittest.TestCase):
         self.tee["ratings"].append(self.rating)
         with self.assertRaisesRegex(ValueError, "duplicate tee/group"):
             list(rated_tees(self.route))
+
+
+class StrokeIndex18Test(unittest.TestCase):
+    def setUp(self):
+        self.rating = dict(group="men", courseRating=34.1, slopeRating=111)
+        self.tee = dict(id="blue", name="Blue", yards=[150]*9, ratings=[],
+                        nineHoleRatings=[self.rating])
+        self.route = dict(id="test", name="Nine", pars=[3]*9,
+                          strokeIndex=[], tees=[self.tee])
+        self.si18 = [1,5,9,13,17,3,7,11,15,2,6,10,14,18,4,8,12,16]
+
+    def test_route_level_inherited(self):
+        self.route["strokeIndex"] = list(range(1,10))
+        self.route["strokeIndex18"] = self.si18
+        VALIDATORS["route"].validate(self.route)
+        tees = list(rated_tees(self.route))
+        self.assertEqual(tees[0]["strokeIndex18"], self.si18)
+
+    def test_tee_override_independent(self):
+        self.route["strokeIndex"] = list(range(1,10))
+        self.route["strokeIndex18"] = self.si18
+        self.tee["strokeIndex18"] = list(reversed(self.si18))
+        tees = list(rated_tees(self.route))
+        self.assertEqual(tees[0]["strokeIndex18"], list(reversed(self.si18)))
+
+    def test_si18_alone_does_not_make_rated(self):
+        self.route["strokeIndex18"] = self.si18
+        self.assertFalse(list(rated_tees(self.route)))
+
+    def test_invalid_si18(self):
+        for value in [self.si18[:17], [1]*18, list(range(1,19))+[1]]:
+            route = dict(self.route, strokeIndex18=value)
+            self.assertFalse(VALIDATORS["route"].is_valid(route))
+        self.route["pars"] = [3]*18
+        self.route["strokeIndex"] = list(range(1,19))
+        self.route["strokeIndex18"] = self.si18
+        self.tee["yards"] = [150]*18
+        with self.assertRaisesRegex(ValueError, "invalid strokeIndex18"):
+            list(rated_tees(self.route))

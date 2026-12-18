@@ -29,17 +29,39 @@
       "name": "Yellow",
       "color": "yellow",
       "yards": [
-        83,
-        86,
-        63,
-        74,
-        71,
-        53,
-        137,
-        74,
-        118
+        91,
+        94,
+        69,
+        81,
+        78,
+        58,
+        150,
+        81,
+        130
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87
+        },
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89
+        }
+      ],
+      "strokeIndex": [
+        4,
+        3,
+        8,
+        6,
+        7,
+        9,
+        1,
+        5,
+        2
+      ]
     }
   ]
 }
