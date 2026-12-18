@@ -28,7 +28,7 @@ for path in sorted(folder.glob("*.json")):
 ```
 
 - Use stable club and route IDs as keys. Tee IDs are local to a route. A physical tee can carry multiple rating groups.
-- Read holes in playing order. Tee-level `pars` and `strokeIndex` override the route values. A null yardage, empty stroke index or missing rating indicates a gap. Keep split-nine ratings separate from full rounds.
+- Read holes in playing order. Tee-level `pars`, `strokeIndex` and `strokeIndex18` override the route values. `strokeIndex18` (nine-hole routes played twice) holds the published 18-hole allocation, first loop then second. A null yardage, empty stroke index or missing rating indicates a gap. Keep split-nine ratings separate from full rounds.
 - Prefer sourced `location` coordinates. The optional [postcode cache](gb-postcodes.json) provides approximate Great Britain positions. Confirm current conditions and ratings with the club.
 - Empty registries do not imply coverage. Use the [latest full main validation run](https://github.com/Zuwei-Wang/OpenGolfCourses/actions/workflows/validate-data.yml?query=branch%3Amain) or run the checks below for counts by country.
 
