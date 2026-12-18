@@ -103,3 +103,9 @@ Ireland (Republic) uses code `ie` with region `l`, `m`, `c` or `u` (Leinster, Mu
 - Work in batches (about 20 clubs is a good research unit), validate after each batch, and accumulate locally. Open one larger PR per sweep rather than many small ones.
 - Always branch from current `main`. Never push new commits to a branch whose PR has already merged or that is far behind `main`; cherry-pick onto a fresh branch instead.
 - Merging is the maintainer's action. A PR description should state: clubs/routes/rated tees before and after, sources used, conflicts resolved and values discarded, and known gaps left for later.
+
+## Publishing changes
+
+- Keep D1 writes in the main-only [publication workflow](.github/workflows/publish-d1.yml). Never use production credentials in contribution workflows or tests. Review changes to workflows and publisher scripts before merging.
+- Run `node --test scripts/d1.test.mjs` with Node 24 from a full clone. The full snapshot test reads committed HEAD. Validate uncommitted data with `python catalog.py`.
+- After merging, check the separate publication result. Failed checks must be fixed and rerun. See the [recovery steps](docs/d1.md) before retrying a failed import.

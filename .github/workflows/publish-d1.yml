@@ -1,0 +1,76 @@
+name: Publish D1 catalog
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  gate:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Zuwei-Wang/OpenGolfCourses'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+    steps:
+      - id: check
+        name: Require both successful main push workflows for this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          repo="repos/$GITHUB_REPOSITORY"
+          for workflow in validate-data.yml test-catalog.yml; do
+            while true; do
+              latest=$(gh api "$repo/commits/main" --jq .sha)
+              if [[ "$latest" != "$GITHUB_SHA" ]]; then
+                echo 'Superseded by newer main'
+                exit 0
+              fi
+              state=$(gh api "$repo/actions/workflows/$workflow/runs?branch=main&event=push&head_sha=$GITHUB_SHA" \
+                --jq '.workflow_runs[0].conclusion // "pending"')
+              case "$state" in
+                success) break ;;
+                pending) sleep 10 ;;
+                *) echo "$workflow ended with $state"; exit 1 ;;
+              esac
+            done
+          done
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+
+  publish:
+    needs: gate
+    if: needs.gate.outputs.ready == 'true'
+    environment: d1-production
+    concurrency:
+      group: d1-production
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - id: head
+        name: Reject stale jobs after waiting for the writer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$latest" == "$GITHUB_SHA" ]]; then
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Reconcile and verify D1
+        if: steps.head.outputs.current == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          D1_DATABASE_ID: ${{ vars.D1_DATABASE_ID }}
+        run: node scripts/publish-d1.mjs
