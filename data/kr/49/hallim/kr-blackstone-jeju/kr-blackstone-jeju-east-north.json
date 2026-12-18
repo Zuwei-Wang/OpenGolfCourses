@@ -1,0 +1,211 @@
+{
+  "id": "kr-blackstone-jeju-east-north",
+  "name": "East / North",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    7,
+    9,
+    13,
+    17,
+    11,
+    5,
+    3,
+    12,
+    8,
+    4,
+    10,
+    16,
+    18,
+    14,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        539,
+        430,
+        453,
+        213,
+        441,
+        377,
+        197,
+        574,
+        449,
+        456,
+        227,
+        447,
+        563,
+        183,
+        412,
+        385,
+        570,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.3,
+          "slopeRating": 147,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        512,
+        397,
+        434,
+        184,
+        414,
+        359,
+        170,
+        544,
+        420,
+        436,
+        202,
+        416,
+        546,
+        163,
+        381,
+        358,
+        549,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 143,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        488,
+        376,
+        411,
+        161,
+        390,
+        326,
+        155,
+        524,
+        394,
+        385,
+        180,
+        396,
+        517,
+        147,
+        348,
+        331,
+        507,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 141,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        451,
+        349,
+        374,
+        139,
+        355,
+        278,
+        142,
+        480,
+        364,
+        343,
+        157,
+        369,
+        479,
+        129,
+        332,
+        290,
+        474,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        406,
+        302,
+        322,
+        122,
+        335,
+        233,
+        116,
+        459,
+        332,
+        324,
+        140,
+        339,
+        451,
+        117,
+        322,
+        262,
+        464,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

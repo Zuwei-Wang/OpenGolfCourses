@@ -1,0 +1,135 @@
+{
+  "id": "kr-shineville-park-river-palm",
+  "name": "River / Palm",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    16,
+    10,
+    14,
+    6,
+    2,
+    4,
+    18,
+    13,
+    9,
+    17,
+    11,
+    15,
+    7,
+    1,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        452,
+        431,
+        556,
+        221,
+        435,
+        577,
+        440,
+        224,
+        397,
+        359,
+        386,
+        351,
+        370,
+        159,
+        528,
+        423,
+        570,
+        172
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        419,
+        398,
+        503,
+        197,
+        408,
+        544,
+        412,
+        202,
+        371,
+        338,
+        363,
+        326,
+        346,
+        137,
+        502,
+        405,
+        511,
+        151
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        319,
+        338,
+        417,
+        137,
+        338,
+        471,
+        353,
+        159,
+        320,
+        294,
+        306,
+        304,
+        319,
+        94,
+        437,
+        332,
+        472,
+        120
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}
