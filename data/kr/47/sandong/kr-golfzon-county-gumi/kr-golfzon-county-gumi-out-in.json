@@ -1,0 +1,123 @@
+{
+  "id": "kr-golfzon-county-gumi-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 118,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        379,
+        364,
+        166,
+        492,
+        278,
+        107,
+        253,
+        475,
+        145,
+        278,
+        128,
+        449,
+        130,
+        282,
+        125,
+        452,
+        300,
+        488
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 111,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.6,
+          "slopeRating": 112,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

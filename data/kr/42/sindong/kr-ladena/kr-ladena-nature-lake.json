@@ -1,0 +1,132 @@
+{
+  "id": "kr-ladena-nature-lake",
+  "name": "Nature / Lake",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        324,
+        527,
+        186,
+        432,
+        362,
+        560,
+        174,
+        411,
+        389,
+        373,
+        161,
+        408,
+        509,
+        447,
+        166,
+        566,
+        370,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        297,
+        509,
+        163,
+        414,
+        338,
+        540,
+        160,
+        390,
+        372,
+        357,
+        139,
+        387,
+        474,
+        423,
+        142,
+        548,
+        350,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        247,
+        419,
+        144,
+        335,
+        305,
+        408,
+        96,
+        316,
+        261,
+        306,
+        128,
+        330,
+        375,
+        328,
+        107,
+        456,
+        293,
+        283
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 119,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

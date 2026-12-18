@@ -1,0 +1,170 @@
+{
+  "id": "kr-bellastone-bella-stone",
+  "name": "Bella / Stone",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    9,
+    3,
+    13,
+    1,
+    7,
+    15,
+    5,
+    18,
+    16,
+    8,
+    14,
+    2,
+    4,
+    12,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        576,
+        433,
+        435,
+        191,
+        552,
+        530,
+        207,
+        384,
+        411,
+        375,
+        448,
+        370,
+        162,
+        421,
+        541,
+        347,
+        180,
+        621
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        547,
+        420,
+        410,
+        170,
+        533,
+        484,
+        182,
+        360,
+        388,
+        350,
+        399,
+        342,
+        137,
+        384,
+        536,
+        322,
+        155,
+        579
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        514,
+        397,
+        385,
+        159,
+        509,
+        452,
+        151,
+        332,
+        363,
+        317,
+        348,
+        313,
+        103,
+        352,
+        512,
+        256,
+        144,
+        540
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        361,
+        300,
+        279,
+        128,
+        430,
+        370,
+        140,
+        284,
+        259,
+        259,
+        323,
+        278,
+        89,
+        279,
+        427,
+        232,
+        135,
+        423
+      ],
+      "ratings": []
+    }
+  ]
+}

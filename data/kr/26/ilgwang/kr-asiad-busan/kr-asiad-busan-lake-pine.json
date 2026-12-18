@@ -1,0 +1,184 @@
+{
+  "id": "kr-asiad-busan-lake-pine",
+  "name": "Lake / Pine",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    2,
+    6,
+    12,
+    14,
+    8,
+    16,
+    18,
+    11,
+    13,
+    15,
+    17,
+    9,
+    3,
+    1,
+    5,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        417,
+        505,
+        433,
+        197,
+        418,
+        601,
+        171,
+        385,
+        456,
+        417,
+        425,
+        135,
+        389,
+        501,
+        218,
+        441,
+        407,
+        576
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 143,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        398,
+        481,
+        413,
+        172,
+        394,
+        571,
+        153,
+        348,
+        428,
+        402,
+        399,
+        124,
+        362,
+        475,
+        192,
+        419,
+        370,
+        557
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        457,
+        378,
+        133,
+        357,
+        525,
+        119,
+        320,
+        395,
+        350,
+        370,
+        96,
+        328,
+        427,
+        160,
+        389,
+        334,
+        521
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        343,
+        424,
+        346,
+        104,
+        322,
+        489,
+        93,
+        299,
+        349,
+        311,
+        336,
+        90,
+        293,
+        383,
+        125,
+        360,
+        292,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

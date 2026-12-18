@@ -1,0 +1,175 @@
+{
+  "id": "kr-edinburgh-geumsan-valley-mountain",
+  "name": "Valley / Mountain",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    3,
+    5,
+    1,
+    11,
+    17,
+    13,
+    9,
+    16,
+    14,
+    18,
+    2,
+    8,
+    10,
+    12,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        563,
+        409,
+        405,
+        180,
+        448,
+        416,
+        162,
+        392,
+        552,
+        514,
+        186,
+        366,
+        411,
+        591,
+        399,
+        387,
+        217,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        533,
+        389,
+        382,
+        149,
+        418,
+        383,
+        138,
+        367,
+        525,
+        489,
+        174,
+        341,
+        394,
+        566,
+        381,
+        362,
+        198,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        499,
+        359,
+        353,
+        132,
+        393,
+        354,
+        136,
+        367,
+        503,
+        462,
+        168,
+        324,
+        358,
+        544,
+        355,
+        338,
+        173,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        475,
+        246,
+        315,
+        132,
+        324,
+        316,
+        136,
+        242,
+        459,
+        417,
+        150,
+        295,
+        358,
+        491,
+        316,
+        303,
+        150,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

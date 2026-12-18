@@ -1,0 +1,207 @@
+{
+  "id": "kr-sandpine-out-in",
+  "name": "Out / In",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    4,
+    18,
+    2,
+    14,
+    6,
+    16,
+    10,
+    9,
+    5,
+    15,
+    1,
+    17,
+    13,
+    3,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "yards": [
+        570,
+        372,
+        436,
+        130,
+        401,
+        433,
+        381,
+        138,
+        511,
+        406,
+        445,
+        219,
+        574,
+        407,
+        222,
+        576,
+        397,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.1,
+          "slopeRating": 145,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        554,
+        334,
+        401,
+        130,
+        401,
+        400,
+        331,
+        134,
+        492,
+        384,
+        429,
+        191,
+        559,
+        372,
+        206,
+        558,
+        397,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        527,
+        311,
+        380,
+        117,
+        383,
+        371,
+        295,
+        118,
+        459,
+        358,
+        411,
+        155,
+        525,
+        348,
+        178,
+        538,
+        349,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 143,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "name": "Special",
+      "yards": [
+        492,
+        283,
+        353,
+        117,
+        357,
+        349,
+        267,
+        99,
+        432,
+        331,
+        385,
+        133,
+        494,
+        327,
+        160,
+        519,
+        319,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        455,
+        263,
+        331,
+        93,
+        335,
+        328,
+        242,
+        92,
+        418,
+        310,
+        330,
+        116,
+        471,
+        306,
+        144,
+        478,
+        298,
+        264
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 120,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

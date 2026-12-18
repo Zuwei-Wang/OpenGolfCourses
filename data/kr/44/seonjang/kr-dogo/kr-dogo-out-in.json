@@ -1,0 +1,142 @@
+{
+  "id": "kr-dogo-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    3,
+    9,
+    1,
+    5,
+    11,
+    17,
+    15,
+    14,
+    18,
+    16,
+    2,
+    6,
+    4,
+    12,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        433,
+        412,
+        587,
+        200,
+        457,
+        563,
+        401,
+        182,
+        381,
+        429,
+        184,
+        361,
+        608,
+        444,
+        373,
+        206,
+        433,
+        516
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.8,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        413,
+        390,
+        568,
+        178,
+        437,
+        544,
+        382,
+        160,
+        361,
+        409,
+        162,
+        341,
+        588,
+        424,
+        353,
+        184,
+        413,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        262,
+        295,
+        492,
+        131,
+        350,
+        470,
+        284,
+        120,
+        284,
+        317,
+        109,
+        252,
+        454,
+        306,
+        252,
+        148,
+        295,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

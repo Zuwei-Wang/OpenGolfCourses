@@ -1,0 +1,174 @@
+{
+  "id": "kr-dasan-beachae-beache-jangbogo",
+  "name": "Beache / Jangbogo",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    13,
+    7,
+    17,
+    9,
+    15,
+    5,
+    3,
+    12,
+    6,
+    8,
+    18,
+    4,
+    14,
+    16,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        573,
+        414,
+        200,
+        416,
+        373,
+        419,
+        416,
+        222,
+        563,
+        456,
+        535,
+        422,
+        192,
+        553,
+        139,
+        423,
+        168,
+        535
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 126,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

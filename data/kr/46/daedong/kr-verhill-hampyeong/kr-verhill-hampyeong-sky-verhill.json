@@ -1,0 +1,159 @@
+{
+  "id": "kr-verhill-hampyeong-sky-verhill",
+  "name": "Sky / Verhill",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        379,
+        367,
+        514,
+        443,
+        180,
+        351,
+        175,
+        537,
+        367,
+        421,
+        557,
+        346,
+        214,
+        315,
+        405,
+        173,
+        444,
+        601
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        358,
+        357,
+        481,
+        419,
+        170,
+        340,
+        164,
+        526,
+        357,
+        394,
+        530,
+        335,
+        195,
+        306,
+        361,
+        164,
+        410,
+        585
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        314,
+        313,
+        459,
+        393,
+        148,
+        296,
+        148,
+        493,
+        335,
+        350,
+        487,
+        317,
+        173,
+        295,
+        334,
+        140,
+        377,
+        530
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        291,
+        427,
+        339,
+        131,
+        269,
+        137,
+        411,
+        300,
+        339,
+        443,
+        302,
+        148,
+        246,
+        312,
+        115,
+        372,
+        465
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

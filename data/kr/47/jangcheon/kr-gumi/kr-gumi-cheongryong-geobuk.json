@@ -1,0 +1,123 @@
+{
+  "id": "kr-gumi-cheongryong-geobuk",
+  "name": "Cheongryong / Geobuk",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        380,
+        498,
+        398,
+        418,
+        144,
+        401,
+        541,
+        147,
+        371,
+        385,
+        392,
+        573,
+        411,
+        188,
+        540,
+        357,
+        186,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        363,
+        477,
+        370,
+        374,
+        130,
+        377,
+        539,
+        124,
+        365,
+        342,
+        359,
+        570,
+        390,
+        176,
+        538,
+        333,
+        165,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        285,
+        419,
+        296,
+        277,
+        89,
+        303,
+        488,
+        98,
+        306,
+        308,
+        232,
+        509,
+        331,
+        126,
+        502,
+        268,
+        107,
+        276
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

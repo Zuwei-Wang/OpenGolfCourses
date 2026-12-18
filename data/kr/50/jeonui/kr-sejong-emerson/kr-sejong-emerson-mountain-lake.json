@@ -1,0 +1,145 @@
+{
+  "id": "kr-sejong-emerson-mountain-lake",
+  "name": "Mountain / Lake",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    3,
+    9,
+    7,
+    17,
+    1,
+    13,
+    5,
+    4,
+    6,
+    14,
+    16,
+    2,
+    12,
+    8,
+    10,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        431,
+        581,
+        209,
+        341,
+        421,
+        157,
+        358,
+        431,
+        498,
+        526,
+        429,
+        159,
+        414,
+        371,
+        336,
+        180,
+        335,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        412,
+        554,
+        196,
+        320,
+        396,
+        153,
+        341,
+        405,
+        486,
+        517,
+        405,
+        131,
+        397,
+        353,
+        317,
+        175,
+        317,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 126,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        365,
+        464,
+        184,
+        266,
+        319,
+        143,
+        265,
+        340,
+        421,
+        422,
+        346,
+        145,
+        316,
+        282,
+        258,
+        124,
+        258,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

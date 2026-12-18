@@ -1,0 +1,214 @@
+{
+  "id": "kr-sangnok-cheonan-south-east",
+  "name": "South / East",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        429,
+        418,
+        552,
+        226,
+        385,
+        417,
+        536,
+        189,
+        437,
+        383,
+        372,
+        394,
+        197,
+        612,
+        205,
+        394,
+        547,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        412,
+        398,
+        533,
+        208,
+        364,
+        395,
+        518,
+        173,
+        418,
+        366,
+        359,
+        377,
+        182,
+        591,
+        180,
+        376,
+        530,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        396,
+        378,
+        511,
+        186,
+        342,
+        374,
+        505,
+        154,
+        398,
+        343,
+        339,
+        358,
+        163,
+        561,
+        163,
+        357,
+        509,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        319,
+        332,
+        408,
+        120,
+        314,
+        319,
+        424,
+        130,
+        341,
+        320,
+        282,
+        293,
+        140,
+        456,
+        141,
+        335,
+        486,
+        303
+      ],
+      "ratings": []
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.8,
+          "slopeRating": 119,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

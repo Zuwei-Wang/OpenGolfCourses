@@ -1,0 +1,204 @@
+{
+  "id": "kr-lavie-est-belle-dunes",
+  "name": "Dunes Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        430,
+        538,
+        433,
+        229,
+        413,
+        595,
+        360,
+        211,
+        465,
+        439,
+        374,
+        361,
+        583,
+        478,
+        235,
+        601,
+        176,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.6,
+          "slopeRating": 146,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        390,
+        521,
+        411,
+        211,
+        390,
+        566,
+        342,
+        183,
+        439,
+        417,
+        342,
+        342,
+        552,
+        455,
+        215,
+        571,
+        155,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        498,
+        379,
+        180,
+        364,
+        529,
+        318,
+        150,
+        402,
+        389,
+        323,
+        312,
+        527,
+        416,
+        196,
+        528,
+        139,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 136,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 149,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        327,
+        465,
+        339,
+        148,
+        339,
+        505,
+        292,
+        129,
+        365,
+        355,
+        302,
+        281,
+        486,
+        382,
+        179,
+        492,
+        121,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        288,
+        425,
+        297,
+        119,
+        258,
+        449,
+        260,
+        113,
+        311,
+        315,
+        256,
+        252,
+        422,
+        318,
+        148,
+        460,
+        101,
+        304
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "kr-pine-hills-suncheon-pine-lake",
+  "name": "Pine / Lake",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        392,
+        394,
+        418,
+        614,
+        198,
+        458,
+        362,
+        171,
+        553,
+        402,
+        557,
+        222,
+        351,
+        614,
+        358,
+        373,
+        164,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        359,
+        379,
+        393,
+        534,
+        170,
+        440,
+        338,
+        152,
+        522,
+        382,
+        537,
+        203,
+        322,
+        582,
+        366,
+        350,
+        142,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        330,
+        364,
+        367,
+        497,
+        150,
+        408,
+        293,
+        133,
+        489,
+        358,
+        513,
+        178,
+        290,
+        536,
+        338,
+        322,
+        114,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        304,
+        329,
+        308,
+        469,
+        103,
+        360,
+        235,
+        96,
+        452,
+        315,
+        458,
+        131,
+        266,
+        434,
+        291,
+        272,
+        82,
+        293
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

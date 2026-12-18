@@ -1,0 +1,192 @@
+{
+  "id": "kr-seongmunan-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        428,
+        382,
+        422,
+        562,
+        377,
+        173,
+        479,
+        162,
+        545,
+        427,
+        397,
+        196,
+        472,
+        458,
+        180,
+        570,
+        453,
+        592
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.6,
+          "slopeRating": 141,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        404,
+        358,
+        366,
+        551,
+        359,
+        152,
+        458,
+        141,
+        519,
+        400,
+        369,
+        184,
+        445,
+        421,
+        153,
+        545,
+        423,
+        568
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        376,
+        340,
+        338,
+        503,
+        332,
+        136,
+        432,
+        125,
+        488,
+        374,
+        341,
+        163,
+        377,
+        408,
+        131,
+        509,
+        375,
+        521
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        344,
+        309,
+        293,
+        451,
+        306,
+        109,
+        405,
+        113,
+        458,
+        318,
+        266,
+        145,
+        339,
+        363,
+        116,
+        451,
+        339,
+        479
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        304,
+        268,
+        257,
+        387,
+        278,
+        87,
+        374,
+        108,
+        405,
+        287,
+        231,
+        104,
+        308,
+        332,
+        96,
+        451,
+        305,
+        431
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.5,
+          "slopeRating": 116,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "kr-gumi-baekho-cheongryong",
+  "name": "Baekho / Cheongryong",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        417,
+        520,
+        394,
+        369,
+        153,
+        545,
+        154,
+        347,
+        420,
+        380,
+        498,
+        398,
+        418,
+        144,
+        401,
+        541,
+        147,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        383,
+        488,
+        362,
+        339,
+        133,
+        521,
+        132,
+        316,
+        396,
+        363,
+        477,
+        370,
+        374,
+        130,
+        377,
+        539,
+        124,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        342,
+        373,
+        316,
+        278,
+        103,
+        425,
+        112,
+        199,
+        317,
+        285,
+        419,
+        296,
+        277,
+        89,
+        303,
+        488,
+        98,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 118,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

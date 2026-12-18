@@ -1,0 +1,151 @@
+{
+  "id": "kr-grand-cheongju-east-west",
+  "name": "East / West",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    17,
+    9,
+    7,
+    13,
+    11,
+    3,
+    1,
+    6,
+    18,
+    16,
+    10,
+    8,
+    2,
+    12,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        560,
+        388,
+        361,
+        182,
+        359,
+        166,
+        512,
+        396,
+        429,
+        419,
+        147,
+        540,
+        370,
+        346,
+        599,
+        358,
+        203,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        542,
+        361,
+        338,
+        168,
+        349,
+        142,
+        488,
+        371,
+        395,
+        397,
+        127,
+        501,
+        359,
+        309,
+        576,
+        346,
+        188,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 129,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        468,
+        324,
+        307,
+        139,
+        329,
+        125,
+        445,
+        294,
+        299,
+        382,
+        108,
+        442,
+        292,
+        287,
+        519,
+        268,
+        151,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

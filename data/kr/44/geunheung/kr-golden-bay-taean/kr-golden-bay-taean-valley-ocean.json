@@ -1,0 +1,185 @@
+{
+  "id": "kr-golden-bay-taean-valley-ocean",
+  "name": "Valley / Ocean",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        387,
+        427,
+        240,
+        398,
+        570,
+        363,
+        381,
+        233,
+        645,
+        407,
+        163,
+        305,
+        582,
+        360,
+        400,
+        573,
+        232,
+        349
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        366,
+        374,
+        210,
+        363,
+        528,
+        309,
+        350,
+        209,
+        623,
+        390,
+        128,
+        270,
+        526,
+        null,
+        351,
+        531,
+        191,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        322,
+        182,
+        338,
+        498,
+        268,
+        337,
+        168,
+        598,
+        362,
+        106,
+        240,
+        497,
+        null,
+        323,
+        492,
+        173,
+        255
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 126,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        314,
+        322,
+        182,
+        338,
+        467,
+        268,
+        337,
+        143,
+        598,
+        326,
+        106,
+        213,
+        474,
+        null,
+        323,
+        492,
+        173,
+        255
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        266,
+        266,
+        128,
+        294,
+        429,
+        234,
+        242,
+        100,
+        524,
+        290,
+        85,
+        128,
+        451,
+        null,
+        280,
+        455,
+        135,
+        215
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.1,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

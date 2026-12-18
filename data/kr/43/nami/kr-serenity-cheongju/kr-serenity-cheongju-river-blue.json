@@ -1,0 +1,184 @@
+{
+  "id": "kr-serenity-cheongju-river-blue",
+  "name": "River / Blue",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    8,
+    3,
+    4,
+    7,
+    11,
+    1,
+    12,
+    18,
+    17,
+    6,
+    13,
+    5,
+    9,
+    14,
+    2,
+    10,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        506,
+        378,
+        442,
+        397,
+        386,
+        212,
+        455,
+        183,
+        535,
+        301,
+        536,
+        137,
+        421,
+        383,
+        180,
+        399,
+        344,
+        591
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        465,
+        335,
+        422,
+        362,
+        346,
+        173,
+        395,
+        164,
+        510,
+        288,
+        511,
+        118,
+        390,
+        353,
+        164,
+        360,
+        320,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 126,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        405,
+        324,
+        390,
+        316,
+        296,
+        167,
+        347,
+        151,
+        439,
+        270,
+        386,
+        107,
+        357,
+        326,
+        141,
+        312,
+        289,
+        518
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 117,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        387,
+        284,
+        358,
+        287,
+        269,
+        147,
+        309,
+        113,
+        410,
+        205,
+        339,
+        95,
+        306,
+        234,
+        118,
+        269,
+        245,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 114,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

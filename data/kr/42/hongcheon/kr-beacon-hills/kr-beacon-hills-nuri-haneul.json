@@ -1,0 +1,211 @@
+{
+  "id": "kr-beacon-hills-nuri-haneul",
+  "name": "Nuri / Haneul",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    5,
+    17,
+    11,
+    9,
+    3,
+    15,
+    13,
+    10,
+    18,
+    4,
+    6,
+    14,
+    16,
+    2,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        552,
+        470,
+        448,
+        202,
+        361,
+        416,
+        410,
+        208,
+        547,
+        355,
+        202,
+        509,
+        328,
+        421,
+        180,
+        394,
+        607,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 137,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        525,
+        437,
+        427,
+        170,
+        339,
+        383,
+        383,
+        180,
+        525,
+        328,
+        175,
+        455,
+        295,
+        405,
+        164,
+        334,
+        585,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 133,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        503,
+        394,
+        399,
+        148,
+        317,
+        361,
+        355,
+        153,
+        487,
+        306,
+        160,
+        425,
+        284,
+        388,
+        148,
+        323,
+        563,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        481,
+        366,
+        372,
+        131,
+        301,
+        334,
+        339,
+        126,
+        454,
+        273,
+        120,
+        405,
+        273,
+        361,
+        135,
+        306,
+        509,
+        323
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        452,
+        328,
+        326,
+        109,
+        273,
+        306,
+        304,
+        103,
+        416,
+        243,
+        93,
+        378,
+        241,
+        339,
+        103,
+        257,
+        469,
+        240
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

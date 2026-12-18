@@ -1,0 +1,218 @@
+{
+  "id": "kr-woojeong-hills-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    1,
+    17,
+    7,
+    9,
+    13,
+    5,
+    11,
+    10,
+    2,
+    6,
+    18,
+    12,
+    16,
+    14,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "pro",
+      "name": "Pro",
+      "yards": [
+        427,
+        416,
+        467,
+        188,
+        540,
+        347,
+        216,
+        562,
+        440,
+        426,
+        494,
+        352,
+        221,
+        424,
+        408,
+        248,
+        488,
+        561
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.3,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        392,
+        393,
+        422,
+        154,
+        501,
+        318,
+        199,
+        516,
+        414,
+        409,
+        473,
+        320,
+        163,
+        401,
+        351,
+        202,
+        437,
+        532
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        357,
+        358,
+        393,
+        142,
+        482,
+        303,
+        173,
+        502,
+        392,
+        397,
+        455,
+        298,
+        150,
+        374,
+        312,
+        175,
+        410,
+        508
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 134,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.9,
+          "slopeRating": 145,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "yards": [
+        293,
+        298,
+        336,
+        124,
+        457,
+        257,
+        131,
+        462,
+        340,
+        362,
+        423,
+        253,
+        126,
+        332,
+        270,
+        131,
+        361,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 120,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        279,
+        266,
+        315,
+        84,
+        433,
+        205,
+        98,
+        419,
+        325,
+        311,
+        397,
+        234,
+        85,
+        281,
+        252,
+        101,
+        325,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

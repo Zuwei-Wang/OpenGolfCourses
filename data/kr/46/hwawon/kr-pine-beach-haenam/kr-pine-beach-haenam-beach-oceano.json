@@ -1,0 +1,193 @@
+{
+  "id": "kr-pine-beach-haenam-beach-oceano",
+  "name": "Beach / Oceano",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        378,
+        427,
+        576,
+        192,
+        404,
+        235,
+        474,
+        558,
+        416,
+        374,
+        564,
+        206,
+        416,
+        373,
+        182,
+        468,
+        606,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.4,
+          "slopeRating": 144,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        353,
+        394,
+        544,
+        155,
+        379,
+        207,
+        423,
+        525,
+        388,
+        346,
+        535,
+        188,
+        397,
+        347,
+        165,
+        445,
+        581,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 142,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        327,
+        358,
+        521,
+        121,
+        355,
+        199,
+        404,
+        487,
+        318,
+        314,
+        503,
+        167,
+        366,
+        317,
+        143,
+        411,
+        551,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "senior",
+      "name": "Senior",
+      "yards": [
+        299,
+        358,
+        494,
+        100,
+        330,
+        177,
+        296,
+        466,
+        318,
+        289,
+        474,
+        139,
+        338,
+        290,
+        135,
+        383,
+        518,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        269,
+        329,
+        459,
+        100,
+        267,
+        103,
+        287,
+        432,
+        288,
+        265,
+        445,
+        114,
+        308,
+        262,
+        87,
+        340,
+        497,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

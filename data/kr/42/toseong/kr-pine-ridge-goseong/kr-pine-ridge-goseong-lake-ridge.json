@@ -1,0 +1,126 @@
+{
+  "id": "kr-pine-ridge-goseong-lake-ridge",
+  "name": "Lake / Ridge",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        338,
+        440,
+        434,
+        186,
+        392,
+        591,
+        220,
+        446,
+        689,
+        513,
+        375,
+        194,
+        421,
+        493,
+        244,
+        386,
+        667,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.4,
+          "slopeRating": 146,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        319,
+        412,
+        411,
+        140,
+        369,
+        561,
+        192,
+        420,
+        659,
+        492,
+        318,
+        141,
+        372,
+        448,
+        189,
+        335,
+        587,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        272,
+        339,
+        343,
+        130,
+        330,
+        443,
+        141,
+        348,
+        617,
+        394,
+        278,
+        119,
+        351,
+        385,
+        133,
+        279,
+        559,
+        272
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

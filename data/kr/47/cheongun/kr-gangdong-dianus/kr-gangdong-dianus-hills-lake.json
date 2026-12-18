@@ -1,0 +1,190 @@
+{
+  "id": "kr-gangdong-dianus-hills-lake",
+  "name": "Hills / Lake",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        406,
+        577,
+        221,
+        386,
+        451,
+        541,
+        355,
+        186,
+        422,
+        409,
+        609,
+        357,
+        176,
+        565,
+        171,
+        629,
+        191,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 140,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        376,
+        550,
+        199,
+        363,
+        425,
+        531,
+        336,
+        156,
+        401,
+        373,
+        588,
+        335,
+        153,
+        545,
+        145,
+        616,
+        161,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        346,
+        491,
+        177,
+        338,
+        399,
+        515,
+        296,
+        133,
+        386,
+        326,
+        556,
+        283,
+        130,
+        509,
+        125,
+        597,
+        133,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 131,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        336,
+        475,
+        183,
+        316,
+        384,
+        490,
+        293,
+        122,
+        355,
+        315,
+        545,
+        270,
+        115,
+        465,
+        125,
+        570,
+        122,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        307,
+        458,
+        125,
+        304,
+        350,
+        439,
+        268,
+        103,
+        355,
+        297,
+        533,
+        254,
+        100,
+        432,
+        105,
+        539,
+        122,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "kr-aurora-wonju-lake-mountain",
+  "name": "Lake / Mountain",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    6,
+    11,
+    8,
+    14,
+    17,
+    9,
+    10,
+    2,
+    16,
+    15,
+    4,
+    3,
+    1,
+    12,
+    18,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        434,
+        583,
+        185,
+        527,
+        410,
+        359,
+        404,
+        203,
+        430,
+        523,
+        389,
+        403,
+        463,
+        446,
+        193,
+        523,
+        224,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 138,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        390,
+        563,
+        175,
+        501,
+        394,
+        339,
+        364,
+        183,
+        398,
+        491,
+        365,
+        388,
+        435,
+        383,
+        171,
+        494,
+        197,
+        350
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        371,
+        536,
+        150,
+        463,
+        361,
+        330,
+        339,
+        142,
+        360,
+        471,
+        341,
+        361,
+        352,
+        351,
+        153,
+        484,
+        171,
+        327
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        291,
+        494,
+        142,
+        379,
+        328,
+        283,
+        283,
+        131,
+        295,
+        400,
+        262,
+        297,
+        302,
+        307,
+        140,
+        416,
+        148,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

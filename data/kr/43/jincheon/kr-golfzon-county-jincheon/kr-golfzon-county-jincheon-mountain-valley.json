@@ -1,0 +1,168 @@
+{
+  "id": "kr-golfzon-county-jincheon-mountain-valley",
+  "name": "Mountain / Valley",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    9,
+    5,
+    1,
+    11,
+    13,
+    15,
+    17,
+    2,
+    10,
+    8,
+    12,
+    6,
+    14,
+    16,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        399,
+        425,
+        170,
+        387,
+        559,
+        449,
+        206,
+        373,
+        573,
+        381,
+        536,
+        140,
+        400,
+        337,
+        419,
+        162,
+        574,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        364,
+        409,
+        133,
+        369,
+        549,
+        435,
+        184,
+        352,
+        549,
+        361,
+        509,
+        126,
+        382,
+        316,
+        402,
+        142,
+        556,
+        430
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        330,
+        386,
+        113,
+        348,
+        530,
+        429,
+        165,
+        343,
+        515,
+        337,
+        476,
+        113,
+        355,
+        295,
+        383,
+        130,
+        536,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        299,
+        360,
+        102,
+        323,
+        515,
+        306,
+        151,
+        323,
+        481,
+        309,
+        443,
+        105,
+        337,
+        273,
+        361,
+        114,
+        516,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 128,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

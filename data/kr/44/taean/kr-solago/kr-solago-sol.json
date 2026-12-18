@@ -1,0 +1,183 @@
+{
+  "id": "kr-solago-sol",
+  "name": "Sol",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        413,
+        564,
+        218,
+        398,
+        420,
+        399,
+        436,
+        185,
+        539,
+        398,
+        582,
+        445,
+        425,
+        196,
+        592,
+        230,
+        407,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.6,
+          "slopeRating": 145,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        387,
+        538,
+        195,
+        372,
+        393,
+        388,
+        410,
+        168,
+        509,
+        367,
+        560,
+        410,
+        395,
+        170,
+        563,
+        201,
+        382,
+        389
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        509,
+        170,
+        347,
+        366,
+        367,
+        375,
+        156,
+        474,
+        337,
+        533,
+        359,
+        375,
+        140,
+        537,
+        172,
+        358,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white-women",
+      "name": "White (Women)",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 126,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        279,
+        446,
+        118,
+        274,
+        309,
+        313,
+        252,
+        119,
+        419,
+        262,
+        470,
+        254,
+        318,
+        110,
+        477,
+        118,
+        303,
+        267
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}
