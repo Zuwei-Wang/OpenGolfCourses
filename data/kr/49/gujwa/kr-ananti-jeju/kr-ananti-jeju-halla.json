@@ -1,0 +1,223 @@
+{
+  "id": "kr-ananti-jeju-halla",
+  "name": "Halla",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    3,
+    13,
+    1,
+    17,
+    9,
+    7,
+    15,
+    6,
+    8,
+    4,
+    18,
+    10,
+    16,
+    14,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        437,
+        573,
+        463,
+        424,
+        253,
+        573,
+        191,
+        436,
+        481,
+        517,
+        486,
+        199,
+        481,
+        404,
+        556,
+        160,
+        409,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        400,
+        540,
+        439,
+        401,
+        220,
+        559,
+        168,
+        410,
+        463,
+        498,
+        455,
+        170,
+        455,
+        379,
+        530,
+        152,
+        364,
+        406
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        499,
+        425,
+        370,
+        197,
+        548,
+        155,
+        393,
+        455,
+        457,
+        443,
+        153,
+        443,
+        365,
+        495,
+        136,
+        336,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 113,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        313,
+        462,
+        396,
+        357,
+        170,
+        516,
+        135,
+        360,
+        430,
+        429,
+        417,
+        142,
+        412,
+        339,
+        462,
+        129,
+        309,
+        349
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-i",
+      "name": "Red I",
+      "color": "red",
+      "yards": [
+        281,
+        446,
+        353,
+        326,
+        138,
+        460,
+        109,
+        323,
+        402,
+        397,
+        362,
+        122,
+        352,
+        317,
+        416,
+        124,
+        277,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 113,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red-ii",
+      "name": "Red II",
+      "color": "red",
+      "yards": [
+        281,
+        422,
+        353,
+        326,
+        138,
+        421,
+        109,
+        323,
+        351,
+        364,
+        362,
+        122,
+        352,
+        296,
+        416,
+        124,
+        277,
+        302
+      ],
+      "ratings": []
+    }
+  ]
+}

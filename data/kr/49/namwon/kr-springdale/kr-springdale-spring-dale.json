@@ -1,0 +1,190 @@
+{
+  "id": "kr-springdale-spring-dale",
+  "name": "Spring / Dale",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    15,
+    1,
+    11,
+    7,
+    9,
+    17,
+    5,
+    10,
+    2,
+    18,
+    6,
+    8,
+    12,
+    4,
+    16,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        405,
+        569,
+        248,
+        448,
+        383,
+        444,
+        416,
+        186,
+        558,
+        405,
+        542,
+        186,
+        427,
+        440,
+        394,
+        528,
+        226,
+        405
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        387,
+        552,
+        207,
+        435,
+        361,
+        430,
+        400,
+        170,
+        538,
+        386,
+        509,
+        157,
+        409,
+        418,
+        379,
+        506,
+        206,
+        394
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        515,
+        164,
+        406,
+        341,
+        413,
+        381,
+        149,
+        524,
+        370,
+        481,
+        131,
+        389,
+        399,
+        346,
+        490,
+        182,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 132,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        344,
+        494,
+        141,
+        384,
+        319,
+        384,
+        361,
+        122,
+        497,
+        335,
+        451,
+        122,
+        373,
+        373,
+        313,
+        467,
+        166,
+        372
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        330,
+        474,
+        131,
+        340,
+        302,
+        350,
+        341,
+        106,
+        478,
+        295,
+        423,
+        95,
+        278,
+        316,
+        295,
+        401,
+        139,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 130,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

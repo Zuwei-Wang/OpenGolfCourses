@@ -1,0 +1,171 @@
+{
+  "id": "kr-ecoland-wild-eco",
+  "name": "Wild / Eco",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    1,
+    13,
+    15,
+    5,
+    17,
+    3,
+    9,
+    8,
+    10,
+    16,
+    2,
+    12,
+    4,
+    6,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        397,
+        563,
+        435,
+        179,
+        372,
+        397,
+        171,
+        561,
+        418,
+        375,
+        550,
+        191,
+        424,
+        565,
+        406,
+        434,
+        148,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 125,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        519,
+        413,
+        159,
+        346,
+        374,
+        155,
+        537,
+        382,
+        352,
+        523,
+        163,
+        387,
+        539,
+        388,
+        401,
+        122,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 119,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        342,
+        486,
+        373,
+        137,
+        319,
+        346,
+        140,
+        507,
+        349,
+        308,
+        494,
+        120,
+        348,
+        514,
+        370,
+        383,
+        101,
+        347
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        449,
+        332,
+        118,
+        293,
+        324,
+        115,
+        443,
+        316,
+        284,
+        468,
+        98,
+        315,
+        490,
+        317,
+        343,
+        83,
+        327
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 119,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "kr-volcano-aquamarine-topaz",
+  "name": "Aquamarine / Topaz",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    3,
+    13,
+    7,
+    1,
+    5,
+    15,
+    17,
+    2,
+    4,
+    10,
+    6,
+    12,
+    8,
+    14,
+    16,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        424,
+        580,
+        195,
+        449,
+        365,
+        617,
+        203,
+        364,
+        452,
+        425,
+        195,
+        405,
+        573,
+        447,
+        357,
+        195,
+        393,
+        495
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        389,
+        547,
+        169,
+        419,
+        322,
+        591,
+        177,
+        360,
+        417,
+        390,
+        167,
+        378,
+        534,
+        418,
+        317,
+        173,
+        345,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        351,
+        517,
+        142,
+        374,
+        281,
+        539,
+        156,
+        340,
+        360,
+        348,
+        139,
+        351,
+        489,
+        380,
+        275,
+        149,
+        311,
+        433
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        468,
+        102,
+        304,
+        239,
+        498,
+        129,
+        310,
+        313,
+        328,
+        109,
+        319,
+        446,
+        308,
+        237,
+        127,
+        270,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 114,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "kr-nine-bridges-creek-highland",
+  "name": "Creek / Highland",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    3,
+    1,
+    9,
+    5,
+    15,
+    17,
+    7,
+    4,
+    2,
+    6,
+    14,
+    16,
+    8,
+    10,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        416,
+        197,
+        564,
+        414,
+        425,
+        468,
+        177,
+        355,
+        554,
+        478,
+        444,
+        589,
+        221,
+        359,
+        423,
+        384,
+        183,
+        574
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 143,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        397,
+        167,
+        539,
+        389,
+        378,
+        447,
+        164,
+        335,
+        521,
+        436,
+        413,
+        581,
+        192,
+        341,
+        398,
+        384,
+        157,
+        551
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 139,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        165,
+        505,
+        362,
+        349,
+        427,
+        127,
+        326,
+        491,
+        422,
+        413,
+        568,
+        173,
+        318,
+        378,
+        363,
+        132,
+        537
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 135,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        361,
+        142,
+        486,
+        350,
+        322,
+        406,
+        114,
+        313,
+        470,
+        363,
+        382,
+        504,
+        137,
+        291,
+        339,
+        328,
+        112,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 122,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        335,
+        120,
+        372,
+        329,
+        299,
+        384,
+        110,
+        198,
+        443,
+        340,
+        357,
+        463,
+        130,
+        268,
+        288,
+        307,
+        102,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 121,
+          "source": "https://www.kgagolf.or.kr/infor/infor_data/AllRatings_24.pdf"
+        }
+      ]
+    }
+  ]
+}
