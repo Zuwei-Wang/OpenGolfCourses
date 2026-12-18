@@ -1,0 +1,178 @@
+{
+  "id": "ie-bunclody-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    2,
+    8,
+    12,
+    6,
+    10,
+    16,
+    14,
+    18,
+    15,
+    11,
+    7,
+    5,
+    9,
+    3,
+    1,
+    17,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        585,
+        473,
+        577,
+        395,
+        220,
+        378,
+        214,
+        529,
+        313,
+        377,
+        415,
+        452,
+        407,
+        193,
+        453,
+        468,
+        180,
+        535
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.0,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://vpar.com/courses/bunclody-golf-and-fishing-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        558,
+        450,
+        550,
+        372,
+        208,
+        360,
+        182,
+        494,
+        296,
+        361,
+        393,
+        425,
+        388,
+        180,
+        407,
+        432,
+        166,
+        506
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://vpar.com/courses/bunclody-golf-and-fishing-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        526,
+        427,
+        514,
+        336,
+        194,
+        329,
+        158,
+        463,
+        282,
+        344,
+        372,
+        395,
+        367,
+        166,
+        363,
+        409,
+        156,
+        480
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://vpar.com/courses/bunclody-golf-and-fishing-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        469,
+        377,
+        466,
+        306,
+        176,
+        305,
+        137,
+        391,
+        261,
+        304,
+        331,
+        349,
+        304,
+        145,
+        325,
+        360,
+        145,
+        430
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 120,
+          "group": "women",
+          "source": "https://vpar.com/courses/bunclody-golf-and-fishing-club"
+        }
+      ]
+    }
+  ]
+}

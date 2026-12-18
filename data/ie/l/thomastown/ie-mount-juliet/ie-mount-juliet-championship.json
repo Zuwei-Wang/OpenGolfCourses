@@ -1,0 +1,217 @@
+{
+  "id": "ie-mount-juliet-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    14,
+    2,
+    18,
+    6,
+    12,
+    10,
+    8,
+    7,
+    17,
+    9,
+    1,
+    11,
+    15,
+    5,
+    13,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        364,
+        429,
+        182,
+        404,
+        558,
+        229,
+        438,
+        603,
+        426,
+        569,
+        169,
+        429,
+        433,
+        195,
+        370,
+        452,
+        534,
+        480
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.1,
+          "slopeRating": 143,
+          "group": "men",
+          "source": "https://vpar.com/courses/mount-juliet-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        345,
+        419,
+        174,
+        387,
+        540,
+        202,
+        419,
+        575,
+        387,
+        553,
+        152,
+        411,
+        411,
+        176,
+        352,
+        433,
+        516,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.6,
+          "slopeRating": 140,
+          "group": "men",
+          "source": "https://vpar.com/courses/mount-juliet-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        325,
+        395,
+        166,
+        348,
+        520,
+        191,
+        388,
+        549,
+        375,
+        529,
+        141,
+        393,
+        385,
+        155,
+        341,
+        412,
+        494,
+        447
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://vpar.com/courses/mount-juliet-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        325,
+        361,
+        156,
+        348,
+        495,
+        191,
+        355,
+        524,
+        375,
+        515,
+        127,
+        370,
+        385,
+        155,
+        329,
+        384,
+        476,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.5,
+          "slopeRating": 132,
+          "group": "women",
+          "source": "https://www.golfnow.co.uk/courses/-239-mount-juliet-golf-course-details"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        296,
+        318,
+        122,
+        292,
+        448,
+        164,
+        323,
+        462,
+        331,
+        461,
+        103,
+        326,
+        342,
+        142,
+        292,
+        335,
+        423,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.8,
+          "slopeRating": 122,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/mount-juliet-golf-club/mount-juliet-golf-club"
+        },
+        {
+          "courseRating": 72.6,
+          "slopeRating": 129,
+          "group": "women",
+          "source": "https://vpar.com/courses/mount-juliet-golf-club"
+        }
+      ]
+    }
+  ]
+}

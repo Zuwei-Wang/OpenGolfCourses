@@ -1,0 +1,208 @@
+{
+  "id": "ie-kenmare-standard",
+  "name": "Kenmare Golf Club Course",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    9,
+    11,
+    5,
+    15,
+    1,
+    13,
+    7,
+    4,
+    14,
+    18,
+    6,
+    10,
+    16,
+    8,
+    12,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        302,
+        345,
+        326,
+        462,
+        183,
+        472,
+        538,
+        371,
+        202,
+        402,
+        344,
+        306,
+        380,
+        201,
+        336,
+        343,
+        167,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/kenmare-golf-club/kenmare-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        298,
+        332,
+        320,
+        462,
+        167,
+        351,
+        519,
+        352,
+        160,
+        327,
+        340,
+        301,
+        370,
+        180,
+        323,
+        319,
+        166,
+        402
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/kenmare-golf-club/kenmare-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        292,
+        302,
+        315,
+        462,
+        152,
+        351,
+        503,
+        337,
+        147,
+        315,
+        340,
+        291,
+        353,
+        177,
+        314,
+        307,
+        159,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/kenmare-golf-club/kenmare-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        292,
+        283,
+        283,
+        367,
+        139,
+        328,
+        400,
+        323,
+        133,
+        303,
+        301,
+        236,
+        380,
+        140,
+        298,
+        283,
+        153,
+        333
+      ],
+      "ratings": [],
+      "pars": [
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}

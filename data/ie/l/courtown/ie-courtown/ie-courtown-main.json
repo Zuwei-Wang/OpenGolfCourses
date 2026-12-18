@@ -1,0 +1,165 @@
+{
+  "id": "ie-courtown-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    14,
+    16,
+    12,
+    10,
+    2,
+    8,
+    6,
+    17,
+    1,
+    11,
+    9,
+    7,
+    5,
+    13,
+    3,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        436,
+        170,
+        344,
+        344,
+        331,
+        410,
+        207,
+        537,
+        490,
+        427,
+        570,
+        344,
+        196,
+        383,
+        351,
+        408,
+        154
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://vpar.com/courses/courtown-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        337,
+        425,
+        154,
+        315,
+        334,
+        320,
+        398,
+        196,
+        526,
+        479,
+        416,
+        559,
+        334,
+        185,
+        372,
+        340,
+        397,
+        143
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://vpar.com/courses/courtown-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        287,
+        366,
+        131,
+        315,
+        322,
+        272,
+        375,
+        170,
+        418,
+        436,
+        328,
+        499,
+        317,
+        129,
+        309,
+        294,
+        396,
+        132
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 121,
+          "group": "women",
+          "source": "https://vpar.com/courses/courtown-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3
+      ]
+    }
+  ]
+}

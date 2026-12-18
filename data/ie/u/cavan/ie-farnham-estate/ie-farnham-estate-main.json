@@ -1,0 +1,178 @@
+{
+  "id": "ie-farnham-estate-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    7,
+    1,
+    15,
+    5,
+    9,
+    11,
+    17,
+    18,
+    2,
+    12,
+    4,
+    16,
+    6,
+    14,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        402,
+        413,
+        405,
+        450,
+        183,
+        586,
+        415,
+        211,
+        543,
+        340,
+        468,
+        200,
+        437,
+        300,
+        591,
+        171,
+        414,
+        536
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://vpar.com/courses/farnham-estate-spa-and-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        383,
+        393,
+        371,
+        427,
+        173,
+        554,
+        384,
+        198,
+        503,
+        324,
+        450,
+        192,
+        413,
+        277,
+        566,
+        158,
+        396,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://vpar.com/courses/farnham-estate-spa-and-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        363,
+        369,
+        357,
+        413,
+        162,
+        525,
+        370,
+        189,
+        478,
+        305,
+        423,
+        173,
+        381,
+        263,
+        540,
+        146,
+        376,
+        477
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 118,
+          "group": "men",
+          "source": "https://vpar.com/courses/farnham-estate-spa-and-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        314,
+        278,
+        352,
+        139,
+        472,
+        331,
+        170,
+        449,
+        268,
+        384,
+        150,
+        346,
+        225,
+        488,
+        130,
+        327,
+        430
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 121,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/farnham-estate-spa-and-golf-resort/farnham-estate-spa-and-golf-resort"
+        }
+      ]
+    }
+  ]
+}

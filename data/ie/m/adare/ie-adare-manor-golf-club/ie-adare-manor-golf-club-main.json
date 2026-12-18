@@ -1,0 +1,175 @@
+{
+  "id": "ie-adare-manor-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    3,
+    15,
+    17,
+    7,
+    13,
+    9,
+    1,
+    8,
+    14,
+    16,
+    4,
+    12,
+    18,
+    6,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        433,
+        459,
+        412,
+        177,
+        421,
+        218,
+        535,
+        472,
+        633,
+        399,
+        224,
+        621,
+        454,
+        439,
+        347,
+        157,
+        523,
+        585
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.6,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-golf-club-at-adare-manor/the-golf-club-at-adare-manor"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        376,
+        398,
+        392,
+        155,
+        372,
+        183,
+        501,
+        412,
+        568,
+        375,
+        151,
+        492,
+        403,
+        377,
+        277,
+        155,
+        393,
+        525
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-golf-club-at-adare-manor/the-golf-club-at-adare-manor"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        341,
+        343,
+        361,
+        135,
+        335,
+        155,
+        465,
+        357,
+        535,
+        347,
+        139,
+        455,
+        375,
+        329,
+        258,
+        129,
+        349,
+        452
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-golf-club-at-adare-manor/the-golf-club-at-adare-manor"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        320,
+        322,
+        91,
+        292,
+        120,
+        424,
+        313,
+        446,
+        292,
+        132,
+        402,
+        324,
+        295,
+        234,
+        102,
+        309,
+        408
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-golf-club-at-adare-manor/the-golf-club-at-adare-manor",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

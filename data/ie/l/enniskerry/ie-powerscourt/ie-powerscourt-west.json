@@ -1,0 +1,178 @@
+{
+  "id": "ie-powerscourt-west",
+  "name": "West Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    11,
+    1,
+    15,
+    17,
+    9,
+    3,
+    7,
+    12,
+    18,
+    4,
+    8,
+    10,
+    14,
+    2,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        542,
+        212,
+        360,
+        415,
+        316,
+        165,
+        517,
+        381,
+        375,
+        392,
+        173,
+        363,
+        426,
+        386,
+        364,
+        534,
+        204,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://vpar.com/courses/powerscourt-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        529,
+        184,
+        344,
+        401,
+        305,
+        141,
+        498,
+        361,
+        340,
+        361,
+        143,
+        330,
+        395,
+        358,
+        328,
+        511,
+        182,
+        480
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://vpar.com/courses/powerscourt-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        492,
+        159,
+        288,
+        378,
+        290,
+        118,
+        480,
+        310,
+        304,
+        322,
+        129,
+        308,
+        376,
+        344,
+        306,
+        477,
+        161,
+        444
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://vpar.com/courses/powerscourt-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        447,
+        119,
+        253,
+        324,
+        252,
+        91,
+        419,
+        282,
+        260,
+        277,
+        112,
+        240,
+        339,
+        276,
+        270,
+        416,
+        127,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 129,
+          "group": "women",
+          "source": "https://vpar.com/courses/powerscourt-golf-club"
+        }
+      ]
+    }
+  ]
+}

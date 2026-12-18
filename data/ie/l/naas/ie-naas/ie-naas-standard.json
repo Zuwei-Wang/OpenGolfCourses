@@ -1,0 +1,79 @@
+{
+  "id": "ie-naas-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    18,
+    2,
+    6,
+    10,
+    14,
+    16,
+    12,
+    9,
+    3,
+    11,
+    7,
+    13,
+    17,
+    1,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        425,
+        397,
+        136,
+        404,
+        381,
+        383,
+        493,
+        132,
+        315,
+        178,
+        394,
+        382,
+        518,
+        175,
+        502,
+        401,
+        178,
+        498
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://golfsherpa.co.uk/courses/ireland/naas-golf-club"
+        }
+      ]
+    }
+  ]
+}

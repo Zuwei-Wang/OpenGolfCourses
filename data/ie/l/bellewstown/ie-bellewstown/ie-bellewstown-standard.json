@@ -1,0 +1,151 @@
+{
+  "id": "ie-bellewstown-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    16,
+    18,
+    10,
+    14,
+    8,
+    12,
+    6,
+    2,
+    7,
+    15,
+    3,
+    17,
+    9,
+    11,
+    5,
+    13,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        159,
+        463,
+        400,
+        526,
+        382,
+        359,
+        235,
+        383,
+        515,
+        172,
+        431,
+        402,
+        151,
+        514,
+        442,
+        402,
+        413
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/bellewstown-golf-club/bellewstown-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        358,
+        148,
+        448,
+        390,
+        492,
+        373,
+        348,
+        224,
+        373,
+        504,
+        164,
+        422,
+        393,
+        137,
+        504,
+        431,
+        390,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/bellewstown-golf-club/bellewstown-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        347,
+        142,
+        396,
+        364,
+        436,
+        364,
+        328,
+        180,
+        332,
+        460,
+        152,
+        413,
+        378,
+        125,
+        461,
+        395,
+        370,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 113,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/bellewstown-golf-club/bellewstown-golf-club"
+        },
+        {
+          "courseRating": 71.4,
+          "slopeRating": 121,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/bellewstown-golf-club/bellewstown-golf-club"
+        }
+      ]
+    }
+  ]
+}

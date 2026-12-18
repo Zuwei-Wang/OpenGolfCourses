@@ -1,0 +1,143 @@
+{
+  "id": "ie-castlerosse-18-hole",
+  "name": "18-Hole Course (9 holes twice)",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    5,
+    9,
+    1,
+    11,
+    3,
+    7,
+    17,
+    16,
+    14,
+    6,
+    10,
+    2,
+    12,
+    4,
+    8,
+    18
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        164,
+        345,
+        457,
+        318,
+        511,
+        301,
+        376,
+        383,
+        129,
+        164,
+        345,
+        457,
+        318,
+        511,
+        301,
+        376,
+        383,
+        129
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlerosse-hotel-and-golf-resort/castlerosse-hotel-and-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        157,
+        320,
+        434,
+        318,
+        488,
+        301,
+        369,
+        361,
+        129,
+        157,
+        320,
+        434,
+        318,
+        488,
+        301,
+        369,
+        361,
+        129
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlerosse-hotel-and-golf-resort/castlerosse-hotel-and-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        145,
+        260,
+        421,
+        301,
+        438,
+        293,
+        349,
+        298,
+        109,
+        145,
+        260,
+        421,
+        301,
+        438,
+        293,
+        349,
+        298,
+        109
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlerosse-hotel-and-golf-resort/castlerosse-hotel-and-golf-resort"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "ie-parknasilla-9-hole",
+  "name": "Parknasilla Golf Club 9-Hole Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    9,
+    3,
+    8,
+    1,
+    2,
+    5,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        332,
+        120,
+        486,
+        319,
+        346,
+        378,
+        185,
+        449,
+        354
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        324,
+        109,
+        478,
+        302,
+        351,
+        353,
+        178,
+        448,
+        340
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        276,
+        93,
+        398,
+        287,
+        293,
+        295,
+        131,
+        366,
+        273
+      ],
+      "ratings": [],
+      "strokeIndex": [
+        5,
+        9,
+        1,
+        6,
+        3,
+        2,
+        8,
+        7,
+        4
+      ]
+    }
+  ]
+}

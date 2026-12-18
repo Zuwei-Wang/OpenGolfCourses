@@ -1,0 +1,178 @@
+{
+  "id": "ie-rathcore-standard",
+  "name": "Standard",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    7,
+    11,
+    3,
+    17,
+    15,
+    1,
+    13,
+    18,
+    14,
+    2,
+    12,
+    10,
+    4,
+    6,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        543,
+        390,
+        311,
+        188,
+        425,
+        317,
+        311,
+        465,
+        138,
+        515,
+        165,
+        442,
+        557,
+        367,
+        406,
+        197,
+        337,
+        481
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathcore-golf-club/rathcore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        530,
+        380,
+        293,
+        180,
+        410,
+        317,
+        300,
+        435,
+        130,
+        510,
+        165,
+        435,
+        532,
+        345,
+        388,
+        178,
+        320,
+        470
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathcore-golf-club/rathcore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        510,
+        367,
+        270,
+        168,
+        390,
+        301,
+        292,
+        435,
+        121,
+        481,
+        154,
+        403,
+        513,
+        328,
+        369,
+        139,
+        308,
+        459
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathcore-golf-club/rathcore-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        434,
+        285,
+        264,
+        120,
+        357,
+        271,
+        277,
+        393,
+        84,
+        457,
+        106,
+        368,
+        471,
+        311,
+        322,
+        110,
+        294,
+        392
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 134,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathcore-golf-club/rathcore-golf-club"
+        }
+      ]
+    }
+  ]
+}

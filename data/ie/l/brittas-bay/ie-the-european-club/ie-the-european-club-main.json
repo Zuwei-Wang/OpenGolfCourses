@@ -1,0 +1,178 @@
+{
+  "id": "ie-the-european-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    18,
+    16,
+    3,
+    5,
+    14,
+    1,
+    10,
+    12,
+    2,
+    9,
+    6,
+    15,
+    17,
+    13,
+    11,
+    4,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        424,
+        156,
+        505,
+        456,
+        437,
+        190,
+        482,
+        417,
+        429,
+        466,
+        413,
+        460,
+        592,
+        195,
+        425,
+        426,
+        423,
+        481
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.9,
+          "slopeRating": 135,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-european-club/the-european-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        368,
+        146,
+        485,
+        428,
+        401,
+        177,
+        449,
+        407,
+        407,
+        397,
+        375,
+        438,
+        503,
+        165,
+        386,
+        410,
+        382,
+        431
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 132,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-european-club/the-european-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        348,
+        146,
+        456,
+        396,
+        358,
+        155,
+        374,
+        374,
+        381,
+        354,
+        347,
+        410,
+        482,
+        130,
+        353,
+        379,
+        345,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-european-club/the-european-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        130,
+        428,
+        348,
+        295,
+        136,
+        339,
+        346,
+        332,
+        345,
+        283,
+        346,
+        414,
+        120,
+        298,
+        290,
+        339,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 128,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/the-european-club/the-european-club"
+        }
+      ]
+    }
+  ]
+}

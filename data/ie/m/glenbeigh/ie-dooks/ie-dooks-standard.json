@@ -1,0 +1,214 @@
+{
+  "id": "ie-dooks-standard",
+  "name": "Dooks Golf Club Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    10,
+    14,
+    4,
+    18,
+    2,
+    16,
+    8,
+    9,
+    15,
+    7,
+    17,
+    3,
+    13,
+    11,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        389,
+        316,
+        374,
+        170,
+        447,
+        472,
+        465,
+        180,
+        503,
+        561,
+        172,
+        361,
+        167,
+        402,
+        344,
+        374,
+        390,
+        424
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 122,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=237"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        309,
+        361,
+        165,
+        431,
+        463,
+        451,
+        171,
+        492,
+        526,
+        167,
+        346,
+        154,
+        390,
+        315,
+        353,
+        398,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 121,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=237"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        341,
+        287,
+        342,
+        153,
+        406,
+        448,
+        390,
+        144,
+        470,
+        513,
+        153,
+        324,
+        144,
+        359,
+        297,
+        334,
+        355,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 117,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=237"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        331,
+        274,
+        312,
+        149,
+        382,
+        402,
+        358,
+        127,
+        408,
+        425,
+        131,
+        287,
+        135,
+        326,
+        272,
+        305,
+        338,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 124,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=237"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5
+      ],
+      "strokeIndex": [
+        6,
+        12,
+        14,
+        16,
+        2,
+        10,
+        4,
+        18,
+        8,
+        11,
+        17,
+        7,
+        13,
+        1,
+        5,
+        9,
+        3,
+        15
+      ]
+    }
+  ]
+}

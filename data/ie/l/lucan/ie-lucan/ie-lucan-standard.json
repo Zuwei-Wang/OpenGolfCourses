@@ -1,0 +1,171 @@
+{
+  "id": "ie-lucan-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    5,
+    6,
+    18,
+    15,
+    3,
+    10,
+    2,
+    12,
+    16,
+    9,
+    17,
+    8,
+    13,
+    7,
+    11,
+    14,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        421,
+        359,
+        457,
+        452,
+        124,
+        412,
+        386,
+        413,
+        186,
+        325,
+        366,
+        168,
+        397,
+        547,
+        400,
+        384,
+        195,
+        585
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lucan-golf-club/lucan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        411,
+        352,
+        449,
+        440,
+        117,
+        409,
+        377,
+        406,
+        180,
+        317,
+        357,
+        157,
+        384,
+        528,
+        378,
+        359,
+        175,
+        580
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lucan-golf-club/lucan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        370,
+        314,
+        425,
+        444,
+        91,
+        399,
+        332,
+        334,
+        136,
+        306,
+        317,
+        140,
+        358,
+        480,
+        303,
+        344,
+        152,
+        500
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 115,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lucan-golf-club/lucan-golf-club"
+        },
+        {
+          "courseRating": 73.4,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/lucan-golf-club/lucan-golf-club"
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5
+      ]
+    }
+  ]
+}

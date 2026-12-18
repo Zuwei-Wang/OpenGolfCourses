@@ -1,0 +1,171 @@
+{
+  "id": "ie-callan-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    13,
+    9,
+    15,
+    11,
+    18,
+    6,
+    3,
+    7,
+    10,
+    5,
+    1,
+    4,
+    16,
+    8,
+    14,
+    17,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        457,
+        348,
+        408,
+        150,
+        352,
+        505,
+        404,
+        210,
+        360,
+        384,
+        330,
+        432,
+        407,
+        135,
+        511,
+        148,
+        477,
+        349
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.4,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://vpar.com/courses/callan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        414,
+        330,
+        397,
+        138,
+        343,
+        491,
+        380,
+        199,
+        347,
+        380,
+        300,
+        415,
+        398,
+        130,
+        501,
+        139,
+        468,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://vpar.com/courses/callan-golf-club"
+        },
+        {
+          "courseRating": 75.7,
+          "slopeRating": 130,
+          "group": "women",
+          "source": "https://vpar.com/courses/callan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        390,
+        286,
+        348,
+        108,
+        283,
+        429,
+        301,
+        148,
+        281,
+        351,
+        260,
+        330,
+        332,
+        131,
+        432,
+        131,
+        392,
+        313
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://vpar.com/courses/callan-golf-club"
+        }
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        4
+      ]
+    }
+  ]
+}

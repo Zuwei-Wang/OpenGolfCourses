@@ -1,0 +1,151 @@
+{
+  "id": "ie-old-conna-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    9,
+    13,
+    11,
+    2,
+    4,
+    8,
+    18,
+    15,
+    17,
+    7,
+    16,
+    5,
+    10,
+    1,
+    3,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        235,
+        326,
+        538,
+        580,
+        376,
+        384,
+        118,
+        329,
+        348,
+        350,
+        171,
+        562,
+        313,
+        471,
+        432,
+        156,
+        510
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 133,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/old-conna-golf-club/old-conna-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        362,
+        219,
+        312,
+        528,
+        564,
+        364,
+        365,
+        110,
+        316,
+        334,
+        342,
+        156,
+        553,
+        303,
+        461,
+        421,
+        149,
+        484
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/old-conna-golf-club/old-conna-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        352,
+        163,
+        249,
+        461,
+        441,
+        316,
+        351,
+        98,
+        302,
+        318,
+        273,
+        139,
+        477,
+        295,
+        309,
+        316,
+        143,
+        470
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 120,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/old-conna-golf-club/old-conna-golf-club"
+        },
+        {
+          "courseRating": 72.5,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/old-conna-golf-club/old-conna-golf-club"
+        }
+      ]
+    }
+  ]
+}

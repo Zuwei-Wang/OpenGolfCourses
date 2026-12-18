@@ -1,0 +1,68 @@
+{
+  "id": "ie-cloughaneely-9-hole",
+  "name": "9 Hole",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        446,
+        213,
+        366,
+        378,
+        417,
+        396,
+        161,
+        548,
+        406
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 34.5,
+          "slopeRating": 113,
+          "group": "men",
+          "source": "https://vpar.com/courses/cloughaneely-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        437,
+        142,
+        330,
+        331,
+        375,
+        350,
+        116,
+        459,
+        341
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.5,
+          "slopeRating": 113,
+          "group": "women",
+          "source": "https://vpar.com/courses/cloughaneely-golf-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "ie-beaufort-standard",
+  "name": "Beaufort Golf Club Course",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    9,
+    17,
+    3,
+    15,
+    13,
+    1,
+    5,
+    14,
+    10,
+    18,
+    6,
+    8,
+    16,
+    12,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        421,
+        205,
+        544,
+        190,
+        435,
+        357,
+        338,
+        462,
+        456,
+        186,
+        594,
+        316,
+        433,
+        543,
+        187,
+        392,
+        434,
+        457
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 133,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=232"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        404,
+        186,
+        518,
+        168,
+        418,
+        321,
+        328,
+        440,
+        377,
+        177,
+        554,
+        309,
+        388,
+        533,
+        179,
+        383,
+        420,
+        403
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 133,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=232"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        371,
+        169,
+        493,
+        147,
+        398,
+        311,
+        314,
+        397,
+        365,
+        163,
+        498,
+        295,
+        377,
+        511,
+        153,
+        361,
+        390,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 128,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=232"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        146,
+        435,
+        135,
+        329,
+        272,
+        289,
+        360,
+        314,
+        145,
+        412,
+        270,
+        358,
+        443,
+        128,
+        322,
+        349,
+        328
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 132,
+          "source": "https://gogolfing.ie/golf-course.php?id_club=232"
+        }
+      ],
+      "strokeIndex": [
+        5,
+        15,
+        3,
+        17,
+        7,
+        13,
+        11,
+        1,
+        9,
+        16,
+        12,
+        14,
+        4,
+        8,
+        18,
+        10,
+        2,
+        6
+      ]
+    }
+  ]
+}

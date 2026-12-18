@@ -1,0 +1,184 @@
+{
+  "id": "ie-millicent-standard",
+  "name": "Standard",
+  "pars": [
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    16,
+    8,
+    18,
+    10,
+    4,
+    6,
+    12,
+    14,
+    7,
+    1,
+    15,
+    17,
+    9,
+    11,
+    3,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        606,
+        504,
+        408,
+        161,
+        322,
+        395,
+        361,
+        358,
+        191,
+        387,
+        421,
+        428,
+        530,
+        384,
+        189,
+        610,
+        198,
+        592
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.9,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/millicent-golf-club/millicent-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        557,
+        486,
+        403,
+        157,
+        318,
+        378,
+        356,
+        351,
+        161,
+        372,
+        418,
+        401,
+        503,
+        379,
+        184,
+        582,
+        193,
+        549
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/millicent-golf-club/millicent-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        547,
+        468,
+        393,
+        142,
+        314,
+        368,
+        349,
+        336,
+        146,
+        367,
+        406,
+        391,
+        495,
+        366,
+        179,
+        572,
+        183,
+        537
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 123,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/millicent-golf-club/millicent-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        413,
+        366,
+        332,
+        135,
+        285,
+        332,
+        325,
+        283,
+        130,
+        313,
+        348,
+        341,
+        402,
+        317,
+        142,
+        421,
+        133,
+        444
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 115,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/millicent-golf-club/millicent-golf-club"
+        },
+        {
+          "courseRating": 70.9,
+          "slopeRating": 122,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/millicent-golf-club/millicent-golf-club"
+        }
+      ]
+    }
+  ]
+}

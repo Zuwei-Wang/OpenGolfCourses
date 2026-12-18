@@ -1,0 +1,79 @@
+{
+  "id": "ie-gold-coast-standard",
+  "name": "Gold Coast Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    8,
+    14,
+    2,
+    16,
+    18,
+    4,
+    12,
+    3,
+    17,
+    15,
+    13,
+    11,
+    5,
+    9,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        354,
+        347,
+        499,
+        180,
+        416,
+        491,
+        164,
+        191,
+        378,
+        437,
+        369,
+        386,
+        371,
+        215,
+        395,
+        525,
+        470,
+        558
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 131,
+          "source": "https://vpar.com/courses/gold-coast-golf-club"
+        }
+      ]
+    }
+  ]
+}

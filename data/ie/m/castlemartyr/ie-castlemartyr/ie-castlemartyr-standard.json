@@ -1,0 +1,157 @@
+{
+  "id": "ie-castlemartyr-standard",
+  "name": "Castlemartyr Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    10,
+    8,
+    2,
+    18,
+    14,
+    4,
+    16,
+    1,
+    9,
+    13,
+    17,
+    7,
+    15,
+    11,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        328,
+        423,
+        184,
+        513,
+        211,
+        297,
+        364,
+        519,
+        306,
+        436,
+        566,
+        192,
+        361,
+        240,
+        563,
+        405,
+        407,
+        475
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlemartyr-resort/castlemartyr-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        291,
+        398,
+        144,
+        481,
+        189,
+        276,
+        342,
+        498,
+        287,
+        407,
+        523,
+        162,
+        313,
+        213,
+        544,
+        382,
+        384,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlemartyr-resort/castlemartyr-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlemartyr-resort/castlemartyr-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        257,
+        360,
+        102,
+        436,
+        156,
+        246,
+        309,
+        461,
+        245,
+        366,
+        481,
+        120,
+        264,
+        174,
+        502,
+        338,
+        330,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 110,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlemartyr-resort/castlemartyr-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/castlemartyr-resort/castlemartyr-resort"
+        }
+      ]
+    }
+  ]
+}

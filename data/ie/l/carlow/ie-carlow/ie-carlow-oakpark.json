@@ -1,0 +1,103 @@
+{
+  "id": "ie-carlow-oakpark",
+  "name": "Oakpark Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    2,
+    8,
+    4,
+    7,
+    6,
+    1,
+    5,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        501,
+        399,
+        179,
+        404,
+        336,
+        376,
+        425,
+        177,
+        418
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.6,
+          "slopeRating": 122,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carlow-golf-club/oakpark"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        476,
+        423,
+        160,
+        419,
+        349,
+        362,
+        410,
+        195,
+        404
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.5,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carlow-golf-club/oakpark"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        446,
+        337,
+        140,
+        371,
+        311,
+        336,
+        408,
+        173,
+        407
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 37.0,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/carlow-golf-club/oakpark"
+        }
+      ]
+    }
+  ]
+}

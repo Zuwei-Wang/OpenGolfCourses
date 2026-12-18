@@ -1,0 +1,190 @@
+{
+  "id": "ie-jameson-golf-links-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    10,
+    6,
+    4,
+    18,
+    2,
+    14,
+    16,
+    5,
+    15,
+    11,
+    1,
+    9,
+    17,
+    3,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        374,
+        373,
+        217,
+        589,
+        471,
+        569,
+        451,
+        389,
+        154,
+        416,
+        164,
+        560,
+        511,
+        615,
+        159,
+        413,
+        353,
+        446
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.8,
+          "slopeRating": 133,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/portmarnock-resort-and-jameson-golf-links/portmarnock-resort-and-jameson-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        366,
+        360,
+        188,
+        560,
+        447,
+        505,
+        443,
+        360,
+        148,
+        360,
+        148,
+        546,
+        470,
+        570,
+        148,
+        405,
+        325,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/portmarnock-resort-and-jameson-golf-links/portmarnock-resort-and-jameson-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        350,
+        334,
+        164,
+        537,
+        433,
+        478,
+        420,
+        339,
+        118,
+        346,
+        138,
+        495,
+        397,
+        530,
+        130,
+        389,
+        306,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/portmarnock-resort-and-jameson-golf-links/portmarnock-resort-and-jameson-golf-links"
+        },
+        {
+          "courseRating": 77.1,
+          "slopeRating": 137,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/portmarnock-resort-and-jameson-golf-links/portmarnock-resort-and-jameson-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        341,
+        299,
+        132,
+        455,
+        383,
+        423,
+        398,
+        290,
+        91,
+        327,
+        122,
+        432,
+        347,
+        472,
+        97,
+        302,
+        297,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 118,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/portmarnock-resort-and-jameson-golf-links/portmarnock-resort-and-jameson-golf-links"
+        },
+        {
+          "courseRating": 72.7,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/portmarnock-resort-and-jameson-golf-links/portmarnock-resort-and-jameson-golf-links"
+        }
+      ]
+    }
+  ]
+}

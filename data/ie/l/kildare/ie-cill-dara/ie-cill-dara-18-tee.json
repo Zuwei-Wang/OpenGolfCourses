@@ -1,0 +1,145 @@
+{
+  "id": "ie-cill-dara-18-tee",
+  "name": "18-Tee Course (9 greens)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    9,
+    3,
+    11,
+    1,
+    5,
+    15,
+    7,
+    18,
+    12,
+    16,
+    10,
+    2,
+    6,
+    8,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        344,
+        150,
+        375,
+        420,
+        517,
+        429,
+        379,
+        189,
+        408,
+        322,
+        160,
+        328,
+        558,
+        406,
+        404,
+        366,
+        359,
+        428
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 127,
+          "group": "men",
+          "source": "https://gogolfing.ie/golf-course.php?id_club=251"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        320,
+        139,
+        361,
+        410,
+        493,
+        419,
+        353,
+        182,
+        399,
+        307,
+        149,
+        320,
+        543,
+        406,
+        390,
+        346,
+        343,
+        408
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://gogolfing.ie/golf-course.php?id_club=251"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        302,
+        123,
+        309,
+        407,
+        477,
+        347,
+        289,
+        156,
+        392,
+        285,
+        130,
+        260,
+        498,
+        446,
+        376,
+        308,
+        168,
+        310
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 121,
+          "group": "women",
+          "source": "https://gogolfing.ie/golf-course.php?id_club=251"
+        }
+      ]
+    }
+  ]
+}

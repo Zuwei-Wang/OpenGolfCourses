@@ -1,0 +1,171 @@
+{
+  "id": "ie-rathdowney-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    12,
+    8,
+    10,
+    2,
+    14,
+    6,
+    16,
+    9,
+    11,
+    1,
+    15,
+    7,
+    3,
+    13,
+    17,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        410,
+        155,
+        329,
+        369,
+        179,
+        558,
+        531,
+        396,
+        306,
+        533,
+        175,
+        440,
+        322,
+        412,
+        436,
+        351,
+        164,
+        414
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathdowney-golf-club/rathdowney-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        394,
+        132,
+        317,
+        352,
+        175,
+        538,
+        474,
+        394,
+        288,
+        497,
+        153,
+        394,
+        312,
+        397,
+        410,
+        330,
+        140,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathdowney-golf-club/rathdowney-golf-club"
+        },
+        {
+          "courseRating": 76.8,
+          "slopeRating": 135,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathdowney-golf-club/rathdowney-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        410,
+        138,
+        343,
+        318,
+        154,
+        434,
+        437,
+        308,
+        297,
+        420,
+        160,
+        354,
+        279,
+        297,
+        416,
+        330,
+        148,
+        405
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 128,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/rathdowney-golf-club/rathdowney-golf-club"
+        }
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        5
+      ]
+    }
+  ]
+}

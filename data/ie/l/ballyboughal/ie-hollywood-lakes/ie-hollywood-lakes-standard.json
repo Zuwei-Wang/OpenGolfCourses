@@ -1,0 +1,178 @@
+{
+  "id": "ie-hollywood-lakes-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    12,
+    14,
+    18,
+    10,
+    2,
+    6,
+    16,
+    3,
+    11,
+    17,
+    9,
+    1,
+    15,
+    5,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        352,
+        409,
+        387,
+        136,
+        488,
+        178,
+        389,
+        379,
+        479,
+        395,
+        175,
+        362,
+        354,
+        641,
+        519,
+        416,
+        197,
+        451
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 135,
+          "group": "men",
+          "source": "https://vpar.com/courses/hollywood-lakes-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        404,
+        372,
+        129,
+        470,
+        168,
+        383,
+        374,
+        472,
+        376,
+        167,
+        350,
+        350,
+        583,
+        505,
+        407,
+        176,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://vpar.com/courses/hollywood-lakes-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        312,
+        384,
+        339,
+        124,
+        453,
+        162,
+        375,
+        352,
+        459,
+        373,
+        162,
+        343,
+        354,
+        533,
+        474,
+        372,
+        165,
+        364
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://vpar.com/courses/hollywood-lakes-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        289,
+        325,
+        311,
+        114,
+        434,
+        157,
+        370,
+        300,
+        409,
+        348,
+        159,
+        325,
+        334,
+        484,
+        401,
+        328,
+        144,
+        370
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 136,
+          "group": "women",
+          "source": "https://vpar.com/courses/hollywood-lakes-golf-club"
+        }
+      ]
+    }
+  ]
+}

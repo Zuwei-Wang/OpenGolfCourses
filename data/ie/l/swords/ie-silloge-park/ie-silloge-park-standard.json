@@ -1,0 +1,157 @@
+{
+  "id": "ie-silloge-park-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    10,
+    7,
+    12,
+    5,
+    16,
+    15,
+    1,
+    17,
+    2,
+    8,
+    3,
+    13,
+    14,
+    11,
+    9,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        434,
+        179,
+        481,
+        383,
+        552,
+        326,
+        135,
+        455,
+        127,
+        434,
+        410,
+        547,
+        171,
+        337,
+        381,
+        412,
+        334,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/silloge-park-golf-club/silloge-park-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        378,
+        171,
+        431,
+        363,
+        540,
+        306,
+        121,
+        442,
+        118,
+        389,
+        370,
+        528,
+        149,
+        320,
+        363,
+        388,
+        301,
+        387
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 124,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/silloge-park-golf-club/silloge-park-golf-club"
+        },
+        {
+          "courseRating": 75.3,
+          "slopeRating": 135,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/silloge-park-golf-club/silloge-park-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        162,
+        332,
+        318,
+        424,
+        274,
+        121,
+        370,
+        118,
+        389,
+        277,
+        483,
+        150,
+        315,
+        348,
+        331,
+        247,
+        370
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.2,
+          "slopeRating": 118,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/silloge-park-golf-club/silloge-park-golf-club"
+        },
+        {
+          "courseRating": 71.5,
+          "slopeRating": 126,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/silloge-park-golf-club/silloge-park-golf-club"
+        }
+      ]
+    }
+  ]
+}

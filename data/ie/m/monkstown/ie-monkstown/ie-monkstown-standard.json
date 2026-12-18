@@ -1,0 +1,185 @@
+{
+  "id": "ie-monkstown-standard",
+  "name": "Monkstown Golf Club",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    12,
+    18,
+    8,
+    10,
+    16,
+    2,
+    4,
+    11,
+    7,
+    15,
+    17,
+    3,
+    9,
+    13,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        198,
+        376,
+        561,
+        252,
+        346,
+        182,
+        311,
+        395,
+        394,
+        344,
+        376,
+        327,
+        174,
+        412,
+        514,
+        188,
+        436,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/monkstown-golf-club/monkstown-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        183,
+        361,
+        536,
+        252,
+        313,
+        173,
+        299,
+        379,
+        376,
+        311,
+        372,
+        314,
+        157,
+        383,
+        498,
+        180,
+        405,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/monkstown-golf-club/monkstown-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        153,
+        346,
+        480,
+        244,
+        306,
+        159,
+        279,
+        348,
+        305,
+        277,
+        370,
+        288,
+        135,
+        306,
+        476,
+        147,
+        366,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/uk-ireland/ireland/monkstown-golf-club/monkstown-golf-club"
+        }
+      ],
+      "pars": [
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4
+      ],
+      "strokeIndex": [
+        15,
+        3,
+        7,
+        18,
+        2,
+        11,
+        9,
+        13,
+        6,
+        4,
+        16,
+        5,
+        17,
+        8,
+        1,
+        12,
+        14,
+        10
+      ]
+    }
+  ]
+}

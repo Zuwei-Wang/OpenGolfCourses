@@ -1,0 +1,190 @@
+{
+  "id": "ie-dungarvan-standard",
+  "name": "Dungarvan Golf Club",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    10,
+    7,
+    15,
+    5,
+    1,
+    13,
+    9,
+    8,
+    6,
+    16,
+    18,
+    2,
+    12,
+    14,
+    4,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        493,
+        365,
+        531,
+        401,
+        203,
+        396,
+        411,
+        209,
+        387,
+        385,
+        382,
+        501,
+        129,
+        466,
+        366,
+        172,
+        417,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 123,
+          "source": "https://stymie.golf/golf-courses/ireland/waterford/dungarvan/dungarvan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        485,
+        360,
+        503,
+        395,
+        199,
+        390,
+        402,
+        202,
+        379,
+        376,
+        356,
+        493,
+        129,
+        408,
+        354,
+        172,
+        410,
+        485
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 120,
+          "source": "https://stymie.golf/golf-courses/ireland/waterford/dungarvan/dungarvan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        472,
+        349,
+        484,
+        357,
+        181,
+        379,
+        396,
+        192,
+        363,
+        360,
+        333,
+        484,
+        114,
+        382,
+        342,
+        159,
+        396,
+        479
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 122,
+          "source": "https://stymie.golf/golf-courses/ireland/waterford/dungarvan/dungarvan-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 129,
+          "source": "https://stymie.golf/golf-courses/ireland/waterford/dungarvan/dungarvan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        388,
+        317,
+        430,
+        310,
+        163,
+        314,
+        324,
+        153,
+        319,
+        350,
+        274,
+        402,
+        107,
+        378,
+        319,
+        155,
+        368,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.6,
+          "slopeRating": 112,
+          "source": "https://stymie.golf/golf-courses/ireland/waterford/dungarvan/dungarvan-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 120,
+          "source": "https://stymie.golf/golf-courses/ireland/waterford/dungarvan/dungarvan-golf-club"
+        }
+      ]
+    }
+  ]
+}

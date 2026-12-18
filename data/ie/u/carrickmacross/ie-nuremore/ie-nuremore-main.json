@@ -1,0 +1,145 @@
+{
+  "id": "ie-nuremore-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    4,
+    8,
+    6,
+    10,
+    18,
+    14,
+    2,
+    7,
+    17,
+    1,
+    15,
+    3,
+    9,
+    5,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        337,
+        172,
+        399,
+        384,
+        561,
+        539,
+        136,
+        322,
+        434,
+        409,
+        484,
+        405,
+        165,
+        404,
+        185,
+        361,
+        359,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://vpar.com/courses/nuremore-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        316,
+        159,
+        342,
+        371,
+        519,
+        489,
+        122,
+        297,
+        421,
+        395,
+        471,
+        392,
+        152,
+        390,
+        172,
+        348,
+        346,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 118,
+          "group": "men",
+          "source": "https://vpar.com/courses/nuremore-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        162,
+        265,
+        358,
+        395,
+        424,
+        94,
+        280,
+        386,
+        361,
+        406,
+        316,
+        118,
+        267,
+        157,
+        229,
+        324,
+        279
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 124,
+          "group": "women",
+          "source": "https://vpar.com/courses/nuremore-golf-course"
+        }
+      ]
+    }
+  ]
+}
