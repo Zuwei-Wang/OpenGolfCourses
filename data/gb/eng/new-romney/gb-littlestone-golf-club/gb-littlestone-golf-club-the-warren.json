@@ -47,52 +47,84 @@
       "name": "Red",
       "color": "red",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        374,
+        126,
+        355,
+        130,
+        244,
+        301,
+        150,
+        307,
+        142,
+        301,
+        334,
+        377,
+        282,
+        400,
+        315,
+        113,
+        294,
+        302
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.6,
+          "slopeRating": 125
+        }
+      ],
+      "strokeIndex": [
+        4,
+        16,
+        6,
+        14,
+        12,
+        2,
+        18,
+        8,
+        10,
+        11,
+        1,
+        7,
+        15,
+        3,
+        5,
+        17,
+        13,
+        9
+      ]
     },
     {
       "id": "gb-littlestone-golf-club-warren-white",
       "name": "White",
       "color": "white",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        444,
+        161,
+        357,
+        147,
+        301,
+        345,
+        206,
+        314,
+        164,
+        308,
+        345,
+        386,
+        287,
+        409,
+        326,
+        117,
+        294,
+        330
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 114
+        }
+      ],
       "pars": [
         4,
         3,
@@ -139,26 +171,32 @@
       "name": "Yellow",
       "color": "yellow",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        374,
+        126,
+        355,
+        130,
+        257,
+        309,
+        198,
+        307,
+        136,
+        301,
+        334,
+        377,
+        282,
+        400,
+        315,
+        113,
+        294,
+        302
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.1,
+          "slopeRating": 109
+        }
+      ],
       "pars": [
         4,
         3,
@@ -224,7 +262,18 @@
         null,
         null
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.9,
+          "slopeRating": 102
+        },
+        {
+          "group": "women",
+          "courseRating": 65.2,
+          "slopeRating": 115
+        }
+      ],
       "pars": [
         4,
         3,

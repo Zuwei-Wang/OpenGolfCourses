@@ -29,7 +29,18 @@
         369,
         507
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 33.3,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 36.1,
+          "slopeRating": 133
+        }
+      ]
     },
     {
       "id": "gb-cumberwell-park-golf-club-red-course-guide-purple",
@@ -46,7 +57,18 @@
         392,
         559
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 35.1,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 38.0,
+          "slopeRating": 141
+        }
+      ]
     },
     {
       "id": "gb-cumberwell-park-golf-club-red-course-guide-white",
@@ -55,7 +77,7 @@
       "yards": [
         403,
         450,
-        null,
+        162,
         382,
         339,
         398,
@@ -63,7 +85,18 @@
         403,
         591
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 36.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 38.9,
+          "slopeRating": 145
+        }
+      ]
     },
     {
       "id": "gb-cumberwell-park-golf-club-red-course-guide-green",
@@ -80,7 +113,13 @@
         406,
         600
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 36.8,
+          "slopeRating": 128
+        }
+      ]
     },
     {
       "id": "gb-cumberwell-park-golf-club-red-course-guide-yellow",

@@ -47,30 +47,51 @@
       "name": "Red",
       "color": "red",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        374,
+        150,
+        130,
+        270,
+        121,
+        215,
+        145,
+        167,
+        145,
+        82,
+        177,
+        307,
+        168,
+        313,
+        113,
+        284,
+        154,
+        321
       ],
       "ratings": [
         {
+          "group": "women",
           "courseRating": 62.9,
           "slopeRating": 105
         }
+      ],
+      "strokeIndex": [
+        2,
+        12,
+        6,
+        18,
+        14,
+        16,
+        4,
+        10,
+        8,
+        11,
+        3,
+        1,
+        13,
+        5,
+        17,
+        7,
+        9,
+        15
       ]
     },
     {
@@ -78,27 +99,28 @@
       "name": "White",
       "color": "white",
       "yards": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        450,
+        173,
+        165,
+        282,
+        154,
+        255,
+        219,
+        263,
+        197,
+        150,
+        238,
+        422,
+        185,
+        326,
+        127,
+        324,
+        184,
+        357
       ],
       "ratings": [
         {
+          "group": "men",
           "courseRating": 62.5,
           "slopeRating": 104
         }
@@ -170,6 +192,7 @@
       ],
       "ratings": [
         {
+          "group": "men",
           "courseRating": 61.7,
           "slopeRating": 102
         }
