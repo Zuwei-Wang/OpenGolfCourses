@@ -59,7 +59,7 @@ git status --short
 - Compare the country and total counts for clubs, routes, rated options and location coverage. Reconcile changes with the inventory. Inspect each affected JSON diff for tee overrides, missing fields, units and ratings. Do not hand-edit coverage totals in README.
 - Review untracked files. Stage only intended files if requested and inspect `git diff --cached`. Never weaken checks or give test jobs production credentials.
 - Report affected IDs, old and new values, public evidence, reuse basis, review date, checks run, failures and remaining gaps. Separate local results from cloud status.
-- Both GitHub Actions checks are required. `validate-data` validates source JSON and reports coverage. `test-catalog` runs the regression suite and independent coverage reconciliation. Fix and rerun failed checks. If runners, platform availability or quota prevent a run, report the blocker and local results to the owner for a merge decision. Local results cannot certify a cloud check or production release.
+- Both GitHub Actions checks are required. Documentation-only PRs run whitespace and scope checks without installing dependencies. Mixed or unrecognized changes run full validation. `validate-data` validates source JSON and reports coverage. `test-catalog` runs the regression suite and independent coverage reconciliation. Fix and rerun failed checks. If runners, platform availability or quota prevent a run, report the blocker and local results to the owner for a merge decision. Local results cannot certify a cloud check or production release.
 - Obtain authorization before publishing, opening issues or merging. Merging updates the public JSON. There is no website, package or application deployment in this workflow.
 
 ## Documentation and translations
@@ -106,6 +106,6 @@ Ireland (Republic) uses code `ie` with region `l`, `m`, `c` or `u` (Leinster, Mu
 
 ## Publishing changes
 
-- Keep D1 writes in the main-only [publication workflow](.github/workflows/publish-d1.yml). Never use production credentials in contribution workflows or tests. Review changes to workflows and publisher scripts before merging.
+- Keep D1 writes in the main-only [publication workflow](.github/workflows/validate-data.yml). Never use production credentials in contribution workflows or tests. Review changes to workflows and publisher scripts before merging.
 - Run `node --test scripts/d1.test.mjs` with Node 24 from a full clone. The full snapshot test reads committed HEAD. Validate uncommitted data with `python catalog.py`.
-- After merging, check the separate publication result. Failed checks must be fixed and rerun. See the [recovery steps](docs/d1.md) before retrying a failed import.
+- After merging data, check the publish job in Catalog CI. Failed checks must be fixed and rerun. See the [recovery steps](docs/d1.md) before retrying a failed import.

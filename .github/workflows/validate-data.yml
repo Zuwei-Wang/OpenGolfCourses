@@ -1,4 +1,4 @@
-name: Validate JSON and places
+name: Catalog CI
 on:
   workflow_dispatch:
   push:
@@ -8,28 +8,109 @@ on:
 
 permissions:
   contents: read
+  actions: read
 concurrency:
-  group: data-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  group: catalog-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   validate-data:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      mode: ${{ steps.scope.outputs.mode }}
     steps:
-      - uses: actions/checkout@v4
+      - &checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
-          fetch-depth: 2
+          fetch-depth: 0
           persist-credentials: false
+      - &scope
+        id: scope
+        name: Classify changes
+        env:
+          BEFORE: ${{ github.event.before }}
+          GH_TOKEN: ${{ github.event_name == 'push' && github.token || '' }}
+        run: python3 scripts/ci_scope.py
       - name: Check whitespace in the proposed changes
         if: github.event_name == 'pull_request'
         run: git diff --check HEAD^1 HEAD
-      - uses: actions/setup-python@v5
+      - &python
+        if: steps.scope.outputs.mode != 'docs'
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.13'
           cache: pip
-      - run: python -m pip install -r requirements.txt
+      - &install
+        if: steps.scope.outputs.mode != 'docs'
+        run: python -m pip install -r requirements.txt
       - name: Validate all records and summarize coverage
+        if: steps.scope.outputs.mode != 'docs'
         shell: bash
         run: python catalog.py | tee -a "$GITHUB_STEP_SUMMARY"
-      - run: python -m unittest test_catalog
+      - if: steps.scope.outputs.mode != 'docs'
+        run: python -m unittest test_catalog
+
+  test-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      mode: ${{ steps.scope.outputs.mode }}
+    steps:
+      - *checkout
+      - *scope
+      - name: Verify documentation scope rules
+        if: steps.scope.outputs.mode == 'docs'
+        run: python3 -m unittest test_ci_scope
+      - *python
+      - *install
+      - name: Cross-check coverage and verify update history
+        if: steps.scope.outputs.mode != 'docs'
+        run: |
+          python -m unittest discover
+          python scripts/club_updates.py --ref HEAD > /dev/null
+      - if: steps.scope.outputs.mode != 'docs'
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Exercise D1 synchronization against local SQLite
+        if: steps.scope.outputs.mode != 'docs'
+        run: node --test scripts/d1.test.mjs
+
+  publish:
+    needs: [validate-data, test-catalog]
+    if: >-
+      github.repository == 'Zuwei-Wang/OpenGolfCourses' &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name != 'pull_request' &&
+      needs.validate-data.outputs.mode == 'publish' &&
+      needs.test-catalog.outputs.mode == 'publish'
+    environment: d1-production
+    concurrency:
+      group: d1-production
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - *checkout
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - id: head
+        name: Reject stale jobs after waiting for the writer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$latest" == "$GITHUB_SHA" ]]; then
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Reconcile and verify D1
+        if: steps.head.outputs.current == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          D1_DATABASE_ID: ${{ vars.D1_DATABASE_ID }}
+        run: node scripts/publish-d1.mjs
