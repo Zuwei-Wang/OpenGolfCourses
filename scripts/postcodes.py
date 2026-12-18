@@ -5,9 +5,9 @@ import subprocess
 from pathlib import Path
 
 
-def postcode(address):
+def postcode(address, *, include_bt=False):
     match = re.search(r"\b([A-Z]{1,2}\d[A-Z\d]?)\s*(\d[A-Z]{2})\b", address.upper())
-    if match and not match[1].startswith("BT"):
+    if match and (include_bt or not match[1].startswith("BT")):
         return match[1]+" "+match[2]
 
 

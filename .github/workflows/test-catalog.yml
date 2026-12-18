@@ -30,3 +30,9 @@ jobs:
         run: python -m unittest discover
       - name: Verify committed club update history
         run: python scripts/club_updates.py --ref HEAD > /dev/null
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Exercise D1 synchronization against local SQLite
+        run: node --test scripts/d1.test.mjs

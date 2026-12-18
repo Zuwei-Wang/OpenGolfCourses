@@ -60,7 +60,7 @@ git status --short
 
 [The validator](catalog.py) checks source files against the schema and verifies paths, identifiers, geography and scorecards. It also checks the [D1 import budget](AGENTS.md#d1-import-size) for each club with all its routes. Its table counts a tee once per explicit full-layout rating group with complete distances and stroke indexes. Rated routes and clubs have at least one such option. Club coordinates, postcode estimates and unmapped clubs are counted separately.
 
-Open a pull request from a fresh branch based on current `main`. Both required checks run on GitHub Actions. [validate-data](.github/workflows/validate-data.yml) validates the catalog and writes coverage to the run summary. [test-catalog](.github/workflows/test-catalog.yml) runs the regression suite, including an independent recount from source JSON. A maintainer reviews and merges changes. Merging updates the public dataset without deploying a service.
+Open a pull request from a fresh branch based on current `main`. Both required checks run on GitHub Actions. [validate-data](.github/workflows/validate-data.yml) validates the catalog and writes coverage to the run summary. [test-catalog](.github/workflows/test-catalog.yml) runs the regression suite, including an independent recount from source JSON. A maintainer reviews and merges changes. After both checks pass on main, [D1 publication](docs/d1.md) synchronizes changed records. It does not deploy a website or API.
 
 ## Sources and reuse
 
