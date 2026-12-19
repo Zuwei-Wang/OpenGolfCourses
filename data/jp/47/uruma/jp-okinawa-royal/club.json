@@ -2,9 +2,10 @@
   "id": "jp-okinawa-royal",
   "name": "Okinawa Royal Golf Club",
   "address": "沖縄県うるま市石川山城1436",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/470008"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/470008",
+    "https://okinawaroyal.jp/course/"
   ],
   "code": "jp",
   "region": "47",
@@ -14,5 +15,10 @@
     "ja": "うるま市"
   },
   "cityId": "uruma",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published course guide and cross-checked against a public golf database listing (see sources; reviewed 2026-12-19): the club guide's yardage tables for the Heizan, Hokuzan, Nanzan and Chuzan nines cover par and the Back and Regular tees hole by hole, all agreeing with the database listing for both modelled combinations. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 26.4201975,
+    "longitude": 127.7984103
+  },
+  "locationSource": "https://www.openstreetmap.org/way/639814434"
 }

@@ -2,9 +2,10 @@
   "id": "jp-anan",
   "name": "Anan Country Club",
   "address": "徳島県阿南市橘町江ノ浦88",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/360001"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/360001",
+    "https://reserve.golfdigest.co.jp/golf-course/810101/course-info/"
   ],
   "code": "jp",
   "region": "36",
@@ -14,5 +15,10 @@
     "ja": "阿南市"
   },
   "cityId": "anan",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.8804298,
+    "longitude": 134.637715
+  },
+  "locationSource": "https://www.openstreetmap.org/way/465301939"
 }

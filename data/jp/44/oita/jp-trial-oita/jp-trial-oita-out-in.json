@@ -65,7 +65,14 @@
         432,
         349
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 127,
+          "source": "https://golf-dna.com/courses/gc_6a33a9bfa88f02fc28fcf089fc2288e9"
+        }
+      ]
     },
     {
       "id": "regular",
@@ -90,7 +97,20 @@
         382,
         337
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 125,
+          "source": "https://golf-dna.com/courses/gc_6a33a9bfa88f02fc28fcf089fc2288e9"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.9,
+          "slopeRating": 143,
+          "source": "https://golf-dna.com/courses/gc_6a33a9bfa88f02fc28fcf089fc2288e9"
+        }
+      ]
     },
     {
       "id": "ladies",
@@ -115,7 +135,20 @@
         296,
         295
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 120,
+          "source": "https://golf-dna.com/courses/gc_6a33a9bfa88f02fc28fcf089fc2288e9"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129,
+          "source": "https://golf-dna.com/courses/gc_6a33a9bfa88f02fc28fcf089fc2288e9"
+        }
+      ]
     }
   ]
 }

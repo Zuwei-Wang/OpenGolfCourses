@@ -2,9 +2,11 @@
   "id": "jp-niihama",
   "name": "Niihama Country Club",
   "address": "愛媛県新居浜市船木1032-17",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/380014"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/380014",
+    "https://reserve.golfdigest.co.jp/golf-course/834201/course-info/",
+    "https://golf-dna.com/courses/gc_c0106c60f30a0c2dfaf5a4b7c9637dbd"
   ],
   "code": "jp",
   "region": "38",
@@ -14,5 +16,10 @@
     "ja": "新居浜市"
   },
   "cityId": "niihama",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Par, BT and RT were checked hole by hole against Golf Digest Online. Five FT values were corrected to the Golf Digest Online figures, which also match the GOLF DNA rating yardage total of 5,977: hole 6, 390 to 336; hole 10, 350 to 327; hole 11, 360 to 343; hole 13, 372 to 359; hole 15, 499 to 470 (discarded values 390/350/360/372/499); the GOLF DNA hole table still shows the old FT values. LT has no Golf Digest Online counterpart and rests on the original listing plus GOLF DNA only, whose rating total 5,133 matches the hole sum. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.9347608,
+    "longitude": 133.3536219
+  },
+  "locationSource": "https://www.openstreetmap.org/way/50656036"
 }

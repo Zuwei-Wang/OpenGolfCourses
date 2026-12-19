@@ -4,7 +4,8 @@
   "address": "〒806-0048 福岡県北九州市八幡西区樋口町8-1",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400026"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400026",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/seitanomori-kitakyushu-golf-course/seitanomori-kitakyushu-golf-course"
   ],
   "code": "jp",
   "region": "40",
@@ -14,5 +15,10 @@
     "ja": "北九州市"
   },
   "cityId": "kitakyushu",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.856361,
+    "longitude": 130.7350766
+  },
+  "locationSource": "https://www.openstreetmap.org/way/800255412"
 }
