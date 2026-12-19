@@ -47,25 +47,38 @@
       "name": "Back",
       "yards": [
         477,
-        389,
-        156,
+        390,
+        157,
         456,
-        379,
-        199,
+        380,
+        200,
         347,
         386,
         502,
-        434,
-        226,
+        435,
+        227,
         442,
         546,
-        355,
+        356,
         370,
         572,
         395,
         199
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 131,
+          "source": "https://golf-dna.com/courses/gc_38513b1b7b0dad92181306b9c7ea121b"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.9,
+          "slopeRating": 140,
+          "source": "https://golf-dna.com/courses/gc_38513b1b7b0dad92181306b9c7ea121b"
+        }
+      ]
     },
     {
       "id": "regular",
@@ -90,7 +103,20 @@
         null,
         null
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 126,
+          "source": "https://golf-dna.com/courses/gc_38513b1b7b0dad92181306b9c7ea121b"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 136,
+          "source": "https://golf-dna.com/courses/gc_38513b1b7b0dad92181306b9c7ea121b"
+        }
+      ]
     },
     {
       "id": "ladies",

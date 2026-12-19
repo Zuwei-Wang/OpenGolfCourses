@@ -2,9 +2,10 @@
   "id": "jp-iris",
   "name": "Tomakomai Golf Resort 72 Iris Golf Club",
   "address": "419-1 Uenae, Tomakomai, Hokkaido, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10144"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10144",
+    "https://www.golfpass.com/courses/40377-tomakomai-golf-resort72-iris-golf-club/scorecard-and-layout"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +15,10 @@
     "ja": "苫小牧市"
   },
   "cityId": "tomakomai",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 42.6987828,
+    "longitude": 141.6540402
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1458596564"
 }

@@ -2,9 +2,10 @@
   "id": "jp-ever-green",
   "name": "Ever Green Golf Club",
   "address": "421 Maruyama, Kuriyama-cho, Hokkaido 068-0362, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://www.golfpass.com/courses/41330-ever-green-golf-club/scorecard-and-layout"
+    "https://www.golfpass.com/courses/41330-ever-green-golf-club/scorecard-and-layout",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/ever-green-golf-club/ever-green-golf-club"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +15,10 @@
     "ja": "栗山町"
   },
   "cityId": "kuriyama",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 42.9440275,
+    "longitude": 141.8958014
+  },
+  "locationSource": "https://www.openstreetmap.org/way/427544853"
 }

@@ -2,9 +2,10 @@
   "id": "jp-mana",
   "name": "Mana Golf Club",
   "address": "168 Nishishiogo, Hitachiomiya-shi, Ibaraki 319-2225",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://www.hole19golf.com/courses/mana-golf-club"
+    "https://www.hole19golf.com/courses/mana-golf-club",
+    "https://www.managolf.jp/course/"
   ],
   "code": "jp",
   "region": "08",
@@ -14,5 +15,10 @@
     "ja": "常陸大宮市"
   },
   "cityId": "hitachiomiya",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.5792547,
+    "longitude": 140.3489581
+  },
+  "locationSource": "https://www.openstreetmap.org/way/427030639"
 }

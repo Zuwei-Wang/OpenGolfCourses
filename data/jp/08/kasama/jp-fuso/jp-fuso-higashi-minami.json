@@ -31,7 +31,7 @@
         383,
         191,
         375,
-        424,
+        404,
         202,
         462,
         609,
@@ -46,7 +46,20 @@
         435,
         375
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 131,
+          "source": "https://golf-dna.com/courses/gc_0e4571f46c2aaa2f8a2327053220abe7"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.6,
+          "slopeRating": 140,
+          "source": "https://golf-dna.com/courses/gc_0e4571f46c2aaa2f8a2327053220abe7"
+        }
+      ]
     },
     {
       "id": "white",
@@ -68,10 +81,23 @@
         130,
         268,
         537,
-        416,
+        390,
         360
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "source": "https://golf-dna.com/courses/gc_0e4571f46c2aaa2f8a2327053220abe7"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 133,
+          "source": "https://golf-dna.com/courses/gc_0e4571f46c2aaa2f8a2327053220abe7"
+        }
+      ]
     },
     {
       "id": "gold",
@@ -96,7 +122,20 @@
         322,
         289
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 118,
+          "source": "https://golf-dna.com/courses/gc_0e4571f46c2aaa2f8a2327053220abe7"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 123,
+          "source": "https://golf-dna.com/courses/gc_0e4571f46c2aaa2f8a2327053220abe7"
+        }
+      ]
     },
     {
       "id": "red",
@@ -108,16 +147,16 @@
         259,
         298,
         100,
-        369,
+        344,
         445,
         319,
-        360,
+        335,
         110,
         416,
         318,
         100,
         268,
-        479,
+        414,
         322,
         289
       ],

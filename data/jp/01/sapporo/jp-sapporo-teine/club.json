@@ -2,9 +2,12 @@
   "id": "jp-sapporo-teine",
   "name": "Sapporo Teine Golf Club",
   "address": "593-3 Teine Honcho, Teine-ku, Sapporo, Hokkaido, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10096/"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10096/",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/sapporo-teine-golf-club/kitsutsuki-uguisu",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/sapporo-teine-golf-club/raicho-kitsutsuki",
+    "https://golf-dna.com/courses/gc_f7a55b6d2cc64ee171fe047aaa1c7e91"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +17,10 @@
     "ja": "札幌市"
   },
   "cityId": "sapporo",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 43.1025259,
+    "longitude": 141.2169247
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1459967838"
 }

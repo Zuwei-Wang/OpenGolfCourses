@@ -46,26 +46,39 @@
       "id": "back",
       "name": "Back",
       "yards": [
-        362,
+        363,
         569,
-        390,
+        391,
         207,
         393,
         488,
-        423,
+        424,
         161,
         462,
         323,
-        399,
+        400,
         604,
         442,
         171,
-        491,
-        319,
+        492,
+        320,
         186,
-        388
+        389
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129,
+          "source": "https://golf-dna.com/courses/gc_cfe3d8226cd78e997500bf26dcb71e75"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 142,
+          "source": "https://golf-dna.com/courses/gc_cfe3d8226cd78e997500bf26dcb71e75"
+        }
+      ]
     }
   ]
 }

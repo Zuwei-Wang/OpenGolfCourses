@@ -2,9 +2,11 @@
   "id": "jp-sapporo-regent",
   "name": "Sapporo Regent Golf Club",
   "address": "641 Shimamatsu, Kitahiroshima, Hokkaido, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/drone/disp/c_id/10046?l-id=dronelist-10046"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/drone/disp/c_id/10046?l-id=dronelist-10046",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/sapporo-regent-golf-club/new",
+    "https://golf-dna.com/courses/gc_56d69a3692ff3d8c047e9384ee7dde1c"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +16,10 @@
     "ja": "北広島市"
   },
   "cityId": "kitahiroshima",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 42.9247185,
+    "longitude": 141.4839131
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1458272099"
 }

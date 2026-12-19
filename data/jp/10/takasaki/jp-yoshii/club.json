@@ -2,9 +2,10 @@
   "id": "jp-yoshii",
   "name": "Yoshii Country Club",
   "address": "群馬県高崎市吉井町下奥平554, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://14golf.com/course/yoshiikantorikurabu/"
+    "https://14golf.com/course/yoshiikantorikurabu/",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/yoshii-country-club/yoshii-country-club"
   ],
   "code": "jp",
   "region": "10",
@@ -14,5 +15,10 @@
     "ja": "高崎市"
   },
   "cityId": "takasaki",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.2771277,
+    "longitude": 138.9541508
+  },
+  "locationSource": "https://www.openstreetmap.org/way/193855656"
 }

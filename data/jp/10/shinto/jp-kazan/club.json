@@ -2,9 +2,10 @@
   "id": "jp-kazan",
   "name": "Kazan Country Club",
   "address": "群馬県北群馬郡榛東村山子田2707, Japan 370-3502",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://14golf.com/course/kazankantorikurabu/"
+    "https://14golf.com/course/kazankantorikurabu/",
+    "https://www.kazancc.jp/course.html"
   ],
   "code": "jp",
   "region": "10",
@@ -14,5 +15,10 @@
     "ja": "榛東村"
   },
   "cityId": "shinto",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.455923,
+    "longitude": 138.9464378
+  },
+  "locationSource": "https://www.openstreetmap.org/way/313962488"
 }
