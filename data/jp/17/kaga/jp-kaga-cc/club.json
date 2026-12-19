@@ -2,9 +2,12 @@
   "id": "jp-kaga-cc",
   "name": "Kaga Country Club",
   "address": "1-1 Hinotani, Hiyamachi, Kaga, Ishikawa 922-0824, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/170002"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/170002",
+    "https://www.kaga-cc.co.jp/course/matsu/",
+    "https://www.kaga-cc.co.jp/course/take/",
+    "https://www.kaga-cc.co.jp/course/ume/"
   ],
   "code": "jp",
   "region": "17",
@@ -14,5 +17,10 @@
     "ja": "加賀市"
   },
   "cityId": "kaga",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). Yardages were corrected following the club's own segment guides against the original listing: Matsu Regular holes 2 (557 to 538) and 4 (349 to 331), Front holes 4 (331 to 315) and 6 (352 to 360), Gold hole 3 (146 to 128), Ladies holes 5 (202 to 272) and 9 (311 to 331); Take Regular hole 5 (455 to 460), Front holes 5 (443 to 448) and 8 (373 to 360), Gold holes 7 (122 to 96), 8 (322 to 340) and 9 (340 to 308); Ume Regular hole 2 (147 to 150) and Front hole 2 (130 to 145). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.2871534,
+    "longitude": 136.334812
+  },
+  "locationSource": "https://www.openstreetmap.org/way/100756753"
 }

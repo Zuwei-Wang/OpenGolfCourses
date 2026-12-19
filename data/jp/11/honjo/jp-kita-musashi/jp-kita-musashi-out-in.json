@@ -50,7 +50,7 @@
         393,
         439,
         363,
-        214,
+        208,
         434,
         562,
         171,
@@ -65,7 +65,20 @@
         405,
         341
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 125,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.5,
+          "slopeRating": 135,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ]
     },
     {
       "id": "regular-bent",
@@ -75,9 +88,9 @@
         373,
         419,
         341,
-        190,
+        182,
         413,
-        520,
+        505,
         160,
         493,
         485,
@@ -90,7 +103,20 @@
         388,
         322
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 123,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 131,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ]
     },
     {
       "id": "orange-bent",
@@ -102,7 +128,7 @@
         331,
         171,
         397,
-        505,
+        491,
         143,
         476,
         460,
@@ -115,33 +141,59 @@
         370,
         308
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 120,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 129,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ],
       "color": "orange"
     },
     {
       "id": "ladies-bent",
       "name": "Ladies (Bent)",
       "yards": [
-        243,
+        234,
         272,
         248,
         268,
-        95,
+        144,
         250,
         402,
         143,
         333,
         415,
         147,
-        323,
+        313,
         131,
         363,
         274,
         332,
-        268,
+        271,
         282
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.7,
+          "slopeRating": 107,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 67.9,
+          "slopeRating": 120,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ]
     },
     {
       "id": "back-korai",
@@ -166,7 +218,20 @@
         405,
         328
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ]
     },
     {
       "id": "regular-korai",
@@ -178,7 +243,7 @@
         322,
         190,
         402,
-        493,
+        478,
         155,
         486,
         475,
@@ -191,7 +256,20 @@
         388,
         309
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 121,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 129,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ]
     },
     {
       "id": "orange-korai",
@@ -203,9 +281,9 @@
         312,
         177,
         386,
-        478,
-        138,
         463,
+        138,
+        469,
         450,
         137,
         289,
@@ -216,33 +294,59 @@
         370,
         295
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 119,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 127,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ],
       "color": "orange"
     },
     {
       "id": "ladies-korai",
       "name": "Ladies (Korai)",
       "yards": [
-        232,
+        234,
         237,
         233,
         243,
-        98,
+        145,
         235,
         368,
         138,
         321,
         398,
         137,
-        299,
+        289,
         104,
         363,
         242,
         308,
-        262,
+        271,
         269
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.6,
+          "slopeRating": 106,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        },
+        {
+          "group": "women",
+          "courseRating": 66.3,
+          "slopeRating": 116,
+          "source": "https://golf-dna.com/courses/gc_6c708350190e5d7ba3d6ff485d228f06"
+        }
+      ]
     }
   ]
 }

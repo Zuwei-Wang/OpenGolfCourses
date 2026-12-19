@@ -2,9 +2,10 @@
   "id": "jp-cc-noto",
   "name": "The Country Club Noto",
   "address": "11-1 Mugigaura, Anamizu, Ishikawa, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/170014"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/170014",
+    "https://reserve.golfdigest.co.jp/golf-course/552101/course-info/"
   ],
   "code": "jp",
   "region": "17",
@@ -14,5 +15,10 @@
     "ja": "穴水町"
   },
   "cityId": "anamizu",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 37.2542514,
+    "longitude": 136.9248101
+  },
+  "locationSource": "https://www.openstreetmap.org/way/825712371"
 }

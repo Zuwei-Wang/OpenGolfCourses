@@ -48,14 +48,14 @@
       "yards": [
         434,
         209,
-        458,
+        428,
         564,
-        379,
+        380,
         420,
         192,
         366,
         505,
-        462,
+        461,
         189,
         410,
         597,
@@ -65,7 +65,20 @@
         439,
         523
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 128,
+          "source": "https://golf-dna.com/courses/gc_5b7bad76c401650e7a9142a9eedd6eae"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.1,
+          "slopeRating": 137,
+          "source": "https://golf-dna.com/courses/gc_5b7bad76c401650e7a9142a9eedd6eae"
+        }
+      ]
     }
   ]
 }

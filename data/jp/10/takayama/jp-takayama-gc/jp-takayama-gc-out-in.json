@@ -57,7 +57,7 @@
         371,
         549,
         447,
-        393,
+        444,
         175,
         357,
         372,
@@ -82,7 +82,7 @@
         353,
         527,
         419,
-        363,
+        405,
         130,
         337,
         342,
@@ -90,7 +90,20 @@
         207,
         553
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 130,
+          "source": "https://golf-dna.com/courses/gc_38c06c636c6f7a4e2832b9e056f5409d"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 134,
+          "source": "https://golf-dna.com/courses/gc_38c06c636c6f7a4e2832b9e056f5409d"
+        }
+      ]
     }
   ]
 }

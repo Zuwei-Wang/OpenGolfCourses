@@ -46,7 +46,20 @@
         200,
         430
       ],
-      "ratings": [],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 122,
+          "source": "https://golf-dna.com/courses/gc_eac418ae11c09466285e4f530c4c3a86"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 128,
+          "source": "https://golf-dna.com/courses/gc_eac418ae11c09466285e4f530c4c3a86"
+        }
+      ],
       "color": "blue"
     }
   ]

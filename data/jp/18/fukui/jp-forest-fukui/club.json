@@ -2,9 +2,11 @@
   "id": "jp-forest-fukui",
   "name": "Forest Fukui Golf Club",
   "address": "42-53 Toyo-cho, Fukui, Fukui, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/180008"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/180008",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/forest-fukui-golf-club/forest-fukui-golf-club",
+    "https://www.hole19golf.com/courses/forest-fukui-gc"
   ],
   "code": "jp",
   "region": "18",
@@ -14,5 +16,10 @@
     "ja": "福井市"
   },
   "cityId": "fukui",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, tee by tee (see sources; reviewed 2026-12-19): the Back and Ladies tees were cross-checked hole by hole against the second source, and the Regular tee against the third source's metric column, which matches the Regular yardages truncated to metres on 17 of 18 holes (hole 11 differs by 1 m through rounding). The second source's Front-tee values at holes 9 and 12 conflict with the Regular values recorded here and were not relied on; the third source supports the recorded values at those holes. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.119098,
+    "longitude": 136.125741
+  },
+  "locationSource": "https://www.openstreetmap.org/node/2266458370"
 }
