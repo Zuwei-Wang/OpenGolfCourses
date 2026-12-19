@@ -1,0 +1,203 @@
+{
+  "id": "jp-satsuma-golf-resort-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    7,
+    15,
+    13,
+    1,
+    17,
+    9,
+    3,
+    18,
+    4,
+    8,
+    12,
+    10,
+    2,
+    6,
+    16,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        455,
+        535,
+        382,
+        328,
+        205,
+        451,
+        173,
+        575,
+        436,
+        556,
+        396,
+        387,
+        176,
+        383,
+        415,
+        200,
+        377,
+        531
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 136,
+          "source": "http://golfscale.jp/en/course/satsuma-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        435,
+        535,
+        382,
+        328,
+        205,
+        419,
+        173,
+        575,
+        413,
+        541,
+        396,
+        370,
+        176,
+        383,
+        384,
+        187,
+        377,
+        531
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 135,
+          "source": "http://golfscale.jp/en/course/satsuma-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        413,
+        520,
+        366,
+        312,
+        189,
+        400,
+        156,
+        559,
+        398,
+        529,
+        381,
+        351,
+        158,
+        367,
+        366,
+        168,
+        362,
+        515
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 134,
+          "source": "http://golfscale.jp/en/course/satsuma-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        393,
+        501,
+        350,
+        295,
+        170,
+        380,
+        138,
+        541,
+        380,
+        507,
+        363,
+        327,
+        137,
+        350,
+        346,
+        147,
+        347,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 130,
+          "source": "http://golfscale.jp/en/course/satsuma-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        374,
+        481,
+        332,
+        277,
+        132,
+        358,
+        122,
+        522,
+        363,
+        467,
+        323,
+        283,
+        115,
+        333,
+        324,
+        130,
+        332,
+        480
+      ],
+      "ratings": []
+    }
+  ]
+}

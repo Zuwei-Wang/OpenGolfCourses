@@ -1,0 +1,91 @@
+{
+  "id": "jp-hirakata-cc-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        378,
+        402,
+        555,
+        357,
+        160,
+        529,
+        344,
+        185,
+        422,
+        364,
+        167,
+        512,
+        375,
+        350,
+        500,
+        458,
+        170,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 141,
+          "source": "http://golfscale.jp/en/course/hirakata-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        366,
+        377,
+        475,
+        331,
+        150,
+        509,
+        325,
+        165,
+        387,
+        344,
+        148,
+        497,
+        364,
+        330,
+        475,
+        423,
+        160,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 137,
+          "source": "http://golfscale.jp/en/course/hirakata-cc"
+        }
+      ]
+    }
+  ]
+}

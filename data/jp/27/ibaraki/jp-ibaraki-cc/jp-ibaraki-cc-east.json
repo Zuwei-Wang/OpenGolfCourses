@@ -1,0 +1,110 @@
+{
+  "id": "jp-ibaraki-cc-east",
+  "name": "East",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    17,
+    5,
+    13,
+    1,
+    7,
+    11,
+    18,
+    4,
+    14,
+    10,
+    2,
+    16,
+    8,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        367,
+        507,
+        405,
+        170,
+        511,
+        216,
+        452,
+        405,
+        372,
+        164,
+        385,
+        383,
+        525,
+        379,
+        174,
+        518,
+        377,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 136,
+          "source": "http://golfscale.jp/en/course/ibaraki-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        355,
+        491,
+        382,
+        151,
+        494,
+        185,
+        433,
+        388,
+        339,
+        150,
+        365,
+        361,
+        511,
+        364,
+        163,
+        486,
+        356,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 133,
+          "source": "http://golfscale.jp/en/course/ibaraki-cc"
+        }
+      ]
+    }
+  ]
+}

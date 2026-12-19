@@ -1,0 +1,206 @@
+{
+  "id": "jp-kitayama-saga-out-in",
+  "name": "Out / In",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    13,
+    1,
+    17,
+    15,
+    3,
+    9,
+    5,
+    6,
+    12,
+    18,
+    14,
+    2,
+    10,
+    16,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "full-back",
+      "name": "Full Back",
+      "yards": [
+        520,
+        361,
+        201,
+        555,
+        160,
+        370,
+        397,
+        419,
+        435,
+        526,
+        385,
+        162,
+        390,
+        619,
+        395,
+        189,
+        432,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 136,
+          "source": "http://golfscale.jp/en/course/hokuzan-cc"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        500,
+        333,
+        175,
+        538,
+        144,
+        350,
+        375,
+        399,
+        410,
+        507,
+        366,
+        139,
+        370,
+        593,
+        375,
+        171,
+        405,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 134,
+          "source": "http://golfscale.jp/en/course/hokuzan-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        490,
+        333,
+        156,
+        504,
+        144,
+        350,
+        352,
+        370,
+        382,
+        507,
+        366,
+        138,
+        350,
+        501,
+        344,
+        141,
+        405,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 132,
+          "source": "http://golfscale.jp/en/course/hokuzan-cc"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        490,
+        310,
+        145,
+        475,
+        134,
+        335,
+        334,
+        330,
+        362,
+        458,
+        230,
+        131,
+        350,
+        486,
+        344,
+        141,
+        382,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 124,
+          "source": "http://golfscale.jp/en/course/hokuzan-cc"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        465,
+        290,
+        145,
+        475,
+        123,
+        245,
+        295,
+        330,
+        362,
+        440,
+        230,
+        138,
+        285,
+        412,
+        301,
+        114,
+        332,
+        269
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 117,
+          "source": "http://golfscale.jp/en/course/hokuzan-cc"
+        }
+      ]
+    }
+  ]
+}
