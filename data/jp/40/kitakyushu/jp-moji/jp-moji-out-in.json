@@ -1,0 +1,174 @@
+{
+  "id": "jp-moji-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    15,
+    1,
+    17,
+    7,
+    5,
+    13,
+    9,
+    2,
+    16,
+    6,
+    8,
+    14,
+    10,
+    4,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "full-back",
+      "name": "Full Back",
+      "yards": [
+        380,
+        495,
+        210,
+        565,
+        170,
+        410,
+        415,
+        350,
+        400,
+        525,
+        225,
+        420,
+        340,
+        360,
+        395,
+        520,
+        330,
+        190
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 136,
+          "source": "http://golfscale.jp/en/course/moji-gc"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        370,
+        480,
+        195,
+        553,
+        170,
+        397,
+        400,
+        350,
+        385,
+        512,
+        200,
+        410,
+        340,
+        360,
+        385,
+        520,
+        330,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 135,
+          "source": "http://golfscale.jp/en/course/moji-gc"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        360,
+        465,
+        175,
+        540,
+        155,
+        380,
+        386,
+        337,
+        370,
+        505,
+        180,
+        387,
+        325,
+        340,
+        370,
+        503,
+        310,
+        140
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 134,
+          "source": "http://golfscale.jp/en/course/moji-gc"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        353,
+        420,
+        135,
+        523,
+        140,
+        320,
+        332,
+        325,
+        300,
+        490,
+        130,
+        263,
+        302,
+        330,
+        360,
+        440,
+        210,
+        127
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 126,
+          "source": "http://golfscale.jp/en/course/moji-gc"
+        }
+      ]
+    }
+  ]
+}

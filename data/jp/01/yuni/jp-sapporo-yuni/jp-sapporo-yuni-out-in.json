@@ -1,0 +1,334 @@
+{
+  "id": "jp-sapporo-yuni-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    3,
+    15,
+    9,
+    1,
+    17,
+    5,
+    11,
+    10,
+    2,
+    8,
+    16,
+    6,
+    14,
+    4,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "champion-a",
+      "name": "Champion (A)",
+      "yards": [
+        407,
+        401,
+        523,
+        199,
+        418,
+        540,
+        140,
+        409,
+        447,
+        398,
+        470,
+        529,
+        162,
+        379,
+        556,
+        428,
+        155,
+        470
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 138,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.1,
+          "slopeRating": 148,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        }
+      ]
+    },
+    {
+      "id": "regular-a",
+      "name": "Regular (A)",
+      "yards": [
+        380,
+        361,
+        499,
+        164,
+        387,
+        505,
+        122,
+        371,
+        404,
+        373,
+        431,
+        486,
+        139,
+        342,
+        519,
+        389,
+        132,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.9,
+          "slopeRating": 141,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        }
+      ]
+    },
+    {
+      "id": "front-a",
+      "name": "Front (A)",
+      "yards": [
+        346,
+        340,
+        472,
+        164,
+        349,
+        461,
+        122,
+        325,
+        361,
+        329,
+        351,
+        448,
+        139,
+        304,
+        458,
+        361,
+        132,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 125,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 134,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        }
+      ]
+    },
+    {
+      "id": "champion-b",
+      "name": "Champion (B)",
+      "yards": [
+        388,
+        440,
+        530,
+        176,
+        421,
+        512,
+        155,
+        426,
+        432,
+        424,
+        434,
+        542,
+        188,
+        400,
+        539,
+        381,
+        150,
+        467
+      ],
+      "strokeIndex": [
+        3,
+        9,
+        11,
+        15,
+        5,
+        13,
+        17,
+        7,
+        1,
+        10,
+        2,
+        4,
+        16,
+        14,
+        12,
+        8,
+        18,
+        6
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 139,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.2,
+          "slopeRating": 147,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        }
+      ]
+    },
+    {
+      "id": "regular-b",
+      "name": "Regular (B)",
+      "yards": [
+        361,
+        400,
+        506,
+        142,
+        390,
+        477,
+        143,
+        387,
+        388,
+        399,
+        395,
+        502,
+        165,
+        363,
+        503,
+        342,
+        128,
+        442
+      ],
+      "strokeIndex": [
+        3,
+        9,
+        11,
+        15,
+        5,
+        13,
+        17,
+        7,
+        1,
+        10,
+        2,
+        4,
+        16,
+        14,
+        12,
+        8,
+        18,
+        6
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 140,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        }
+      ]
+    },
+    {
+      "id": "front-b",
+      "name": "Front (B)",
+      "yards": [
+        327,
+        379,
+        479,
+        142,
+        352,
+        433,
+        143,
+        342,
+        346,
+        355,
+        315,
+        461,
+        165,
+        325,
+        441,
+        314,
+        128,
+        349
+      ],
+      "strokeIndex": [
+        3,
+        9,
+        11,
+        15,
+        5,
+        13,
+        17,
+        7,
+        1,
+        10,
+        2,
+        4,
+        16,
+        14,
+        12,
+        8,
+        18,
+        6
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 126,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 133,
+          "source": "https://sapporo-gc.or.jp/yuni/course/"
+        }
+      ]
+    }
+  ]
+}

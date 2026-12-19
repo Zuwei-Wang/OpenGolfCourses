@@ -1,0 +1,135 @@
+{
+  "id": "jp-takatsuki-cc-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    3,
+    17,
+    9,
+    5,
+    1,
+    13,
+    7,
+    10,
+    16,
+    18,
+    6,
+    14,
+    4,
+    2,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        336,
+        334,
+        466,
+        127,
+        478,
+        370,
+        431,
+        160,
+        556,
+        351,
+        177,
+        279,
+        334,
+        173,
+        409,
+        531,
+        335,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 132,
+          "source": "http://golfscale.jp/en/course/takatsuki-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        326,
+        326,
+        414,
+        118,
+        470,
+        365,
+        421,
+        150,
+        546,
+        341,
+        164,
+        271,
+        319,
+        168,
+        401,
+        511,
+        317,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 127,
+          "source": "http://golfscale.jp/en/course/takatsuki-cc"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        296,
+        273,
+        295,
+        96,
+        408,
+        337,
+        398,
+        125,
+        439,
+        243,
+        123,
+        231,
+        300,
+        126,
+        352,
+        494,
+        302,
+        422
+      ],
+      "ratings": []
+    }
+  ]
+}

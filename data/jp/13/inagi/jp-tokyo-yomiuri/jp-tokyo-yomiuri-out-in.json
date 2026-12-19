@@ -1,0 +1,476 @@
+{
+  "id": "jp-tokyo-yomiuri-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    15,
+    1,
+    9,
+    7,
+    13,
+    3,
+    4,
+    14,
+    8,
+    2,
+    18,
+    16,
+    6,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "tournament-bent",
+      "name": "Tournament (Bent)",
+      "yards": [
+        396,
+        190,
+        403,
+        518,
+        384,
+        519,
+        389,
+        197,
+        448,
+        432,
+        507,
+        432,
+        460,
+        364,
+        194,
+        410,
+        535,
+        224
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 136,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.4,
+          "slopeRating": 146,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "blue-bent",
+      "name": "Blue (Bent)",
+      "color": "blue",
+      "yards": [
+        396,
+        190,
+        314,
+        518,
+        384,
+        519,
+        389,
+        197,
+        448,
+        432,
+        507,
+        432,
+        460,
+        364,
+        194,
+        410,
+        535,
+        224
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 135,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.9,
+          "slopeRating": 145,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "white-bent",
+      "name": "White (Bent)",
+      "color": "white",
+      "yards": [
+        374,
+        160,
+        307,
+        479,
+        354,
+        475,
+        359,
+        171,
+        421,
+        407,
+        489,
+        408,
+        435,
+        324,
+        170,
+        381,
+        520,
+        202
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 131,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 139,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "gold-bent",
+      "name": "Gold (Bent)",
+      "color": "gold",
+      "yards": [
+        341,
+        134,
+        302,
+        467,
+        323,
+        456,
+        331,
+        166,
+        342,
+        384,
+        463,
+        388,
+        412,
+        294,
+        157,
+        360,
+        473,
+        189
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 128,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 134,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "green-bent",
+      "name": "Green (Bent)",
+      "color": "green",
+      "yards": [
+        293,
+        124,
+        244,
+        335,
+        254,
+        388,
+        261,
+        155,
+        269,
+        343,
+        358,
+        282,
+        326,
+        201,
+        118,
+        298,
+        398,
+        164
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.6,
+          "slopeRating": 118,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 122,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "blue-korai",
+      "name": "Blue (Korai)",
+      "color": "blue",
+      "yards": [
+        381,
+        171,
+        325,
+        516,
+        366,
+        410,
+        379,
+        168,
+        428,
+        400,
+        507,
+        389,
+        420,
+        346,
+        179,
+        386,
+        520,
+        184
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 133,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 141,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "white-korai",
+      "name": "White (Korai)",
+      "color": "white",
+      "yards": [
+        359,
+        141,
+        316,
+        477,
+        336,
+        383,
+        349,
+        142,
+        401,
+        375,
+        489,
+        365,
+        395,
+        306,
+        155,
+        357,
+        505,
+        162
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 129,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 136,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "gold-korai",
+      "name": "Gold (Korai)",
+      "color": "gold",
+      "yards": [
+        326,
+        115,
+        308,
+        465,
+        305,
+        347,
+        321,
+        137,
+        322,
+        352,
+        463,
+        345,
+        372,
+        276,
+        142,
+        336,
+        458,
+        149
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 125,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "green-korai",
+      "name": "Green (Korai)",
+      "color": "green",
+      "yards": [
+        278,
+        105,
+        257,
+        333,
+        236,
+        279,
+        251,
+        126,
+        249,
+        311,
+        358,
+        239,
+        286,
+        183,
+        103,
+        274,
+        383,
+        124
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.7,
+          "slopeRating": 115,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 119,
+          "source": "https://www.tokyoyomiuri.com/course/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "jp-heritage-main",
+  "name": "Main",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    3,
+    4,
+    9,
+    2,
+    5,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        127,
+        510,
+        290,
+        230,
+        340,
+        300,
+        163,
+        265,
+        285
+      ],
+      "ratings": [],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        110,
+        500,
+        280,
+        230,
+        315,
+        290,
+        135,
+        245,
+        265
+      ],
+      "ratings": [],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        110,
+        430,
+        280,
+        230,
+        315,
+        290,
+        135,
+        245,
+        265
+      ],
+      "ratings": [],
+      "color": "red"
+    }
+  ],
+  "isShortCourse": true
+}

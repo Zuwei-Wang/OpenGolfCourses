@@ -1,0 +1,155 @@
+{
+  "id": "jp-iwate-numakunai-south",
+  "name": "South",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        445,
+        220,
+        398,
+        400,
+        426,
+        515,
+        199,
+        430,
+        504,
+        408,
+        214,
+        419,
+        514,
+        411,
+        380,
+        420,
+        166,
+        539
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 134,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        418,
+        183,
+        365,
+        361,
+        391,
+        477,
+        181,
+        399,
+        451,
+        381,
+        184,
+        381,
+        474,
+        375,
+        342,
+        376,
+        146,
+        512
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 129,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        386,
+        146,
+        332,
+        321,
+        357,
+        434,
+        143,
+        368,
+        397,
+        349,
+        147,
+        342,
+        433,
+        339,
+        305,
+        329,
+        129,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 122,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "yards": [
+        293,
+        100,
+        277,
+        287,
+        316,
+        385,
+        106,
+        327,
+        344,
+        281,
+        105,
+        314,
+        399,
+        306,
+        276,
+        295,
+        101,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.1,
+          "slopeRating": 115,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    }
+  ]
+}

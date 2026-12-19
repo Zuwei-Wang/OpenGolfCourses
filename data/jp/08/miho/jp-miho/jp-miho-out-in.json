@@ -1,0 +1,189 @@
+{
+  "id": "jp-miho-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    1,
+    13,
+    7,
+    5,
+    17,
+    11,
+    4,
+    10,
+    16,
+    2,
+    8,
+    14,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        438,
+        571,
+        421,
+        447,
+        173,
+        524,
+        225,
+        385,
+        409,
+        390,
+        396,
+        132,
+        560,
+        390,
+        226,
+        339,
+        426,
+        558
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 135,
+          "source": "https://www.pacificgolf.co.jp/pdf/gcguide/top/32/JGA%e5%85%ac%e8%aa%8d%e3%82%b3%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%bc%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.5,
+          "slopeRating": 142,
+          "source": "https://www.pacificgolf.co.jp/pdf/gcguide/top/32/JGA%e5%85%ac%e8%aa%8d%e3%82%b3%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%bc%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        418,
+        557,
+        399,
+        416,
+        163,
+        502,
+        202,
+        357,
+        375,
+        361,
+        365,
+        131,
+        522,
+        372,
+        196,
+        311,
+        401,
+        521
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "source": "https://www.pacificgolf.co.jp/pdf/gcguide/top/32/JGA%e5%85%ac%e8%aa%8d%e3%82%b3%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%bc%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.4,
+          "slopeRating": 138,
+          "source": "https://www.pacificgolf.co.jp/pdf/gcguide/top/32/JGA%e5%85%ac%e8%aa%8d%e3%82%b3%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%bc%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        389,
+        536,
+        372,
+        398,
+        150,
+        476,
+        175,
+        329,
+        349,
+        312,
+        336,
+        119,
+        500,
+        350,
+        174,
+        284,
+        378,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 127,
+          "source": "https://www.pacificgolf.co.jp/pdf/gcguide/top/32/JGA%e5%85%ac%e8%aa%8d%e3%82%b3%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%bc%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.9,
+          "slopeRating": 133,
+          "source": "https://www.pacificgolf.co.jp/pdf/gcguide/top/32/JGA%e5%85%ac%e8%aa%8d%e3%82%b3%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%bc%e3%83%86%e3%82%a3%e3%83%b3%e3%82%b0.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        482,
+        276,
+        362,
+        118,
+        447,
+        149,
+        293,
+        297,
+        285,
+        280,
+        107,
+        407,
+        303,
+        118,
+        215,
+        304,
+        449
+      ],
+      "ratings": []
+    }
+  ]
+}

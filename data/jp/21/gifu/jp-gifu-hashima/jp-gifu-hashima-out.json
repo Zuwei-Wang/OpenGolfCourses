@@ -1,0 +1,50 @@
+{
+  "id": "jp-gifu-hashima-out",
+  "name": "Out",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "regular-in",
+      "name": "Regular (In)",
+      "yards": [
+        90,
+        143,
+        90,
+        196,
+        111,
+        303,
+        92,
+        196,
+        111
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular-out",
+      "name": "Regular (Out)",
+      "yards": [
+        82,
+        134,
+        85,
+        183,
+        105,
+        294,
+        90,
+        171,
+        163
+      ],
+      "ratings": []
+    }
+  ]
+}

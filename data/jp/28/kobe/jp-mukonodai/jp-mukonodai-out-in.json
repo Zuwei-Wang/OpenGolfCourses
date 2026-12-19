@@ -1,0 +1,211 @@
+{
+  "id": "jp-mukonodai-out-in",
+  "name": "Out / In",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    1,
+    7,
+    13,
+    17,
+    5,
+    11,
+    4,
+    16,
+    10,
+    6,
+    8,
+    2,
+    12,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        519,
+        436,
+        178,
+        395,
+        210,
+        402,
+        494,
+        415,
+        380,
+        433,
+        391,
+        504,
+        364,
+        369,
+        194,
+        402,
+        194,
+        528
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 133,
+          "source": "https://argoruf.com/6947.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        507,
+        417,
+        162,
+        378,
+        197,
+        384,
+        477,
+        364,
+        364,
+        413,
+        375,
+        494,
+        339,
+        357,
+        183,
+        330,
+        169,
+        507
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 136,
+          "source": "https://argoruf.com/6947.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        491,
+        395,
+        153,
+        363,
+        179,
+        364,
+        463,
+        346,
+        345,
+        396,
+        352,
+        482,
+        321,
+        336,
+        168,
+        314,
+        155,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 131,
+          "source": "https://argoruf.com/6947.html"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        412,
+        314,
+        140,
+        286,
+        158,
+        343,
+        382,
+        335,
+        289,
+        344,
+        330,
+        411,
+        307,
+        310,
+        134,
+        216,
+        143,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 129,
+          "source": "https://argoruf.com/6947.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        287,
+        120,
+        258,
+        131,
+        323,
+        336,
+        233,
+        247,
+        285,
+        282,
+        372,
+        249,
+        299,
+        110,
+        184,
+        125,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.3,
+          "slopeRating": 119,
+          "source": "https://argoruf.com/6947.html"
+        }
+      ]
+    }
+  ]
+}

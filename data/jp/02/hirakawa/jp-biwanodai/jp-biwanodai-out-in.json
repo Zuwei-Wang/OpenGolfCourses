@@ -1,0 +1,262 @@
+{
+  "id": "jp-biwanodai-out-in",
+  "name": "Out / In",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    17,
+    1,
+    5,
+    7,
+    3,
+    15,
+    11,
+    8,
+    12,
+    4,
+    10,
+    16,
+    14,
+    6,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        500,
+        409,
+        483,
+        442,
+        371,
+        173,
+        339,
+        198,
+        353,
+        414,
+        489,
+        413,
+        184,
+        371,
+        168,
+        376,
+        597,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 131,
+          "source": "https://biwanodai.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        483,
+        392,
+        466,
+        410,
+        350,
+        156,
+        310,
+        174,
+        330,
+        392,
+        472,
+        398,
+        159,
+        353,
+        156,
+        357,
+        528,
+        311
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 125,
+          "source": "https://biwanodai.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 137,
+          "source": "https://biwanodai.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        453,
+        367,
+        453,
+        399,
+        333,
+        140,
+        296,
+        147,
+        297,
+        381,
+        455,
+        383,
+        149,
+        327,
+        147,
+        351,
+        511,
+        307
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 123,
+          "source": "https://biwanodai.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.8,
+          "slopeRating": 133,
+          "source": "https://biwanodai.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        445,
+        357,
+        429,
+        363,
+        328,
+        122,
+        296,
+        140,
+        282,
+        360,
+        386,
+        353,
+        128,
+        320,
+        110,
+        304,
+        435,
+        272
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 119,
+          "source": "https://biwanodai.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 129,
+          "source": "https://biwanodai.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        420,
+        331,
+        386,
+        360,
+        313,
+        118,
+        265,
+        129,
+        282,
+        360,
+        386,
+        346,
+        123,
+        297,
+        102,
+        304,
+        402,
+        263
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 113,
+          "source": "https://biwanodai.com/course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 124,
+          "source": "https://biwanodai.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "senior-ladies",
+      "name": "Senior Ladies",
+      "yards": [
+        420,
+        326,
+        327,
+        360,
+        313,
+        118,
+        265,
+        129,
+        282,
+        281,
+        386,
+        255,
+        123,
+        297,
+        102,
+        304,
+        402,
+        263
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 122,
+          "source": "https://biwanodai.com/course/"
+        }
+      ]
+    }
+  ]
+}

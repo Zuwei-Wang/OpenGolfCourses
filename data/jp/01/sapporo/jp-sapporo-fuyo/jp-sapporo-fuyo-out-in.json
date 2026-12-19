@@ -1,0 +1,174 @@
+{
+  "id": "jp-sapporo-fuyo-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    3,
+    17,
+    1,
+    9,
+    7,
+    15,
+    16,
+    6,
+    8,
+    10,
+    2,
+    12,
+    18,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        400,
+        550,
+        150,
+        410,
+        345,
+        535,
+        405,
+        200,
+        405,
+        520,
+        400,
+        385,
+        175,
+        580,
+        440,
+        345,
+        175,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 133,
+          "source": "http://golfscale.jp/en/course/sapporofuyou-cc"
+        }
+      ]
+    },
+    {
+      "id": "reg",
+      "name": "Reg",
+      "yards": [
+        385,
+        520,
+        140,
+        390,
+        335,
+        525,
+        395,
+        185,
+        390,
+        500,
+        340,
+        365,
+        160,
+        480,
+        410,
+        320,
+        150,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "source": "http://golfscale.jp/en/course/sapporofuyou-cc"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        375,
+        470,
+        130,
+        340,
+        320,
+        480,
+        350,
+        165,
+        365,
+        480,
+        330,
+        345,
+        150,
+        460,
+        400,
+        310,
+        145,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 123,
+          "source": "http://golfscale.jp/en/course/sapporofuyou-cc"
+        }
+      ]
+    },
+    {
+      "id": "lady",
+      "name": "Lady",
+      "yards": [
+        330,
+        470,
+        115,
+        340,
+        250,
+        440,
+        350,
+        95,
+        340,
+        410,
+        310,
+        295,
+        150,
+        460,
+        275,
+        310,
+        130,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 118,
+          "source": "http://golfscale.jp/en/course/sapporofuyou-cc"
+        }
+      ]
+    }
+  ]
+}
