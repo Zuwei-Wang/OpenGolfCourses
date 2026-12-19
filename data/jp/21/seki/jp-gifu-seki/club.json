@@ -4,7 +4,9 @@
   "address": "〒501-3944 岐阜県関市山田芳洞1691-1",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/210016"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/210016",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/gifu-seki-country-club/east",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/gifu-seki-country-club/west-green-a"
   ],
   "code": "jp",
   "region": "21",
@@ -14,5 +16,10 @@
     "ja": "関市"
   },
   "cityId": "seki",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.4616983,
+    "longitude": 136.8800355
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1548034336"
 }

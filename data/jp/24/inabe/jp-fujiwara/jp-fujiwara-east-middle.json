@@ -39,14 +39,27 @@
         407,
         365,
         526,
-        401,
+        397,
         181,
         411,
         406,
         152,
-        410
+        510
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 137,
+          "source": "https://golf-dna.com/courses/gc_501915a256049ae6d9ee895c7877fcf3"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.2,
+          "slopeRating": 144,
+          "source": "https://golf-dna.com/courses/gc_501915a256049ae6d9ee895c7877fcf3"
+        }
+      ]
     },
     {
       "id": "blue",
@@ -64,14 +77,27 @@
         389,
         346,
         505,
-        373,
-        151,
+        367,
+        155,
         406,
         389,
         127,
         485
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 136,
+          "source": "https://golf-dna.com/courses/gc_501915a256049ae6d9ee895c7877fcf3"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.9,
+          "slopeRating": 141,
+          "source": "https://golf-dna.com/courses/gc_501915a256049ae6d9ee895c7877fcf3"
+        }
+      ]
     },
     {
       "id": "white",
@@ -89,7 +115,7 @@
         370,
         326,
         482,
-        349,
+        350,
         133,
         392,
         369,
@@ -112,16 +138,29 @@
         101,
         445,
         323,
-        295,
+        277,
         392,
-        313,
+        302,
         111,
         359,
-        298,
+        251,
         111,
         421
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.3,
+          "slopeRating": 120,
+          "source": "https://golf-dna.com/courses/gc_501915a256049ae6d9ee895c7877fcf3"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 119,
+          "source": "https://golf-dna.com/courses/gc_501915a256049ae6d9ee895c7877fcf3"
+        }
+      ]
     }
   ]
 }

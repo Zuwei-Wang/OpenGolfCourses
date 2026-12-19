@@ -2,9 +2,10 @@
   "id": "jp-suzuka-no-mori",
   "name": "Suzuka no Mori Golf Club",
   "address": "1882 Nishishonai-cho, Suzuka, Mie 519-0271, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://www.hole19golf.com/courses/suzukanomori-country-club"
+    "https://www.hole19golf.com/courses/suzukanomori-country-club",
+    "https://reserve.accordiagolf.com/golfCourse/mie/suzukanomori/layout"
   ],
   "code": "jp",
   "region": "24",
@@ -14,5 +15,10 @@
     "ja": "鈴鹿市"
   },
   "cityId": "suzuka",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). The database listing's yardages were metre values matching the operator layout's Blue tee on 14 holes; the layout's Blue-tee yardages are used for the Back tee throughout, including holes 2, 12, 13 and 17 where the listing differed. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.9238838,
+    "longitude": 136.4458484
+  },
+  "locationSource": "https://www.openstreetmap.org/way/876058708"
 }

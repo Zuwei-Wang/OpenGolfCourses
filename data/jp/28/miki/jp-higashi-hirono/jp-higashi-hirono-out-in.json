@@ -1,0 +1,202 @@
+{
+  "id": "jp-higashi-hirono-out-in",
+  "name": "Out / In",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    15,
+    7,
+    1,
+    9,
+    13,
+    17,
+    3,
+    12,
+    18,
+    6,
+    2,
+    14,
+    10,
+    4,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        553,
+        402,
+        183,
+        417,
+        428,
+        440,
+        188,
+        377,
+        553,
+        400,
+        211,
+        543,
+        485,
+        382,
+        432,
+        413,
+        200,
+        550
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 146,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        },
+        {
+          "group": "women",
+          "courseRating": 82.5,
+          "slopeRating": 153,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        505,
+        375,
+        165,
+        382,
+        416,
+        409,
+        165,
+        348,
+        528,
+        384,
+        195,
+        513,
+        422,
+        365,
+        413,
+        395,
+        186,
+        524
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 142,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.9,
+          "slopeRating": 148,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        460,
+        354,
+        141,
+        362,
+        388,
+        384,
+        151,
+        329,
+        486,
+        359,
+        174,
+        471,
+        386,
+        345,
+        386,
+        364,
+        164,
+        511
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 138,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 143,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        422,
+        313,
+        93,
+        304,
+        356,
+        355,
+        112,
+        302,
+        460,
+        316,
+        140,
+        437,
+        350,
+        311,
+        358,
+        328,
+        133,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 132,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 134,
+          "source": "https://golf-dna.com/courses/gc_20d88797f7314a08b91394d986f7f3ac"
+        }
+      ]
+    }
+  ]
+}

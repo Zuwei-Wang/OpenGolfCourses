@@ -2,9 +2,10 @@
   "id": "jp-arima",
   "name": "Arima Country Club",
   "address": "841 Minamiyama, Nakauchigami, Mita, Hyogo, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280016"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280016",
+    "https://www.arimacc.jp/course"
   ],
   "code": "jp",
   "region": "28",
@@ -14,5 +15,10 @@
     "ja": "三田市"
   },
   "cityId": "mita",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19), including the club's own published course guide. The club's guide confirms the Yellow tee OUT yardages (total 5,767) where some third-party listings repeat the Red tee OUT values. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.9049182,
+    "longitude": 135.1736839
+  },
+  "locationSource": "https://www.openstreetmap.org/node/6465884685"
 }

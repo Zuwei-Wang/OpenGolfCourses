@@ -121,26 +121,39 @@
       "id": "red",
       "name": "Red",
       "yards": [
-        329,
+        280,
         283,
         129,
-        424,
-        332,
+        382,
+        278,
         355,
         272,
         132,
         316,
         293,
         298,
-        136,
+        84,
         408,
-        312,
-        408,
+        280,
+        356,
         115,
         275,
         330
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.3,
+          "slopeRating": 110,
+          "source": "https://golf-dna.com/courses/gc_8ff89a68991893014ba44cff45b62033"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 120,
+          "source": "https://golf-dna.com/courses/gc_8ff89a68991893014ba44cff45b62033"
+        }
+      ]
     }
   ]
 }

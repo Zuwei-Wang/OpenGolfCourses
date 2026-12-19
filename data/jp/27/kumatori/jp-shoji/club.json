@@ -2,9 +2,10 @@
   "id": "jp-shoji",
   "name": "Shoji Golf Club",
   "address": "大阪府泉南郡熊取町久保2392",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/japan/shoji-golf-club/shoji-golf-club"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/shoji-golf-club/shoji-golf-club",
+    "https://www.shojigolf.jp/course.html"
   ],
   "code": "jp",
   "region": "27",
@@ -14,5 +15,10 @@
     "ja": "熊取町"
   },
   "cityId": "kumatori",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own publication (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.3800158,
+    "longitude": 135.3841595
+  },
+  "locationSource": "https://www.openstreetmap.org/way/681653286"
 }

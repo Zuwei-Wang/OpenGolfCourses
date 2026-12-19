@@ -4,7 +4,9 @@
   "address": "〒673-1402 兵庫県加東市平木1310-1",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280122"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280122",
+    "https://yokawa-rgc.co.jp/course/course01/",
+    "https://yokawa-rgc.co.jp/course/course02/"
   ],
   "code": "jp",
   "region": "28",
@@ -14,5 +16,10 @@
     "ja": "加東市"
   },
   "cityId": "kato",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.956521,
+    "longitude": 135.0851202
+  },
+  "locationSource": "https://www.openstreetmap.org/way/708753575"
 }

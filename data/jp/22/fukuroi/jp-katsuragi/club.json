@@ -2,9 +2,11 @@
   "id": "jp-katsuragi",
   "name": "Katsuragi Golf Club",
   "address": "2505-2 Ukari, Fukuroi, Shizuoka, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/220022"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/220022",
+    "https://www.yamaharesort.co.jp/katsuragigolf/en/courses/",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/katsuragi-golf-club/yamana-korai-green"
   ],
   "code": "jp",
   "region": "22",
@@ -14,5 +16,10 @@
     "ja": "袋井市"
   },
   "cityId": "fukuroi",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19), including the club's own published course guide. The club's BG (bent green) yardage tables for both the Yamana and Ugari courses were used; the Ugari Ladies values on holes 1, 10, 11 and 16 were corrected to 469, 481, 332 and 346 yards (total 5,422), superseding the single-listing values; the club table's hole-11 cell reads 351 but its printed IN total (2,724) and TheGrint both give 332, so 332 is used. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.8074533,
+    "longitude": 137.9290983
+  },
+  "locationSource": "https://www.openstreetmap.org/node/2688389113"
 }

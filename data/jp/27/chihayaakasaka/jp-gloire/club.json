@@ -2,9 +2,11 @@
   "id": "jp-gloire",
   "name": "Gloire Golf Club",
   "address": "大阪府南河内郡千早赤阪村水分1170",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270017"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270017",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/gloire-golf-club/kongo-akasaka",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/gloire-golf-club/kongo-chihaya"
   ],
   "code": "jp",
   "region": "27",
@@ -14,5 +16,10 @@
     "ja": "千早赤阪村"
   },
   "cityId": "chihayaakasaka",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.463436,
+    "longitude": 135.6409564
+  },
+  "locationSource": "https://www.openstreetmap.org/way/715293010"
 }

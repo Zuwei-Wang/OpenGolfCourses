@@ -4,7 +4,8 @@
   "address": "〒671-0101 兵庫県姫路市大塩町2035-4",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280126"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280126",
+    "http://www.himeji-seaside.co.jp/"
   ],
   "code": "jp",
   "region": "28",
@@ -14,5 +15,10 @@
     "ja": "姫路市"
   },
   "cityId": "himeji",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). Where the database listing differed from the club's guide, the club's values were adopted (Back 6,363 to 6,378 yards, Regular 5,975 to 5,976, Lady 5,502 to 5,291). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.769275,
+    "longitude": 134.7518195
+  },
+  "locationSource": "https://www.openstreetmap.org/way/278200388"
 }

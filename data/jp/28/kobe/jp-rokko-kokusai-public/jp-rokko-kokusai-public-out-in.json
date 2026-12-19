@@ -28,7 +28,7 @@
       "name": "Regular",
       "yards": [
         352,
-        366,
+        352,
         263,
         469,
         358,
@@ -42,11 +42,24 @@
         502,
         343,
         140,
-        469,
+        483,
         180,
-        371
+        370
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "source": "https://golf-dna.com/courses/gc_0c3af363a2612a0c925113de39fee2c3"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 133,
+          "source": "https://golf-dna.com/courses/gc_0c3af363a2612a0c925113de39fee2c3"
+        }
+      ]
     }
   ]
 }
