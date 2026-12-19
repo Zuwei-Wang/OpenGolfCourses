@@ -1,0 +1,366 @@
+{
+  "id": "jp-odaira-west-middle",
+  "name": "West / Middle",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    13,
+    7,
+    1,
+    5,
+    17,
+    11,
+    10,
+    4,
+    16,
+    2,
+    14,
+    8,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black-bent",
+      "name": "Black (Bent)",
+      "yards": [
+        392,
+        340,
+        191,
+        510,
+        335,
+        418,
+        308,
+        186,
+        503,
+        398,
+        588,
+        198,
+        360,
+        367,
+        397,
+        166,
+        393,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 132,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "blue-bent",
+      "name": "Blue (Bent)",
+      "yards": [
+        392,
+        340,
+        173,
+        510,
+        335,
+        418,
+        308,
+        186,
+        503,
+        398,
+        588,
+        198,
+        360,
+        367,
+        397,
+        159,
+        393,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 131,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "white-bent",
+      "name": "White (Bent)",
+      "yards": [
+        364,
+        325,
+        151,
+        487,
+        313,
+        348,
+        289,
+        153,
+        487,
+        385,
+        504,
+        188,
+        334,
+        340,
+        386,
+        155,
+        375,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 128,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "green-bent",
+      "name": "Green (Bent)",
+      "yards": [
+        364,
+        309,
+        142,
+        460,
+        313,
+        335,
+        289,
+        153,
+        474,
+        358,
+        504,
+        174,
+        303,
+        340,
+        376,
+        140,
+        375,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 125,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "red-bent",
+      "name": "Red (Bent)",
+      "yards": [
+        272,
+        249,
+        142,
+        406,
+        290,
+        238,
+        271,
+        153,
+        401,
+        235,
+        484,
+        112,
+        254,
+        273,
+        298,
+        135,
+        283,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.2,
+          "slopeRating": 118,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "black-korai",
+      "name": "Black (Korai)",
+      "yards": [
+        396,
+        328,
+        190,
+        499,
+        338,
+        400,
+        295,
+        191,
+        490,
+        364,
+        575,
+        189,
+        351,
+        367,
+        387,
+        164,
+        407,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 133,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "blue-korai",
+      "name": "Blue (Korai)",
+      "yards": [
+        396,
+        328,
+        162,
+        499,
+        338,
+        400,
+        295,
+        191,
+        490,
+        364,
+        575,
+        189,
+        351,
+        367,
+        387,
+        164,
+        407,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 132,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "white-korai",
+      "name": "White (Korai)",
+      "yards": [
+        367,
+        313,
+        140,
+        476,
+        316,
+        330,
+        276,
+        162,
+        474,
+        351,
+        491,
+        179,
+        325,
+        340,
+        376,
+        150,
+        389,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 128,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "green-korai",
+      "name": "Green (Korai)",
+      "yards": [
+        367,
+        297,
+        131,
+        449,
+        316,
+        317,
+        276,
+        162,
+        461,
+        324,
+        491,
+        165,
+        294,
+        340,
+        366,
+        140,
+        389,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 127,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    },
+    {
+      "id": "red-korai",
+      "name": "Red (Korai)",
+      "yards": [
+        275,
+        237,
+        131,
+        395,
+        293,
+        218,
+        258,
+        162,
+        388,
+        201,
+        471,
+        103,
+        245,
+        273,
+        288,
+        136,
+        297,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.7,
+          "slopeRating": 117,
+          "source": "https://golfscale.jp/course/oohiradai-cc"
+        }
+      ]
+    }
+  ]
+}

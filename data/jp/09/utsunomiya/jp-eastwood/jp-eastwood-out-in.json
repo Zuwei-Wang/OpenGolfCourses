@@ -1,0 +1,174 @@
+{
+  "id": "jp-eastwood-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    3,
+    13,
+    7,
+    1,
+    17,
+    5,
+    11,
+    4,
+    16,
+    10,
+    2,
+    14,
+    8,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        407,
+        415,
+        418,
+        194,
+        443,
+        562,
+        158,
+        512,
+        345,
+        534,
+        199,
+        372,
+        574,
+        178,
+        325,
+        376,
+        432,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 134,
+          "source": "https://golfscale.jp/course/east-uddo-cc"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        382,
+        402,
+        391,
+        149,
+        414,
+        549,
+        133,
+        498,
+        331,
+        514,
+        184,
+        333,
+        550,
+        158,
+        309,
+        350,
+        404,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 130,
+          "source": "https://golfscale.jp/course/east-uddo-cc"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        349,
+        371,
+        358,
+        136,
+        392,
+        513,
+        110,
+        473,
+        315,
+        491,
+        168,
+        299,
+        513,
+        153,
+        309,
+        326,
+        371,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 127,
+          "source": "https://golfscale.jp/course/east-uddo-cc"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        301,
+        314,
+        306,
+        134,
+        367,
+        467,
+        82,
+        414,
+        231,
+        446,
+        146,
+        267,
+        445,
+        126,
+        265,
+        293,
+        294,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.5,
+          "slopeRating": 119,
+          "source": "https://golfscale.jp/course/east-uddo-cc"
+        }
+      ]
+    }
+  ]
+}

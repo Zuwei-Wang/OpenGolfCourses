@@ -1,0 +1,174 @@
+{
+  "id": "jp-iwate-numakunai-north",
+  "name": "North",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    1,
+    13,
+    7,
+    11,
+    17,
+    5,
+    4,
+    16,
+    10,
+    14,
+    2,
+    8,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        387,
+        200,
+        569,
+        430,
+        382,
+        559,
+        374,
+        208,
+        403,
+        505,
+        163,
+        409,
+        357,
+        393,
+        388,
+        169,
+        359,
+        527
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 132,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        372,
+        174,
+        536,
+        408,
+        347,
+        525,
+        347,
+        185,
+        380,
+        477,
+        136,
+        383,
+        327,
+        365,
+        365,
+        159,
+        336,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 128,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        352,
+        144,
+        508,
+        380,
+        311,
+        489,
+        314,
+        167,
+        344,
+        447,
+        111,
+        346,
+        294,
+        332,
+        330,
+        138,
+        306,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 123,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "yards": [
+        305,
+        114,
+        464,
+        330,
+        274,
+        432,
+        281,
+        135,
+        293,
+        417,
+        91,
+        304,
+        254,
+        290,
+        296,
+        93,
+        278,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 117,
+          "source": "https://www.princehotels.co.jp/file.jsp?id=448488"
+        }
+      ]
+    }
+  ]
+}

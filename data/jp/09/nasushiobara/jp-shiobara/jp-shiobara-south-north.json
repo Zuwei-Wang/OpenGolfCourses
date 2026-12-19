@@ -1,0 +1,352 @@
+{
+  "id": "jp-shiobara-south-north",
+  "name": "South / North",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    15,
+    13,
+    5,
+    9,
+    3,
+    11,
+    17,
+    6,
+    16,
+    14,
+    2,
+    8,
+    18,
+    12,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black-main",
+      "name": "Black (Main)",
+      "yards": [
+        550,
+        438,
+        174,
+        403,
+        424,
+        214,
+        463,
+        570,
+        394,
+        415,
+        359,
+        172,
+        525,
+        415,
+        366,
+        194,
+        536,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 131,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "black-sub",
+      "name": "Black (Sub)",
+      "yards": [
+        560,
+        429,
+        176,
+        388,
+        424,
+        200,
+        448,
+        544,
+        390,
+        411,
+        370,
+        164,
+        545,
+        399,
+        362,
+        158,
+        551,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 129,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "blue-main",
+      "name": "Blue (Main)",
+      "yards": [
+        519,
+        410,
+        156,
+        388,
+        374,
+        185,
+        434,
+        541,
+        372,
+        396,
+        342,
+        154,
+        508,
+        386,
+        359,
+        176,
+        519,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "blue-sub",
+      "name": "Blue (Sub)",
+      "yards": [
+        529,
+        401,
+        158,
+        373,
+        374,
+        171,
+        419,
+        515,
+        368,
+        392,
+        353,
+        146,
+        528,
+        370,
+        357,
+        140,
+        534,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "white-main",
+      "name": "White (Main)",
+      "yards": [
+        493,
+        380,
+        156,
+        368,
+        374,
+        185,
+        407,
+        516,
+        339,
+        396,
+        323,
+        154,
+        508,
+        386,
+        339,
+        176,
+        493,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 125,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "white-sub",
+      "name": "White (Sub)",
+      "yards": [
+        503,
+        371,
+        158,
+        353,
+        374,
+        171,
+        392,
+        490,
+        335,
+        392,
+        334,
+        146,
+        528,
+        370,
+        335,
+        140,
+        508,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 124,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "red-main",
+      "name": "Red (Main)",
+      "yards": [
+        443,
+        332,
+        156,
+        318,
+        320,
+        158,
+        315,
+        467,
+        325,
+        346,
+        260,
+        154,
+        478,
+        336,
+        287,
+        120,
+        423,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 118,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "red-sub",
+      "name": "Red (Sub)",
+      "yards": [
+        453,
+        323,
+        158,
+        303,
+        320,
+        144,
+        300,
+        441,
+        321,
+        342,
+        271,
+        146,
+        498,
+        320,
+        283,
+        84,
+        438,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 117,
+          "source": "https://golfscale.jp/course/shiobara-cc"
+        }
+      ]
+    },
+    {
+      "id": "pink-main",
+      "name": "Pink (Main)",
+      "yards": [
+        443,
+        332,
+        116,
+        318,
+        320,
+        133,
+        315,
+        434,
+        325,
+        316,
+        260,
+        117,
+        430,
+        336,
+        287,
+        120,
+        423,
+        335
+      ],
+      "ratings": []
+    },
+    {
+      "id": "pink-sub",
+      "name": "Pink (Sub)",
+      "yards": [
+        453,
+        323,
+        118,
+        303,
+        320,
+        119,
+        300,
+        408,
+        321,
+        312,
+        271,
+        109,
+        450,
+        320,
+        283,
+        84,
+        438,
+        333
+      ],
+      "ratings": []
+    }
+  ]
+}

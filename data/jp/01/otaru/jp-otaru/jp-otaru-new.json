@@ -1,0 +1,174 @@
+{
+  "id": "jp-otaru-new",
+  "name": "New",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    7,
+    15,
+    1,
+    13,
+    17,
+    5,
+    11,
+    6,
+    14,
+    10,
+    12,
+    18,
+    2,
+    16,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        448,
+        407,
+        500,
+        185,
+        425,
+        535,
+        190,
+        407,
+        567,
+        583,
+        452,
+        222,
+        527,
+        359,
+        464,
+        504,
+        230,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.8,
+          "slopeRating": 142,
+          "source": "http://golfscale.jp/en/course/otaru-cc"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        428,
+        387,
+        415,
+        163,
+        400,
+        512,
+        163,
+        379,
+        534,
+        549,
+        429,
+        194,
+        514,
+        329,
+        439,
+        486,
+        195,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 136,
+          "source": "http://golfscale.jp/en/course/otaru-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        406,
+        354,
+        388,
+        142,
+        373,
+        492,
+        145,
+        358,
+        502,
+        522,
+        411,
+        178,
+        498,
+        312,
+        404,
+        462,
+        172,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 132,
+          "source": "http://golfscale.jp/en/course/otaru-cc"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        385,
+        337,
+        345,
+        129,
+        350,
+        473,
+        130,
+        337,
+        473,
+        512,
+        388,
+        161,
+        485,
+        297,
+        373,
+        447,
+        172,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 128,
+          "source": "http://golfscale.jp/en/course/otaru-cc"
+        }
+      ]
+    }
+  ]
+}
