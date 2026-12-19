@@ -1,0 +1,206 @@
+{
+  "id": "jp-chiba-cc-umesato-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    15,
+    7,
+    13,
+    1,
+    17,
+    3,
+    11,
+    4,
+    16,
+    10,
+    14,
+    2,
+    8,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        400,
+        517,
+        210,
+        456,
+        402,
+        601,
+        162,
+        446,
+        385,
+        408,
+        379,
+        382,
+        175,
+        562,
+        407,
+        204,
+        415,
+        572
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 130,
+          "source": "http://golfscale.jp/en/course/chiba-cc-umesato-course"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        378,
+        494,
+        210,
+        417,
+        378,
+        569,
+        162,
+        410,
+        365,
+        408,
+        358,
+        366,
+        175,
+        528,
+        387,
+        204,
+        381,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "source": "http://golfscale.jp/en/course/chiba-cc-umesato-course"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        363,
+        470,
+        190,
+        378,
+        363,
+        539,
+        149,
+        389,
+        353,
+        389,
+        345,
+        347,
+        159,
+        513,
+        369,
+        178,
+        361,
+        519
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 124,
+          "source": "http://golfscale.jp/en/course/chiba-cc-umesato-course"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        345,
+        433,
+        167,
+        363,
+        347,
+        513,
+        128,
+        374,
+        335,
+        366,
+        329,
+        334,
+        140,
+        489,
+        356,
+        157,
+        344,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 119,
+          "source": "http://golfscale.jp/en/course/chiba-cc-umesato-course"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        345,
+        433,
+        167,
+        333,
+        347,
+        485,
+        128,
+        348,
+        335,
+        336,
+        329,
+        334,
+        140,
+        454,
+        356,
+        157,
+        314,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 117,
+          "source": "http://golfscale.jp/en/course/chiba-cc-umesato-course"
+        }
+      ]
+    }
+  ]
+}

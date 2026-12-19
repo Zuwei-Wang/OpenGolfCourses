@@ -1,0 +1,206 @@
+{
+  "id": "jp-hokkaido-brooks-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    3,
+    13,
+    9,
+    5,
+    17,
+    1,
+    11,
+    10,
+    4,
+    16,
+    14,
+    2,
+    8,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        418,
+        430,
+        434,
+        544,
+        200,
+        410,
+        196,
+        457,
+        557,
+        424,
+        551,
+        364,
+        222,
+        456,
+        445,
+        201,
+        558,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.6,
+          "slopeRating": 142,
+          "source": "https://www.brooks-c.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        396,
+        430,
+        403,
+        522,
+        180,
+        388,
+        196,
+        434,
+        534,
+        400,
+        551,
+        335,
+        195,
+        428,
+        413,
+        169,
+        526,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 138,
+          "source": "https://www.brooks-c.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        370,
+        406,
+        378,
+        486,
+        163,
+        360,
+        174,
+        397,
+        487,
+        358,
+        515,
+        335,
+        195,
+        428,
+        395,
+        143,
+        506,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "source": "https://www.brooks-c.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        347,
+        386,
+        358,
+        467,
+        148,
+        340,
+        146,
+        382,
+        487,
+        332,
+        481,
+        309,
+        171,
+        364,
+        381,
+        120,
+        472,
+        368
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 128,
+          "source": "https://www.brooks-c.com/course/"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        321,
+        336,
+        260,
+        432,
+        90,
+        316,
+        139,
+        295,
+        386,
+        301,
+        431,
+        283,
+        146,
+        364,
+        346,
+        111,
+        382,
+        330
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 119,
+          "source": "https://www.brooks-c.com/course/"
+        }
+      ]
+    }
+  ]
+}

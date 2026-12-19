@@ -1,0 +1,155 @@
+{
+  "id": "jp-utsunomiya-south-north",
+  "name": "South / North",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        396,
+        369,
+        342,
+        124,
+        402,
+        439,
+        359,
+        180,
+        573,
+        351,
+        491,
+        145,
+        441,
+        375,
+        395,
+        189,
+        539,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "source": "https://golfscale.jp/course/utsunomiya-cc"
+        }
+      ]
+    },
+    {
+      "id": "front-1",
+      "name": "Front 1",
+      "yards": [
+        396,
+        347,
+        325,
+        110,
+        378,
+        417,
+        339,
+        161,
+        527,
+        324,
+        476,
+        131,
+        378,
+        359,
+        368,
+        167,
+        511,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 122,
+          "source": "https://golfscale.jp/course/utsunomiya-cc"
+        }
+      ]
+    },
+    {
+      "id": "front-2",
+      "name": "Front 2",
+      "yards": [
+        310,
+        328,
+        312,
+        110,
+        362,
+        395,
+        339,
+        161,
+        510,
+        304,
+        459,
+        131,
+        363,
+        335,
+        354,
+        147,
+        497,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 120,
+          "source": "https://golfscale.jp/course/utsunomiya-cc"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        310,
+        278,
+        292,
+        110,
+        226,
+        331,
+        317,
+        155,
+        394,
+        272,
+        419,
+        131,
+        327,
+        314,
+        305,
+        133,
+        439,
+        359
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 114,
+          "source": "https://golfscale.jp/course/utsunomiya-cc"
+        }
+      ]
+    }
+  ]
+}

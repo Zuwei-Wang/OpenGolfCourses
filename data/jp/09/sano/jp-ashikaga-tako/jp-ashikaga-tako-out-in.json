@@ -1,0 +1,174 @@
+{
+  "id": "jp-ashikaga-tako-out-in",
+  "name": "Out / In",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    17,
+    9,
+    15,
+    1,
+    5,
+    11,
+    3,
+    16,
+    14,
+    6,
+    10,
+    8,
+    12,
+    2,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "back-a",
+      "name": "Back (A)",
+      "yards": [
+        449,
+        164,
+        337,
+        288,
+        131,
+        400,
+        378,
+        332,
+        548,
+        290,
+        170,
+        503,
+        270,
+        301,
+        299,
+        341,
+        203,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 124,
+          "source": "https://golfscale.jp/course/ashikaga-cc-takou-course"
+        }
+      ]
+    },
+    {
+      "id": "regular-a",
+      "name": "Regular (A)",
+      "yards": [
+        436,
+        150,
+        304,
+        275,
+        121,
+        380,
+        353,
+        319,
+        535,
+        262,
+        155,
+        490,
+        253,
+        282,
+        286,
+        329,
+        147,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 121,
+          "source": "https://golfscale.jp/course/ashikaga-cc-takou-course"
+        }
+      ]
+    },
+    {
+      "id": "back-b",
+      "name": "Back (B)",
+      "yards": [
+        425,
+        154,
+        367,
+        286,
+        172,
+        412,
+        375,
+        327,
+        558,
+        319,
+        164,
+        497,
+        259,
+        308,
+        306,
+        339,
+        209,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 127,
+          "source": "https://golfscale.jp/course/ashikaga-cc-takou-course"
+        }
+      ]
+    },
+    {
+      "id": "regular-b",
+      "name": "Regular (B)",
+      "yards": [
+        415,
+        142,
+        334,
+        273,
+        161,
+        392,
+        358,
+        314,
+        545,
+        289,
+        150,
+        484,
+        242,
+        289,
+        293,
+        327,
+        153,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 124,
+          "source": "https://golfscale.jp/course/ashikaga-cc-takou-course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "jp-musashino-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    3,
+    11,
+    17,
+    1,
+    9,
+    5,
+    15,
+    2,
+    8,
+    16,
+    6,
+    12,
+    18,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "back-korai",
+      "name": "Back (Korai)",
+      "yards": [
+        375,
+        210,
+        370,
+        375,
+        170,
+        510,
+        360,
+        500,
+        340,
+        520,
+        395,
+        130,
+        495,
+        385,
+        160,
+        470,
+        330,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 129,
+          "source": "https://golfscale.jp/course/musashino-gc"
+        }
+      ]
+    },
+    {
+      "id": "regular-korai",
+      "name": "Regular (Korai)",
+      "yards": [
+        355,
+        195,
+        345,
+        355,
+        135,
+        480,
+        335,
+        480,
+        330,
+        485,
+        360,
+        115,
+        485,
+        365,
+        135,
+        460,
+        300,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 127,
+          "source": "https://golfscale.jp/course/musashino-gc"
+        }
+      ]
+    },
+    {
+      "id": "front-korai",
+      "name": "Front (Korai)",
+      "yards": [
+        340,
+        140,
+        325,
+        320,
+        125,
+        405,
+        315,
+        480,
+        320,
+        468,
+        340,
+        110,
+        475,
+        345,
+        135,
+        355,
+        290,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 124,
+          "source": "https://golfscale.jp/course/musashino-gc"
+        }
+      ]
+    },
+    {
+      "id": "ladies-korai",
+      "name": "Ladies (Korai)",
+      "yards": [
+        260,
+        90,
+        265,
+        240,
+        90,
+        405,
+        230,
+        360,
+        260,
+        390,
+        255,
+        110,
+        360,
+        255,
+        115,
+        355,
+        290,
+        335
+      ],
+      "ratings": []
+    },
+    {
+      "id": "back-bent",
+      "name": "Back (Bent)",
+      "yards": [
+        375,
+        180,
+        365,
+        375,
+        165,
+        510,
+        360,
+        500,
+        340,
+        520,
+        390,
+        125,
+        485,
+        380,
+        160,
+        460,
+        310,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 125,
+          "source": "https://golfscale.jp/course/musashino-gc"
+        }
+      ]
+    },
+    {
+      "id": "regular-bent",
+      "name": "Regular (Bent)",
+      "yards": [
+        355,
+        165,
+        340,
+        355,
+        130,
+        480,
+        335,
+        480,
+        330,
+        485,
+        355,
+        110,
+        475,
+        360,
+        135,
+        450,
+        285,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 122,
+          "source": "https://golfscale.jp/course/musashino-gc"
+        }
+      ]
+    },
+    {
+      "id": "front-bent",
+      "name": "Front (Bent)",
+      "yards": [
+        340,
+        110,
+        320,
+        320,
+        120,
+        405,
+        315,
+        480,
+        320,
+        468,
+        335,
+        105,
+        465,
+        340,
+        135,
+        345,
+        275,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 118,
+          "source": "https://golfscale.jp/course/musashino-gc"
+        }
+      ]
+    },
+    {
+      "id": "ladies-bent",
+      "name": "Ladies (Bent)",
+      "yards": [
+        260,
+        65,
+        260,
+        240,
+        85,
+        405,
+        230,
+        360,
+        260,
+        390,
+        250,
+        105,
+        350,
+        250,
+        115,
+        345,
+        275,
+        325
+      ],
+      "ratings": []
+    }
+  ]
+}

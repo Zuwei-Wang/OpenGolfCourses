@@ -1,0 +1,302 @@
+{
+  "id": "jp-chonan-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    1,
+    7,
+    13,
+    11,
+    17,
+    5,
+    4,
+    16,
+    10,
+    8,
+    2,
+    14,
+    12,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back-bent",
+      "name": "Back (Bent)",
+      "yards": [
+        400,
+        399,
+        190,
+        550,
+        344,
+        345,
+        364,
+        170,
+        566,
+        548,
+        384,
+        398,
+        332,
+        453,
+        189,
+        536,
+        170,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 135,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular-bent",
+      "name": "Regular (Bent)",
+      "yards": [
+        386,
+        383,
+        176,
+        520,
+        331,
+        332,
+        349,
+        160,
+        550,
+        533,
+        372,
+        383,
+        315,
+        438,
+        173,
+        511,
+        156,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 132,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    },
+    {
+      "id": "front-1-bent",
+      "name": "Front 1 (Bent)",
+      "yards": [
+        371,
+        367,
+        161,
+        500,
+        318,
+        314,
+        332,
+        144,
+        530,
+        515,
+        356,
+        368,
+        300,
+        423,
+        156,
+        494,
+        140,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 129,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    },
+    {
+      "id": "ladies-bent",
+      "name": "Ladies (Bent)",
+      "yards": [
+        301,
+        313,
+        129,
+        400,
+        264,
+        258,
+        277,
+        103,
+        425,
+        415,
+        300,
+        321,
+        278,
+        305,
+        140,
+        404,
+        138,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 125,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    },
+    {
+      "id": "back-korai",
+      "name": "Back (Korai)",
+      "yards": [
+        399,
+        375,
+        176,
+        518,
+        352,
+        333,
+        336,
+        149,
+        563,
+        537,
+        359,
+        383,
+        326,
+        411,
+        170,
+        516,
+        136,
+        449
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 131,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular-korai",
+      "name": "Regular (Korai)",
+      "yards": [
+        385,
+        359,
+        162,
+        488,
+        339,
+        320,
+        321,
+        139,
+        547,
+        522,
+        347,
+        358,
+        309,
+        396,
+        154,
+        491,
+        122,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 128,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    },
+    {
+      "id": "front-1-korai",
+      "name": "Front 1 (Korai)",
+      "yards": [
+        370,
+        343,
+        147,
+        468,
+        326,
+        302,
+        304,
+        123,
+        527,
+        504,
+        308,
+        336,
+        294,
+        381,
+        137,
+        464,
+        103,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 125,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    },
+    {
+      "id": "ladies-korai",
+      "name": "Ladies (Korai)",
+      "yards": [
+        300,
+        289,
+        120,
+        368,
+        272,
+        246,
+        249,
+        83,
+        422,
+        445,
+        259,
+        279,
+        272,
+        263,
+        121,
+        401,
+        103,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 121,
+          "source": "https://golfscale.jp/course/chounan-cc"
+        }
+      ]
+    }
+  ]
+}

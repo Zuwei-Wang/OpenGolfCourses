@@ -1,0 +1,91 @@
+{
+  "id": "jp-kumamoto-airport-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        397,
+        417,
+        187,
+        507,
+        429,
+        400,
+        398,
+        199,
+        591,
+        433,
+        610,
+        427,
+        188,
+        408,
+        353,
+        195,
+        420,
+        532
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 133,
+          "source": "http://golfscale.jp/en/course/kumamotokuukou-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        372,
+        389,
+        167,
+        458,
+        384,
+        354,
+        376,
+        173,
+        533,
+        408,
+        537,
+        396,
+        163,
+        399,
+        330,
+        171,
+        380,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 131,
+          "source": "http://golfscale.jp/en/course/kumamotokuukou-cc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "jp-hokkaido-classic-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "champ",
+      "name": "Champ",
+      "yards": [
+        438,
+        406,
+        201,
+        430,
+        525,
+        401,
+        550,
+        189,
+        357,
+        525,
+        416,
+        411,
+        237,
+        385,
+        425,
+        552,
+        163,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 146,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.8,
+          "slopeRating": 155,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        414,
+        383,
+        176,
+        418,
+        499,
+        375,
+        517,
+        164,
+        321,
+        494,
+        391,
+        386,
+        205,
+        362,
+        406,
+        532,
+        142,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 141,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.3,
+          "slopeRating": 150,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        }
+      ]
+    },
+    {
+      "id": "regular-1",
+      "name": "Regular 1",
+      "yards": [
+        391,
+        356,
+        160,
+        403,
+        472,
+        375,
+        517,
+        143,
+        321,
+        494,
+        391,
+        355,
+        180,
+        325,
+        376,
+        532,
+        138,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 138,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.7,
+          "slopeRating": 146,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        }
+      ]
+    },
+    {
+      "id": "regular-2",
+      "name": "Regular 2",
+      "yards": [
+        391,
+        356,
+        137,
+        402,
+        472,
+        348,
+        491,
+        143,
+        291,
+        466,
+        355,
+        355,
+        180,
+        325,
+        376,
+        501,
+        118,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 135,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 144,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        337,
+        315,
+        97,
+        287,
+        449,
+        294,
+        464,
+        118,
+        263,
+        434,
+        315,
+        333,
+        150,
+        307,
+        352,
+        459,
+        94,
+        291
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 132,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 139,
+          "source": "https://www.hcgc.jp/contents/course/outline/index.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "jp-sanko-sakakibara-onsen-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    7,
+    13,
+    1,
+    17,
+    11,
+    5,
+    10,
+    16,
+    4,
+    14,
+    2,
+    8,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        378,
+        550,
+        324,
+        380,
+        171,
+        428,
+        181,
+        407,
+        542,
+        546,
+        402,
+        416,
+        232,
+        396,
+        383,
+        199,
+        376,
+        533
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 147,
+          "source": "http://golfscale.jp/en/course/sankou-gc-sakakibaraonsen-course"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        348,
+        526,
+        297,
+        356,
+        150,
+        399,
+        160,
+        386,
+        518,
+        517,
+        348,
+        386,
+        206,
+        362,
+        363,
+        184,
+        348,
+        511
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 144,
+          "source": "http://golfscale.jp/en/course/sankou-gc-sakakibaraonsen-course"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        318,
+        502,
+        276,
+        337,
+        122,
+        368,
+        137,
+        366,
+        493,
+        492,
+        328,
+        350,
+        178,
+        336,
+        342,
+        162,
+        320,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 136,
+          "source": "http://golfscale.jp/en/course/sankou-gc-sakakibaraonsen-course"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        287,
+        485,
+        250,
+        311,
+        99,
+        339,
+        110,
+        310,
+        470,
+        446,
+        280,
+        319,
+        135,
+        298,
+        319,
+        151,
+        287,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 125,
+          "source": "http://golfscale.jp/en/course/sankou-gc-sakakibaraonsen-course"
+        }
+      ]
+    }
+  ]
+}

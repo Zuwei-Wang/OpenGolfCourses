@@ -1,0 +1,181 @@
+{
+  "id": "jp-nose-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        363,
+        379,
+        428,
+        229,
+        519,
+        293,
+        469,
+        416,
+        169,
+        311,
+        366,
+        138,
+        459,
+        174,
+        502,
+        519,
+        469,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 135,
+          "source": "http://golfscale.jp/en/course/nose-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        348,
+        360,
+        390,
+        180,
+        510,
+        275,
+        460,
+        395,
+        148,
+        290,
+        330,
+        130,
+        395,
+        158,
+        490,
+        503,
+        448,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 131,
+          "source": "http://golfscale.jp/en/course/nose-cc"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        336,
+        346,
+        316,
+        155,
+        488,
+        270,
+        457,
+        390,
+        137,
+        275,
+        275,
+        123,
+        385,
+        145,
+        420,
+        465,
+        348,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 127,
+          "source": "http://golfscale.jp/en/course/nose-cc"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        331,
+        311,
+        313,
+        144,
+        488,
+        260,
+        455,
+        390,
+        135,
+        275,
+        270,
+        120,
+        376,
+        138,
+        414,
+        460,
+        348,
+        355
+      ],
+      "ratings": []
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        331,
+        311,
+        313,
+        144,
+        350,
+        260,
+        317,
+        244,
+        135,
+        215,
+        270,
+        120,
+        265,
+        138,
+        273,
+        297,
+        348,
+        283
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.9,
+          "slopeRating": 119,
+          "source": "http://golfscale.jp/en/course/nose-cc"
+        }
+      ]
+    }
+  ]
+}

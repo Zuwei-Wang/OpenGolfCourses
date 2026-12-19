@@ -1,0 +1,148 @@
+{
+  "id": "jp-shinshu-ina-kokusai-shirakaba",
+  "name": "Shirakaba Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        443,
+        210,
+        421,
+        344,
+        618,
+        221,
+        427,
+        552,
+        459,
+        405,
+        503,
+        385,
+        210,
+        377,
+        372,
+        607,
+        160,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 129,
+          "source": "http://golfscale.jp/en/course/shinshuuinakokusai-gc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        421,
+        200,
+        400,
+        325,
+        591,
+        185,
+        396,
+        536,
+        440,
+        395,
+        476,
+        365,
+        179,
+        352,
+        346,
+        586,
+        145,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 125,
+          "source": "http://golfscale.jp/en/course/shinshuuinakokusai-gc"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        375,
+        141,
+        367,
+        325,
+        503,
+        185,
+        340,
+        459,
+        366,
+        365,
+        476,
+        279,
+        156,
+        352,
+        346,
+        510,
+        125,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 119,
+          "source": "http://golfscale.jp/en/course/shinshuuinakokusai-gc"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        375,
+        115,
+        367,
+        325,
+        503,
+        136,
+        340,
+        459,
+        366,
+        365,
+        476,
+        279,
+        156,
+        352,
+        346,
+        471,
+        125,
+        375
+      ],
+      "ratings": []
+    }
+  ]
+}

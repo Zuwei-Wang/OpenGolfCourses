@@ -1,0 +1,155 @@
+{
+  "id": "jp-oarai-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        442,
+        517,
+        407,
+        165,
+        450,
+        348,
+        578,
+        214,
+        445,
+        530,
+        390,
+        380,
+        438,
+        192,
+        571,
+        245,
+        456,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 135,
+          "source": "http://golfscale.jp/en/course/ooarai-gc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        419,
+        501,
+        389,
+        150,
+        414,
+        332,
+        542,
+        192,
+        390,
+        504,
+        374,
+        365,
+        410,
+        169,
+        533,
+        218,
+        418,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 131,
+          "source": "http://golfscale.jp/en/course/ooarai-gc"
+        }
+      ]
+    },
+    {
+      "id": "front-1",
+      "name": "Front 1",
+      "yards": [
+        402,
+        476,
+        369,
+        133,
+        396,
+        308,
+        500,
+        156,
+        375,
+        486,
+        335,
+        349,
+        388,
+        144,
+        513,
+        188,
+        340,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 127,
+          "source": "http://golfscale.jp/en/course/ooarai-gc"
+        }
+      ]
+    },
+    {
+      "id": "front-2",
+      "name": "Front 2",
+      "yards": [
+        361,
+        440,
+        323,
+        108,
+        365,
+        289,
+        470,
+        142,
+        325,
+        451,
+        335,
+        310,
+        358,
+        123,
+        477,
+        155,
+        340,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 123,
+          "source": "http://golfscale.jp/en/course/ooarai-gc"
+        }
+      ]
+    }
+  ]
+}

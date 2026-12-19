@@ -1,0 +1,160 @@
+{
+  "id": "jp-sapporo-wattsu-wattsu",
+  "name": "Wattsu Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    6,
+    18,
+    8,
+    16,
+    4,
+    10,
+    12,
+    14,
+    1,
+    11,
+    13,
+    9,
+    15,
+    7,
+    17,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        411,
+        435,
+        160,
+        380,
+        520,
+        440,
+        403,
+        230,
+        541,
+        407,
+        234,
+        535,
+        415,
+        360,
+        434,
+        169,
+        579,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 137,
+          "source": "https://www.golfpass.com/travel-advisor/courses/39125-sapporo-golf-club-wattsu-course/scorecard-and-layout"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.3,
+          "slopeRating": 148,
+          "source": "https://www.golfpass.com/travel-advisor/courses/39125-sapporo-golf-club-wattsu-course/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        411,
+        380,
+        131,
+        340,
+        475,
+        422,
+        354,
+        199,
+        507,
+        407,
+        188,
+        496,
+        379,
+        323,
+        383,
+        147,
+        529,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 131,
+          "source": "https://www.golfpass.com/travel-advisor/courses/39125-sapporo-golf-club-wattsu-course/scorecard-and-layout"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 141,
+          "source": "https://www.golfpass.com/travel-advisor/courses/39125-sapporo-golf-club-wattsu-course/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 127,
+          "source": "https://www.golfpass.com/travel-advisor/courses/39125-sapporo-golf-club-wattsu-course/scorecard-and-layout"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 137,
+          "source": "https://www.golfpass.com/travel-advisor/courses/39125-sapporo-golf-club-wattsu-course/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

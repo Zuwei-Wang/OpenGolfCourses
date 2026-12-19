@@ -1,0 +1,430 @@
+{
+  "id": "jp-ryugasaki-cc-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    17,
+    5,
+    15,
+    1,
+    7,
+    13,
+    11,
+    4,
+    10,
+    18,
+    8,
+    2,
+    16,
+    14,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "champion-o",
+      "name": "Champion (O)",
+      "yards": [
+        419,
+        574,
+        182,
+        523,
+        379,
+        425,
+        392,
+        203,
+        432,
+        419,
+        435,
+        168,
+        523,
+        397,
+        386,
+        216,
+        540,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "regular-o",
+      "name": "Regular (O)",
+      "yards": [
+        399,
+        536,
+        167,
+        505,
+        357,
+        408,
+        374,
+        189,
+        418,
+        405,
+        415,
+        155,
+        508,
+        379,
+        368,
+        203,
+        524,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 128,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "front-o",
+      "name": "Front (O)",
+      "yards": [
+        379,
+        514,
+        152,
+        487,
+        337,
+        391,
+        356,
+        175,
+        404,
+        389,
+        398,
+        143,
+        493,
+        361,
+        350,
+        189,
+        504,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 125,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "gold-o",
+      "name": "Gold (O)",
+      "yards": [
+        374,
+        504,
+        147,
+        477,
+        334,
+        385,
+        346,
+        166,
+        397,
+        384,
+        381,
+        143,
+        493,
+        356,
+        342,
+        186,
+        494,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "ladies-o",
+      "name": "Ladies (O)",
+      "yards": [
+        334,
+        464,
+        140,
+        477,
+        314,
+        340,
+        310,
+        149,
+        348,
+        306,
+        342,
+        130,
+        493,
+        327,
+        298,
+        166,
+        455,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 127,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "ladies-o-short",
+      "name": "Ladies Short (O)",
+      "yards": [
+        334,
+        464,
+        140,
+        433,
+        314,
+        340,
+        310,
+        149,
+        348,
+        306,
+        342,
+        130,
+        400,
+        327,
+        298,
+        166,
+        455,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 126,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "champion-c",
+      "name": "Champion (C)",
+      "yards": [
+        419,
+        557,
+        178,
+        509,
+        357,
+        403,
+        370,
+        200,
+        421,
+        397,
+        414,
+        161,
+        512,
+        392,
+        356,
+        197,
+        507,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 128,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "regular-c",
+      "name": "Regular (C)",
+      "yards": [
+        399,
+        519,
+        165,
+        491,
+        335,
+        386,
+        352,
+        186,
+        407,
+        383,
+        394,
+        148,
+        497,
+        374,
+        338,
+        184,
+        491,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 125,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "front-c",
+      "name": "Front (C)",
+      "yards": [
+        379,
+        497,
+        150,
+        473,
+        315,
+        369,
+        334,
+        172,
+        393,
+        367,
+        377,
+        135,
+        482,
+        356,
+        320,
+        170,
+        471,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 122,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "gold-c",
+      "name": "Gold (C)",
+      "yards": [
+        374,
+        487,
+        143,
+        463,
+        312,
+        363,
+        324,
+        163,
+        386,
+        362,
+        360,
+        136,
+        482,
+        351,
+        312,
+        167,
+        461,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 122,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "ladies-c",
+      "name": "Ladies (C)",
+      "yards": [
+        334,
+        447,
+        136,
+        463,
+        292,
+        318,
+        288,
+        146,
+        337,
+        284,
+        321,
+        123,
+        482,
+        322,
+        268,
+        147,
+        422,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 124,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    },
+    {
+      "id": "ladies-c-short",
+      "name": "Ladies Short (C)",
+      "yards": [
+        334,
+        447,
+        136,
+        419,
+        292,
+        318,
+        288,
+        146,
+        337,
+        284,
+        321,
+        123,
+        389,
+        322,
+        268,
+        147,
+        422,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 122,
+          "source": "https://www.ryugasaki-cc.com/english/"
+        }
+      ]
+    }
+  ]
+}

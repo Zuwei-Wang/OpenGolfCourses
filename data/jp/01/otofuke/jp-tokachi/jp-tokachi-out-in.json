@@ -1,0 +1,182 @@
+{
+  "id": "jp-tokachi-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        414,
+        347,
+        146,
+        337,
+        549,
+        398,
+        338,
+        182,
+        528,
+        373,
+        360,
+        211,
+        594,
+        394,
+        381,
+        399,
+        222,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 138,
+          "source": "http://golfscale.jp/en/course/tokachi-cc"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        396,
+        342,
+        134,
+        298,
+        529,
+        388,
+        332,
+        170,
+        488,
+        365,
+        346,
+        198,
+        556,
+        381,
+        371,
+        359,
+        194,
+        475
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 134,
+          "source": "http://golfscale.jp/en/course/tokachi-cc"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        385,
+        315,
+        111,
+        288,
+        515,
+        368,
+        304,
+        148,
+        471,
+        350,
+        346,
+        185,
+        538,
+        365,
+        353,
+        349,
+        184,
+        465
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.9,
+          "slopeRating": 131,
+          "source": "http://golfscale.jp/en/course/tokachi-cc"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        350,
+        315,
+        111,
+        282,
+        515,
+        368,
+        304,
+        148,
+        432,
+        350,
+        312,
+        185,
+        457,
+        349,
+        353,
+        328,
+        105,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 127,
+          "source": "http://golfscale.jp/en/course/tokachi-cc"
+        }
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 123,
+          "source": "http://golfscale.jp/en/course/tokachi-cc"
+        }
+      ]
+    }
+  ]
+}
