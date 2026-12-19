@@ -1,0 +1,189 @@
+{
+  "id": "jp-yokohama-east",
+  "name": "East",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    3,
+    1,
+    7,
+    13,
+    5,
+    17,
+    11,
+    10,
+    4,
+    16,
+    2,
+    14,
+    8,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        368,
+        140,
+        490,
+        358,
+        330,
+        162,
+        535,
+        324,
+        394,
+        354,
+        487,
+        140,
+        388,
+        352,
+        193,
+        566,
+        439,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 131,
+          "source": "https://golf-dna.com/courses/gc_04b898ba8a094e43bd9519cffd26c385?date=2026-12-14&sort=rating&from=%2Flab%2Fcourse-db%3Fdate%3D2026-12-14%26sort%3Drating%26shown%3D24%26page%3D3%23course-gc_04b898ba8a094e43bd9519cffd26c385"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 138,
+          "source": "https://golf-dna.com/courses/gc_04b898ba8a094e43bd9519cffd26c385?date=2026-12-14&sort=rating&from=%2Flab%2Fcourse-db%3Fdate%3D2026-12-14%26sort%3Drating%26shown%3D24%26page%3D3%23course-gc_04b898ba8a094e43bd9519cffd26c385"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        349,
+        135,
+        471,
+        343,
+        314,
+        145,
+        515,
+        313,
+        370,
+        329,
+        471,
+        124,
+        370,
+        335,
+        176,
+        542,
+        386,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 127,
+          "source": "https://golf-dna.com/courses/gc_04b898ba8a094e43bd9519cffd26c385?date=2026-12-14&sort=rating&from=%2Flab%2Fcourse-db%3Fdate%3D2026-12-14%26sort%3Drating%26shown%3D24%26page%3D3%23course-gc_04b898ba8a094e43bd9519cffd26c385"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 133,
+          "source": "https://golf-dna.com/courses/gc_04b898ba8a094e43bd9519cffd26c385?date=2026-12-14&sort=rating&from=%2Flab%2Fcourse-db%3Fdate%3D2026-12-14%26sort%3Drating%26shown%3D24%26page%3D3%23course-gc_04b898ba8a094e43bd9519cffd26c385"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        325,
+        130,
+        450,
+        320,
+        300,
+        140,
+        491,
+        300,
+        351,
+        317,
+        458,
+        120,
+        350,
+        325,
+        156,
+        511,
+        358,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 125,
+          "source": "https://golf-dna.com/courses/gc_04b898ba8a094e43bd9519cffd26c385?date=2026-12-14&sort=rating&from=%2Flab%2Fcourse-db%3Fdate%3D2026-12-14%26sort%3Drating%26shown%3D24%26page%3D3%23course-gc_04b898ba8a094e43bd9519cffd26c385"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 130,
+          "source": "https://golf-dna.com/courses/gc_04b898ba8a094e43bd9519cffd26c385?date=2026-12-14&sort=rating&from=%2Flab%2Fcourse-db%3Fdate%3D2026-12-14%26sort%3Drating%26shown%3D24%26page%3D3%23course-gc_04b898ba8a094e43bd9519cffd26c385"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        325,
+        120,
+        450,
+        315,
+        295,
+        136,
+        486,
+        280,
+        346,
+        311,
+        454,
+        120,
+        344,
+        325,
+        135,
+        438,
+        332,
+        398
+      ],
+      "ratings": []
+    }
+  ]
+}

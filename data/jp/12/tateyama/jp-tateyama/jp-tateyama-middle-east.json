@@ -1,0 +1,153 @@
+{
+  "id": "jp-tateyama-middle-east",
+  "name": "Middle / East",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        367,
+        273,
+        154,
+        537,
+        132,
+        565,
+        367,
+        298,
+        378,
+        526,
+        345,
+        370,
+        170,
+        382,
+        130,
+        345,
+        355,
+        561
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 120,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_03.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 129,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_03.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        352,
+        263,
+        141,
+        519,
+        119,
+        555,
+        356,
+        284,
+        372,
+        516,
+        305,
+        353,
+        158,
+        357,
+        120,
+        334,
+        342,
+        505
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 119,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_03.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 128,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_03.pdf"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "name": "Friend",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        493,
+        295,
+        342,
+        149,
+        339,
+        116,
+        319,
+        332,
+        485
+      ],
+      "ratings": []
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        410,
+        255,
+        327,
+        128,
+        298,
+        104,
+        246,
+        276,
+        448
+      ],
+      "ratings": []
+    }
+  ]
+}

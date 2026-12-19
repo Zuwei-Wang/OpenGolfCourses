@@ -1,0 +1,238 @@
+{
+  "id": "jp-kanagawa-east-south",
+  "name": "East / South",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    15,
+    9,
+    7,
+    13,
+    1,
+    11,
+    17,
+    5,
+    10,
+    4,
+    16,
+    14,
+    8,
+    2,
+    6,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue-a",
+      "name": "Blue (A)",
+      "yards": [
+        574,
+        168,
+        495,
+        370,
+        323,
+        386,
+        333,
+        148,
+        427,
+        193,
+        492,
+        133,
+        320,
+        365,
+        372,
+        487,
+        346,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 128,
+          "source": "https://golfscale.jp/course/kanagawa-cc"
+        }
+      ]
+    },
+    {
+      "id": "white-a",
+      "name": "White (A)",
+      "yards": [
+        561,
+        145,
+        478,
+        360,
+        311,
+        378,
+        318,
+        135,
+        415,
+        175,
+        482,
+        127,
+        308,
+        357,
+        353,
+        473,
+        320,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 124,
+          "source": "https://golfscale.jp/course/kanagawa-cc"
+        }
+      ]
+    },
+    {
+      "id": "gold-red-a",
+      "name": "Gold/Red (A)",
+      "yards": [
+        517,
+        127,
+        426,
+        325,
+        258,
+        273,
+        293,
+        107,
+        359,
+        135,
+        400,
+        84,
+        255,
+        354,
+        302,
+        353,
+        282,
+        261
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.4,
+          "slopeRating": 113,
+          "source": "https://golfscale.jp/course/kanagawa-cc"
+        }
+      ]
+    },
+    {
+      "id": "blue-b",
+      "name": "Blue (B)",
+      "yards": [
+        554,
+        159,
+        493,
+        353,
+        313,
+        379,
+        315,
+        136,
+        386,
+        173,
+        480,
+        128,
+        301,
+        346,
+        360,
+        485,
+        331,
+        310
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 124,
+          "source": "https://golfscale.jp/course/kanagawa-cc"
+        }
+      ]
+    },
+    {
+      "id": "white-b",
+      "name": "White (B)",
+      "yards": [
+        541,
+        140,
+        476,
+        343,
+        301,
+        371,
+        300,
+        123,
+        374,
+        155,
+        470,
+        122,
+        289,
+        338,
+        339,
+        471,
+        307,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 121,
+          "source": "https://golfscale.jp/course/kanagawa-cc"
+        }
+      ]
+    },
+    {
+      "id": "gold-red-b",
+      "name": "Gold/Red (B)",
+      "yards": [
+        497,
+        122,
+        424,
+        308,
+        248,
+        266,
+        275,
+        95,
+        318,
+        115,
+        388,
+        79,
+        236,
+        335,
+        290,
+        351,
+        267,
+        256
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.8,
+          "slopeRating": 107,
+          "source": "https://golfscale.jp/course/kanagawa-cc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "jp-tateyama-west-middle",
+  "name": "West / Middle",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        532,
+        406,
+        221,
+        401,
+        130,
+        357,
+        560,
+        394,
+        418,
+        367,
+        273,
+        154,
+        537,
+        132,
+        565,
+        367,
+        298,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 123,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_02.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 131,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_02.pdf"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        523,
+        386,
+        204,
+        388,
+        114,
+        342,
+        539,
+        374,
+        403,
+        352,
+        263,
+        141,
+        519,
+        119,
+        555,
+        356,
+        284,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 121,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_02.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 129,
+          "source": "https://tateyama-cc.com/image/pdf/jga_rating_02.pdf"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "name": "Friend",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

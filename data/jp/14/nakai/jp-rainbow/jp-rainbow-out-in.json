@@ -1,0 +1,173 @@
+{
+  "id": "jp-rainbow-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    3,
+    13,
+    1,
+    7,
+    17,
+    5,
+    11,
+    4,
+    16,
+    10,
+    14,
+    2,
+    8,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "back-b",
+      "name": "Back (B)",
+      "yards": [
+        391,
+        512,
+        437,
+        167,
+        469,
+        356,
+        171,
+        550,
+        425,
+        446,
+        364,
+        515,
+        178,
+        539,
+        240,
+        383,
+        444,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 131,
+          "source": "https://www.golfpass.com/travel-advisor/courses/42455-rainbow-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "regular-b",
+      "name": "Regular (B)",
+      "yards": [
+        375,
+        478,
+        410,
+        149,
+        448,
+        345,
+        168,
+        530,
+        413,
+        429,
+        351,
+        493,
+        156,
+        522,
+        223,
+        363,
+        425,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 123,
+          "source": "https://www.golfpass.com/travel-advisor/courses/42455-rainbow-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "front-b",
+      "name": "Front (B)",
+      "yards": [
+        361,
+        460,
+        378,
+        131,
+        431,
+        330,
+        156,
+        508,
+        396,
+        411,
+        330,
+        483,
+        132,
+        500,
+        206,
+        353,
+        409,
+        431
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 121,
+          "source": "https://www.golfpass.com/travel-advisor/courses/42455-rainbow-country-club/scorecard-and-layout"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "source": "https://www.golfpass.com/travel-advisor/courses/42455-rainbow-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "ladies-b",
+      "name": "Ladies (B)",
+      "yards": [
+        341,
+        448,
+        342,
+        121,
+        344,
+        330,
+        139,
+        451,
+        306,
+        357,
+        330,
+        446,
+        132,
+        470,
+        180,
+        353,
+        254,
+        255
+      ],
+      "ratings": []
+    }
+  ]
+}

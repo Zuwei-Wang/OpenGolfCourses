@@ -1,0 +1,300 @@
+{
+  "id": "jp-sakura-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    13,
+    1,
+    7,
+    5,
+    17,
+    11,
+    10,
+    16,
+    4,
+    14,
+    2,
+    8,
+    18,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "back-bent",
+      "name": "Back (Bent)",
+      "yards": [
+        420,
+        540,
+        342,
+        172,
+        434,
+        337,
+        524,
+        130,
+        395,
+        537,
+        142,
+        430,
+        325,
+        437,
+        440,
+        155,
+        515,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 126,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    },
+    {
+      "id": "regular-bent",
+      "name": "Regular (Bent)",
+      "yards": [
+        391,
+        519,
+        330,
+        156,
+        420,
+        319,
+        505,
+        117,
+        382,
+        504,
+        127,
+        401,
+        306,
+        404,
+        385,
+        139,
+        502,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 123,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    },
+    {
+      "id": "front-bent",
+      "name": "Front (Bent)",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 121,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    },
+    {
+      "id": "ladies-bent",
+      "name": "Ladies (Bent)",
+      "yards": [
+        281,
+        393,
+        251,
+        128,
+        329,
+        287,
+        383,
+        110,
+        273,
+        351,
+        117,
+        372,
+        240,
+        307,
+        303,
+        131,
+        352,
+        263
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.9,
+          "slopeRating": 114,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    },
+    {
+      "id": "back-korai",
+      "name": "Back (Korai)",
+      "yards": [
+        422,
+        535,
+        323,
+        162,
+        404,
+        307,
+        514,
+        127,
+        396,
+        540,
+        141,
+        427,
+        326,
+        435,
+        431,
+        148,
+        513,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 127,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    },
+    {
+      "id": "regular-korai",
+      "name": "Regular (Korai)",
+      "yards": [
+        393,
+        514,
+        311,
+        147,
+        390,
+        290,
+        496,
+        114,
+        383,
+        508,
+        126,
+        398,
+        307,
+        400,
+        376,
+        131,
+        500,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 124,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    },
+    {
+      "id": "front-korai",
+      "name": "Front (Korai)",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 123,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    },
+    {
+      "id": "ladies-korai",
+      "name": "Ladies (Korai)",
+      "yards": [
+        285,
+        388,
+        235,
+        116,
+        298,
+        257,
+        374,
+        107,
+        274,
+        362,
+        116,
+        369,
+        241,
+        300,
+        297,
+        123,
+        351,
+        251
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.4,
+          "slopeRating": 115,
+          "source": "http://golfscale.jp/en/course/sakura-cc-chiba"
+        }
+      ]
+    }
+  ]
+}
