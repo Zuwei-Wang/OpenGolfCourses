@@ -5,7 +5,7 @@ import { execFileSync } from 'node:child_process'
 const sha = text => createHash('sha256').update(text).digest('hex')
 const encode = JSON.stringify
 
-export function build(commit, lines) {
+export function build(commit, lines, stats) {
   const records = new Map(), countries = new Map(), regions = new Map()
   const status = { commit, clubs: lines.length, routes: 0, clubPoints: 0, postcodePoints: 0, unmapped: 0 }
   if (!lines.length) throw Error('Refusing empty catalog')
@@ -37,14 +37,21 @@ export function build(commit, lines) {
     countries.get(c.code).clubs++
     regions.get(key).clubs++
   }
-  return { records, meta: [status, [...countries.values()], [...regions.values()]].map(encode) }
+  if (countries.size !== Object.keys(stats).length ||
+      [...countries.values()].some(c => stats[c.code]?.clubs !== c.clubs) ||
+      Object.values(stats).reduce((n, c) => n + c.routes, 0) !== status.routes) {
+    throw Error('Coverage does not match catalog')
+  }
+  const coverage = encode({ revision: commit, countries: stats })
+  return { records, coverage, meta: [status, [...countries.values()], [...regions.values()]].map(encode) }
 }
 
 export function source() {
-  const [commit, ...lines] = execFileSync('python3', ['scripts/d1_source.py'],
+  const [commit, ...lines] = execFileSync('python3', ['-m', 'scripts.d1_source'],
     { encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, env: { PATH: process.env.PATH, PYTHONUTF8: '1' } })
     .trimEnd().split('\n')
-  return build(commit, lines)
+  const stats = JSON.parse(lines.pop())
+  return build(commit, lines, stats)
 }
 
 function literal(value) {
@@ -54,7 +61,7 @@ function literal(value) {
   return "'" + value.replaceAll("'", "''") + "'"
 }
 
-export function plan({ records, meta }, current, previous) {
+export function plan({ records, meta, coverage }, current, previous, previousCoverage) {
   const changed = [...records.keys()].filter(id => current.get(id) !== records.get(id).fingerprint)
   const removed = [...current.keys()].filter(id => !records.has(id))
   const sql = []
@@ -79,6 +86,10 @@ export function plan({ records, meta }, current, previous) {
       add('INSERT INTO club_search(rowid,terms) SELECT row_id,' + literal(terms) + ' FROM clubs WHERE id=' + key)
     }
     add('INSERT INTO catalog VALUES(1,' + meta.map(literal).join(',') + ')')
+  }
+  if (coverage !== previousCoverage) {
+    add('CREATE TABLE IF NOT EXISTS catalog_coverage (singleton INTEGER PRIMARY KEY CHECK(singleton=1), payload TEXT NOT NULL)')
+    add('INSERT OR REPLACE INTO catalog_coverage(singleton,payload) VALUES(1,' + literal(coverage) + ')')
   }
   return { changed: changed.length, removed: removed.length, sql: sql.join('') }
 }

@@ -2,7 +2,7 @@
 
 [Course data](data) · [JSON Schema](schema/catalog.json) · [Contribute](CONTRIBUTING.md) · [Agent guide](AGENTS.md) · [Data terms](DATA-LICENSE.md)
 
-Open Golf Courses is a public collection of golf clubs, course layouts and tee scorecards. Clone the repository to use the UTF-8 JSON directly. Pin a commit for a reproducible snapshot. This repository no longer builds a website or publishes download packages.
+Open Golf Courses is a public collection of golf clubs, course layouts and tee scorecards. Clone the repository to use the UTF-8 JSON directly. Pin a commit for a reproducible snapshot. Explore the [coverage dashboard](https://opengolfcourses.airelane.com/) to compare data completeness by country.
 
 [简体中文](docs/README.zh-Hans.md) · [繁體中文](docs/README.zh-Hant.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md)
 
@@ -52,7 +52,7 @@ The date is the UTC day (`YYYY-MM-DD`) of the latest first-parent commit that ch
 python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python catalog.py
+python catalog.py --coverage
 python -m unittest discover
 git diff --check
 git status --short
@@ -60,7 +60,7 @@ git status --short
 
 [The validator](catalog.py) checks source files against the schema and verifies paths, identifiers, geography and scorecards. It also checks the [D1 import budget](AGENTS.md#d1-import-size) for each club with all its routes. Its table counts a tee once per explicit full-layout rating group with complete distances and stroke indexes. Rated routes and clubs have at least one such option. Club coordinates, postcode estimates and unmapped clubs are counted separately.
 
-Open a pull request from a fresh branch based on current `main`. Both required checks run in [Catalog CI](.github/workflows/validate-data.yml). Documentation-only PRs check whitespace and scope rules. For other changes, `validate-data` validates the catalog and writes coverage to the run summary. `test-catalog` runs the regression suite, including an independent recount from source JSON. A maintainer reviews and merges changes. After both checks pass on main for changes affecting the published data, [D1 publication](docs/d1.md) synchronizes changed records. It does not deploy a website or API.
+Open a pull request from a fresh branch based on current `main`. Both required checks run in [Catalog CI](.github/workflows/validate-data.yml). Documentation-only PRs check whitespace and scope rules. For other changes, `validate-data` validates the catalog and writes coverage to the run summary. `test-catalog` runs the regression suite, including an independent recount from source JSON. A maintainer reviews and merges changes. After both checks pass on main for changes affecting the published data, [D1 publication](docs/d1.md) synchronizes changed records. The dashboard reads a cached summary from the same import. Site code is deployed separately.
 
 ## Sources and reuse
 

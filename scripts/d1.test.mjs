@@ -23,6 +23,10 @@ function fixture() {
   return { db, api }
 }
 
+function sample(commit, lines) {
+  return build(commit, lines, { gb: { clubs: lines.length, routes: lines.length } })
+}
+
 function line(id, name) {
   const c = { id, name, address: "O'Neil", cityId: 'x', city: { en: 'X' }, code: 'gb',
     region: 'eng', routes: [{ name: 'Nine' }], updatedAt: '2026-01-01' }
@@ -34,6 +38,13 @@ test('all committed clubs round-trip and a second run skips the upload', async (
   const snapshot = source()
   db.exec(plan(snapshot, new Map(), []).sql)
   assert.equal(await publish(api, snapshot, 'local'), 'Already synchronized')
+  const coverage = JSON.parse(db.prepare('SELECT payload FROM catalog_coverage').get().payload)
+  assert.equal(coverage.revision, JSON.parse(snapshot.meta[0]).commit)
+  assert.equal(Object.values(coverage.countries).reduce((n, c) => n + c.clubs, 0), snapshot.records.size)
+  db.exec('DROP TABLE catalog_coverage')
+  const apply = async (_, sql) => db.exec(sql)
+  assert.match(await publish(api, snapshot, 'local', apply), /changed clubs: 0/)
+  assert.equal(db.prepare('SELECT payload FROM catalog_coverage').get().payload, snapshot.coverage)
   for (const row of db.prepare('SELECT * FROM details').iterate()) {
     assert.equal(row.payload, snapshot.records.get(row.club_id).payload)
   }
@@ -42,23 +53,24 @@ test('all committed clubs round-trip and a second run skips the upload', async (
 
 test('update, insert, remove, search and retry with SQL punctuation', async () => {
   const { db, api } = fixture()
-  const first = build('one', [line('a','Old'), line('b','Remove'), line('c','Keep')])
+  const first = sample('one', [line('a','Old'), line('b','Remove'), line('c','Keep')])
   db.exec(plan(first, new Map(), []).sql)
-  const next = build('two', [line('a',"东海湾'); DROP TABLE clubs; --"), line('c','Keep'), line('d','New')])
+  const next = sample('two', [line('a',"东海湾'); DROP TABLE clubs; --"), line('c','Keep'), line('d','New')])
   const apply = async (_, sql) => db.exec(sql)
   await assert.rejects(publish(api, next, 'wrong', apply), /Wrong D1/)
   await assert.rejects(publish(api, next, 'local', async () => {}), /verification failed/)
   assert.match(await publish(api, next, 'local', apply), /changed clubs: 2, deleted: 1/)
   assert.equal(db.prepare("SELECT count(*) n FROM club_search WHERE terms MATCH '海湾'").get().n, 1)
+  assert.equal(db.prepare('SELECT payload FROM catalog_coverage').get().payload, next.coverage)
   assert.equal(db.prepare("SELECT count(*) n FROM club_search WHERE terms MATCH 'old OR remove'").get().n, 0)
   assert.equal(await publish(api, next, 'local'), 'Already synchronized')
   db.close()
 })
 
 test('reject incomplete, duplicate and oversized input', () => {
-  assert.throws(() => build('x', []), /empty/)
-  assert.throws(() => build('x', [line('a','A'), line('a','B')]), /Duplicate/)
-  assert.throws(() => plan(build('x',[line('a','大'.repeat(35000))]),new Map(),[]), /budget/)
+  assert.throws(() => sample('x', []), /empty/)
+  assert.throws(() => sample('x', [line('a','A'), line('a','B')]), /Duplicate/)
+  assert.throws(() => plan(sample('x',[line('a','大'.repeat(35000))]),new Map(),[]), /budget/)
 })
 
 test('upload requires a matching ETag, including for Unicode data', async () => {

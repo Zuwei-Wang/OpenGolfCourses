@@ -1,10 +1,13 @@
 """Reconcile the report with the raw JSON, independent of the catalog traversal."""
+import io
 import json
+from contextlib import redirect_stdout
 import unittest
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from catalog import catalog, location_kind
+from catalog import catalog, coverage, location_kind
+from scripts.catalog_stats import count_route
 from scripts.postcodes import postcode
 
 
@@ -38,8 +41,18 @@ class CoverageTest(unittest.TestCase):
                 continue
 
             counts["routes"] += 1
+            counts["indexed"] += bool(item["strokeIndex"]) or all("strokeIndex" in t for t in item["tees"])
+            if len(item["pars"]) == 9:
+                counts["nines"] += 1
+                counts["twice"] += "strokeIndex18" in item or all("strokeIndex18" in t for t in item["tees"])
             options = 0
             for tee in item["tees"]:
+                counts["tees"] += 1
+                counts["yards"] += all(tee["yards"])
+                for field in ("ratings", "nineHoleRatings"):
+                    for rating in tee.get(field, []):
+                        counts["ratings"] += 1
+                        counts["groups"] += "group" in rating
                 if None in tee["yards"] or not tee.get("strokeIndex", item["strokeIndex"]):
                     continue
                 ratings = list(tee["ratings"])
@@ -53,3 +66,23 @@ class CoverageTest(unittest.TestCase):
         for code, counts in expected.items():
             counts["rated_clubs"] = len(rated_clubs[code])
         self.assertEqual(catalog(), expected)
+
+    def test_weighted_percentages_and_empty_denominator(self):
+        with redirect_stdout(io.StringIO()) as output:
+            coverage({"aa": Counter(clubs=1, routes=2, rated_clubs=1),
+                      "bb": Counter(clubs=3, routes=4)})
+        self.assertIn("| Total | 4 | 6 | 25.0% (1/4) | 0.0% (0/6) | — |", output.getvalue())
+
+    def test_overrides_and_physical_tees(self):
+        nine = list(range(1, 10))
+        white = dict(id="w", name="White", yards=[120]*9, strokeIndex=nine,
+                     strokeIndex18=list(range(1, 19)), ratings=[{"group": "men"}, {"group": "women"}])
+        red = dict(id="r", name="Red", yards=[None]*9, ratings=[], nineHoleRatings=[{}])
+        route = dict(pars=[3]*9, strokeIndex=[], tees=[white, red])
+        counts = Counter()
+        self.assertTrue(count_route(counts, route))
+        self.assertEqual(counts, Counter(routes=1, rated_routes=1, rated_tees=2, tees=2, yards=1,
+                                         ratings=3, groups=2, nines=1, indexed=0, twice=0))
+        red.update(strokeIndex=nine, strokeIndex18=list(range(1, 19)))
+        count_route(counts, route)
+        self.assertEqual((counts["indexed"], counts["twice"]), (1, 1))

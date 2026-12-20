@@ -47,7 +47,7 @@ jobs:
       - name: Validate all records and summarize coverage
         if: steps.scope.outputs.mode != 'docs'
         shell: bash
-        run: python catalog.py | tee -a "$GITHUB_STEP_SUMMARY"
+        run: python catalog.py --coverage | tee -a "$GITHUB_STEP_SUMMARY"
       - if: steps.scope.outputs.mode != 'docs'
         run: python -m unittest test_catalog
 
@@ -76,7 +76,7 @@ jobs:
           package-manager-cache: false
       - name: Exercise D1 synchronization against local SQLite
         if: steps.scope.outputs.mode != 'docs'
-        run: node --test scripts/d1.test.mjs
+        run: node --test scripts/d1.test.mjs site/worker.test.mjs
 
   publish:
     needs: [validate-data, test-catalog]
