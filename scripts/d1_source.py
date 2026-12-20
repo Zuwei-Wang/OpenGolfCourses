@@ -3,8 +3,8 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from scripts.catalog_stats import count_route, location_kind
-from scripts.club_updates import detail_bytes, snapshot
+from scripts.catalog_stats import count_club
+from scripts.club_updates import detail_bytes, git, snapshot
 from scripts.postcodes import postcode
 
 
@@ -28,17 +28,12 @@ def emit():
         code = postcode(club["address"], include_bt=True) if club["code"] == "gb" else None
         routes = [read(p) for p in files if not p.endswith("/club.json")]
         counts = stats.setdefault(club["code"], Counter())
-        counts["clubs"] += 1
-        counts[location_kind(club, points)] += 1
-        rated = False
-        for route in routes:
-            if count_route(counts, route):
-                rated = True
-        counts["rated_clubs"] += rated
+        count_club(counts, club, routes, points)
         payload = detail_bytes(club, routes, dates[key]).decode("utf8")
         print(json.dumps([payload, registry["name"], region, code,
                           points.get(postcode(club["address"])) if code else None], ensure_ascii=False))
-    print(json.dumps(stats, sort_keys=True, separators=(",", ":")))
+    updated = git("log", "-1", "--first-parent", "--format=%cI", commit, "--", "data", "gb-postcodes.json").strip()
+    print(json.dumps({"updatedAt": updated, "countries": stats}, sort_keys=True, separators=(",", ":")))
 
 
 if __name__ == "__main__":

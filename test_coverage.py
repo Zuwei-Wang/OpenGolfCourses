@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from catalog import catalog, coverage, location_kind
-from scripts.catalog_stats import count_route
+from scripts.catalog_stats import count_club, count_route
 from scripts.postcodes import postcode
 
 
@@ -24,6 +24,7 @@ class CoverageTest(unittest.TestCase):
         cache = json.loads(Path("gb-postcodes.json").read_text(encoding="utf8"))
         expected = defaultdict(Counter)
         rated_clubs = defaultdict(set)
+        incomplete = defaultdict(set)
         for path in Path("data").rglob("*.json"):
             if path.name == "regions.json":
                 continue
@@ -53,25 +54,30 @@ class CoverageTest(unittest.TestCase):
                     for rating in tee.get(field, []):
                         counts["ratings"] += 1
                         counts["groups"] += "group" in rating
-                if None in tee["yards"] or not tee.get("strokeIndex", item["strokeIndex"]):
-                    continue
                 ratings = list(tee["ratings"])
                 if len(item["pars"]) == 9:
                     ratings.extend(tee.get("nineHoleRatings", []))
-                options += sum("group" in r and "segment" not in r for r in ratings)
+                grouped = sum("group" in r and "segment" not in r for r in ratings)
+                counts["with_rating"] += grouped > 0
+                if not grouped or None in tee["yards"] or not tee.get("strokeIndex", item["strokeIndex"]):
+                    incomplete[code].add(path.parent)
+                    continue
+                counts["ready_tees"] += 1
+                options += grouped
             if options:
                 counts["rated_tees"] += options
                 counts["rated_routes"] += 1
                 rated_clubs[code].add(path.parent)
         for code, counts in expected.items():
             counts["rated_clubs"] = len(rated_clubs[code])
+            counts["all_ready"] = counts["clubs"] - len(incomplete[code])
         self.assertEqual(catalog(), expected)
 
     def test_weighted_percentages_and_empty_denominator(self):
         with redirect_stdout(io.StringIO()) as output:
             coverage({"aa": Counter(clubs=1, routes=2, rated_clubs=1),
                       "bb": Counter(clubs=3, routes=4)})
-        self.assertIn("| Total | 4 | 6 | 25.0% (1/4) | 0.0% (0/6) | — |", output.getvalue())
+        self.assertIn("| Total | 4 | 6 | 25.0% (1/4) | 0.0% (0/6) | 0.0% (0/4) | — |", output.getvalue())
 
     def test_overrides_and_physical_tees(self):
         nine = list(range(1, 10))
@@ -82,7 +88,20 @@ class CoverageTest(unittest.TestCase):
         counts = Counter()
         self.assertTrue(count_route(counts, route))
         self.assertEqual(counts, Counter(routes=1, rated_routes=1, rated_tees=2, tees=2, yards=1,
-                                         ratings=3, groups=2, nines=1, indexed=0, twice=0))
+                                         ready_tees=1, with_rating=1, ratings=3, groups=2, nines=1, indexed=0, twice=0))
         red.update(strokeIndex=nine, strokeIndex18=list(range(1, 19)))
         count_route(counts, route)
         self.assertEqual((counts["indexed"], counts["twice"]), (1, 1))
+
+    def test_partial_club_and_segments(self):
+        club = dict(id="test", code="ie")
+        route = dict(id="first", pars=[3], strokeIndex=[1], tees=[
+            dict(id="a", name="A", yards=[140], ratings=[{"group": "men"}, {"group": "women"}])])
+        other = dict(id="second", pars=[3]*18, strokeIndex=list(range(1, 19)), tees=[
+            dict(id="b", name="B", yards=[150]*18, ratings=[{"group": "men", "segment": "front9"}])])
+        counts = Counter()
+        count_club(counts, club, [route, other], {})
+        self.assertEqual((counts["rated_clubs"], counts["all_ready"], counts["with_rating"]), (1, 0, 1))
+        other["tees"][0]["ratings"] = [{"group": "women"}]
+        count_club(counts, club, [route, other], {})
+        self.assertEqual((counts["rated_clubs"], counts["all_ready"], counts["ready_tees"]), (2, 1, 3))

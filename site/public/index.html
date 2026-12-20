@@ -31,7 +31,10 @@
             /></svg
           ><span data-key="brand"></span>
         </div>
-        <a id="rev"></a>
+        <div class="meta">
+          <time id="rev"></time>
+          <a href="https://github.com/Zuwei-Wang/OpenGolfCourses" data-key="github"></a>
+        </div>
       </header>
       <section class="hero">
         <h1 data-key="title"></h1>
@@ -40,7 +43,22 @@
       </section>
       <div id="notice" role="status"><progress></progress></div>
       <main hidden>
+        <div class="summaries">
+          <section class="world">
+            <h2 data-key="world"></h2>
+            <strong id="estimate"></strong>
+            <div id="benchmark"></div>
+            <small data-key="estimate"></small>
+            <a id="source"></a>
+          </section>
+          <section class="breakdown">
+            <h2 data-key="breakdown"></h2>
+            <div id="segments" aria-hidden="true"></div>
+            <div id="legend"></div>
+          </section>
+        </div>
         <h2 data-key="overview"></h2>
+        <div class="definition" data-key="definition"></div>
         <div class="grid" id="metrics"></div>
         <div class="flex">
           <div>

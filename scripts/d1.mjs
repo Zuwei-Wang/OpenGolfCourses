@@ -5,7 +5,7 @@ import { execFileSync } from 'node:child_process'
 const sha = text => createHash('sha256').update(text).digest('hex')
 const encode = JSON.stringify
 
-export function build(commit, lines, stats) {
+export function build(commit, lines, stats, updatedAt) {
   const records = new Map(), countries = new Map(), regions = new Map()
   const status = { commit, clubs: lines.length, routes: 0, clubPoints: 0, postcodePoints: 0, unmapped: 0 }
   if (!lines.length) throw Error('Refusing empty catalog')
@@ -42,7 +42,8 @@ export function build(commit, lines, stats) {
       Object.values(stats).reduce((n, c) => n + c.routes, 0) !== status.routes) {
     throw Error('Coverage does not match catalog')
   }
-  const coverage = encode({ revision: commit, countries: stats })
+  if (!Number.isFinite(Date.parse(updatedAt))) throw Error('Missing data update time')
+  const coverage = encode({ revision: commit, updatedAt, countries: stats })
   return { records, coverage, meta: [status, [...countries.values()], [...regions.values()]].map(encode) }
 }
 
@@ -50,8 +51,8 @@ export function source() {
   const [commit, ...lines] = execFileSync('python3', ['-m', 'scripts.d1_source'],
     { encoding: 'utf8', maxBuffer: 512 * 1024 * 1024, env: { PATH: process.env.PATH, PYTHONUTF8: '1' } })
     .trimEnd().split('\n')
-  const stats = JSON.parse(lines.pop())
-  return build(commit, lines, stats)
+  const { countries, updatedAt } = JSON.parse(lines.pop())
+  return build(commit, lines, countries, updatedAt)
 }
 
 function literal(value) {
