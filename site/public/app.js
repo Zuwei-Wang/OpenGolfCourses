@@ -8,8 +8,11 @@ async function load(path, cache = 'default') {
 const t = await load('/locales/' + document.documentElement.lang + '.json')
 document.title = t.title + ' · ' + t.brand
 root.querySelectorAll('[data-key]').forEach((el) => (el.textContent = t[el.dataset.key]))
-function show(data) {
-  q('#rev').href = 'https://github.com/Zuwei-Wang/OpenGolfCourses/commit/' + data.revision
+function show(data, benchmark) {
+  const date = new Intl.DateTimeFormat(t.locale, { dateStyle: 'medium', timeZone: 'UTC' })
+  const timestamp = new Intl.DateTimeFormat(t.locale, {
+    dateStyle: 'medium', timeStyle: 'short', hourCycle: 'h23', timeZone: 'UTC'
+  })
   const format = (template, args) => template.replace(/{(\w+)}/g, (_, k) => args[k])
   const region = new Intl.DisplayNames(t.locale, { type: 'region' }),
     num = new Intl.NumberFormat(t.locale).format
@@ -26,7 +29,10 @@ function show(data) {
   for (const [, row] of countries)
     for (const [key, n] of Object.entries(row)) total[key] = (total[key] || 0) + n
   const metrics = {
+    all_ready: 'clubs',
     rated_clubs: 'clubs',
+    ready_tees: 'tees',
+    with_rating: 'tees',
     indexed: 'routes',
     yards: 'tees',
     club: 'clubs',
@@ -36,7 +42,29 @@ function show(data) {
   const pct = (n, d) => (d ? percent.format(n / d) : '—')
   const bar = (n, d) =>
     '<span class="track"><i style="width:' + (d ? (100 * n) / d : 0) + '%"></i></span>'
-  q('#rev').textContent = format(t.snapshot, { id: data.revision.slice(0, 8) })
+  q('#rev').dateTime = data.updatedAt
+  q('#rev').textContent = format(t.updated, { time: timestamp.format(new Date(data.updatedAt)) + ' UTC' })
+  q('#estimate').textContent = pct(total.clubs, benchmark.facilities)
+  q('#benchmark').textContent = format(t.benchmark, {
+    count: num(total.clubs), base: num(benchmark.facilities)
+  })
+  q('#source').href = benchmark.url
+  q('#source').textContent = format(t.source, {
+    publisher: benchmark.publisher, date: date.format(new Date(benchmark.asOf))
+  })
+  const groups = [
+    [t.all, total.all_ready],
+    [t.some, total.rated_clubs - total.all_ready],
+    [t.none, total.clubs - total.rated_clubs]
+  ]
+  for (const [label, count] of groups) {
+    const segment = document.createElement('span')
+    segment.style.width = (100 * count) / total.clubs + '%'
+    q('#segments').append(segment)
+    const row = document.createElement('div')
+    row.innerHTML = `<span>${label}</span><b>${num(count)}</b><span>${pct(count, total.clubs)}</span>`
+    q('#legend').append(row)
+  }
   q('#tot').innerHTML = ['clubs', 'routes', 'tees', 'countries']
     .map((k) => '<span><b>' + num(total[k] || 0) + '</b>' + t.units[k] + '</span>')
     .join('')
@@ -110,7 +138,8 @@ function show(data) {
   q('#notice').hidden = true
 }
 try {
-  show(await load('/api/coverage', 'no-store'))
+  const [data, benchmark] = await Promise.all([load('/api/coverage', 'no-store'), load('/benchmark.json')])
+  show(data, benchmark)
 } catch {
   const retry = document.createElement('button')
   retry.textContent = t.retry

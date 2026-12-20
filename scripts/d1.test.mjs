@@ -24,7 +24,7 @@ function fixture() {
 }
 
 function sample(commit, lines) {
-  return build(commit, lines, { gb: { clubs: lines.length, routes: lines.length } })
+  return build(commit, lines, { gb: { clubs: lines.length, routes: lines.length } }, '2026-01-01T00:00:00Z')
 }
 
 function line(id, name) {
@@ -39,6 +39,7 @@ test('all committed clubs round-trip and a second run skips the upload', async (
   db.exec(plan(snapshot, new Map(), []).sql)
   assert.equal(await publish(api, snapshot, 'local'), 'Already synchronized')
   const coverage = JSON.parse(db.prepare('SELECT payload FROM catalog_coverage').get().payload)
+  assert.ok(Number.isFinite(Date.parse(coverage.updatedAt)))
   assert.equal(coverage.revision, JSON.parse(snapshot.meta[0]).commit)
   assert.equal(Object.values(coverage.countries).reduce((n, c) => n + c.clubs, 0), snapshot.records.size)
   db.exec('DROP TABLE catalog_coverage')

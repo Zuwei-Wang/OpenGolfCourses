@@ -2,15 +2,14 @@
   "locale": "en",
   "brand": "OpenGolfCourses",
   "title": "Data coverage",
-  "overview": "Global stats",
-  "compare": "By country",
+  "overview": "Data completeness",
+  "compare": "Completeness by country",
   "country": "Country",
-  "coverage": "Coverage",
+  "coverage": "Complete",
   "missing": "Missing",
   "complete": "Complete",
   "total": "Total",
-  "snapshot": "Snapshot {id}",
-  "gap": "{metric} · Missing worldwide: {count} {unit}",
+  "gap": "{metric} · Missing across listed records: {count} {unit}",
   "fallback": "{country} · {count} additional clubs mapped by postcode only.",
   "help": "How we count",
   "units": {
@@ -22,15 +21,18 @@
     "nines": "nine-hole routes"
   },
   "metrics": {
-    "rated_clubs": "Rated clubs",
+    "rated_clubs": "At least one tee ready",
     "indexed": "Stroke index",
     "yards": "Complete yardage",
     "club": "Club coordinates",
     "groups": "Rating group labels",
-    "twice": "18-hole index"
+    "twice": "18-hole index",
+    "all_ready": "All listed tees ready",
+    "ready_tees": "Ready tees",
+    "with_rating": "Tees with a grouped rating"
   },
   "notes": [
-    "Rated clubs have at least one full-layout rating with a group, complete yardage and a valid stroke index. Coordinates exclude postcode estimates.",
+    "A club needs every listed tee on every route to qualify for “All listed tees ready”. A grouped rating covers the full layout for men or women. Coordinates exclude postcode estimates.",
     "All tees must have a complete index after overrides. The 18-hole index covers nine-hole routes played twice. Yardage counts physical tees once each.",
     "Group labels include all ratings, including nine-hole entries. Global rates use combined counts. A dash means there are no applicable records."
   ],
@@ -38,5 +40,16 @@
   "retry": "Try again",
   "credit": "Statistics from Open Golf Courses contributors",
   "license": "CC BY 4.0",
-  "mapping": "Mapping credits"
+  "mapping": "Mapping credits",
+  "updated": "Last updated {time}",
+  "github": "GitHub ↗",
+  "world": "Estimated global coverage",
+  "benchmark": "{count} listed clubs / {base} golf facilities worldwide",
+  "source": "{publisher} · {date}",
+  "estimate": "Historical benchmark. Each club counts once, even with multiple routes.",
+  "breakdown": "Tee data at listed clubs",
+  "all": "All listed tees ready",
+  "some": "Some ready",
+  "none": "None ready",
+  "definition": "A tee is ready when it has yardage for every hole, a stroke index and at least one full-layout rating with a group. Unlisted tees and missing additional groups cannot be detected."
 }

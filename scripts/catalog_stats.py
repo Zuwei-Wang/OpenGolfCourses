@@ -64,10 +64,13 @@ def location_kind(club, centroids):
 
 def count_route(counts, route):
     """Count physical tees separately from playable rating options."""
-    options = sum(1 for _ in rated_tees(route))
+    options = list(rated_tees(route))
+    ready = {option["id"] for option in options}
+    counts["ready_tees"] += len(ready)
+    counts["with_rating"] += len({option["id"] for option in tee_options(route) if option.get("group")})
     counts["routes"] += 1
     counts["rated_routes"] += int(bool(options))
-    counts["rated_tees"] += options
+    counts["rated_tees"] += len(options)
     tees = route["tees"]
     counts["indexed"] += all(t.get("strokeIndex", route["strokeIndex"]) for t in tees)
     if len(route["pars"]) == 9:
@@ -79,4 +82,17 @@ def count_route(counts, route):
         for rating in [*tee["ratings"], *tee.get("nineHoleRatings", [])]:
             counts["ratings"] += 1
             counts["groups"] += rating.get("group") in ("men", "women")
-    return bool(options)
+    return len(ready)
+
+
+def count_club(counts, club, routes, centroids):
+    counts["clubs"] += 1
+    counts[location_kind(club, centroids)] += 1
+    ready = 0
+    for route in routes:
+        try:
+            ready += count_route(counts, route)
+        except ValueError as error:
+            raise ValueError(f"{club['id']}/{route['id']}.json: {error}") from error
+    counts["rated_clubs"] += ready > 0
+    counts["all_ready"] += ready > 0 and ready == sum(len(route["tees"]) for route in routes)

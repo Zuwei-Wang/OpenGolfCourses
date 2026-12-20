@@ -7,7 +7,7 @@ export default {
     if (url.pathname !== '/api/coverage') return new Response(null, { status: 404 })
     if (request.method !== 'GET') return new Response(null, { status: 405, headers: { Allow: 'GET' } })
 
-    const key = new Request(url.origin + url.pathname + '?format=1')
+    const key = new Request(url.origin + url.pathname + '?format=2')
     const cache = caches.default
     const hit = await cache.match(key)
     if (hit) {

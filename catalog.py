@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from jsonschema import Draft202012Validator, FormatChecker
 
 from scripts.club_updates import detail_bytes
-from scripts.catalog_stats import count_route, location_kind, rated_tees, require
+from scripts.catalog_stats import count_club, location_kind, rated_tees, require
 
 ROOT = Path("data")
 SCHEMA = json.loads(Path("schema/catalog.json").read_text(encoding="utf8"))
@@ -85,9 +85,6 @@ def catalog(root=ROOT):
         cards = sorted(set(path.parent.glob("*.json"))-{path})
         require(cards, f"no routes at {path}")
         counts = stats.setdefault(code, Counter())
-        counts["clubs"] += 1
-        counts[location_kind(club, centroids)] += 1
-        rated = False
         layouts = []
         for card in cards:
             route = read(card,"route")
@@ -96,13 +93,8 @@ def catalog(root=ROOT):
             key = route["id"]
             require(key==card.stem and key not in routes and key!="all", f"bad route ID {card}")
             routes.add(key)
-            try:
-                if count_route(counts, route):
-                    rated = True
-            except ValueError as e:
-                raise ValueError(f"{card}: {e}") from e
+        count_club(counts, club, layouts, centroids)
         check_detail_size(club, layouts)
-        counts["rated_clubs"] += int(rated)
     require(not files, f"unrecognized JSON: {sorted(files)[:3]}")
     require(any(c["rated_routes"] for c in stats.values()), "No complete routes")
     return stats
@@ -129,6 +121,9 @@ def coverage(stats):
     metrics = [
         ("Rated clubs / clubs", "rated_clubs", "clubs"),
         ("Complete stroke index / routes", "indexed", "routes"),
+        ("All listed tees ready / clubs", "all_ready", "clubs"),
+        ("Ready tees / tees", "ready_tees", "tees"),
+        ("Grouped full ratings / tees (one per tee)", "with_rating", "tees"),
         ("Complete yards / tees", "yards", "tees"),
         ("Club coordinates / clubs", "club", "clubs"),
         ("Men or women / ratings", "groups", "ratings"),
@@ -144,7 +139,9 @@ def coverage(stats):
             cells.append(f"{n/d:.1%} ({n}/{d})" if d else "—")
         print("| " + " | ".join(cells) + " |")
     print()
-    print("Indexes must cover every tee after overrides. Ratings include nine-hole entries. "
+    print("Ready tees have complete yards, an effective stroke index and a grouped full rating. "
+          "Only listed tees can be checked. Indexes must cover every tee after overrides. "
+          "Ratings include nine-hole entries. "
           "Postcode estimates are separate. A dash means no applicable records.")
 
 
