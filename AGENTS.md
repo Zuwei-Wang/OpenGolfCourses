@@ -52,10 +52,13 @@ Use the [Python 3.13 environment](README.md#validate-and-inspect-coverage) from 
 
 ```sh
 python catalog.py
+python scripts/check_contribution.py
 python -m unittest discover
 git diff --check
 git status --short
 ```
+
+`scripts/check_contribution.py` is the pre-submit gate for data changes. With no arguments it checks the clubs changed against `origin/main` (including uncommitted work), running cross-club checks against the whole catalog: duplicate clubs under variant names, identical or near-identical scorecards at different clubs (another club's card pasted in), coordinates outside the stated country or far from region/city peers, locality-only addresses, single-source or Wikipedia-only records, permission statements claiming confirmation the sources do not support, metres stored as yards, ratings that disagree with the yardage on the same tee, ungrouped or duplicated ratings, women's routes carrying only men's ratings, and formulaic `strokeIndex18` allocations that need a published two-loop card cited. Errors fail the command; warnings fail with `--strict`. Findings that already existed on the base ref are downgraded to info, so fix or explicitly explain every new warning in the PR instead of ignoring the output. `--club <id>` checks one club; `--all` audits the whole catalog and reports counts without editing anything. A clean run cannot verify a source: open every page you cite.
 
 - Compare the country and total counts for clubs, routes, rated options and location coverage. Reconcile changes with the inventory. Inspect each affected JSON diff for tee overrides, missing fields, units and ratings. Do not hand-edit coverage totals in README.
 - Review untracked files. Stage only intended files if requested and inspect `git diff --cached`. Never weaken checks or give test jobs production credentials.

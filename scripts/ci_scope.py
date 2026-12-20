@@ -42,6 +42,7 @@ def scope(event, before, parent, paths, complete=previous_complete):
         if path in (b"catalog.py", b"requirements.txt", b"schema/catalog.json",
                     b"test_catalog.py", b"test_club_updates.py", b"test_coverage.py",
                     b"scripts/d1.test.mjs", b"scripts/ci_scope.py", b"test_ci_scope.py",
+                    b"scripts/check_contribution.py", b"test_check_contribution.py",
                     b".github/workflows/validate-data.yml"):
             mode = "validate"
         else:
