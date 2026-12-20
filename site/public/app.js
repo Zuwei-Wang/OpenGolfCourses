@@ -1,7 +1,7 @@
 const root = document.getElementById('dashboard'),
   q = (s) => root.querySelector(s)
-async function load(path) {
-  const response = await fetch(path, { signal: AbortSignal.timeout(12000) })
+async function load(path, cache = 'default') {
+  const response = await fetch(path, { cache, signal: AbortSignal.timeout(12000) })
   if (!response.ok) throw Error(String(response.status))
   return response.json()
 }
@@ -110,7 +110,7 @@ function show(data) {
   q('#notice').hidden = true
 }
 try {
-  show(await load('/api/coverage'))
+  show(await load('/api/coverage', 'no-store'))
 } catch {
   const retry = document.createElement('button')
   retry.textContent = t.retry
