@@ -1,14 +1,21 @@
 // Static assets take precedence. Only the summary endpoint needs D1.
+const cacheControl = 'public, max-age=60, s-maxage=300'
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url)
     if (url.pathname !== '/api/coverage') return new Response(null, { status: 404 })
     if (request.method !== 'GET') return new Response(null, { status: 405, headers: { Allow: 'GET' } })
 
-    const key = new Request(url.origin + url.pathname)
+    const key = new Request(url.origin + url.pathname + '?format=1')
     const cache = caches.default
     const hit = await cache.match(key)
-    if (hit) return hit
+    if (hit) {
+      // Zone browser TTL can override max-age on Cache API hits.
+      const response = new Response(hit.body, hit)
+      response.headers.set('Cache-Control', cacheControl)
+      return response
+    }
 
     try {
       const payload = await env.DB.prepare(
@@ -18,7 +25,7 @@ export default {
         const response = new Response(payload, {
           headers: {
             'Content-Type': 'application/json; charset=utf-8',
-            'Cache-Control': 'public, max-age=60, s-maxage=300',
+            'Cache-Control': cacheControl,
             'X-Content-Type-Options': 'nosniff'
           }
         })
