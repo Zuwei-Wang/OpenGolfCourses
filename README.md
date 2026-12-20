@@ -53,12 +53,13 @@ python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python catalog.py --coverage
+python scripts/check_contribution.py
 python -m unittest discover
 git diff --check
 git status --short
 ```
 
-[The validator](catalog.py) checks source files against the schema and verifies paths, identifiers, geography and scorecards. It also checks the [D1 import budget](AGENTS.md#d1-import-size) for each club with all its routes. Its table counts a tee once per explicit full-layout rating group with complete distances and stroke indexes. Rated routes and clubs have at least one such option. Club coordinates, postcode estimates and unmapped clubs are counted separately.
+[The validator](catalog.py) checks source files against the schema and verifies paths, identifiers, geography and scorecards. [The contribution check](scripts/check_contribution.py) compares clubs changed against `origin/main` with the whole catalog and flags duplicates, copied scorecards, wrong-country coordinates, metres stored as yards, ratings that disagree with their yardage, and unsupported source or permission statements; `--all` audits the existing catalog without editing it. It also checks the [D1 import budget](AGENTS.md#d1-import-size) for each club with all its routes. Its table counts a tee once per explicit full-layout rating group with complete distances and stroke indexes. Rated routes and clubs have at least one such option. Club coordinates, postcode estimates and unmapped clubs are counted separately.
 
 Open a pull request from a fresh branch based on current `main`. Both required checks run in [Catalog CI](.github/workflows/validate-data.yml). Documentation-only PRs check whitespace and scope rules. For other changes, `validate-data` validates the catalog and writes coverage to the run summary. `test-catalog` runs the regression suite, including an independent recount from source JSON. A maintainer reviews and merges changes. After both checks pass on main for changes affecting the published data, [D1 publication](docs/d1.md) synchronizes changed records. The dashboard reads a cached summary from the same import. Site code is deployed separately.
 
