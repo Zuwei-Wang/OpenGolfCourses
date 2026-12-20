@@ -21,7 +21,26 @@
     3,
     4
   ],
-  "strokeIndex": [],
+  "strokeIndex": [
+    3,
+    9,
+    15,
+    13,
+    1,
+    7,
+    17,
+    11,
+    5,
+    4,
+    16,
+    10,
+    8,
+    2,
+    14,
+    12,
+    18,
+    6
+  ],
   "tees": [
     {
       "id": "back-bent",
@@ -160,7 +179,20 @@
         120,
         384
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.5,
+          "slopeRating": 114,
+          "source": "https://golf-dna.com/courses/gc_504e619d5c3c4afb81b0f48e87eda7a4"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 123,
+          "source": "https://golf-dna.com/courses/gc_504e619d5c3c4afb81b0f48e87eda7a4"
+        }
+      ]
     },
     {
       "id": "back-korai",
@@ -299,7 +331,20 @@
         104,
         400
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 117,
+          "source": "https://golf-dna.com/courses/gc_504e619d5c3c4afb81b0f48e87eda7a4"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 127,
+          "source": "https://golf-dna.com/courses/gc_504e619d5c3c4afb81b0f48e87eda7a4"
+        }
+      ]
     }
   ]
 }
