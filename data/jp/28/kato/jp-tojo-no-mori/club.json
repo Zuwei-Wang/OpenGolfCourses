@@ -2,10 +2,11 @@
   "id": "jp-tojo-no-mori",
   "name": "Tojo-no-Mori Country Club",
   "address": "兵庫県加東市大畑1071-7-2",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-20",
   "sources": [
     "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280012",
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/520029"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/520029",
+    "https://reserve.golfdigest.co.jp/golf-course/640108/course-info/"
   ],
   "code": "jp",
   "region": "28",
@@ -15,5 +16,10 @@
     "ja": "加東市"
   },
   "cityId": "kato",
-  "permission": "Factual data compiled from listings in a single public golf database (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication or an independent listing. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-20); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.8666214,
+    "longitude": 135.0450826
+  },
+  "locationSource": "https://www.openstreetmap.org/node/11430010398"
 }

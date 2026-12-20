@@ -2,10 +2,11 @@
   "id": "jp-new-karumai",
   "name": "New Karumai Country Club",
   "address": "岩手県九戸郡軽米町大字円子2-4-1, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-20",
   "sources": [
     "https://thegrint.com/golf-courses/rest-of-world/japan/new-karumai-country-club/cherry-blossom-birch",
-    "https://thegrint.com/golf-courses/rest-of-world/japan/new-karumai-country-club/birch-shichiryu"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/new-karumai-country-club/birch-shichiryu",
+    "https://reserve.golfdigest.co.jp/golf-course/221102/course-info/"
   ],
   "code": "jp",
   "region": "03",
@@ -15,5 +16,10 @@
     "ja": "軽米町"
   },
   "cityId": "karumai",
-  "permission": "Factual data compiled from listings in a single public golf database (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication or an independent listing. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-20); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 40.2860959,
+    "longitude": 141.4929517
+  },
+  "locationSource": "https://www.openstreetmap.org/way/672636635"
 }

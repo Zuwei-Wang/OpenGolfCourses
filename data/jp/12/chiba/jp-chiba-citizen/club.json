@@ -2,7 +2,7 @@
   "id": "jp-chiba-citizen",
   "name": "Chiba Citizen Golf Course",
   "address": "1005 Shimoda-cho, Wakaba-ku, Chiba, Chiba 265-0076, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-20",
   "sources": [
     "https://reserve.golfdigest.co.jp/golf-course/353222/course-info/",
     "https://www.city.chiba.jp/faq/shimin/seikatsubunka/sports/1575.html"
@@ -15,5 +15,10 @@
     "ja": "千葉市"
   },
   "cityId": "chiba",
-  "permission": "Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed 2026-12-18). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed 2026-12-20). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.6407934,
+    "longitude": 140.210828
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1217128867"
 }

@@ -2,10 +2,11 @@
   "id": "jp-sanko-72",
   "name": "Sanko 72 Country Club",
   "address": "群馬県高崎市吉井町岩崎2179, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-20",
   "sources": [
     "https://thegrint.com/golf-courses/rest-of-world/japan/sanko-72/east",
-    "https://thegrint.com/golf-courses/rest-of-world/japan/sanko-72/west"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/sanko-72/west",
+    "https://golf-dna.com/courses/gc_c4eb4668bdbf0e461f20c4ace3064f2d"
   ],
   "code": "jp",
   "region": "10",
@@ -15,5 +16,10 @@
     "ja": "高崎市"
   },
   "cityId": "takasaki",
-  "permission": "Factual data compiled from listings in a single public golf database (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication or an independent listing. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-20); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.2834029,
+    "longitude": 138.9893542
+  },
+  "locationSource": "https://www.openstreetmap.org/relation/2758616"
 }
