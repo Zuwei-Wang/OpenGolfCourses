@@ -1,0 +1,42 @@
+{
+  "locale": "en",
+  "brand": "OpenGolfCourses",
+  "title": "Data coverage",
+  "overview": "Global stats",
+  "compare": "By country",
+  "country": "Country",
+  "coverage": "Coverage",
+  "missing": "Missing",
+  "complete": "Complete",
+  "total": "Total",
+  "snapshot": "Snapshot {id}",
+  "gap": "{metric} · Missing worldwide: {count} {unit}",
+  "fallback": "{country} · {count} additional clubs mapped by postcode only.",
+  "help": "How we count",
+  "units": {
+    "clubs": "clubs",
+    "routes": "routes",
+    "tees": "tees",
+    "countries": "countries",
+    "ratings": "ratings",
+    "nines": "nine-hole routes"
+  },
+  "metrics": {
+    "rated_clubs": "Rated clubs",
+    "indexed": "Stroke index",
+    "yards": "Complete yardage",
+    "club": "Club coordinates",
+    "groups": "Rating group labels",
+    "twice": "18-hole index"
+  },
+  "notes": [
+    "Rated clubs have at least one full-layout rating with a group, complete yardage and a valid stroke index. Coordinates exclude postcode estimates.",
+    "All tees must have a complete index after overrides. The 18-hole index covers nine-hole routes played twice. Yardage counts physical tees once each.",
+    "Group labels include all ratings, including nine-hole entries. Global rates use combined counts. A dash means there are no applicable records."
+  ],
+  "error": "Coverage is temporarily unavailable.",
+  "retry": "Try again",
+  "credit": "Statistics from Open Golf Courses contributors",
+  "license": "CC BY 4.0",
+  "mapping": "Mapping credits"
+}

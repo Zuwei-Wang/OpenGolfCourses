@@ -1,4 +1,5 @@
 """Validate source records and report coverage by country."""
+import argparse
 import json
 from collections import Counter
 from pathlib import Path
@@ -7,7 +8,7 @@ from urllib.parse import urlsplit
 from jsonschema import Draft202012Validator, FormatChecker
 
 from scripts.club_updates import detail_bytes
-from scripts.postcodes import postcode
+from scripts.catalog_stats import count_route, location_kind, rated_tees, require
 
 ROOT = Path("data")
 SCHEMA = json.loads(Path("schema/catalog.json").read_text(encoding="utf8"))
@@ -17,11 +18,6 @@ VALIDATORS = {
                               format_checker=FormatChecker())
     for key in ("registry", "club", "route")
 }
-
-
-def require(ok, message):
-    if not ok:
-        raise ValueError(message)
 
 
 def read(path, kind):
@@ -41,61 +37,6 @@ def read(path, kind):
     if error:
         raise ValueError(f"{path} {error.json_path}: {error.message}")
     return value
-
-
-def tee_options(route):
-    """Keep incomplete tees without inventing groups or ratings."""
-    for tee in route["tees"]:
-        ratings = list(tee["ratings"])
-        if len(route["pars"]) == 9:
-            ratings.extend(tee.get("nineHoleRatings", []))
-        full = [rating for rating in ratings if "segment" not in rating]
-        for rating in full or [{}]:
-            yield {**{k:tee[k] for k in ("id","name","color","yards","strokeIndex","strokeIndex18","pars") if k in tee}, **rating}
-
-
-def rated_tees(route):
-    n = len(route["pars"])
-    si = route["strokeIndex"]
-    require(not si or sorted(si) == list(range(1,n+1)), "invalid strokeIndex")
-    si18 = route.get("strokeIndex18")
-    if si18 is not None:
-        require(n == 9 and sorted(si18) == list(range(1,19)), "invalid strokeIndex18")
-    ids, pairs = set(), set()
-    for tee in route["tees"]:
-        require(tee["id"] not in ids, "duplicate tee ID")
-        ids.add(tee["id"])
-        if "strokeIndex" in tee:
-            require(sorted(tee["strokeIndex"])==list(range(1,n+1)),tee["id"]+" strokeIndex")
-        if "strokeIndex18" in tee:
-            require(n == 9 and sorted(tee["strokeIndex18"])==list(range(1,19)),tee["id"]+" strokeIndex18")
-        require(len(tee["yards"]) == n, tee["id"]+" yard count")
-        require(len(tee.get("pars", route["pars"])) == n, tee["id"]+" par count")
-    for tee in tee_options(route):
-        if not tee.get("group"):
-            continue
-        pair = (tee["name"].strip().casefold(),tee["group"])
-        require(pair not in pairs, f"duplicate tee/group {pair}")
-        pairs.add(pair)
-        effective = tee.pop("strokeIndex",si)
-        if "strokeIndex18" not in tee and si18 is not None:
-            tee["strokeIndex18"] = si18
-        if not effective or None in tee["yards"]:
-            continue
-        yards = tee.pop("yards")
-        pars = tee.pop("pars", route["pars"])
-        yield dict(**tee, holes=[
-            dict(number=i+1,par=par,yards=yards[i],strokeIndex=effective[i])
-            for i,par in enumerate(pars)
-        ])
-
-
-def location_kind(club, centroids):
-    if "location" in club:
-        return "club"
-    if club["code"] == "gb" and postcode(club["address"]) in centroids:
-        return "postcode"
-    return "unmapped"
 
 
 DETAIL_SQL_BUDGET = 90_000
@@ -156,14 +97,10 @@ def catalog(root=ROOT):
             require(key==card.stem and key not in routes and key!="all", f"bad route ID {card}")
             routes.add(key)
             try:
-                tees = list(rated_tees(route))
+                if count_route(counts, route):
+                    rated = True
             except ValueError as e:
                 raise ValueError(f"{card}: {e}") from e
-            counts["routes"] += 1
-            if tees:
-                rated = True
-                counts["rated_routes"] += 1
-                counts["rated_tees"] += len(tees)
         check_detail_size(club, layouts)
         counts["rated_clubs"] += int(rated)
     require(not files, f"unrecognized JSON: {sorted(files)[:3]}")
@@ -171,17 +108,51 @@ def catalog(root=ROOT):
     return stats
 
 
+def rows(stats):
+    total = Counter()
+    for code, counts in sorted(stats.items()):
+        total.update(counts)
+        yield code, counts
+    yield "Total", total
+
+
 def report(stats):
     columns = ("clubs", "routes", "rated_clubs", "rated_routes", "rated_tees",
                "club", "postcode", "unmapped")
     print("| Country | Clubs | Routes | Rated clubs | Rated routes | Rated tees | Club points | Postcodes | Unmapped |")
     print("| --- " + "| ---: " * len(columns) + "|")
-    total = Counter()
-    for counts in stats.values():
-        total.update(counts)
-    for code, counts in [*sorted(stats.items()), ("Total", total)]:
+    for code, counts in rows(stats):
         print("| " + code + " | " + " | ".join(str(counts[key]) for key in columns) + " |")
 
 
+def coverage(stats):
+    metrics = [
+        ("Rated clubs / clubs", "rated_clubs", "clubs"),
+        ("Complete stroke index / routes", "indexed", "routes"),
+        ("Complete yards / tees", "yards", "tees"),
+        ("Club coordinates / clubs", "club", "clubs"),
+        ("Men or women / ratings", "groups", "ratings"),
+        ("StrokeIndex18 / nine-hole routes", "twice", "nines"),
+    ]
+    print()
+    print("| Country | Clubs | Routes | " + " | ".join(m[0] for m in metrics) + " |")
+    print("| --- " + "| ---: " * (2 + len(metrics)) + "|")
+    for code, counts in rows(stats):
+        cells = [code, str(counts["clubs"]), str(counts["routes"])]
+        for _, key, base in metrics:
+            n, d = counts[key], counts[base]
+            cells.append(f"{n/d:.1%} ({n}/{d})" if d else "—")
+        print("| " + " | ".join(cells) + " |")
+    print()
+    print("Indexes must cover every tee after overrides. Ratings include nine-hole entries. "
+          "Postcode estimates are separate. A dash means no applicable records.")
+
+
 if __name__ == "__main__":
-    report(catalog())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--coverage", action="store_true", help="Append completeness percentages")
+    args = parser.parse_args()
+    stats = catalog()
+    report(stats)
+    if args.coverage:
+        coverage(stats)

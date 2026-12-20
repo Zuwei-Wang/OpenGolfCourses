@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="/course.svg" />
+    <script type="module" src="/app.js"></script>
+    <title></title>
+  </head>
+  <body>
+    <div id="dashboard">
+      <header>
+        <div class="brand">
+          <svg width="30" height="32" viewBox="0 0 32 32" aria-hidden="true">
+            <ellipse
+              cx="16"
+              cy="25"
+              rx="14"
+              ry="5"
+              fill="#68cb85"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <path
+              d="M11 25V2l18 5-18 7"
+              fill="#ff6846"
+              stroke="currentColor"
+              stroke-linejoin="round"
+              stroke-width="2.6"
+            /></svg
+          ><span data-key="brand"></span>
+        </div>
+        <a id="rev"></a>
+      </header>
+      <section class="hero">
+        <h1 data-key="title"></h1>
+        <div class="numbers" id="tot"></div>
+        <img class="scene" src="/course.svg" alt="" />
+      </section>
+      <div id="notice" role="status"><progress></progress></div>
+      <main hidden>
+        <h2 data-key="overview"></h2>
+        <div class="grid" id="metrics"></div>
+        <div class="flex">
+          <div>
+            <h2 data-key="compare"></h2>
+            <small id="sub"></small>
+          </div>
+          <div class="toggle">
+            <button id="complete" data-key="coverage"></button
+            ><button id="missing" data-key="missing"></button>
+          </div>
+        </div>
+        <div class="tablebox" id="rows" aria-live="polite"></div>
+        <footer></footer>
+        <details><summary data-key="help"></summary></details>
+        <div class="credits">
+          <a href="https://github.com/Zuwei-Wang/OpenGolfCourses" data-key="credit"></a> ·
+          <a href="https://creativecommons.org/licenses/by/4.0/" data-key="license"></a> ·
+          <a
+            href="https://github.com/Zuwei-Wang/OpenGolfCourses/blob/main/DATA-LICENSE.md#mapping"
+            data-key="mapping"
+          ></a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

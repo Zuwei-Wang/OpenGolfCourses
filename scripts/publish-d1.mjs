@@ -43,7 +43,10 @@ async function inspect(api, snapshot) {
   if (current.size !== counts.details || current.size !== counts.terms || current.size !== JSON.parse(meta.status).clubs) {
     throw Error('Inconsistent D1 catalog. Inspect before publishing.')
   }
-  return plan(snapshot, current, [meta.status, meta.countries, meta.regions])
+  // Existing deployments acquire the summary table in their first import.
+  const [table] = await query("SELECT name FROM sqlite_master WHERE type='table' AND name='catalog_coverage'")
+  const [coverage] = table ? await query('SELECT payload FROM catalog_coverage WHERE singleton=1') : []
+  return plan(snapshot, current, [meta.status, meta.countries, meta.regions], coverage?.payload)
 }
 
 export async function publish(api, snapshot, database, apply = importSQL) {

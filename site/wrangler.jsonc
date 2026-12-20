@@ -1,0 +1,14 @@
+{
+  "name": "ogc-coverage-site",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "opengolfcourses.airelane.com", "custom_domain": true }],
+  "assets": { "directory": "./public" },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "opengolfcourses-prod",
+    "database_id": "327b2732-456d-4cbf-b902-cc4bb2e24ecc"
+  }]
+}
