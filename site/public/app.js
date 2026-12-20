@@ -5,10 +5,50 @@ async function load(path, cache = 'default') {
   if (!response.ok) throw Error(String(response.status))
   return response.json()
 }
-const t = await load('/locales/' + document.documentElement.lang + '.json')
-document.title = t.title + ' · ' + t.brand
-root.querySelectorAll('[data-key]').forEach((el) => (el.textContent = t[el.dataset.key]))
-function show(data, benchmark) {
+const picker = q('#language')
+const url = new URL(location.href)
+const preference = 'ogc.language'
+let saved
+try {
+  saved = localStorage.getItem(preference)
+} catch {
+  // The URL still works when browser storage is disabled.
+}
+const requested = url.searchParams.get('lang') || saved
+const languages = new Map()
+const bundles = ['en', 'zh-Hans'].map(code => load('/locales/' + code + '.json'))
+for (const result of await Promise.allSettled(bundles)) {
+  if (result.status !== 'fulfilled') continue
+  const language = result.value
+  languages.set(language.locale, language)
+  const option = new Option(language.languageName, language.locale)
+  option.lang = language.locale
+  picker.add(option)
+}
+
+let selected = 'all_ready'
+let missing = false
+let data, benchmark
+function translate(t) {
+  document.documentElement.lang = t.locale
+  document.title = t.title + ' · ' + t.brand
+  picker.setAttribute('aria-label', t.language)
+  picker.value = t.locale
+  picker.hidden = languages.size < 2
+  root.querySelectorAll('[data-key]').forEach((el) => (el.textContent = t[el.dataset.key]))
+  if (data && benchmark) {
+    for (const id of ['#segments', '#legend', '#metrics']) q(id).replaceChildren()
+    q('details').querySelectorAll('p').forEach(p => p.remove())
+    show(data, benchmark, t)
+  } else {
+    const retry = document.createElement('button')
+    retry.textContent = t.retry
+    retry.onclick = () => location.reload()
+    q('#notice').replaceChildren(t.error, ' ', retry)
+  }
+}
+
+function show(data, benchmark, t) {
   const date = new Intl.DateTimeFormat(t.locale, { dateStyle: 'medium', timeZone: 'UTC' })
   const timestamp = new Intl.DateTimeFormat(t.locale, {
     dateStyle: 'medium', timeStyle: 'short', hourCycle: 'h23', timeZone: 'UTC'
@@ -39,6 +79,7 @@ function show(data, benchmark) {
     groups: 'ratings',
     twice: 'nines',
   }
+  const countedUnits = t.countedUnits || t.units
   const pct = (n, d) => (d ? percent.format(n / d) : '—')
   const bar = (n, d) =>
     '<span class="track"><i style="width:' + (d ? (100 * n) / d : 0) + '%"></i></span>'
@@ -66,7 +107,7 @@ function show(data, benchmark) {
     q('#legend').append(row)
   }
   q('#tot').innerHTML = ['clubs', 'routes', 'tees', 'countries']
-    .map((k) => '<span><b>' + num(total[k] || 0) + '</b>' + t.units[k] + '</span>')
+    .map((k) => '<span><b>' + num(total[k] || 0) + '</b>' + countedUnits[k] + '</span>')
     .join('')
   q('footer').textContent = countries
     .filter(([, c]) => c.postcode)
@@ -77,8 +118,6 @@ function show(data, benchmark) {
     p.textContent = note
     q('details').append(p)
   }
-  let selected = Object.keys(metrics)[0],
-    missing = false
   const buttons = Object.entries(metrics).map(([key, unit]) => {
     const el = document.createElement('button'),
       n = total[key] || 0,
@@ -86,7 +125,7 @@ function show(data, benchmark) {
     el.className = 'metric'
     el.innerHTML = `<span class="flex label">${t.metrics[key]}<span class="check"></span></span>
       <span class="flex"><strong>${pct(n, d)}</strong>
-      <small>${num(n)} / ${num(d)} ${t.units[unit]}</small></span>${bar(n, d)}`
+      <small>${num(n)} / ${num(d)} ${countedUnits[unit]}</small></span>${bar(n, d)}`
     el.onclick = () => {
       selected = key
       render()
@@ -105,7 +144,7 @@ function show(data, benchmark) {
     q('#sub').textContent = format(t.gap, {
       metric: t.metrics[selected],
       count: num((total[unit] || 0) - (total[selected] || 0)),
-      unit: t.units[unit],
+      unit: countedUnits[unit],
     })
     const heading = `<div class="line"><span>${t.country}</span>
       <span>${t.units.clubs}</span><span>${t.units.routes}</span>
@@ -117,8 +156,8 @@ function show(data, benchmark) {
       const n = missing ? d - v : v
       return `<div class="line">
         <span class="country"><i aria-hidden="true">${flag(code)}</i>${name(code)}</span>
-        <span class="ct" data-unit=" ${t.units.clubs}">${num(c.clubs)}</span>
-        <span class="rt" data-unit=" ${t.units.routes}">${num(c.routes)}</span>
+        <span class="ct" data-unit=" ${countedUnits.clubs}">${num(c.clubs)}</span>
+        <span class="rt" data-unit=" ${countedUnits.routes}">${num(c.routes)}</span>
         <span class="measure">${bar(n, d)}<b>${pct(n, d)}</b></span>
         <span class="end">${num(n)} / ${num(d)}</span></div>`
     })
@@ -138,11 +177,28 @@ function show(data, benchmark) {
   q('#notice').hidden = true
 }
 try {
-  const [data, benchmark] = await Promise.all([load('/api/coverage', 'no-store'), load('/benchmark.json')])
-  show(data, benchmark)
+  const results = await Promise.all([load('/api/coverage', 'no-store'), load('/benchmark.json')])
+  data = results[0]
+  benchmark = results[1]
 } catch {
+  // Render the retry action in the selected language.
+}
+if (languages.size) {
+  translate(languages.get(requested) || languages.values().next().value)
+  picker.onchange = () => {
+    const code = picker.value
+    translate(languages.get(code))
+    url.searchParams.set('lang', code)
+    history.replaceState(null, '', url)
+    try {
+      localStorage.setItem(preference, code)
+    } catch {
+      // Keep the selection in the URL.
+    }
+  }
+} else {
   const retry = document.createElement('button')
-  retry.textContent = t.retry
+  retry.textContent = '↻'
   retry.onclick = () => location.reload()
-  q('#notice').replaceChildren(t.error, ' ', retry)
+  q('#notice').replaceChildren(retry)
 }

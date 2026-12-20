@@ -33,3 +33,24 @@ test('one read on a miss, no read on a hit, no caching errors or query variants'
   assert.deepEqual(await hit.json(), { countries: {} })
   assert.equal(reads, 2)
 })
+
+test('Simplified Chinese covers English labels, metrics and placeholders', async () => {
+  const { readFile } = await import('node:fs/promises')
+  const locale = async code => JSON.parse(await readFile(
+    new URL('./public/locales/' + code + '.json', import.meta.url), 'utf8'))
+  const en = await locale('en')
+  const zh = await locale('zh-Hans')
+  function check(original, translation, key) {
+    if (typeof original === 'string') {
+      assert.ok(translation?.trim(), key)
+      const slots = text => (text.match(/\{\w+\}/g) || []).sort()
+      assert.deepEqual(slots(translation), slots(original), key)
+      return
+    }
+    for (const [name, value] of Object.entries(original)) {
+      check(value, translation[name], key + '.' + name)
+    }
+  }
+  check(en, zh, 'zh-Hans')
+  check(en.units, zh.countedUnits, 'countedUnits')
+})
