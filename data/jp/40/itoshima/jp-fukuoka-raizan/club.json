@@ -4,7 +4,8 @@
   "address": "〒819-1574 福岡県糸島市川原807",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400043"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400043",
+    "https://www.golfpass.com/travel-advisor/courses/41419-fukuoka-raizan-golf-club/scorecard-and-layout"
   ],
   "code": "jp",
   "region": "40",
@@ -14,5 +15,10 @@
     "ja": "糸島市"
   },
   "cityId": "itoshima",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.5194452,
+    "longitude": 130.2602102
+  },
+  "locationSource": "https://www.openstreetmap.org/way/707557046"
 }

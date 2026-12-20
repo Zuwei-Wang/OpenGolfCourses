@@ -2,9 +2,10 @@
   "id": "jp-kyoto-funayama",
   "name": "Kyoto Golf Club Funayama Course",
   "address": "京都府京都市北区西賀茂船山11-2",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/260012"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/260012",
+    "https://kyoto-golf.jp/funayama/course/"
   ],
   "code": "jp",
   "region": "26",
@@ -14,5 +15,10 @@
     "ja": "京都市"
   },
   "cityId": "kyoto",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). Where the club's guide differs from the database listing, the guide's hole yardages are used; their totals match the rated distances for these tees. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.0636083,
+    "longitude": 135.734159
+  },
+  "locationSource": "https://www.openstreetmap.org/way/156929208"
 }

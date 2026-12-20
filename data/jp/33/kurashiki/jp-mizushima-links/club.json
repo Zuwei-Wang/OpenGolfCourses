@@ -2,9 +2,12 @@
   "id": "jp-mizushima-links",
   "name": "Mizushima Golf Links",
   "address": "岡山県倉敷市水島川崎通1-14",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/330047"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/330047",
+    "https://www.m-g-links.com/%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%AC%E3%82%A4%E3%83%89/",
+    "https://www.m-g-links.com/app/download/12925699178/%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%AC%E3%82%A4%E3%83%89%E5%9B%B3R5.1%E6%9C%88OUT+.pdf?t=1675206217",
+    "https://www.m-g-links.com/app/download/12925699378/%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%AC%E3%82%A4%E3%83%89%E5%9B%B3R5.1%E6%9C%88IN+.pdf?t=1675206228"
   ],
   "code": "jp",
   "region": "33",
@@ -14,5 +17,10 @@
     "ja": "倉敷市"
   },
   "cityId": "kurashiki",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.4791808,
+    "longitude": 133.7098196
+  },
+  "locationSource": "https://www.openstreetmap.org/way/370299648"
 }

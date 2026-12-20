@@ -2,9 +2,11 @@
   "id": "jp-tajimi-kita",
   "name": "Tajimi Kita Golf Club",
   "address": "620-1 Kitaogi-cho, Tajimi, Gifu, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/210087"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/210087",
+    "https://www.golfpass.com/courses/41085-tajimi-kita-golf-club/scorecard-and-layout",
+    "https://reserve.golfdigest.co.jp/golf-course/523103/course-info/"
   ],
   "code": "jp",
   "region": "21",
@@ -14,5 +16,10 @@
     "ja": "多治見市"
   },
   "cityId": "tajimi",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Coverage is split by tee: the GolfPass scorecard matches the Black tee hole by hole, and the GDO course guide matches the Blue, White, Gold and Red tees hole by hole; neither listing alone matches every tee. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.3582095,
+    "longitude": 137.0627776
+  },
+  "locationSource": "https://www.openstreetmap.org/way/707195292"
 }

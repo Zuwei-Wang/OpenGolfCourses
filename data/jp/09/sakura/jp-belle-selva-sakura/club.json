@@ -2,9 +2,10 @@
   "id": "jp-belle-selva-sakura",
   "name": "Belle Selva Country Club",
   "address": "1489 Kanokohata, Sakura, Tochigi, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/japan/belle-selva-country-club/belle-selva-country-club"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/belle-selva-country-club/belle-selva-country-club",
+    "https://www.golfpass.com/courses/40697-belle-selva-country-club-sakura-course/scorecard-and-layout"
   ],
   "code": "jp",
   "region": "09",
@@ -14,5 +15,10 @@
     "ja": "さくら市"
   },
   "cityId": "sakura",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.7305317,
+    "longitude": 140.063964
+  },
+  "locationSource": "https://www.openstreetmap.org/way/424576888"
 }

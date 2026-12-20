@@ -2,9 +2,10 @@
   "id": "jp-sunset-hills-ehime",
   "name": "Sunset Hills Country Club",
   "address": "愛媛県松山市庄乙360",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/380010"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/380010",
+    "https://www.sunsethills.co.jp/corse/index.html"
   ],
   "code": "jp",
   "region": "38",
@@ -14,5 +15,10 @@
     "ja": "松山市"
   },
   "cityId": "matsuyama",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own course page (see sources; reviewed 2026-12-19). Pars and the BT, RT and FT tees agree hole by hole between the two sources; LT agrees except at hole 14, where the club's published 456 yards is recorded and the first source's 503 is discarded as a misprint (the first source's own rated LT total is 5,583 yards, matching the club's table). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.9792058,
+    "longitude": 132.8159497
+  },
+  "locationSource": "https://www.openstreetmap.org/way/301463787"
 }

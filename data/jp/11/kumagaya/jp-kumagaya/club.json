@@ -2,9 +2,11 @@
   "id": "jp-kumagaya",
   "name": "Kumagaya Golf Club",
   "address": "埼玉県熊谷市石原1431, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://14golf.com/course/kumagayagorufukurabu/"
+    "https://14golf.com/course/kumagayagorufukurabu/",
+    "https://reserve.golfdigest.co.jp/golf-course/341302/course-info/",
+    "https://golf-dna.com/courses/gc_db76c4f618df4d09a752b413aac78646"
   ],
   "code": "jp",
   "region": "11",
@@ -14,5 +16,10 @@
     "ja": "熊谷市"
   },
   "cityId": "kumagaya",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.143043,
+    "longitude": 139.3617761
+  },
+  "locationSource": "https://www.openstreetmap.org/way/697108854"
 }

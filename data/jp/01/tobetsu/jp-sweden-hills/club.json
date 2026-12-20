@@ -2,9 +2,12 @@
   "id": "jp-sweden-hills",
   "name": "Sweden Hills Golf Club",
   "address": "2788-28 Sweden Hills, Tobetsu, Hokkaido 061-3777, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "http://booking.gora.golf.rakuten.co.jp/guide/layout_disp/c_id/10043"
+    "http://booking.gora.golf.rakuten.co.jp/guide/layout_disp/c_id/10043",
+    "https://www.golfpass.com/travel-advisor/courses/42736-sweden-hills-golf-club-west-east-course/scorecard-and-layout",
+    "https://www.golfpass.com/travel-advisor/courses/42737-sweden-hills-golf-club-west-middle-course/scorecard-and-layout",
+    "https://golf-dna.com/courses/gc_aebf2c52e6c0b2998b7540c30f9c457a"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +17,10 @@
     "ja": "当別町"
   },
   "cityId": "tobetsu",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 43.2223855,
+    "longitude": 141.4546823
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1459417611"
 }

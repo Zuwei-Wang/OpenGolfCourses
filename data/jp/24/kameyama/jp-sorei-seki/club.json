@@ -2,9 +2,10 @@
   "id": "jp-sorei-seki",
   "name": "Sorei Golf Club Seki Course",
   "address": "2985-2 Kabuto-Kajigasaka, Kameyama, Mie 519-1121, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/japan/sorei-golf-club/sorei-golf-club"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/sorei-golf-club/sorei-golf-club",
+    "https://reserve.accordiagolf.com/golfCourse/mie/seki/layout"
   ],
   "code": "jp",
   "region": "24",
@@ -14,5 +15,10 @@
     "ja": "亀山市"
   },
   "cityId": "kameyama",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.8323265,
+    "longitude": 136.3277908
+  },
+  "locationSource": "https://www.openstreetmap.org/way/716018803"
 }

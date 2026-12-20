@@ -2,9 +2,10 @@
   "id": "jp-nasu-ogawa",
   "name": "Nasu Ogawa Golf Club",
   "address": "1283 Miwa, Nakagawa, Nasu District, Tochigi, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/japan/nasuogawa-golf-club/nasuogawa-golf-club"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/nasuogawa-golf-club/nasuogawa-golf-club",
+    "https://www.nasuogawagc.co.jp/_files/ugd/9d431d_16c5c63f8c3b40dba7923ad6f71d6bf6.pdf"
   ],
   "code": "jp",
   "region": "09",
@@ -14,5 +15,10 @@
     "ja": "那珂川町"
   },
   "cityId": "nakagawa",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.7503729,
+    "longitude": 140.0949719
+  },
+  "locationSource": "https://www.openstreetmap.org/way/424576236"
 }

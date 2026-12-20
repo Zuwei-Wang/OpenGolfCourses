@@ -4,7 +4,9 @@
   "address": "〒824-0801 福岡県京都郡みやこ町勝山大久保4108",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400009"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400009",
+    "https://www.golfpass.com/courses/41872-katsuyamagosho-country-club/scorecard-and-layout",
+    "https://golf-dna.com/courses/gc_4a0a7b537daaab6b9d1facb324157b6a"
   ],
   "code": "jp",
   "region": "40",
@@ -14,5 +16,10 @@
     "ja": "みやこ町"
   },
   "cityId": "miyako",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Back, Regular and Ladies yardages were checked hole by hole against GolfPass and GOLF DNA and agree throughout. GolfPass lists hole 15 as par 4 (par 71 total); the original listing and GOLF DNA both give par 5 (par 72), which is retained and the GolfPass par discarded. GOLF DNA rating yardage totals are composite for Regular (6,089 for the rated white tee vs 6,142 hole sum) and Ladies has no rated total; ratings were not changed. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.679412,
+    "longitude": 130.9247676
+  },
+  "locationSource": "https://www.openstreetmap.org/way/772359831"
 }

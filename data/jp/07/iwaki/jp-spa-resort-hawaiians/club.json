@@ -2,9 +2,11 @@
   "id": "jp-spa-resort-hawaiians",
   "name": "Spa Resort Hawaiians Golf Course",
   "address": "福島県いわき市渡辺町上釜戸字橋ノ上216, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/70020"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/70020",
+    "https://golf-dna.com/courses/gc_b31859f0fa824e803528d142817b33cc?date=2026-12-15&sort=rating&from=%2Flab%2Fcourse-db%3Fdate%3D2026-12-15%26sort%3Drating%26shown%3D24%26page%3D57%23course-gc_b31859f0fa824e803528d142817b33cc",
+    "https://mycaddie.jp/course/detail/4d54df36-6163-41f9-a2c7-45c05c0e213b"
   ],
   "code": "jp",
   "region": "07",
@@ -14,5 +16,10 @@
     "ja": "いわき市"
   },
   "cityId": "iwaki",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.9867454,
+    "longitude": 140.8050564
+  },
+  "locationSource": "https://www.openstreetmap.org/relation/15060837"
 }

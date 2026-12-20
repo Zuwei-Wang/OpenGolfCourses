@@ -2,9 +2,11 @@
   "id": "jp-sendai-classic",
   "name": "Sendai Classic Golf Club",
   "address": "宮城県富谷市今泉三ツ沢14-3, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/japan/sendai-classic-golf-club/sendai-classic-golf-club"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/sendai-classic-golf-club/sendai-classic-golf-club",
+    "https://reserve.golfdigest.co.jp/golf-course/238401/course-info/",
+    "https://booking.gora.golf.rakuten.co.jp/guide/layout_disp/c_id/40034"
   ],
   "code": "jp",
   "region": "04",
@@ -14,5 +16,10 @@
     "ja": "富谷市"
   },
   "cityId": "tomiya",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 38.3852759,
+    "longitude": 140.9182377
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1169246351"
 }

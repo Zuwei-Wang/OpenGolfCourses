@@ -2,9 +2,11 @@
   "id": "jp-shioyazaki-cc",
   "name": "Shioyazaki Country Club",
   "address": "福島県いわき市平沼之内町田279-1, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/70028"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/70028",
+    "https://reserve.golfdigest.co.jp/golf-course/course-layout/262201",
+    "https://mycaddie.jp/course/detail/4d9aac08-fb08-4926-a6d5-118d6b1a7aaa"
   ],
   "code": "jp",
   "region": "07",
@@ -14,5 +16,10 @@
     "ja": "いわき市"
   },
   "cityId": "iwaki",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. The Ladies yardages published for Tsubaki hole 8 (37 yards) and Fuji hole 7 (53 yards) are implausible for par-3 holes whose Back yardages are 189 and 196 and appear to have lost a leading digit; no source publishing a corrected value was found, so those cells are left blank rather than guessed. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 37.0035235,
+    "longitude": 140.9575589
+  },
+  "locationSource": "https://www.openstreetmap.org/way/110035072"
 }

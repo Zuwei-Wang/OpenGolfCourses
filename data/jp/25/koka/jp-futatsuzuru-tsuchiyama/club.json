@@ -2,9 +2,11 @@
   "id": "jp-futatsuzuru-tsuchiyama",
   "name": "Futatsuzuru Golf Club Tsuchiyama Course",
   "address": "滋賀県甲賀市土山町南土山1118-7",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/250025"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/250025",
+    "https://reserve.golfdigest.co.jp/golf-course/612501/course-info/",
+    "https://golf-dna.com/courses/gc_4d564d803b9e1d97371d608e475ad810"
   ],
   "code": "jp",
   "region": "25",
@@ -14,5 +16,10 @@
     "ja": "甲賀市"
   },
   "cityId": "koka",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.918342,
+    "longitude": 136.2966935
+  },
+  "locationSource": "https://www.openstreetmap.org/node/3823725257"
 }

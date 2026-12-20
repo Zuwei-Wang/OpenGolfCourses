@@ -2,9 +2,11 @@
   "id": "jp-ikuno-kogen",
   "name": "Ikuno Kogen Country Club",
   "address": "1784-29 Tochihara, Ikuno-cho, Asago, Hyogo, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280022"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280022",
+    "https://reserve.golfdigest.co.jp/golf-course/640201/course-info/",
+    "https://golf-dna.com/courses/gc_ceddb5162a2894fa9e07e1deb155afbb"
   ],
   "code": "jp",
   "region": "28",
@@ -14,5 +16,10 @@
     "ja": "朝来市"
   },
   "cityId": "asago",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. The Back tee 12th-hole yardage was corrected from 352 to 353, the value given by both independent listings and matching the rated Back total of 6,561 yards. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.1702842,
+    "longitude": 134.7592474
+  },
+  "locationSource": "https://www.openstreetmap.org/way/713243164"
 }

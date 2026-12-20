@@ -2,9 +2,10 @@
   "id": "jp-kintetsu-hamajima",
   "name": "Kintetsu Hamajima Country Club",
   "address": "1614-1 Hamajima-cho Hazako, Shima, Mie 517-0403, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://www.hole19golf.com/courses/kintetsu-hamajima-cc"
+    "https://www.hole19golf.com/courses/kintetsu-hamajima-cc",
+    "https://reserve.golfdigest.co.jp/golf-course/535102/course-info/"
   ],
   "code": "jp",
   "region": "24",
@@ -14,5 +15,10 @@
     "ja": "志摩市"
   },
   "cityId": "shima",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19). The database listing's yardages were the metre equivalents of the B.T tee, truncated to whole metres on every hole; the B.T yardages from the second listing are used instead. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.3101771,
+    "longitude": 136.7828602
+  },
+  "locationSource": "https://www.openstreetmap.org/way/292990169"
 }

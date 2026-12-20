@@ -2,9 +2,10 @@
   "id": "jp-sun-park-sapporo",
   "name": "Sun Park Sapporo Golf Course",
   "address": "456 Tomigaoka, Kitahiroshima, Hokkaido, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10070?rafcid=wsc_g_cd_419d193d8bc40d692a1dcc059b5b37f1"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10070?rafcid=wsc_g_cd_419d193d8bc40d692a1dcc059b5b37f1",
+    "https://reserve.golfdigest.co.jp/golf-course/112121/course-info/"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +15,10 @@
     "ja": "北広島市"
   },
   "cityId": "kitahiroshima",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 42.9504617,
+    "longitude": 141.547594
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1458095846"
 }

@@ -2,9 +2,10 @@
   "id": "jp-uguisu-no-mori-bato",
   "name": "Uguisu no Mori Golf Club & Hotel Bato",
   "address": "1500 Moriizumi, Nakagawa, Nasu District, Tochigi 324-0604, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://golfscale.jp/course/uguisunomori-gc-ando-hotel-batou"
+    "https://golfscale.jp/course/uguisunomori-gc-ando-hotel-batou",
+    "https://reserve.golfdigest.co.jp/golf-course/323401/course-info/"
   ],
   "code": "jp",
   "region": "09",
@@ -14,5 +15,10 @@
     "ja": "那珂川町"
   },
   "cityId": "nakagawa",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.781959,
+    "longitude": 140.2503255
+  },
+  "locationSource": "https://www.openstreetmap.org/way/424724350"
 }

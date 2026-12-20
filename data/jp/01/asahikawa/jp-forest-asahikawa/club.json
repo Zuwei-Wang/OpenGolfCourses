@@ -2,9 +2,10 @@
   "id": "jp-forest-asahikawa",
   "name": "Forest Asahikawa Country Club",
   "address": "430 Kamui-cho Kamiubun, Asahikawa, Hokkaido, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/layout_disp/c_id/10071?rafcid=wsc_g_cd_5eb6102ae844173d71848e92a9fd8837"
+    "https://booking.gora.golf.rakuten.co.jp/guide/layout_disp/c_id/10071?rafcid=wsc_g_cd_5eb6102ae844173d71848e92a9fd8837",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/forest-asahikawa-country-club/forest-asahikawa-country-club"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +15,10 @@
     "ja": "旭川市"
   },
   "cityId": "asahikawa",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 43.7050521,
+    "longitude": 142.3635274
+  },
+  "locationSource": "https://www.openstreetmap.org/way/637457276"
 }

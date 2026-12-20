@@ -2,9 +2,10 @@
   "id": "jp-grace-ridge",
   "name": "Grace Ridge Country Club",
   "address": "宮城県仙台市太白区坪沼字赤石山1-1, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/520031"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/520031",
+    "https://booking.pacificgolf.co.jp/?p=guide.course_layout&cc_id=24"
   ],
   "code": "jp",
   "region": "04",
@@ -14,5 +15,10 @@
     "ja": "仙台市"
   },
   "cityId": "sendai",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published information and cross-checked against public golf databases (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 38.2050923,
+    "longitude": 140.7494949
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1015195222"
 }

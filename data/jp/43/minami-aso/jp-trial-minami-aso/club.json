@@ -4,7 +4,9 @@
   "address": "〒869-1411 熊本県阿蘇郡南阿蘇村河陰5254",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430039"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430039",
+    "https://reserve.golfdigest.co.jp/golf-course/946203/course-info/",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/minami-aso-country-club/minami-aso-country-club"
   ],
   "code": "jp",
   "region": "43",
@@ -14,5 +16,10 @@
     "ja": "南阿蘇村"
   },
   "cityId": "minami-aso",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Two single-hole conflicts were resolved by agreement of two of the three listings: Back hole 4 is 182 yards (GORA and GDO; TheGrint's 187 was not used) and Regular hole 2 is 368 yards (GORA and TheGrint; GDO's 388 was not used); all other par and tee yardages agree across the listings. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 32.8228148,
+    "longitude": 131.0095982
+  },
+  "locationSource": "https://www.openstreetmap.org/way/410983395"
 }

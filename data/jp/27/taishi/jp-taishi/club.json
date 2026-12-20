@@ -2,9 +2,10 @@
   "id": "jp-taishi",
   "name": "Taishi Country Club",
   "address": "大阪府南河内郡太子町葉室800",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270026"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270026",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/taishi-country-club/taishi-country-club"
   ],
   "code": "jp",
   "region": "27",
@@ -14,5 +15,10 @@
     "ja": "太子町"
   },
   "cityId": "taishi",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.5031326,
+    "longitude": 135.6498711
+  },
+  "locationSource": "https://www.openstreetmap.org/way/1133488302"
 }

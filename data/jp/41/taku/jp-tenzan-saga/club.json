@@ -4,7 +4,9 @@
   "address": "〒846-0002 佐賀県多久市北多久町小侍2318-1",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/410009"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/410009",
+    "https://reserve.golfdigest.co.jp/golf-course/923401/course-info/",
+    "https://golf-dna.com/courses/gc_c3e87d3a5dd6c2e1431bd7f7e4b004c1"
   ],
   "code": "jp",
   "region": "41",
@@ -14,5 +16,10 @@
     "ja": "多久市"
   },
   "cityId": "taku",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.2977135,
+    "longitude": 130.0925485
+  },
+  "locationSource": "https://www.openstreetmap.org/way/345552752"
 }

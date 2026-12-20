@@ -2,9 +2,10 @@
   "id": "jp-lakewood-sunpark-akeno",
   "name": "Lakewood Golf Club Sun Park Akeno",
   "address": "3394-1 Ogasahara, Akeno-cho, Hokuto, Yamanashi 408-0202, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "http://booking.gora.golf.rakuten.co.jp/guide/layout_disp/c_id/190038"
+    "http://booking.gora.golf.rakuten.co.jp/guide/layout_disp/c_id/190038",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/lakewood-golf-club/sunpark-akeno"
   ],
   "code": "jp",
   "region": "19",
@@ -14,5 +15,10 @@
     "ja": "北杜市"
   },
   "cityId": "hokuto",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.7717687,
+    "longitude": 138.4853316
+  },
+  "locationSource": "https://www.openstreetmap.org/way/421952470"
 }

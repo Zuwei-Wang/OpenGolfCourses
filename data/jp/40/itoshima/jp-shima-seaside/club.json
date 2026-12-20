@@ -4,7 +4,8 @@
   "address": "〒819-1303 福岡県糸島市志摩野北575",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400024"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400024",
+    "https://www.golfpass.com/travel-advisor/courses/42615-shima-seaside-country-club/scorecard-and-layout"
   ],
   "code": "jp",
   "region": "40",
@@ -14,5 +15,10 @@
     "ja": "糸島市"
   },
   "cityId": "itoshima",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.62802,
+    "longitude": 130.1742445
+  },
+  "locationSource": "https://www.openstreetmap.org/way/289024785"
 }

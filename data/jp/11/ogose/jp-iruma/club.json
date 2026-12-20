@@ -2,9 +2,10 @@
   "id": "jp-iruma",
   "name": "Iruma Country Club",
   "address": "埼玉県入間郡越生町大字如意1159-1, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://14golf.com/course/irumakantorikurabu/"
+    "https://14golf.com/course/irumakantorikurabu/",
+    "https://www.resol-golf.jp/en/iruma/course/"
   ],
   "code": "jp",
   "region": "11",
@@ -14,5 +15,10 @@
     "ja": "越生町"
   },
   "cityId": "ogose",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's or operator's own published course layout (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.9696113,
+    "longitude": 139.3119362
+  },
+  "locationSource": "https://www.openstreetmap.org/way/188607346"
 }

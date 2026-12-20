@@ -4,7 +4,10 @@
   "address": "〒431-0451 静岡県湖西市白須賀5739",
   "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/220057"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/220057",
+    "https://reserve.golfdigest.co.jp/golf-course/445105/course-info/",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/hamanako-country-club/shiomi-lake-hamana",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/hamanako-country-club/middle-shiomi"
   ],
   "code": "jp",
   "region": "22",
@@ -14,5 +17,10 @@
     "ja": "湖西市"
   },
   "cityId": "kosai",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.690633,
+    "longitude": 137.5228353
+  },
+  "locationSource": "https://www.openstreetmap.org/way/644949211"
 }

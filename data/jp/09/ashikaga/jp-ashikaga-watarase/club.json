@@ -2,9 +2,10 @@
   "id": "jp-ashikaga-watarase",
   "name": "Ashikaga Watarase Golf Course",
   "address": "2226-1 Noda-cho, Ashikaga, Tochigi 326-0322, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://golfscale.jp/course/ashikagawatarase-golf"
+    "https://golfscale.jp/course/ashikagawatarase-golf",
+    "https://reserve.golfdigest.co.jp/golf-course/320105/course-info/"
   ],
   "code": "jp",
   "region": "09",
@@ -14,5 +15,10 @@
     "ja": "足利市"
   },
   "cityId": "ashikaga",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.3073235,
+    "longitude": 139.4869021
+  },
+  "locationSource": "https://www.openstreetmap.org/way/146329220"
 }

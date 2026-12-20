@@ -1,0 +1,147 @@
+{
+  "id": "jp-kakogawa-out-in",
+  "name": "Out / In",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    5,
+    13,
+    7,
+    1,
+    11,
+    15,
+    17,
+    10,
+    6,
+    14,
+    16,
+    2,
+    18,
+    4,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        357,
+        402,
+        544,
+        162,
+        434,
+        500,
+        372,
+        393,
+        164,
+        366,
+        412,
+        350,
+        191,
+        382,
+        156,
+        501,
+        390,
+        500
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 135,
+          "source": "https://golf-dna.com/courses/gc_047b2d40695644f085e5d9ba8503fa77"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.9,
+          "slopeRating": 144,
+          "source": "https://golf-dna.com/courses/gc_047b2d40695644f085e5d9ba8503fa77"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        336,
+        392,
+        509,
+        143,
+        408,
+        478,
+        343,
+        381,
+        147,
+        339,
+        383,
+        333,
+        166,
+        372,
+        137,
+        489,
+        372,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 132,
+          "source": "https://golf-dna.com/courses/gc_047b2d40695644f085e5d9ba8503fa77"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 141,
+          "source": "https://golf-dna.com/courses/gc_047b2d40695644f085e5d9ba8503fa77"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        269,
+        366,
+        463,
+        129,
+        390,
+        420,
+        329,
+        334,
+        116,
+        296,
+        313,
+        291,
+        131,
+        272,
+        101,
+        442,
+        319,
+        472
+      ],
+      "ratings": []
+    }
+  ]
+}

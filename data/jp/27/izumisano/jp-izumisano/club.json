@@ -2,9 +2,10 @@
   "id": "jp-izumisano",
   "name": "Izumisano Country Club",
   "address": "大阪府泉佐野市日根野5320",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270006"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270006",
+    "https://reserve.accordiagolf.com/golfCourse/osaka/izumisano/layout"
   ],
   "code": "jp",
   "region": "27",
@@ -14,5 +15,10 @@
     "ja": "泉佐野市"
   },
   "cityId": "izumisano",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.3568989,
+    "longitude": 135.3423097
+  },
+  "locationSource": "https://www.openstreetmap.org/way/663086555"
 }

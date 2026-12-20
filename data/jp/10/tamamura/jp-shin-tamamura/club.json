@@ -2,9 +2,10 @@
   "id": "jp-shin-tamamura",
   "name": "Shin Tamamura Golf Course",
   "address": "群馬県佐波郡玉村町大字川井1065-1, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://14golf.com/course/shintamamuragorufujou/"
+    "https://14golf.com/course/shintamamuragorufujou/",
+    "https://www.shintamagolf.jp/layout.htm"
   ],
   "code": "jp",
   "region": "10",
@@ -14,5 +15,10 @@
     "ja": "玉村町"
   },
   "cityId": "tamamura",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's or operator's own published course layout (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.2815959,
+    "longitude": 139.1462454
+  },
+  "locationSource": "https://www.openstreetmap.org/relation/10299048"
 }

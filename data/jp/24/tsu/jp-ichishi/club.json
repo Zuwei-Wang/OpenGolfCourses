@@ -2,9 +2,10 @@
   "id": "jp-ichishi",
   "name": "Ichishi Golf Club",
   "address": "2961 Ogoshi, Ichishi-cho, Tsu, Mie 515-2524, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/240010"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/240010",
+    "https://booking.pacificgolf.co.jp/?p=guide.course_layout&cc_id=175"
   ],
   "code": "jp",
   "region": "24",
@@ -14,5 +15,10 @@
     "ja": "津市"
   },
   "cityId": "tsu",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19), including the club's own published course guide. The operator's (PGM) course guide confirms all five tees; its Red tee 12th hole is 412 yards, correcting the 427 in the earlier listing. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.6548425,
+    "longitude": 136.3989919
+  },
+  "locationSource": "https://www.openstreetmap.org/way/876538551"
 }

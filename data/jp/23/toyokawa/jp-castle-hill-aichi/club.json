@@ -2,9 +2,10 @@
   "id": "jp-castle-hill-aichi",
   "name": "Castle Hill Country Club",
   "address": "20-2 Okutakiba, Ashiyamada-cho, Toyokawa, Aichi 441-1203, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/230012"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/230012",
+    "https://reserve.golfdigest.co.jp/golf-course/511203/course-info/"
   ],
   "code": "jp",
   "region": "23",
@@ -14,5 +15,10 @@
     "ja": "豊川市"
   },
   "cityId": "toyokawa",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.873716,
+    "longitude": 137.4041352
+  },
+  "locationSource": "https://www.openstreetmap.org/way/389039704"
 }

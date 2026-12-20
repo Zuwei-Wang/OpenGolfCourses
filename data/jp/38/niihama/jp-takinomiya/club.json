@@ -2,9 +2,11 @@
   "id": "jp-takinomiya",
   "name": "Takinomiya Country Club",
   "address": "愛媛県新居浜市萩生字河之北129-1",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/380011"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/380011",
+    "https://reserve.golfdigest.co.jp/golf-course/833101/course-info/",
+    "https://golf-dna.com/courses/gc_d994dac6559954eea59b9905a04984d9"
   ],
   "code": "jp",
   "region": "38",
@@ -14,5 +16,10 @@
     "ja": "新居浜市"
   },
   "cityId": "niihama",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Par and every tee (Back/Regular/Front/Ladies/Ladies Senior) were checked hole by hole across all three nine-hole combinations against Golf Digest Online and GOLF DNA. Three copied values in the original single-source record were corrected where both other sources and the rating yardage totals agreed: Regular Ishizuchi hole 7, 530 to 518; Front Besshi hole 7, 267 to 288; Ladies Senior Akashi hole 2, 120 to 104 (discarded values 530/267/120). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 33.9380893,
+    "longitude": 133.2634248
+  },
+  "locationSource": "https://www.openstreetmap.org/relation/19858331"
 }

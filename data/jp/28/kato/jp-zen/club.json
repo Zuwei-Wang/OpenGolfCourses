@@ -2,9 +2,10 @@
   "id": "jp-zen",
   "name": "Zen Country Club",
   "address": "兵庫県加東市平木1310",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280082"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/280082",
+    "https://banryugolf.com/zencc/course/index.html"
   ],
   "code": "jp",
   "region": "28",
@@ -14,5 +15,10 @@
     "ja": "加東市"
   },
   "cityId": "kato",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them, including the club's own published course guide (see sources; reviewed 2026-12-19). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.9571388,
+    "longitude": 135.073179
+  },
+  "locationSource": "https://www.openstreetmap.org/way/708770713"
 }

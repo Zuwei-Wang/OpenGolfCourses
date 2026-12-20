@@ -2,9 +2,11 @@
   "id": "jp-okhotsk",
   "name": "Okhotsk Country Club",
   "address": "269 Kitahama, Abashiri, Hokkaido, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10026?rafcid=wsc_g_cd_419d193d8bc40d692a1dcc059b5b37f1"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/10026?rafcid=wsc_g_cd_419d193d8bc40d692a1dcc059b5b37f1",
+    "https://14golf.com/course/ohotsukukantorikurabu/",
+    "https://golf-dna.com/courses/gc_1b975c8f05877a503dc55d82950be689"
   ],
   "code": "jp",
   "region": "01",
@@ -14,5 +16,10 @@
     "ja": "網走市"
   },
   "cityId": "abashiri",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 43.9462525,
+    "longitude": 144.3459709
+  },
+  "locationSource": "https://www.openstreetmap.org/way/720458808"
 }

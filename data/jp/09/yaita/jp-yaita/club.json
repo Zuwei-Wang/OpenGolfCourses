@@ -2,9 +2,11 @@
   "id": "jp-yaita",
   "name": "Yaita Country Club",
   "address": "1364 Hirano, Yaita, Tochigi, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/japan/yaita-country-club/rindo-azami-green-a"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/yaita-country-club/rindo-azami-green-a",
+    "https://www.golfpass.com/travel-advisor/courses/40531-yaita-country-club-kikyo-rindo-course/scorecard-and-layout",
+    "https://golf-dna.com/courses/gc_d1f4df6070bad750f3d32e3abee9c809"
   ],
   "code": "jp",
   "region": "09",
@@ -14,5 +16,10 @@
     "ja": "矢板市"
   },
   "cityId": "yaita",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.8666818,
+    "longitude": 139.8929822
+  },
+  "locationSource": "https://www.openstreetmap.org/way/424732205"
 }

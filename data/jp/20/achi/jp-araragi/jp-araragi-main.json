@@ -46,26 +46,39 @@
       "id": "regular",
       "name": "Regular",
       "yards": [
-        342,
-        387,
+        343,
+        388,
         466,
-        157,
-        527,
+        158,
+        528,
         334,
-        166,
+        167,
         347,
-        365,
+        366,
         325,
         442,
-        318,
+        319,
         159,
-        437,
-        494,
-        375,
+        438,
+        495,
+        376,
         137,
-        399
+        400
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 140,
+          "source": "https://golf-dna.com/courses/gc_2aeaf8caadee4365382f58ea17336efd"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 149,
+          "source": "https://golf-dna.com/courses/gc_2aeaf8caadee4365382f58ea17336efd"
+        }
+      ]
     }
   ]
 }

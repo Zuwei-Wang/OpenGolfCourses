@@ -80,7 +80,7 @@
         399,
         579,
         341,
-        149,
+        165,
         391,
         401,
         155,
@@ -92,7 +92,20 @@
         346,
         518
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 122,
+          "source": "https://golf-dna.com/courses/gc_3fdae05d35c8914cdc0cad7e959778e9"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 131,
+          "source": "https://golf-dna.com/courses/gc_3fdae05d35c8914cdc0cad7e959778e9"
+        }
+      ]
     },
     {
       "id": "white",
@@ -106,7 +119,7 @@
         384,
         566,
         326,
-        129,
+        149,
         368,
         373,
         130,
@@ -118,14 +131,27 @@
         330,
         500
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 120,
+          "source": "https://golf-dna.com/courses/gc_3fdae05d35c8914cdc0cad7e959778e9"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 127,
+          "source": "https://golf-dna.com/courses/gc_3fdae05d35c8914cdc0cad7e959778e9"
+        }
+      ]
     },
     {
       "id": "red",
       "name": "Red",
       "color": "red",
       "yards": [
-        360,
+        383,
         102,
         285,
         302,
@@ -135,16 +161,29 @@
         109,
         339,
         306,
-        100,
+        130,
         258,
         386,
-        118,
-        267,
+        162,
+        332,
         340,
         308,
         418
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.8,
+          "slopeRating": 113,
+          "source": "https://golf-dna.com/courses/gc_3fdae05d35c8914cdc0cad7e959778e9"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 119,
+          "source": "https://golf-dna.com/courses/gc_3fdae05d35c8914cdc0cad7e959778e9"
+        }
+      ]
     }
   ]
 }

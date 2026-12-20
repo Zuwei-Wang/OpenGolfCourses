@@ -2,9 +2,10 @@
   "id": "jp-kishiwada",
   "name": "Kishiwada Country Club",
   "address": "大阪府岸和田市大沢町2489-5",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270015"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/270015",
+    "https://booking.pacificgolf.co.jp/?p=guide.course_layout&cc_id=91"
   ],
   "code": "jp",
   "region": "27",
@@ -14,5 +15,10 @@
     "ja": "岸和田市"
   },
   "cityId": "kishiwada",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19), including the club's own published course guide. The operator's (PGM) course guide confirms par and all four tees on the Matsu, Take and Ume nines; where the earlier listing differed (Matsu Blue 8th and Red 3rd/5th/7th/8th, Take Red 5th-9th, and Ume 1st/9th on Black/Blue/White plus Red 1st/2nd/4th-9th), the guide's values are recorded. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.3981072,
+    "longitude": 135.4448688
+  },
+  "locationSource": "https://www.openstreetmap.org/way/701037056"
 }

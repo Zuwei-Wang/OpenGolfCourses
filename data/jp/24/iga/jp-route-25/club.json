@@ -2,9 +2,11 @@
   "id": "jp-route-25",
   "name": "Route 25 Golf Club",
   "address": "2280 Aida, Iga, Mie 519-1413, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/240001"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/240001",
+    "https://reserve.golfdigest.co.jp/golf-course/530102/course-info/",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/route-25-golf-club/route-25-golf-club"
   ],
   "code": "jp",
   "region": "24",
@@ -14,5 +16,10 @@
     "ja": "伊賀市"
   },
   "cityId": "iga",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Coverage is split between the two independent listings: TheGrint confirms the Black, Blue and White tees hole by hole, and the GDO table confirms the Blue, White, Green and Red tees hole by hole; TheGrint's Green 5th/9th and its Red/Pink rows differ and were not relied on. Both listings give White 17th 139 and 18th 394 (corrected from 152/363; the corrected White total 5,976 matches the published rating yardage) and Red 17th 123 (corrected from 113). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 34.8127711,
+    "longitude": 136.2378785
+  },
+  "locationSource": "https://www.openstreetmap.org/way/717000559"
 }

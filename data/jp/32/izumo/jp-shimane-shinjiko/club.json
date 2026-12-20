@@ -2,9 +2,11 @@
   "id": "jp-shimane-shinjiko",
   "name": "Shimane Golf Club Shinjiko Course",
   "address": "島根県出雲市美野町1652",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/320005"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/320005",
+    "https://shimane-golf.jp/course/",
+    "https://golf-dna.com/courses/gc_cb932aeeb382748f74b6e811fafbafab"
   ],
   "code": "jp",
   "region": "32",
@@ -14,5 +16,10 @@
     "ja": "出雲市"
   },
   "cityId": "izumo",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's published course guide and cross-checked against public golf databases (see sources; reviewed 2026-12-19): the club guide's A-green table covers par and the Champion, Regular, Front and Ladies tees hole by hole, agreeing with the database listing except on hole 15, where the guide prints 401/391/361/341; those are the sub-green values for that hole, while the listing and GOLF DNA's main-green table both give 410/400/370/350 and the main-green rating yardages (6786/6424/6081/5482) match the hole sums with the longer values, so the longer hole-15 values are kept and the guide's hole-15 figures set aside. GOLF DNA is cited for that main/sub-green distinction and the rating anchor; ratings were not changed. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 35.4683822,
+    "longitude": 132.8928624
+  },
+  "locationSource": "https://www.openstreetmap.org/way/676142872"
 }
