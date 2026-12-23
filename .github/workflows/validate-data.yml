@@ -48,6 +48,13 @@ jobs:
         if: steps.scope.outputs.mode != 'docs'
         shell: bash
         run: python catalog.py --coverage | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Check changed clubs for copied cards, duplicates and unit errors
+        if: github.event_name == 'pull_request' && steps.scope.outputs.mode != 'docs'
+        shell: bash
+        run: |
+          set -o pipefail
+          python scripts/check_contribution.py --base "origin/${{ github.base_ref }}" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
       - if: steps.scope.outputs.mode != 'docs'
         run: python -m unittest test_catalog
 
