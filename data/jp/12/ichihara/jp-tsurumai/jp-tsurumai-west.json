@@ -21,11 +21,30 @@
     4,
     5
   ],
-  "strokeIndex": [],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    1,
+    7,
+    13,
+    11,
+    17,
+    5,
+    10,
+    4,
+    16,
+    14,
+    2,
+    8,
+    18,
+    12,
+    6
+  ],
   "tees": [
     {
-      "id": "back",
-      "name": "Back",
+      "id": "back-new",
+      "name": "Back New",
       "yards": [
         395,
         390,
@@ -46,7 +65,210 @@
         465,
         520
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 134,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.5,
+          "slopeRating": 141,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        }
+      ]
+    },
+    {
+      "id": "regular-new",
+      "name": "Regular New",
+      "yards": [
+        370,
+        355,
+        175,
+        505,
+        365,
+        170,
+        415,
+        355,
+        475,
+        365,
+        380,
+        340,
+        140,
+        505,
+        370,
+        140,
+        415,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 134,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        }
+      ]
+    },
+    {
+      "id": "front-new",
+      "name": "Front New",
+      "yards": [
+        325,
+        310,
+        155,
+        435,
+        300,
+        170,
+        305,
+        315,
+        425,
+        310,
+        320,
+        315,
+        140,
+        445,
+        340,
+        140,
+        335,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 121,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 124,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        }
+      ]
+    },
+    {
+      "id": "back-old",
+      "name": "Back Old",
+      "yards": [
+        385,
+        385,
+        175,
+        545,
+        425,
+        210,
+        435,
+        360,
+        515,
+        400,
+        410,
+        365,
+        190,
+        545,
+        420,
+        160,
+        445,
+        520
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 131,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.2,
+          "slopeRating": 140,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        }
+      ]
+    },
+    {
+      "id": "regular-old",
+      "name": "Regular Old",
+      "yards": [
+        360,
+        350,
+        150,
+        490,
+        390,
+        185,
+        410,
+        330,
+        485,
+        375,
+        375,
+        335,
+        170,
+        510,
+        375,
+        125,
+        400,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 126,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 133,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        }
+      ]
+    },
+    {
+      "id": "front-old",
+      "name": "Front Old",
+      "yards": [
+        315,
+        305,
+        130,
+        420,
+        320,
+        185,
+        300,
+        290,
+        435,
+        320,
+        320,
+        310,
+        170,
+        450,
+        340,
+        125,
+        320,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 118,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 123,
+          "source": "https://golf-dna.com/courses/gc_9ef5d9f13149d188b38b0fb4043349e5"
+        }
+      ]
     }
   ]
 }

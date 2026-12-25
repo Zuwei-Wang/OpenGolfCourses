@@ -2,9 +2,11 @@
   "id": "jp-mission-valley",
   "name": "Mission Valley Golf Club",
   "address": "〒820-1103 福岡県鞍手郡小竹町大字勝野1870-1",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400045"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400045",
+    "https://reserve.golfdigest.co.jp/golf-course/916202/course-info/",
+    "https://golf-dna.com/courses/gc_3e606b57e7afa84f11d973db704291af"
   ],
   "code": "jp",
   "region": "40",
@@ -14,5 +16,5 @@
     "ja": "小竹町"
   },
   "cityId": "kotake",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data cross-checked between the Rakuten GORA listing and the GDO course layout page (see sources; reviewed 2026-12-25): address, pars and stroke indexes agree. Where the Rakuten yardage table differed (Back hole 14, Regular hole 15, Front hole 10 and the Ladies tee), the GDO yardages are retained because their totals (6,886/6,491/6,110/5,182) match the published rating lengths, while the Rakuten table summed to different totals. Course/slope ratings are from the golf-dna listing in sources. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
 }

@@ -2,10 +2,11 @@
   "id": "jp-nagaoka",
   "name": "Nagaoka Country Club",
   "address": "〒940-2135 新潟県長岡市深沢町2564, Japan",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
     "https://thegrint.com/golf-courses/rest-of-world/japan/nagaoka-country-club/east-south",
-    "https://reserve.golfdigest.co.jp/golf-course/414102/course-info/"
+    "https://reserve.golfdigest.co.jp/golf-course/414102/course-info/",
+    "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E5%80%B6%E6%A5%BD%E9%83%A8"
   ],
   "code": "jp",
   "region": "15",
@@ -15,5 +16,10 @@
     "ja": "長岡市"
   },
   "cityId": "nagaoka",
-  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-25); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from the Wikipedia/Wikidata record cited in locationSource, available under CC BY-SA / CC0 respectively, separate from the CC BY 4.0 grant above.",
+  "location": {
+    "latitude": 37.4196722,
+    "longitude": 138.7616861
+  },
+  "locationSource": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E5%80%B6%E6%A5%BD%E9%83%A8"
 }

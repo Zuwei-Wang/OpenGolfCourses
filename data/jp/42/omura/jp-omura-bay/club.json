@@ -2,10 +2,14 @@
   "id": "jp-omura-bay",
   "name": "Omura Bay Country Club",
   "address": "長崎県大村市東野岳町1334",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-25",
   "sources": [
     "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/420002",
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/420003"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/420003",
+    "https://reserve.golfdigest.co.jp/golf-course/930501/course-info/",
+    "https://reserve.golfdigest.co.jp/golf-course/930502/course-info/",
+    "https://golf-dna.com/courses/gc_2fb7de1589a1d50df86a768418016003",
+    "https://golf-dna.com/courses/gc_0ca2705878c78d3b4d69ebb352b22287"
   ],
   "code": "jp",
   "region": "42",
@@ -15,7 +19,7 @@
     "ja": "大村市"
   },
   "cityId": "omura",
-  "permission": "Factual data compiled from listings in a single public golf database (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication or an independent listing. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data cross-checked between the Rakuten GORA listings and the GDO course layout pages for the Old and New courses (see sources; reviewed 2026-12-25): pars and stroke indexes of both courses agree, and the Old course yardages match GDO's Back/Front/Ladies rows hole by hole. The retained New course yardages differ from GDO's current Back/Reg/Front table on most holes and are kept as published by the booking listing. Course/slope ratings are from the golf-dna listings in sources. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
   "location": {
     "latitude": 32.9827038,
     "longitude": 129.9909184

@@ -2,9 +2,11 @@
   "id": "jp-usuki",
   "name": "Usuki Country Club",
   "address": "〒875-0071 大分県臼杵市吉小野2950-1",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440002"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440002",
+    "https://reserve.golfdigest.co.jp/golf-course/course-layout/950301/",
+    "https://golf-dna.com/courses/gc_28f4be16c37f80a98f8c2f7c54ca4590"
   ],
   "code": "jp",
   "region": "44",
@@ -14,7 +16,7 @@
     "ja": "臼杵市"
   },
   "cityId": "usuki",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data compiled from public golf database listings (see sources; reviewed 2026-12-25) and cross-checked as described below; values were not verified against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource). Cross-check added 2026-12-25: GDO course layout page agrees on address, pars and the full HDCP allocation; GDO yardages are the longer Bent-green generation (Back 6,748y) while the retained Rakuten GORA set is the Bermuda-green generation (Back 6,515y) that the recorded ratings anchor to. Ratings remain the golf-dna values.",
   "location": {
     "latitude": 33.1070041,
     "longitude": 131.7228445

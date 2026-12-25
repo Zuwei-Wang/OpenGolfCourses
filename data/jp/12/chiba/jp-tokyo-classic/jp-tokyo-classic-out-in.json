@@ -65,7 +65,20 @@
         446,
         578
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.7,
+          "slopeRating": 148,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        }
+      ]
     },
     {
       "id": "blue",
@@ -90,7 +103,96 @@
         411,
         545
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        372,
+        290,
+        501,
+        362,
+        193,
+        351,
+        169,
+        493,
+        324,
+        314,
+        386,
+        175,
+        311,
+        133,
+        490,
+        358,
+        363,
+        530
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "yards": [
+        307,
+        238,
+        442,
+        320,
+        160,
+        334,
+        124,
+        394,
+        271,
+        260,
+        311,
+        145,
+        266,
+        108,
+        395,
+        318,
+        315,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 114,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/tokyo-classic-club/tokyo-classic-club"
+        }
+      ]
     }
   ]
 }

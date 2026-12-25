@@ -2,10 +2,11 @@
   "id": "jp-nihonkai",
   "name": "Nihonkai Country Club",
   "address": "新潟県胎内市荒井浜528-3, Japan",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
     "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/150030",
-    "https://reserve.golfdigest.co.jp/golf-course/414204/course-info/"
+    "https://reserve.golfdigest.co.jp/golf-course/414204/course-info/",
+    "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96"
   ],
   "code": "jp",
   "region": "15",
@@ -15,5 +16,10 @@
     "ja": "胎内市"
   },
   "cityId": "tainai",
-  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-25); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from the Wikipedia/Wikidata record cited in locationSource, available under CC BY-SA / CC0 respectively, separate from the CC BY 4.0 grant above.",
+  "location": {
+    "latitude": 38.1125,
+    "longitude": 139.387222
+  },
+  "locationSource": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96"
 }

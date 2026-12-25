@@ -2,9 +2,10 @@
   "id": "jp-oita-fujimi",
   "name": "Oita Fujimi Country Club",
   "address": "〒870-1173 大分県大分市大字横瀬1473",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440009"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440009",
+    "https://reserve.golfdigest.co.jp/golf-course/950507/course-info/"
   ],
   "code": "jp",
   "region": "44",
@@ -14,7 +15,7 @@
     "ja": "大分市"
   },
   "cityId": "oita",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data compiled from public golf database listings (see sources; reviewed 2026-12-25) and cross-checked as described below; values were not verified against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource). Cross-check added 2026-12-25: GDO course layout page agrees on address, pars and the full HDCP allocation; GDO yardages are a different, longer generation (Blue 6,755y) than the retained Rakuten GORA set (Blue 6,417y), which is kept. No slope rating is published by either source (GDO lists course rates only), so ratings remain empty. This is a distinct club from nearby Oita Chuo Golf Club (different address and scorecard).",
   "location": {
     "latitude": 33.1787108,
     "longitude": 131.5323624

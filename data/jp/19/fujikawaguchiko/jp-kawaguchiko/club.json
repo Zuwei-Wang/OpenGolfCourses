@@ -2,9 +2,10 @@
   "id": "jp-kawaguchiko",
   "name": "Kawaguchiko Country Club",
   "address": "6236 Funatsu, Fujikawaguchiko, Yamanashi 401-0301, Japan",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/japan/kawaguchiko-country-club/green-a-west-east"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/kawaguchiko-country-club/green-a-west-east",
+    "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%B9%96%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96"
   ],
   "code": "jp",
   "region": "19",
@@ -14,5 +15,10 @@
     "ja": "富士河口湖町"
   },
   "cityId": "fujikawaguchiko",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-25); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from the Wikipedia/Wikidata record cited in locationSource, available under CC BY-SA / CC0 respectively, separate from the CC BY 4.0 grant above.",
+  "location": {
+    "latitude": 35.46806,
+    "longitude": 138.75167
+  },
+  "locationSource": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E6%B9%96%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96"
 }

@@ -2,9 +2,11 @@
   "id": "jp-nasu-gc",
   "name": "Nasu Golf Club",
   "address": "212 Yumoto, Nasu, Tochigi 325-0301, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-25",
   "sources": [
-    "http://ja.wikipedia.org/wiki/那須ゴルフ倶楽部"
+    "http://ja.wikipedia.org/wiki/那須ゴルフ倶楽部",
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/90080",
+    "https://reserve.golfdigest.co.jp/golf-course/course-layout/324103/"
   ],
   "code": "jp",
   "region": "09",
@@ -14,5 +16,10 @@
     "ja": "那須町"
   },
   "cityId": "nasu",
-  "permission": "Factual data compiled from the club's Japanese Wikipedia article (see sources; reviewed 2026-12-18); scorecard values were not independently cross-checked against the club or a golf database. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the club's Japanese Wikipedia article and cross-checked against public golf databases (see sources; reviewed 2026-12-25); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 37.0961628,
+    "longitude": 139.9936583
+  },
+  "locationSource": "https://www.openstreetmap.org/way/424730099"
 }

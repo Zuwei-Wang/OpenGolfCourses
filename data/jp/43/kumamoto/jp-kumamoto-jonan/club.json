@@ -2,9 +2,11 @@
   "id": "jp-kumamoto-jonan",
   "name": "Kumamoto Golf Club Jonan Course",
   "address": "〒861-4223 熊本県熊本市南区城南町藤山1660",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430027"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430027",
+    "https://www.plus-web.co.jp/smp/guide/id?a=9822",
+    "https://golf-dna.com/courses/gc_e17f51cf12f2ba0c23102a0422c60bad"
   ],
   "code": "jp",
   "region": "43",
@@ -14,5 +16,5 @@
     "ja": "熊本市"
   },
   "cityId": "kumamoto",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from public golf database listings (see sources; reviewed 2026-12-25) and cross-checked as described below; values were not verified against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Cross-check added 2026-12-25: an independent course guide confirms the 27-hole structure (East/West/South nines) and the pars of each nine, matching the recorded Out/In (South+West) and Family (East) routes; its Regular yardages are a different set from the retained Rakuten GORA tees, which are kept. No published 18-hole HDCP allocation for the Out/In combination was found, so stroke indexes remain empty there. Ratings remain the golf-dna values."
 }

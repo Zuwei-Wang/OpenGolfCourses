@@ -2,9 +2,11 @@
   "id": "jp-central-fukuoka",
   "name": "Central Fukuoka Golf Club",
   "address": "〒818-0003 福岡県筑紫野市大字山家上西山429-9",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400028"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/400028",
+    "https://reserve.golfdigest.co.jp/golf-course/913104/course-info/",
+    "https://golf-dna.com/courses/gc_f568c38c15478355fd0d97525f32763a"
   ],
   "code": "jp",
   "region": "40",
@@ -14,7 +16,7 @@
     "ja": "筑紫野市"
   },
   "cityId": "chikushino",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data cross-checked between the Rakuten GORA listing and the GDO course layout page (see sources; reviewed 2026-12-25): address, pars, stroke indexes and the A-green Blue and Red yardages agree hole by hole; GDO prints White hole 11 as 151 yards where the retained value is 199. Course/slope ratings are from the golf-dna listing in sources. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
   "location": {
     "latitude": 33.5031893,
     "longitude": 130.614859

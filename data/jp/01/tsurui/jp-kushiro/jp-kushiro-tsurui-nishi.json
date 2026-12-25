@@ -65,7 +65,20 @@
         163,
         398
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 142,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.1,
+          "slopeRating": 144,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        }
+      ]
     },
     {
       "id": "regular",
@@ -85,19 +98,32 @@
         365,
         164,
         402,
-        519,
+        495,
         440,
         151,
         349
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 136,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.3,
+          "slopeRating": 138,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        }
+      ]
     },
     {
       "id": "front",
       "name": "Front",
       "yards": [
         336,
-        406,
+        445,
         160,
         316,
         503,
@@ -115,7 +141,58 @@
         117,
         307
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 129,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 131,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        }
+      ]
+    },
+    {
+      "id": "front-2",
+      "name": "Front 2",
+      "yards": [
+        300,
+        406,
+        130,
+        316,
+        365,
+        311,
+        270,
+        139,
+        293,
+        420,
+        270,
+        297,
+        146,
+        310,
+        400,
+        330,
+        117,
+        265
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 120,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 121,
+          "source": "https://www.kushiro-country-club.co.jp/?p=317"
+        }
+      ]
     }
   ]
 }

@@ -12,11 +12,21 @@
     4,
     4
   ],
-  "strokeIndex": [],
+  "strokeIndex": [
+    9,
+    5,
+    6,
+    4,
+    1,
+    2,
+    8,
+    3,
+    7
+  ],
   "tees": [
     {
-      "id": "regular",
-      "name": "Regular",
+      "id": "back",
+      "name": "Back",
       "yards": [
         303,
         367,
@@ -27,6 +37,38 @@
         144,
         384,
         328
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        273,
+        348,
+        317,
+        166,
+        464,
+        373,
+        120,
+        370,
+        324
+      ],
+      "ratings": []
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        278,
+        208,
+        282,
+        166,
+        390,
+        233,
+        120,
+        309,
+        244
       ],
       "ratings": []
     }

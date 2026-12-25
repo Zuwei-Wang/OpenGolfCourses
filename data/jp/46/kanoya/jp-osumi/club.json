@@ -2,9 +2,11 @@
   "id": "jp-osumi",
   "name": "Osumi Country Club",
   "address": "〒899-8313 鹿児島県曽於郡大崎町野方8519-2",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/460006"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/460006",
+    "http://reserve.golfdigest.co.jp/golf-course/course-layout/970501",
+    "https://golf-dna.com/courses/gc_df96a85d0e0d0b18cf40264ef34d7bb4"
   ],
   "code": "jp",
   "region": "46",
@@ -14,5 +16,5 @@
     "ja": "鹿屋市"
   },
   "cityId": "kanoya",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from public golf database listings (see sources; reviewed 2026-12-25) and cross-checked as described below; values were not verified against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Cross-check added 2026-12-25: GDO course layout page agrees on address, pars and the full HDCP allocation; GDO yardages are the sub-green set (Back 6,891y) while the retained Rakuten GORA set is the main-green set (Back 7,063y) that the recorded ratings anchor to. Ratings remain the golf-dna values."
 }
