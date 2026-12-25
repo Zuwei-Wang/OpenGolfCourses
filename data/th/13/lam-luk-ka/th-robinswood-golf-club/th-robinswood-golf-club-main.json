@@ -1,0 +1,241 @@
+{
+  "id": "th-robinswood-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    7,
+    11,
+    1,
+    15,
+    13,
+    5,
+    17,
+    6,
+    12,
+    18,
+    2,
+    16,
+    8,
+    14,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        418,
+        495,
+        639,
+        237,
+        463,
+        364,
+        199,
+        603,
+        393,
+        616,
+        435,
+        193,
+        505,
+        380,
+        438,
+        212,
+        397,
+        604
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 145,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.7,
+          "slopeRating": 150,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        385,
+        446,
+        616,
+        205,
+        426,
+        345,
+        177,
+        557,
+        367,
+        578,
+        405,
+        161,
+        465,
+        356,
+        406,
+        187,
+        378,
+        561
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 139,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 144,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        352,
+        403,
+        567,
+        167,
+        396,
+        317,
+        151,
+        526,
+        312,
+        543,
+        359,
+        136,
+        429,
+        327,
+        378,
+        162,
+        353,
+        533
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        341,
+        392,
+        543,
+        152,
+        383,
+        303,
+        139,
+        510,
+        302,
+        531,
+        349,
+        120,
+        410,
+        317,
+        366,
+        151,
+        340,
+        519
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 134,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        305,
+        355,
+        466,
+        135,
+        346,
+        281,
+        115,
+        453,
+        290,
+        469,
+        323,
+        92,
+        381,
+        299,
+        334,
+        129,
+        321,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.5,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/robinswood-golf-club/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "th-panorama-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    3,
+    15,
+    1,
+    9,
+    5,
+    11,
+    7,
+    4,
+    18,
+    2,
+    6,
+    16,
+    10,
+    12,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        410,
+        161,
+        438,
+        535,
+        433,
+        396,
+        542,
+        196,
+        400,
+        380,
+        127,
+        457,
+        400,
+        472,
+        187,
+        374,
+        484,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        370,
+        133,
+        430,
+        470,
+        396,
+        358,
+        522,
+        184,
+        361,
+        363,
+        111,
+        419,
+        323,
+        445,
+        171,
+        341,
+        463,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        99,
+        384,
+        384,
+        365,
+        329,
+        484,
+        149,
+        330,
+        241,
+        104,
+        376,
+        285,
+        417,
+        144,
+        306,
+        405,
+        319
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        272,
+        87,
+        313,
+        349,
+        325,
+        296,
+        437,
+        89,
+        252,
+        206,
+        96,
+        307,
+        259,
+        388,
+        136,
+        269,
+        388,
+        246
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.8,
+          "slopeRating": 112,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 67.1,
+          "slopeRating": 113,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/panorama-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

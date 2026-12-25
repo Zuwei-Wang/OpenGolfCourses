@@ -1,0 +1,183 @@
+{
+  "id": "th-lam-luk-ka-country-club-west",
+  "name": "West Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    17,
+    9,
+    5,
+    11,
+    7,
+    13,
+    1,
+    10,
+    12,
+    14,
+    4,
+    6,
+    8,
+    16,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        344,
+        554,
+        171,
+        395,
+        386,
+        347,
+        510,
+        165,
+        422,
+        347,
+        383,
+        180,
+        540,
+        385,
+        381,
+        180,
+        516,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-west-course/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        321,
+        515,
+        151,
+        352,
+        354,
+        313,
+        486,
+        153,
+        406,
+        336,
+        365,
+        160,
+        508,
+        371,
+        357,
+        154,
+        492,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-west-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-west-course/"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        307,
+        493,
+        135,
+        335,
+        347,
+        297,
+        467,
+        143,
+        381,
+        319,
+        350,
+        150,
+        492,
+        364,
+        340,
+        140,
+        476,
+        364
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        258,
+        477,
+        120,
+        313,
+        321,
+        266,
+        403,
+        131,
+        338,
+        282,
+        308,
+        130,
+        474,
+        330,
+        311,
+        116,
+        423,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 111,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-west-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 126,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-west-course/"
+        }
+      ]
+    }
+  ]
+}

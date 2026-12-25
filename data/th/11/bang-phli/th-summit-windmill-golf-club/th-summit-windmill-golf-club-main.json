@@ -1,0 +1,228 @@
+{
+  "id": "th-summit-windmill-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    9,
+    15,
+    7,
+    1,
+    11,
+    13,
+    5,
+    10,
+    6,
+    18,
+    2,
+    14,
+    8,
+    12,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        601,
+        158,
+        379,
+        212,
+        409,
+        454,
+        501,
+        362,
+        428,
+        380,
+        393,
+        149,
+        430,
+        451,
+        392,
+        370,
+        191,
+        542
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.7,
+          "slopeRating": 141,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        556,
+        135,
+        327,
+        179,
+        390,
+        425,
+        473,
+        303,
+        391,
+        353,
+        376,
+        126,
+        410,
+        430,
+        374,
+        353,
+        175,
+        508
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.7,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "color": "brown",
+      "yards": [
+        538,
+        116,
+        321,
+        162,
+        373,
+        393,
+        447,
+        293,
+        361,
+        338,
+        356,
+        111,
+        399,
+        420,
+        352,
+        313,
+        152,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        513,
+        115,
+        308,
+        136,
+        353,
+        368,
+        416,
+        284,
+        358,
+        296,
+        337,
+        110,
+        379,
+        410,
+        319,
+        290,
+        135,
+        432
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        464,
+        100,
+        247,
+        118,
+        283,
+        348,
+        387,
+        253,
+        328,
+        243,
+        289,
+        97,
+        338,
+        360,
+        290,
+        256,
+        115,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 115,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 119,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/summit-windmill-golf-club/"
+        }
+      ]
+    }
+  ]
+}

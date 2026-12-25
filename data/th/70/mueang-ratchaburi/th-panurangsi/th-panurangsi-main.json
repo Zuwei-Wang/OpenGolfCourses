@@ -1,0 +1,131 @@
+{
+  "id": "th-panurangsi-main",
+  "name": "Panurangsi",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    17,
+    16,
+    8,
+    12,
+    18,
+    4,
+    7,
+    11,
+    14,
+    15,
+    9,
+    1,
+    13,
+    5,
+    2,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        375,
+        485,
+        350,
+        559,
+        363,
+        135,
+        429,
+        184,
+        375,
+        158,
+        385,
+        396,
+        443,
+        326,
+        554,
+        190,
+        396,
+        569
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        460,
+        335,
+        532,
+        350,
+        118,
+        404,
+        167,
+        360,
+        153,
+        359,
+        358,
+        426,
+        317,
+        540,
+        160,
+        384,
+        557
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        405,
+        300,
+        450,
+        315,
+        91,
+        369,
+        128,
+        315,
+        136,
+        315,
+        292,
+        391,
+        305,
+        430,
+        142,
+        348,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.9,
+          "slopeRating": 109,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/phanurangsi-khao-kruat-golf-course/phanurangsi-khao-kruat-golf-course"
+        }
+      ]
+    }
+  ]
+}

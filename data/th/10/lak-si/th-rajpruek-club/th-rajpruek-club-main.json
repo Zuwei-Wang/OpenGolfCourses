@@ -1,0 +1,151 @@
+{
+  "id": "th-rajpruek-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    9,
+    15,
+    5,
+    11,
+    1,
+    17,
+    7,
+    2,
+    18,
+    12,
+    10,
+    16,
+    6,
+    14,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        374,
+        495,
+        347,
+        214,
+        371,
+        366,
+        548,
+        189,
+        345,
+        421,
+        123,
+        492,
+        215,
+        502,
+        419,
+        162,
+        551,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rajpruek-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        345,
+        480,
+        338,
+        190,
+        357,
+        342,
+        526,
+        156,
+        327,
+        408,
+        106,
+        473,
+        181,
+        487,
+        396,
+        143,
+        532,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rajpruek-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rajpruek-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        288,
+        407,
+        269,
+        139,
+        281,
+        279,
+        449,
+        119,
+        270,
+        319,
+        85,
+        413,
+        113,
+        396,
+        341,
+        96,
+        453,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 116,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rajpruek-club/"
+        }
+      ]
+    }
+  ]
+}

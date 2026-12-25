@@ -1,0 +1,222 @@
+{
+  "id": "th-mountain-shadow-golf-club-mountain-shadow",
+  "name": "Mountain Shadow",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    5,
+    13,
+    17,
+    3,
+    1,
+    15,
+    9,
+    14,
+    10,
+    8,
+    4,
+    2,
+    16,
+    18,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        407,
+        395,
+        561,
+        376,
+        150,
+        561,
+        420,
+        194,
+        396,
+        356,
+        483,
+        370,
+        403,
+        577,
+        151,
+        323,
+        189,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-shadow-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        379,
+        374,
+        531,
+        343,
+        127,
+        546,
+        393,
+        161,
+        371,
+        324,
+        458,
+        342,
+        385,
+        549,
+        149,
+        305,
+        165,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-shadow-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-shadow-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        354,
+        351,
+        508,
+        308,
+        103,
+        524,
+        380,
+        121,
+        341,
+        307,
+        437,
+        312,
+        355,
+        533,
+        143,
+        270,
+        150,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-shadow-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-shadow-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        308,
+        301,
+        458,
+        264,
+        77,
+        478,
+        347,
+        97,
+        305,
+        250,
+        386,
+        269,
+        396,
+        459,
+        119,
+        232,
+        115,
+        316
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        306,
+        299,
+        456,
+        262,
+        75,
+        476,
+        345,
+        95,
+        303,
+        248,
+        384,
+        267,
+        294,
+        457,
+        117,
+        230,
+        113,
+        314
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 110,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-shadow-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 114,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-shadow-golf-club/"
+        }
+      ]
+    }
+  ]
+}

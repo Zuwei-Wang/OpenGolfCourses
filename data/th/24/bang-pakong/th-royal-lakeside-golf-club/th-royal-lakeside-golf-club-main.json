@@ -1,0 +1,202 @@
+{
+  "id": "th-royal-lakeside-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    9,
+    13,
+    15,
+    1,
+    7,
+    3,
+    6,
+    16,
+    14,
+    4,
+    8,
+    18,
+    10,
+    12,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        522,
+        383,
+        185,
+        404,
+        424,
+        205,
+        543,
+        428,
+        413,
+        544,
+        367,
+        200,
+        453,
+        419,
+        177,
+        393,
+        380,
+        563
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.3,
+          "slopeRating": 145,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        501,
+        359,
+        167,
+        377,
+        372,
+        176,
+        531,
+        414,
+        401,
+        532,
+        340,
+        195,
+        434,
+        402,
+        162,
+        378,
+        362,
+        550
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.4,
+          "slopeRating": 141,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        490,
+        331,
+        144,
+        365,
+        353,
+        154,
+        508,
+        389,
+        376,
+        497,
+        311,
+        163,
+        420,
+        375,
+        152,
+        356,
+        350,
+        522
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        420,
+        308,
+        136,
+        318,
+        316,
+        131,
+        477,
+        368,
+        327,
+        460,
+        277,
+        128,
+        352,
+        324,
+        134,
+        325,
+        291,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-lakeside-golf-club/"
+        }
+      ]
+    }
+  ]
+}

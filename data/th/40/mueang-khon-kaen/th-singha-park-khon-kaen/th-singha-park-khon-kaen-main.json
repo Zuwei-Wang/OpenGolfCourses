@@ -1,0 +1,202 @@
+{
+  "id": "th-singha-park-khon-kaen-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    3,
+    11,
+    17,
+    9,
+    1,
+    13,
+    5,
+    10,
+    6,
+    12,
+    16,
+    8,
+    18,
+    2,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        484,
+        372,
+        598,
+        404,
+        202,
+        437,
+        614,
+        238,
+        510,
+        419,
+        534,
+        394,
+        229,
+        455,
+        336,
+        494,
+        195,
+        587
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.3,
+          "slopeRating": 140,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        436,
+        324,
+        559,
+        375,
+        180,
+        402,
+        578,
+        212,
+        474,
+        377,
+        500,
+        368,
+        182,
+        408,
+        296,
+        483,
+        150,
+        536
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        386,
+        302,
+        529,
+        347,
+        149,
+        379,
+        529,
+        175,
+        445,
+        341,
+        455,
+        329,
+        137,
+        369,
+        267,
+        441,
+        128,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 118,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        240,
+        465,
+        325,
+        129,
+        294,
+        431,
+        148,
+        347,
+        289,
+        424,
+        297,
+        114,
+        326,
+        231,
+        359,
+        106,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.3,
+          "slopeRating": 110,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.5,
+          "slopeRating": 114,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/singha-park-khon-kaen-golf-club/"
+        }
+      ]
+    }
+  ]
+}

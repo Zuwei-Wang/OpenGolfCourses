@@ -1,0 +1,204 @@
+{
+  "id": "th-blue-canyon-canyon",
+  "name": "Canyon Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    8,
+    2,
+    18,
+    4,
+    12,
+    6,
+    10,
+    14,
+    11,
+    1,
+    5,
+    15,
+    13,
+    7,
+    17,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        394,
+        210,
+        460,
+        435,
+        412,
+        553,
+        205,
+        440,
+        579,
+        397,
+        595,
+        442,
+        375,
+        197,
+        571,
+        363,
+        221,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.8,
+          "slopeRating": 141,
+          "source": "https://vpar.com/courses/blue-canyon-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        364,
+        182,
+        422,
+        404,
+        395,
+        536,
+        188,
+        406,
+        499,
+        352,
+        568,
+        394,
+        364,
+        173,
+        552,
+        338,
+        212,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 137,
+          "source": "https://vpar.com/courses/blue-canyon-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        346,
+        155,
+        398,
+        368,
+        375,
+        514,
+        172,
+        393,
+        462,
+        329,
+        539,
+        355,
+        350,
+        148,
+        503,
+        318,
+        197,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/blue-canyon-country-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        328,
+        134,
+        383,
+        325,
+        356,
+        492,
+        157,
+        366,
+        437,
+        316,
+        519,
+        344,
+        342,
+        128,
+        497,
+        303,
+        187,
+        335
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        130,
+        368,
+        325,
+        356,
+        494,
+        153,
+        364,
+        434,
+        316,
+        516,
+        334,
+        335,
+        128,
+        501,
+        304,
+        178,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/blue-canyon-country-club"
+        }
+      ]
+    }
+  ]
+}

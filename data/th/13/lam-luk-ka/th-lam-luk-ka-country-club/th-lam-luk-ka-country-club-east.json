@@ -1,0 +1,190 @@
+{
+  "id": "th-lam-luk-ka-country-club-east",
+  "name": "East Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    17,
+    7,
+    15,
+    11,
+    3,
+    1,
+    13,
+    16,
+    12,
+    18,
+    2,
+    6,
+    10,
+    14,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        408,
+        554,
+        160,
+        393,
+        385,
+        218,
+        428,
+        453,
+        510,
+        415,
+        525,
+        169,
+        441,
+        410,
+        374,
+        206,
+        420,
+        559
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-east-course/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        381,
+        526,
+        146,
+        368,
+        350,
+        198,
+        408,
+        439,
+        488,
+        381,
+        505,
+        153,
+        418,
+        390,
+        367,
+        187,
+        396,
+        534
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 121,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-east-course/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        351,
+        507,
+        137,
+        350,
+        338,
+        178,
+        378,
+        418,
+        454,
+        360,
+        476,
+        134,
+        392,
+        359,
+        360,
+        172,
+        376,
+        525
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 116,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-east-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-east-course/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        477,
+        100,
+        310,
+        292,
+        133,
+        336,
+        380,
+        415,
+        311,
+        428,
+        102,
+        372,
+        317,
+        296,
+        136,
+        330,
+        464
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 108,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-east-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lam-luk-ka-country-club-east-course/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "th-siam-country-club-bangkok-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    10,
+    14,
+    12,
+    18,
+    4,
+    16,
+    2,
+    8,
+    7,
+    5,
+    13,
+    11,
+    3,
+    9,
+    1,
+    15,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        515,
+        394,
+        182,
+        408,
+        164,
+        420,
+        322,
+        525,
+        410,
+        555,
+        432,
+        173,
+        390,
+        373,
+        429,
+        554,
+        348,
+        159
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.8,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        499,
+        374,
+        164,
+        380,
+        139,
+        392,
+        317,
+        508,
+        366,
+        524,
+        414,
+        147,
+        351,
+        360,
+        385,
+        511,
+        327,
+        152
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        465,
+        364,
+        151,
+        343,
+        134,
+        358,
+        303,
+        470,
+        340,
+        475,
+        368,
+        141,
+        329,
+        340,
+        345,
+        483,
+        292,
+        129
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        444,
+        319,
+        136,
+        294,
+        118,
+        328,
+        284,
+        428,
+        308,
+        450,
+        312,
+        102,
+        305,
+        298,
+        330,
+        446,
+        268,
+        121
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.7,
+          "slopeRating": 116,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.6,
+          "slopeRating": 118,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/siam-country-club-bangkok/"
+        }
+      ]
+    }
+  ]
+}

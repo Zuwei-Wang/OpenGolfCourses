@@ -1,0 +1,240 @@
+{
+  "id": "th-stonehill-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    17,
+    3,
+    15,
+    13,
+    11,
+    1,
+    5,
+    10,
+    12,
+    8,
+    14,
+    18,
+    2,
+    16,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        431,
+        638,
+        191,
+        495,
+        343,
+        584,
+        202,
+        484,
+        493,
+        453,
+        626,
+        509,
+        229,
+        372,
+        497,
+        171,
+        603,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.8,
+          "slopeRating": 141,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 83.6,
+          "slopeRating": 148,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        399,
+        565,
+        172,
+        476,
+        322,
+        545,
+        182,
+        457,
+        444,
+        424,
+        600,
+        476,
+        209,
+        348,
+        456,
+        157,
+        580,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.6,
+          "slopeRating": 134,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.4,
+          "slopeRating": 141,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        515,
+        152,
+        443,
+        310,
+        514,
+        164,
+        426,
+        418,
+        399,
+        560,
+        432,
+        170,
+        306,
+        397,
+        138,
+        532,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 134,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        339,
+        475,
+        122,
+        407,
+        280,
+        482,
+        151,
+        402,
+        390,
+        367,
+        472,
+        365,
+        153,
+        277,
+        366,
+        123,
+        480,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        299,
+        433,
+        87,
+        371,
+        268,
+        465,
+        132,
+        337,
+        322,
+        343,
+        454,
+        303,
+        124,
+        247,
+        340,
+        85,
+        461,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 113,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/stonehill-golf-course/"
+        }
+      ]
+    }
+  ]
+}

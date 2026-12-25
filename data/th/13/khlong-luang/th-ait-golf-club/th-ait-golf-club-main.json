@@ -1,0 +1,101 @@
+{
+  "id": "th-ait-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    8,
+    6,
+    4,
+    9,
+    1,
+    5,
+    7,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        540,
+        297,
+        340,
+        375,
+        95,
+        370,
+        330,
+        130,
+        570
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        520,
+        285,
+        325,
+        345,
+        85,
+        355,
+        310,
+        110,
+        530
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.1,
+          "slopeRating": 105,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/ait-golf-club/ait-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 34.0,
+          "slopeRating": 103,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/ait-golf-club/ait-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        505,
+        240,
+        292,
+        300,
+        60,
+        330,
+        270,
+        98,
+        500
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 33.1,
+          "slopeRating": 101,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/ait-golf-club/ait-golf-club"
+        }
+      ]
+    }
+  ]
+}

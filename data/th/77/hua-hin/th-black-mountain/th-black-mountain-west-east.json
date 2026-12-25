@@ -1,0 +1,213 @@
+{
+  "id": "th-black-mountain-west-east",
+  "name": "West / East",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    16,
+    10,
+    4,
+    18,
+    6,
+    2,
+    14,
+    8,
+    7,
+    13,
+    15,
+    11,
+    1,
+    9,
+    5,
+    17,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        395,
+        199,
+        377,
+        425,
+        165,
+        578,
+        420,
+        376,
+        601,
+        430,
+        526,
+        159,
+        385,
+        403,
+        603,
+        463,
+        188,
+        467
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/black-mountain-golf-club/west-east"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        374,
+        188,
+        365,
+        416,
+        148,
+        563,
+        406,
+        360,
+        588,
+        412,
+        508,
+        157,
+        367,
+        371,
+        590,
+        443,
+        178,
+        430
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/black-mountain-golf-club/west-east"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        330,
+        171,
+        353,
+        399,
+        135,
+        494,
+        385,
+        327,
+        575,
+        390,
+        482,
+        154,
+        346,
+        361,
+        566,
+        408,
+        158,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/black-mountain-golf-club/west-east"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        307,
+        158,
+        330,
+        370,
+        125,
+        473,
+        355,
+        313,
+        537,
+        373,
+        463,
+        146,
+        319,
+        349,
+        544,
+        394,
+        148,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/black-mountain-golf-club/west-east"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/black-mountain-golf-club/west-east"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        280,
+        141,
+        301,
+        345,
+        114,
+        420,
+        316,
+        275,
+        506,
+        332,
+        418,
+        141,
+        302,
+        313,
+        475,
+        344,
+        105,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/black-mountain-golf-club/west-east"
+        }
+      ]
+    }
+  ]
+}

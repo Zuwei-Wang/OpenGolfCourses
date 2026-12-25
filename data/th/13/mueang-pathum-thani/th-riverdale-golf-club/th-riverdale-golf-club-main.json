@@ -1,0 +1,241 @@
+{
+  "id": "th-riverdale-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    17,
+    3,
+    7,
+    13,
+    1,
+    9,
+    11,
+    5,
+    6,
+    18,
+    10,
+    14,
+    12,
+    8,
+    2,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        547,
+        350,
+        447,
+        416,
+        200,
+        623,
+        414,
+        182,
+        433,
+        423,
+        162,
+        437,
+        504,
+        360,
+        231,
+        432,
+        320,
+        560
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 134,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.1,
+          "slopeRating": 138,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        519,
+        319,
+        426,
+        391,
+        180,
+        581,
+        385,
+        164,
+        405,
+        410,
+        142,
+        374,
+        488,
+        360,
+        211,
+        402,
+        300,
+        541
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        493,
+        296,
+        403,
+        373,
+        164,
+        552,
+        359,
+        152,
+        388,
+        379,
+        138,
+        345,
+        477,
+        335,
+        184,
+        377,
+        280,
+        518
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        472,
+        274,
+        392,
+        355,
+        138,
+        531,
+        344,
+        152,
+        349,
+        370,
+        117,
+        328,
+        457,
+        309,
+        171,
+        338,
+        257,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        440,
+        239,
+        336,
+        301,
+        111,
+        474,
+        308,
+        132,
+        306,
+        358,
+        105,
+        313,
+        419,
+        295,
+        143,
+        312,
+        245,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 115,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/riverdale-golf-club/"
+        }
+      ]
+    }
+  ]
+}

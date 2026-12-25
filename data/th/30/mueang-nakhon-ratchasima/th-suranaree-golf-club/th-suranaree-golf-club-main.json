@@ -1,0 +1,62 @@
+{
+  "id": "th-suranaree-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    3,
+    4,
+    6,
+    1,
+    8,
+    9,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        375,
+        321,
+        494,
+        367,
+        137,
+        543,
+        147,
+        341
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        321,
+        268,
+        402,
+        310,
+        105,
+        474,
+        127,
+        316
+      ],
+      "ratings": []
+    }
+  ]
+}

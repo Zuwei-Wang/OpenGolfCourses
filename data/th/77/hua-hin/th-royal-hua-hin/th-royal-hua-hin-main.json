@@ -1,0 +1,110 @@
+{
+  "id": "th-royal-hua-hin-main",
+  "name": "Royal Hua Hin",
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    2,
+    16,
+    18,
+    8,
+    10,
+    14,
+    12,
+    11,
+    5,
+    15,
+    7,
+    17,
+    9,
+    13,
+    1,
+    3
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        569,
+        384,
+        535,
+        155,
+        131,
+        444,
+        385,
+        332,
+        397,
+        356,
+        565,
+        305,
+        356,
+        149,
+        564,
+        198,
+        413,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-hua-hin-golf-course/royal-hua-hin-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        489,
+        328,
+        460,
+        130,
+        112,
+        382,
+        328,
+        284,
+        341,
+        302,
+        484,
+        267,
+        303,
+        131,
+        481,
+        166,
+        354,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-hua-hin-golf-course/royal-hua-hin-golf-course"
+        }
+      ]
+    }
+  ]
+}

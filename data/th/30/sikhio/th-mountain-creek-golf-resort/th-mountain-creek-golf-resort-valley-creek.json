@@ -1,0 +1,241 @@
+{
+  "id": "th-mountain-creek-golf-resort-valley-creek",
+  "name": "Valley / Creek",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    17,
+    3,
+    11,
+    1,
+    15,
+    5,
+    9,
+    8,
+    14,
+    18,
+    4,
+    12,
+    2,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        480,
+        392,
+        177,
+        594,
+        449,
+        498,
+        187,
+        586,
+        471,
+        611,
+        139,
+        414,
+        429,
+        656,
+        472,
+        462,
+        170,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.4,
+          "slopeRating": 134,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        },
+        {
+          "group": "women",
+          "courseRating": 84.6,
+          "slopeRating": 143,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        455,
+        368,
+        168,
+        558,
+        414,
+        472,
+        162,
+        555,
+        437,
+        579,
+        131,
+        356,
+        390,
+        614,
+        434,
+        404,
+        160,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.5,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        417,
+        329,
+        163,
+        514,
+        375,
+        444,
+        150,
+        516,
+        400,
+        548,
+        119,
+        325,
+        363,
+        583,
+        357,
+        384,
+        145,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.4,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        313,
+        150,
+        497,
+        355,
+        414,
+        130,
+        497,
+        346,
+        518,
+        107,
+        308,
+        336,
+        554,
+        343,
+        366,
+        133,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        354,
+        286,
+        138,
+        455,
+        334,
+        379,
+        92,
+        463,
+        317,
+        486,
+        88,
+        288,
+        303,
+        534,
+        321,
+        332,
+        122,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 112,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 119,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mountain-creek-golf-resort-and-residence/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "th-mae-moh-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    7,
+    9,
+    11,
+    17,
+    15,
+    1,
+    5,
+    2,
+    12,
+    18,
+    14,
+    16,
+    8,
+    10,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        448,
+        489,
+        384,
+        196,
+        566,
+        196,
+        393,
+        440,
+        377,
+        173,
+        575,
+        325,
+        503,
+        405,
+        364,
+        399,
+        199,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mae-moh-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        393,
+        463,
+        347,
+        178,
+        512,
+        175,
+        355,
+        398,
+        315,
+        153,
+        551,
+        299,
+        482,
+        382,
+        353,
+        365,
+        190,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mae-moh-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mae-moh-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        343,
+        411,
+        286,
+        135,
+        435,
+        148,
+        306,
+        311,
+        299,
+        134,
+        494,
+        248,
+        422,
+        334,
+        281,
+        287,
+        135,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/mae-moh-golf-course/"
+        }
+      ]
+    }
+  ]
+}

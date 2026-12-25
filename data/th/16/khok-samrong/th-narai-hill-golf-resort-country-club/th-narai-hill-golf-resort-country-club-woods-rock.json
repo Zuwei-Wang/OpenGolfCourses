@@ -1,0 +1,202 @@
+{
+  "id": "th-narai-hill-golf-resort-country-club-woods-rock",
+  "name": "Woods/Rock",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    11,
+    7,
+    13,
+    5,
+    3,
+    15,
+    1,
+    18,
+    10,
+    12,
+    8,
+    14,
+    6,
+    4,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        406,
+        561,
+        433,
+        464,
+        194,
+        405,
+        211,
+        544,
+        385,
+        470,
+        410,
+        540,
+        420,
+        220,
+        470,
+        490,
+        170,
+        610
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.7,
+          "slopeRating": 138,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        380,
+        518,
+        395,
+        441,
+        170,
+        382,
+        188,
+        514,
+        337,
+        425,
+        380,
+        485,
+        388,
+        185,
+        420,
+        462,
+        155,
+        550
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 131,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        491,
+        384,
+        400,
+        146,
+        344,
+        175,
+        500,
+        323,
+        410,
+        350,
+        456,
+        365,
+        150,
+        380,
+        394,
+        135,
+        500
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 115,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        304,
+        450,
+        323,
+        360,
+        119,
+        310,
+        135,
+        435,
+        251,
+        295,
+        290,
+        370,
+        315,
+        100,
+        300,
+        300,
+        75,
+        465
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 106,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 116,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/narai-hill-golf-resort-country-club/"
+        }
+      ]
+    }
+  ]
+}

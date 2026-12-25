@@ -1,0 +1,58 @@
+{
+  "id": "th-bangkok-golf-club-par-3",
+  "name": "Par 3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    6,
+    3,
+    2,
+    4,
+    7,
+    8,
+    9
+  ],
+  "tees": [
+    {
+      "id": "main",
+      "name": "Main",
+      "yards": [
+        129,
+        83,
+        126,
+        115,
+        122,
+        103,
+        109,
+        113,
+        152
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangkok-golf-club/par-3"
+        },
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 89,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangkok-golf-club/par-3"
+        }
+      ]
+    }
+  ]
+}

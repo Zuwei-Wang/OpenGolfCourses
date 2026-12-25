@@ -1,0 +1,241 @@
+{
+  "id": "th-pattaya-country-club-and-resort-pattaya-country-club",
+  "name": "Pattaya Country Club",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    4,
+    9,
+    8,
+    5,
+    15,
+    3,
+    7,
+    1,
+    14,
+    16,
+    18,
+    12,
+    6,
+    13,
+    11,
+    2,
+    17
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        444,
+        402,
+        531,
+        445,
+        208,
+        375,
+        212,
+        557,
+        486,
+        396,
+        520,
+        155,
+        365,
+        438,
+        379,
+        189,
+        438,
+        514
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 140,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        419,
+        382,
+        513,
+        431,
+        182,
+        328,
+        192,
+        522,
+        448,
+        380,
+        505,
+        151,
+        357,
+        409,
+        364,
+        172,
+        397,
+        509
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.5,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        398,
+        357,
+        498,
+        404,
+        178,
+        308,
+        177,
+        481,
+        414,
+        352,
+        461,
+        137,
+        341,
+        399,
+        341,
+        164,
+        381,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        340,
+        335,
+        459,
+        358,
+        155,
+        231,
+        151,
+        458,
+        368,
+        303,
+        440,
+        135,
+        311,
+        362,
+        290,
+        136,
+        345,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+        }
+      ]
+    }
+  ]
+}

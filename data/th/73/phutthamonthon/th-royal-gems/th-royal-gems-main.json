@@ -1,0 +1,162 @@
+{
+  "id": "th-royal-gems-main",
+  "name": "Royal Gems",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    11,
+    1,
+    5,
+    7,
+    13,
+    9,
+    15,
+    12,
+    18,
+    14,
+    16,
+    6,
+    8,
+    2,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        526,
+        430,
+        191,
+        454,
+        413,
+        407,
+        220,
+        419,
+        559,
+        560,
+        368,
+        387,
+        175,
+        411,
+        411,
+        460,
+        229,
+        572
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.1,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/the-royal-gems-golf-and-sports-club/the-royal-gems-golf-and-sports-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        505,
+        392,
+        149,
+        420,
+        390,
+        370,
+        195,
+        381,
+        543,
+        523,
+        329,
+        342,
+        157,
+        360,
+        370,
+        440,
+        181,
+        543
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/the-royal-gems-golf-and-sports-club/the-royal-gems-golf-and-sports-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        468,
+        362,
+        139,
+        401,
+        388,
+        366,
+        148,
+        369,
+        502,
+        510,
+        329,
+        322,
+        116,
+        324,
+        343,
+        411,
+        181,
+        508
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        453,
+        311,
+        106,
+        353,
+        365,
+        327,
+        111,
+        323,
+        448,
+        432,
+        296,
+        308,
+        106,
+        291,
+        272,
+        341,
+        152,
+        472
+      ],
+      "ratings": []
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "th-crystal-bay-golf-club-b-c",
+  "name": "B / C",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    7,
+    9,
+    3,
+    15,
+    1,
+    17,
+    5,
+    18,
+    6,
+    10,
+    8,
+    4,
+    14,
+    16,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        388,
+        376,
+        540,
+        184,
+        402,
+        176,
+        429,
+        532,
+        410,
+        378,
+        411,
+        367,
+        202,
+        427,
+        554,
+        169,
+        415,
+        526
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/crytal-bay-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        344,
+        509,
+        158,
+        384,
+        127,
+        405,
+        502,
+        385,
+        357,
+        394,
+        339,
+        180,
+        383,
+        511,
+        156,
+        391,
+        494
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/crytal-bay-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/crytal-bay-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        346,
+        336,
+        489,
+        140,
+        359,
+        112,
+        393,
+        480,
+        365,
+        315,
+        365,
+        313,
+        164,
+        367,
+        478,
+        152,
+        368,
+        465
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 119,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/crytal-bay-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/crytal-bay-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        322,
+        310,
+        451,
+        118,
+        305,
+        100,
+        347,
+        455,
+        308,
+        280,
+        313,
+        285,
+        147,
+        349,
+        449,
+        122,
+        342,
+        445
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        308,
+        449,
+        116,
+        303,
+        98,
+        345,
+        453,
+        306,
+        278,
+        311,
+        283,
+        145,
+        347,
+        447,
+        120,
+        340,
+        443
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 113,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/crytal-bay-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/crytal-bay-golf-club/"
+        }
+      ]
+    }
+  ]
+}

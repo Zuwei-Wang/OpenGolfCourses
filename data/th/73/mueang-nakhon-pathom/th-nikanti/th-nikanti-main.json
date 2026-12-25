@@ -1,0 +1,175 @@
+{
+  "id": "th-nikanti-main",
+  "name": "Nikanti",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    3,
+    11,
+    9,
+    17,
+    5,
+    13,
+    1,
+    18,
+    16,
+    6,
+    4,
+    10,
+    12,
+    8,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        571,
+        183,
+        440,
+        328,
+        207,
+        519,
+        503,
+        237,
+        490,
+        376,
+        161,
+        491,
+        548,
+        168,
+        436,
+        230,
+        338,
+        563
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 140,
+          "source": "https://www.golfpass.com/travel-advisor/courses/37959-nikanti-golf-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        545,
+        166,
+        419,
+        294,
+        194,
+        456,
+        488,
+        203,
+        459,
+        320,
+        137,
+        474,
+        519,
+        151,
+        406,
+        196,
+        316,
+        530
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 135,
+          "source": "https://www.golfpass.com/travel-advisor/courses/37959-nikanti-golf-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        513,
+        154,
+        398,
+        273,
+        178,
+        428,
+        462,
+        174,
+        423,
+        303,
+        118,
+        419,
+        481,
+        129,
+        383,
+        166,
+        301,
+        493
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.7,
+          "slopeRating": 130,
+          "source": "https://www.golfpass.com/travel-advisor/courses/37959-nikanti-golf-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        414,
+        130,
+        335,
+        256,
+        147,
+        382,
+        436,
+        122,
+        377,
+        258,
+        103,
+        402,
+        431,
+        100,
+        364,
+        133,
+        274,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 128,
+          "source": "https://www.golfpass.com/travel-advisor/courses/37959-nikanti-golf-club/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "th-barcelona-valley-golf-club-valley",
+  "name": "Valley Course",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    13,
+    17,
+    7,
+    11,
+    9,
+    5,
+    15,
+    3,
+    6,
+    16,
+    14,
+    2,
+    8,
+    4,
+    18,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        448,
+        387,
+        382,
+        551,
+        220,
+        367,
+        584,
+        149,
+        414,
+        541,
+        179,
+        387,
+        448,
+        509,
+        434,
+        172,
+        382,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rayong-green-valley-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        428,
+        378,
+        355,
+        526,
+        192,
+        350,
+        569,
+        139,
+        398,
+        516,
+        161,
+        363,
+        403,
+        489,
+        403,
+        144,
+        366,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rayong-green-valley-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rayong-green-valley-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        373,
+        360,
+        322,
+        489,
+        159,
+        328,
+        545,
+        124,
+        377,
+        482,
+        134,
+        333,
+        362,
+        428,
+        385,
+        125,
+        344,
+        362
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        311,
+        266,
+        461,
+        121,
+        303,
+        440,
+        101,
+        314,
+        433,
+        116,
+        274,
+        316,
+        388,
+        360,
+        100,
+        298,
+        264
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.1,
+          "slopeRating": 113,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rayong-green-valley-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 115,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/rayong-green-valley-country-club/"
+        }
+      ]
+    }
+  ]
+}

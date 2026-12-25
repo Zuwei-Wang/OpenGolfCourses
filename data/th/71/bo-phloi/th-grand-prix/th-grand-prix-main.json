@@ -1,0 +1,228 @@
+{
+  "id": "th-grand-prix-main",
+  "name": "Grand Prix",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    13,
+    11,
+    15,
+    16,
+    6,
+    2,
+    18,
+    7,
+    12,
+    9,
+    3,
+    14,
+    10,
+    4,
+    5,
+    17,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        453,
+        432,
+        216,
+        460,
+        509,
+        378,
+        170,
+        442,
+        501,
+        429,
+        568,
+        205,
+        429,
+        172,
+        365,
+        361,
+        427,
+        594
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.8,
+          "slopeRating": 143,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        437,
+        407,
+        182,
+        432,
+        484,
+        353,
+        152,
+        412,
+        473,
+        398,
+        534,
+        180,
+        406,
+        148,
+        339,
+        330,
+        395,
+        565
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 131,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.1,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        420,
+        390,
+        157,
+        408,
+        464,
+        330,
+        146,
+        386,
+        456,
+        376,
+        513,
+        169,
+        384,
+        125,
+        316,
+        311,
+        372,
+        535
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.1,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        399,
+        350,
+        127,
+        398,
+        443,
+        306,
+        129,
+        357,
+        431,
+        357,
+        489,
+        144,
+        357,
+        117,
+        294,
+        292,
+        341,
+        510
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        387,
+        321,
+        115,
+        376,
+        405,
+        273,
+        119,
+        321,
+        413,
+        330,
+        454,
+        109,
+        308,
+        105,
+        259,
+        262,
+        290,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 118,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/grand-prix-golf-club/"
+        }
+      ]
+    }
+  ]
+}

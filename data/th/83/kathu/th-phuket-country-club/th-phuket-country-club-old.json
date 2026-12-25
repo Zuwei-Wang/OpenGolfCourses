@@ -1,0 +1,143 @@
+{
+  "id": "th-phuket-country-club-old",
+  "name": "Old Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    9,
+    1,
+    15,
+    7,
+    5,
+    3,
+    17,
+    4,
+    16,
+    8,
+    6,
+    10,
+    2,
+    12,
+    14,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        336,
+        155,
+        493,
+        388,
+        154,
+        348,
+        344,
+        428,
+        517,
+        557,
+        375,
+        350,
+        405,
+        185,
+        423,
+        327,
+        143,
+        563
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 124,
+          "source": "https://www.phuketgolfcourse.com/phuket-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        318,
+        133,
+        486,
+        375,
+        145,
+        334,
+        326,
+        400,
+        495,
+        512,
+        357,
+        330,
+        390,
+        167,
+        405,
+        311,
+        139,
+        503
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 115,
+          "source": "https://www.phuketgolfcourse.com/phuket-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        279,
+        116,
+        468,
+        358,
+        125,
+        290,
+        294,
+        375,
+        448,
+        478,
+        345,
+        327,
+        380,
+        150,
+        387,
+        299,
+        117,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 123,
+          "source": "https://www.phuketgolfcourse.com/phuket-country-club"
+        }
+      ]
+    }
+  ]
+}

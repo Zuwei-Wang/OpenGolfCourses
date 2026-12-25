@@ -1,0 +1,170 @@
+{
+  "id": "th-kaeng-krachan-valley-mountain",
+  "name": "Valley / Mountain",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    9,
+    17,
+    11,
+    13,
+    5,
+    15,
+    3,
+    7,
+    10,
+    18,
+    2,
+    8,
+    4,
+    12,
+    16,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        579,
+        411,
+        194,
+        383,
+        373,
+        566,
+        233,
+        468,
+        461,
+        425,
+        196,
+        555,
+        445,
+        509,
+        388,
+        155,
+        421,
+        476
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        579,
+        411,
+        194,
+        383,
+        373,
+        566,
+        233,
+        468,
+        461,
+        409,
+        175,
+        538,
+        418,
+        487,
+        384,
+        137,
+        401,
+        457
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/power-nine-kaeng-krachan-golf-club/valley-mountain"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        530,
+        335,
+        175,
+        337,
+        318,
+        489,
+        185,
+        374,
+        413,
+        390,
+        153,
+        516,
+        395,
+        470,
+        361,
+        115,
+        383,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/power-nine-kaeng-krachan-golf-club/valley-mountain"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        434,
+        328,
+        130,
+        313,
+        239,
+        459,
+        164,
+        360,
+        345,
+        358,
+        102,
+        475,
+        362,
+        387,
+        230,
+        101,
+        355,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/power-nine-kaeng-krachan-golf-club/valley-mountain"
+        }
+      ]
+    }
+  ]
+}
