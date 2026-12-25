@@ -2,9 +2,10 @@
   "id": "jp-kosugi-aso-highland",
   "name": "Kosugi Resort Aso Highland Golf Course",
   "address": "〒869-2226 熊本県阿蘇市乙姫2052",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430005"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430005",
+    "https://reserve.golfdigest.co.jp/golf-course/940103/course-info/"
   ],
   "code": "jp",
   "region": "43",
@@ -14,7 +15,7 @@
     "ja": "阿蘇市"
   },
   "cityId": "aso",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data cross-checked between the Rakuten GORA listing and the GDO course layout page (see sources; reviewed 2026-12-25): address and pars agree. The two listings publish different yardage generations (GDO Back totals 6,501 yards against the retained 6,589) and different stroke-index allocations; the Rakuten values are retained. GDO publishes no course rating for this club and no slope is published in the listings checked, so no rating rows are recorded. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
   "location": {
     "latitude": 32.9286814,
     "longitude": 131.0350442

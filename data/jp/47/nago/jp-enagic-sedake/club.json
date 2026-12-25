@@ -2,9 +2,10 @@
   "id": "jp-enagic-sedake",
   "name": "Enagic Sedake Country Club",
   "address": "沖縄県名護市字瀬嵩463番地3",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/520746"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/520746",
+    "https://reserve.golfdigest.co.jp/golf-course/980402/course-info/"
   ],
   "code": "jp",
   "region": "47",
@@ -14,7 +15,7 @@
     "ja": "名護市"
   },
   "cityId": "nago",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data compiled from public sources (see sources; reviewed 2026-12-25) and cross-checked as described below; values were not verified against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource). Cross-check added 2026-12-25: GDO agrees on address, pars and OUT Blue yardages; the recorded B.T IN yardages were the White-tee set and were corrected to GDO Blue (6,285 total). Stroke indexes follow GDO's published HDCP; Rakuten publishes a different HDCP allocation, noted here rather than merged. Only single-value course ratings are published (no slope), so ratings remain empty.",
   "location": {
     "latitude": 26.5593115,
     "longitude": 128.0559486

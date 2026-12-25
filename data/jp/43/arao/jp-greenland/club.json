@@ -2,9 +2,11 @@
   "id": "jp-greenland",
   "name": "Greenland Resort Golf Course",
   "address": "〒864-0011 熊本県荒尾市大字下井手1308",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430037"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/430037",
+    "https://reserve.golfdigest.co.jp/golf-course/946201/course-info/",
+    "https://golf-dna.com/courses/gc_f0938f97662e22504982bee3e5502221"
   ],
   "code": "jp",
   "region": "43",
@@ -14,7 +16,7 @@
     "ja": "荒尾市"
   },
   "cityId": "arao",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data cross-checked between the Rakuten GORA listing and the GDO course layout page (see sources; reviewed 2026-12-25): address and pars agree, and the Orange course stroke indexes are as published by GDO. The retained yardages are the korai-green rows; GDO publishes the bent-green rows, which differ on several holes. Only per-nine HDCP allocations are published for the White and Green nines, so no stroke indexes are recorded for that combination. Course/slope ratings are from the golf-dna listing in sources. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
   "location": {
     "latitude": 32.9919328,
     "longitude": 130.453062

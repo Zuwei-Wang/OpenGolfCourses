@@ -46,24 +46,125 @@
       "id": "back",
       "name": "Back",
       "yards": [
-        329,
-        183,
+        360,
+        201,
+        434,
+        358,
+        540,
+        340,
+        434,
+        205,
+        592,
+        422,
+        344,
+        342,
+        201,
+        373,
+        484,
+        194,
+        425,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.2,
+          "slopeRating": 134,
+          "source": "https://golf-dna.com/courses/gc_42b8d697b08908588099c350752fa31f"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.1,
+          "slopeRating": 143,
+          "source": "https://golf-dna.com/courses/gc_42b8d697b08908588099c350752fa31f"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        340,
+        162,
+        402,
+        325,
+        510,
+        319,
+        416,
+        184,
+        563,
         396,
-        327,
-        493,
-        310,
-        396,
-        187,
-        541,
-        385,
-        314,
-        312,
-        183,
-        341,
-        442,
-        177,
-        388,
-        455
+        318,
+        313,
+        176,
+        352,
+        457,
+        175,
+        398,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 129,
+          "source": "https://golf-dna.com/courses/gc_42b8d697b08908588099c350752fa31f"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 137,
+          "source": "https://golf-dna.com/courses/gc_42b8d697b08908588099c350752fa31f"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        320,
+        132,
+        368,
+        268,
+        479,
+        303,
+        339,
+        138,
+        477,
+        348,
+        292,
+        268,
+        145,
+        328,
+        428,
+        154,
+        367,
+        415
+      ],
+      "ratings": []
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        244,
+        112,
+        368,
+        268,
+        479,
+        303,
+        339,
+        124,
+        477,
+        305,
+        292,
+        268,
+        122,
+        328,
+        428,
+        154,
+        292,
+        415
       ],
       "ratings": []
     }

@@ -135,12 +135,6 @@
           "courseRating": 69.6,
           "slopeRating": 121,
           "source": "https://www.golfpass.com/travel-advisor/courses/42455-rainbow-country-club/scorecard-and-layout"
-        },
-        {
-          "group": "women",
-          "courseRating": 71.7,
-          "slopeRating": 123,
-          "source": "https://www.golfpass.com/travel-advisor/courses/42455-rainbow-country-club/scorecard-and-layout"
         }
       ]
     },
@@ -159,7 +153,7 @@
         306,
         357,
         330,
-        446,
+        466,
         132,
         470,
         180,
@@ -167,7 +161,142 @@
         254,
         255
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/rainbow-country-club/b-green"
+        }
+      ]
+    },
+    {
+      "id": "back-r",
+      "name": "Back (R)",
+      "yards": [
+        355,
+        512,
+        437,
+        166,
+        470,
+        312,
+        177,
+        539,
+        441,
+        424,
+        364,
+        515,
+        177,
+        520,
+        218,
+        375,
+        416,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/rainbow-country-club/b-green"
+        }
+      ]
+    },
+    {
+      "id": "regular-r",
+      "name": "Regular (R)",
+      "yards": [
+        339,
+        478,
+        410,
+        148,
+        449,
+        301,
+        174,
+        519,
+        429,
+        407,
+        351,
+        493,
+        155,
+        503,
+        206,
+        355,
+        397,
+        426
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/rainbow-country-club/b-green"
+        }
+      ]
+    },
+    {
+      "id": "front-r",
+      "name": "Front (R)",
+      "yards": [
+        325,
+        460,
+        378,
+        130,
+        432,
+        286,
+        162,
+        497,
+        412,
+        389,
+        330,
+        483,
+        131,
+        480,
+        186,
+        345,
+        381,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/rainbow-country-club/b-green"
+        }
+      ]
+    },
+    {
+      "id": "ladies-r",
+      "name": "Ladies (R)",
+      "yards": [
+        305,
+        448,
+        338,
+        120,
+        345,
+        286,
+        145,
+        440,
+        310,
+        338,
+        330,
+        466,
+        131,
+        450,
+        161,
+        345,
+        225,
+        239
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 113,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/japan/rainbow-country-club/b-green"
+        }
+      ]
     }
   ]
 }

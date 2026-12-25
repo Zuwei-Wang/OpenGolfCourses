@@ -2,9 +2,10 @@
   "id": "jp-shiorei",
   "name": "Shiorei Country Club",
   "address": "4956 Kitaono, Shiojiri-shi, Nagano, Japan",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/200009/"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/200009/",
+    "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B6%BA%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96"
   ],
   "code": "jp",
   "region": "20",
@@ -14,5 +15,10 @@
     "ja": "塩尻市"
   },
   "cityId": "shiojiri",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-25); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from the Wikipedia/Wikidata record cited in locationSource, available under CC BY-SA / CC0 respectively, separate from the CC BY 4.0 grant above.",
+  "location": {
+    "latitude": 36.0697,
+    "longitude": 138.0085083
+  },
+  "locationSource": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B6%BA%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96"
 }

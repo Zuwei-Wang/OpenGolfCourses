@@ -2,9 +2,10 @@
   "id": "jp-tsukumo",
   "name": "Tsukumo Golf Course",
   "address": "長崎県佐世保市原分町1471",
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/6652"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/6652",
+    "https://thegrint.com/golf-courses/rest-of-world/japan/tsukumo-golf-course/tsukumo-golf-course"
   ],
   "code": "jp",
   "region": "42",
@@ -14,5 +15,5 @@
     "ja": "佐世保市"
   },
   "cityId": "sasebo",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-18); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data cross-checked between the Rakuten GORA listing and TheGrint course page (see sources; reviewed 2026-12-25): address, pars and both tee yardages agree hole by hole. TheGrint publishes an odd-number HDCP allocation [9,11,7,1,5,13,3,17,15] for this 9-hole course played over two loops; it is not recorded as strokeIndex because the schema expects a 1..9 permutation for a 9-hole route (maintainer convention needed). The 9-hole course/slope ratings are as published by TheGrint at the same yardages. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
 }

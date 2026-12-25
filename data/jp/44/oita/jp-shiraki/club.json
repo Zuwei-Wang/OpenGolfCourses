@@ -2,9 +2,11 @@
   "id": "jp-shiraki",
   "name": "Shiraki Golf Club",
   "address": "〒870-0805 大分県大分市大字神崎647-2",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440022"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440022",
+    "https://reserve.golfdigest.co.jp/golf-course/955404/course-info/",
+    "https://golf-dna.com/courses/gc_b1c78fea63e8d4c254fd6d8c313e1262"
   ],
   "code": "jp",
   "region": "44",
@@ -14,7 +16,7 @@
     "ja": "大分市"
   },
   "cityId": "oita",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data compiled from public golf database listings (see sources; reviewed 2026-12-25) and cross-checked as described below; values were not verified against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource). Cross-check added 2026-12-25: GDO course layout page agrees on address and pars; its Back/Regular yardages are a slightly shorter set (4,460/4,187y) than the retained Rakuten GORA set (4,494/4,271y), which the recorded ratings anchor to, and its HDCP row repeats 13 on holes 2 and 5 (retained allocation has 14 on hole 2). Ratings remain the golf-dna values.",
   "location": {
     "latitude": 33.2448268,
     "longitude": 131.5616966

@@ -2,9 +2,10 @@
   "id": "jp-yamato-fudo",
   "name": "Yamato Fudo Country Club",
   "address": "〒840-0214 佐賀県佐賀市大和町大字川上5576",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/410015"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/410015",
+    "https://www.unimat-golf.jp/yamatofudo/course/"
   ],
   "code": "jp",
   "region": "41",
@@ -14,7 +15,7 @@
     "ja": "佐賀市"
   },
   "cityId": "saga",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data cross-checked between the Rakuten GORA listing and the operator's own course guide (UNIMAT Golf, see sources; reviewed 2026-12-25): address, pars and all four tee yardages agree hole by hole with the operator's published table. The operator's HDCP column differs from the retained stroke indexes, which follow the booking listings. Only a single course-rating value (72.3) is published by the operator, without slope, so no rating rows are recorded. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
   "location": {
     "latitude": 33.3262555,
     "longitude": 130.2526532

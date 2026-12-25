@@ -2,10 +2,11 @@
   "id": "jp-noto-gc",
   "name": "Noto Golf Club",
   "address": "5 Minesan, Otsu, Shika, Ishikawa, Japan",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
     "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/170019",
-    "https://thegrint.com/golf-courses/rest-of-world/japan/noto-golf-club/noto-golf-club"
+    "https://thegrint.com/golf-courses/rest-of-world/japan/noto-golf-club/noto-golf-club",
+    "https://ja.wikipedia.org/wiki/%E8%83%BD%E7%99%BB%E3%82%B4%E3%83%AB%E3%83%95%E5%80%B6%E6%A5%BD%E9%83%A8"
   ],
   "code": "jp",
   "region": "17",
@@ -15,5 +16,10 @@
     "ja": "志賀町"
   },
   "cityId": "shika",
-  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-19); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-25); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from the Wikipedia/Wikidata record cited in locationSource, available under CC BY-SA / CC0 respectively, separate from the CC BY 4.0 grant above.",
+  "location": {
+    "latitude": 37.030556,
+    "longitude": 136.768611
+  },
+  "locationSource": "https://ja.wikipedia.org/wiki/%E8%83%BD%E7%99%BB%E3%82%B4%E3%83%AB%E3%83%95%E5%80%B6%E6%A5%BD%E9%83%A8"
 }

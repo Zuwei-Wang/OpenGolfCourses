@@ -2,9 +2,11 @@
   "id": "jp-laurel-hita",
   "name": "Laurel Hita Country Club",
   "address": "〒877-1361 大分県日田市有田町1900",
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-25",
   "sources": [
-    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440025"
+    "https://booking.gora.golf.rakuten.co.jp/guide/course_info/disp/c_id/440025",
+    "https://www.hita-golf.com/laurel/course",
+    "https://golf-dna.com/courses/gc_302602ddaa0c30d697143ac0bb698639"
   ],
   "code": "jp",
   "region": "44",
@@ -14,7 +16,7 @@
     "ja": "日田市"
   },
   "cityId": "hita",
-  "permission": "Factual data compiled from a single public golf database listing (see sources; reviewed 2026-12-19); values were not cross-checked against the club's own publication. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "permission": "Factual data compiled from public golf database listings (see sources; reviewed 2026-12-25) and cross-checked as described below. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource). Cross-check added 2026-12-25: the club's official course page agrees hole by hole on pars and all four tee yardages (Back 6,794 / Reg 6,313 / Gold 5,787 / Ladies 5,309) and its course rates match the recorded men ratings; stroke indexes were updated to the official HDCP allocation, which differs from the Rakuten GORA allocation previously recorded. The official Ladies course rate 69.9 is published without a slope and is not recorded as a rating.",
   "location": {
     "latitude": 33.346019,
     "longitude": 130.9673094
