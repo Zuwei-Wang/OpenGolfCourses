@@ -1,0 +1,188 @@
+{
+  "id": "cn-mo-macau-golf-and-country-club-main",
+  "name": "Macau Golf & Country Club",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    15,
+    17,
+    1,
+    11,
+    9,
+    13,
+    3,
+    8,
+    10,
+    2,
+    4,
+    12,
+    14,
+    16,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        404,
+        502,
+        331,
+        149,
+        483,
+        138,
+        363,
+        369,
+        405,
+        411,
+        236,
+        571,
+        530,
+        207,
+        376,
+        407,
+        238,
+        564
+      ],
+      "ratings": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        383,
+        502,
+        331,
+        149,
+        443,
+        138,
+        309,
+        369,
+        405,
+        375,
+        206,
+        531,
+        512,
+        207,
+        340,
+        342,
+        186,
+        564
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://gogolfnow.com/china-golf/macau-golf/macau-golf-country-club/"
+        },
+        {
+          "courseRating": 76.6,
+          "slopeRating": 139,
+          "group": "women",
+          "source": "https://gogolfnow.com/china-golf/macau-golf/macau-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        371,
+        490,
+        322,
+        142,
+        429,
+        128,
+        289,
+        350,
+        387,
+        360,
+        195,
+        519,
+        492,
+        196,
+        327,
+        323,
+        168,
+        544
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://gogolfnow.com/china-golf/macau-golf/macau-golf-country-club/"
+        },
+        {
+          "courseRating": 75.1,
+          "slopeRating": 136,
+          "group": "women",
+          "source": "https://gogolfnow.com/china-golf/macau-golf/macau-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        315,
+        451,
+        284,
+        130,
+        353,
+        118,
+        220,
+        321,
+        352,
+        305,
+        171,
+        423,
+        436,
+        133,
+        313,
+        287,
+        131,
+        485
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://gogolfnow.com/china-golf/macau-golf/macau-golf-country-club/"
+        },
+        {
+          "courseRating": 70.6,
+          "slopeRating": 127,
+          "group": "women",
+          "source": "https://gogolfnow.com/china-golf/macau-golf/macau-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

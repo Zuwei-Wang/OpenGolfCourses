@@ -1,0 +1,153 @@
+{
+  "id": "cn-hk-hong-kong-golf-club-deep-water-bay-main",
+  "name": "Deep Water Bay",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    13,
+    11,
+    3,
+    5,
+    15,
+    9,
+    1,
+    18,
+    16,
+    8,
+    14,
+    2,
+    10,
+    4,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        89,
+        150,
+        122,
+        123,
+        187,
+        180,
+        174,
+        323,
+        241,
+        105,
+        137,
+        140,
+        123,
+        200,
+        162,
+        184,
+        288,
+        227
+      ],
+      "ratings": [
+        {
+          "courseRating": 57.4,
+          "slopeRating": 98,
+          "group": "men",
+          "source": "https://hkgolfclub.org/documents/20124/0/DWB+Score+Card_Dec24.pdf/0848641a-71b1-9a76-34e4-6dd542618285?t=1733379324180"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "strokeIndex": [
+        17,
+        9,
+        7,
+        15,
+        3,
+        5,
+        13,
+        1,
+        11,
+        18,
+        14,
+        6,
+        16,
+        2,
+        12,
+        8,
+        4,
+        10
+      ],
+      "yards": [
+        89,
+        150,
+        122,
+        123,
+        187,
+        180,
+        174,
+        323,
+        241,
+        105,
+        137,
+        140,
+        123,
+        200,
+        162,
+        184,
+        288,
+        227
+      ],
+      "ratings": [
+        {
+          "courseRating": 59.8,
+          "slopeRating": 90,
+          "group": "women",
+          "source": "https://hkgolfclub.org/documents/20124/0/DWB+Score+Card_Dec24.pdf/0848641a-71b1-9a76-34e4-6dd542618285?t=1733379324180"
+        }
+      ]
+    }
+  ],
+  "isShortCourse": true
+}
