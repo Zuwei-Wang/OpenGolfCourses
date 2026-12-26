@@ -66,7 +66,20 @@
         396,
         569
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 130,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 137,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        }
+      ]
     },
     {
       "id": "white",
@@ -92,7 +105,20 @@
         384,
         557
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 127,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 134,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        }
+      ]
     },
     {
       "id": "red",
@@ -105,8 +131,8 @@
         450,
         315,
         91,
-        369,
-        128,
+        389,
+        108,
         315,
         136,
         315,
@@ -120,10 +146,16 @@
       ],
       "ratings": [
         {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 120,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        },
+        {
           "group": "women",
-          "courseRating": 66.9,
-          "slopeRating": 109,
-          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/phanurangsi-khao-kruat-golf-course/phanurangsi-khao-kruat-golf-course"
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
         }
       ]
     }

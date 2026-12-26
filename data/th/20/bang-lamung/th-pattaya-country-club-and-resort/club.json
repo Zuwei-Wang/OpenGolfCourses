@@ -2,10 +2,12 @@
   "id": "th-pattaya-country-club-and-resort",
   "name": "Pattaya Country Club & Resort",
   "address": "55 Moo 2, Highway 331, Khao Mai Kaeo, Bang Lamung, Chon Buri 20150, Thailand",
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-26",
   "sources": [
     "https://www.golfpass.com/travel-advisor/courses/37972-pattaya-country-club/scorecard-and-layout",
-    "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/"
+    "https://www.tga.or.th/tga2024/course-slope-rating/pattaya-country-club-resort/",
+    "https://www.ariad.golf/courses/pattaya-country-club-khao-mai-kaeo-chonburi--e4ac84b5-872b-5a2c-8248-8a945a2f2d98",
+    "https://sharkclub.golf/courses/pattaya_country_club.html"
   ],
   "code": "th",
   "region": "20",
@@ -14,5 +16,10 @@
   "city": {
     "en": "Bang Lamung"
   },
-  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-25); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-26); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 12.91812,
+    "longitude": 101.04968
+  },
+  "locationSource": "https://www.openstreetmap.org/way/132483063"
 }

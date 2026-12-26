@@ -21,7 +21,26 @@
     3,
     5
   ],
-  "strokeIndex": [],
+  "strokeIndex": [
+    13,
+    11,
+    9,
+    5,
+    1,
+    17,
+    15,
+    3,
+    7,
+    6,
+    14,
+    2,
+    18,
+    12,
+    10,
+    4,
+    16,
+    8
+  ],
   "tees": [
     {
       "id": "black",
@@ -47,7 +66,13 @@
         162,
         558
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 142,
+          "source": "https://www.golfify.io/courses/chiangmai-highlands-golf-spa-resort"
+        }
+      ]
     },
     {
       "id": "blue",
@@ -73,7 +98,13 @@
         137,
         531
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 137,
+          "source": "https://www.golfify.io/courses/chiangmai-highlands-golf-spa-resort"
+        }
+      ]
     },
     {
       "id": "white",
@@ -99,7 +130,13 @@
         132,
         512
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 133,
+          "source": "https://www.golfify.io/courses/chiangmai-highlands-golf-spa-resort"
+        }
+      ]
     },
     {
       "id": "yellow",
@@ -151,7 +188,14 @@
         95,
         425
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "source": "https://www.golfify.io/courses/chiangmai-highlands-golf-spa-resort"
+        }
+      ]
     }
   ]
 }

@@ -23,21 +23,21 @@
   ],
   "strokeIndex": [
     10,
-    4,
+    7,
     16,
-    6,
+    13,
     14,
     18,
-    8,
-    12,
-    2,
-    13,
-    9,
-    5,
-    3,
-    7,
-    1,
     15,
+    12,
+    5,
+    8,
+    6,
+    2,
+    3,
+    4,
+    1,
+    9,
     17,
     11
   ],
@@ -55,18 +55,31 @@
         335,
         376,
         204,
-        538,
+        529,
         224,
-        503,
+        431,
         414,
-        451,
+        422,
         438,
         418,
         170,
         313,
-        529
+        538
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 129,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.3,
+          "slopeRating": 137,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        }
+      ]
     },
     {
       "id": "gold",
@@ -81,18 +94,31 @@
         306,
         347,
         169,
-        524,
+        498,
         215,
-        484,
+        418,
         398,
-        422,
+        451,
         421,
         409,
         160,
         302,
-        498
+        524
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 127,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 133,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        }
+      ]
     },
     {
       "id": "blue",
@@ -107,18 +133,31 @@
         284,
         324,
         153,
-        489,
+        268,
         160,
-        479,
+        386,
         350,
         409,
         412,
         402,
         151,
         291,
-        468
+        489
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 121,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 126,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        }
+      ]
     },
     {
       "id": "white",
@@ -133,18 +172,31 @@
         266,
         305,
         134,
-        445,
+        458,
         149,
-        461,
+        368,
         339,
         380,
         382,
         356,
         123,
         264,
-        458
+        445
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 119,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 123,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        }
+      ]
     },
     {
       "id": "red",
@@ -159,18 +211,31 @@
         266,
         299,
         134,
-        438,
+        424,
         131,
-        417,
+        341,
         339,
         360,
         358,
         343,
         114,
         264,
-        424
+        438
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 118,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 121,
+          "source": "https://www.golfhandicapp.com/courses/blue-sapphire-golf-resort-ocean-course"
+        }
+      ]
     }
   ]
 }

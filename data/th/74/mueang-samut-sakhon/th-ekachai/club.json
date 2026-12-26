@@ -1,10 +1,13 @@
 {
   "id": "th-ekachai",
   "name": "Ekachai Golf & Country Club",
-  "address": "8 Moo 5, Ekachai Road, Mueang Samut Sakhon, Samut Sakhon, Thailand",
-  "reviewed": "2026-12-25",
+  "address": "8 Moo 5, Ekachai Road, Bang Nam Chuet, Mueang Samut Sakhon, Samut Sakhon 74000, Thailand",
+  "reviewed": "2026-12-26",
   "sources": [
-    "https://thegrint.com/golf-courses/rest-of-world/thailand/ekachai-golf-and-country-club/b-c"
+    "https://thegrint.com/golf-courses/rest-of-world/thailand/ekachai-golf-and-country-club/b-c",
+    "https://sharkclub.golf/courses/ekachai_golf_country_club.html",
+    "https://www.golfbangkok.com/bangkok-golf-courses/ekachai-golf-and-country-club",
+    "https://aip.caat.or.th/2026-03-19-AIRAC/graphics/254855.pdf"
   ],
   "code": "th",
   "region": "74",
@@ -13,5 +16,10 @@
   "city": {
     "en": "Mueang Samut Sakhon"
   },
-  "permission": "Factual data compiled from a single public golf database entry (see sources; reviewed 2026-12-25); values were not cross-checked against club-published information or another database. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls."
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-26); the club's own publication was not among the sources consulted. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls.",
+  "location": {
+    "latitude": 13.626944,
+    "longitude": 100.343889
+  },
+  "locationSource": "https://aip.caat.or.th/2026-03-19-AIRAC/graphics/254855.pdf"
 }

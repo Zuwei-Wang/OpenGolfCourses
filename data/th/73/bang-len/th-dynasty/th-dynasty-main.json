@@ -23,23 +23,23 @@
   ],
   "strokeIndex": [
     10,
-    14,
-    12,
-    8,
-    4,
+    13,
+    11,
+    5,
+    1,
     18,
     2,
     6,
     16,
-    5,
-    1,
+    8,
+    4,
     17,
     3,
     15,
     9,
     7,
-    11,
-    13
+    12,
+    14
   ],
   "tees": [
     {
@@ -66,7 +66,20 @@
         411,
         396
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 131,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 139,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        }
+      ]
     },
     {
       "id": "white",
@@ -92,7 +105,20 @@
         394,
         355
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 127,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 133,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        }
+      ]
     },
     {
       "id": "red",
@@ -118,7 +144,20 @@
         327,
         268
       ],
-      "ratings": []
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 117,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 120,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        }
+      ]
     }
   ]
 }

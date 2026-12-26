@@ -16,7 +16,7 @@
   "tees": [
     {
       "id": "tee-1",
-      "name": "Tee 1",
+      "name": "White",
       "yards": [
         513,
         290,
@@ -27,6 +27,24 @@
         340,
         318,
         476
+      ],
+      "ratings": [],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        480,
+        247,
+        132,
+        296,
+        233,
+        128,
+        301,
+        281,
+        388
       ],
       "ratings": []
     }
