@@ -1,0 +1,162 @@
+{
+  "id": "my-kuala-terengganu-golf-resort-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    1,
+    11,
+    3,
+    5,
+    7,
+    17,
+    9,
+    2,
+    18,
+    6,
+    12,
+    4,
+    10,
+    8,
+    16,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        515,
+        424,
+        394,
+        234,
+        390,
+        384,
+        545,
+        164,
+        388,
+        565,
+        187,
+        430,
+        363,
+        524,
+        385,
+        440,
+        175,
+        366
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kuala-terengganu-golf-resort/kuala-terengganu-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        480,
+        348,
+        390,
+        183,
+        376,
+        359,
+        501,
+        148,
+        351,
+        530,
+        170,
+        389,
+        324,
+        492,
+        349,
+        404,
+        147,
+        328
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 117,
+          "source": "https://flyawaygolf.com/golfs/kuala-terengganu-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        467,
+        334,
+        361,
+        145,
+        364,
+        352,
+        495,
+        137,
+        327,
+        492,
+        148,
+        373,
+        314,
+        479,
+        337,
+        390,
+        135,
+        315
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        407,
+        312,
+        316,
+        109,
+        315,
+        328,
+        456,
+        121,
+        304,
+        435,
+        131,
+        338,
+        279,
+        441,
+        282,
+        353,
+        110,
+        274
+      ],
+      "ratings": []
+    }
+  ]
+}

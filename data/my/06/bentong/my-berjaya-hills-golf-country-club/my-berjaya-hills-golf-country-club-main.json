@@ -1,0 +1,171 @@
+{
+  "id": "my-berjaya-hills-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    17,
+    1,
+    5,
+    13,
+    15,
+    7,
+    9,
+    8,
+    10,
+    12,
+    6,
+    16,
+    2,
+    18,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        383,
+        530,
+        177,
+        433,
+        418,
+        165,
+        283,
+        539,
+        417,
+        574,
+        198,
+        325,
+        449,
+        399,
+        452,
+        202,
+        423,
+        535
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        355,
+        527,
+        155,
+        399,
+        385,
+        142,
+        270,
+        501,
+        381,
+        552,
+        177,
+        320,
+        404,
+        375,
+        424,
+        189,
+        402,
+        512
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 133,
+          "source": "https://offcourse.co/courses/scorecard/berjaya-hills-berhad-at-burkit-tinggi/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        315,
+        474,
+        145,
+        382,
+        355,
+        133,
+        257,
+        478,
+        354,
+        534,
+        160,
+        301,
+        361,
+        351,
+        392,
+        159,
+        360,
+        474
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 129,
+          "source": "https://offcourse.co/courses/scorecard/berjaya-hills-berhad-at-burkit-tinggi/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        284,
+        436,
+        103,
+        280,
+        292,
+        113,
+        238,
+        452,
+        327,
+        487,
+        120,
+        266,
+        329,
+        317,
+        312,
+        122,
+        337,
+        443
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 125,
+          "source": "https://offcourse.co/courses/scorecard/berjaya-hills-berhad-at-burkit-tinggi/"
+        }
+      ]
+    }
+  ]
+}

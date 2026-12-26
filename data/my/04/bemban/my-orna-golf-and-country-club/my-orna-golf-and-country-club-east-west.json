@@ -1,0 +1,162 @@
+{
+  "id": "my-orna-golf-and-country-club-east-west",
+  "name": "East/West",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    17,
+    1,
+    13,
+    7,
+    9,
+    3,
+    11,
+    5,
+    16,
+    14,
+    8,
+    12,
+    2,
+    10,
+    4,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        344,
+        195,
+        446,
+        609,
+        427,
+        387,
+        552,
+        210,
+        435,
+        371,
+        582,
+        200,
+        400,
+        462,
+        437,
+        600,
+        202,
+        464
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        323,
+        164,
+        413,
+        580,
+        390,
+        366,
+        527,
+        180,
+        409,
+        349,
+        545,
+        172,
+        366,
+        433,
+        407,
+        571,
+        148,
+        436
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 127,
+          "source": "https://sharkclub.golf/courses/orna_golf_country_club_east_west.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        284,
+        143,
+        379,
+        547,
+        364,
+        336,
+        489,
+        157,
+        364,
+        293,
+        507,
+        142,
+        328,
+        404,
+        363,
+        529,
+        118,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 123,
+          "source": "https://sharkclub.golf/courses/orna_golf_country_club_east_west.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        256,
+        122,
+        342,
+        490,
+        329,
+        300,
+        429,
+        136,
+        291,
+        269,
+        449,
+        116,
+        280,
+        362,
+        319,
+        516,
+        94,
+        337
+      ],
+      "ratings": []
+    }
+  ]
+}

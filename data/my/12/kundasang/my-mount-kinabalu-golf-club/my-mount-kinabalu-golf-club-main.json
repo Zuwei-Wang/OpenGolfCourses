@@ -1,0 +1,145 @@
+{
+  "id": "my-mount-kinabalu-golf-club-main",
+  "name": "Main",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    14,
+    2,
+    18,
+    10,
+    12,
+    6,
+    8,
+    4,
+    7,
+    9,
+    17,
+    1,
+    13,
+    5,
+    15,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        530,
+        440,
+        450,
+        166,
+        570,
+        370,
+        415,
+        200,
+        380,
+        405,
+        368,
+        335,
+        605,
+        155,
+        550,
+        195,
+        465,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/mount-kinabalu-golf-club/mount-kinabalu-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        520,
+        430,
+        420,
+        157,
+        560,
+        360,
+        405,
+        190,
+        370,
+        400,
+        350,
+        325,
+        595,
+        145,
+        535,
+        185,
+        455,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/mount-kinabalu-golf-club/mount-kinabalu-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        470,
+        355,
+        390,
+        118,
+        495,
+        315,
+        340,
+        160,
+        300,
+        340,
+        310,
+        260,
+        540,
+        130,
+        480,
+        160,
+        410,
+        330
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/mount-kinabalu-golf-club/mount-kinabalu-golf-club"
+        }
+      ]
+    }
+  ]
+}

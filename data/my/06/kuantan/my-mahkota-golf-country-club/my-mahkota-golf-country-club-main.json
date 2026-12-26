@@ -1,0 +1,178 @@
+{
+  "id": "my-mahkota-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    15,
+    13,
+    11,
+    1,
+    7,
+    5,
+    9,
+    4,
+    18,
+    14,
+    8,
+    16,
+    10,
+    12,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        323,
+        202,
+        366,
+        399,
+        563,
+        443,
+        427,
+        186,
+        530,
+        454,
+        170,
+        525,
+        432,
+        410,
+        585,
+        366,
+        213,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 140,
+          "source": "https://www.golfcore.org/courses/mahkota-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        307,
+        184,
+        355,
+        388,
+        537,
+        418,
+        398,
+        173,
+        514,
+        443,
+        159,
+        503,
+        416,
+        388,
+        563,
+        339,
+        197,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 136,
+          "source": "https://www.golfcore.org/courses/mahkota-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        295,
+        149,
+        320,
+        329,
+        511,
+        392,
+        377,
+        149,
+        488,
+        383,
+        148,
+        487,
+        399,
+        366,
+        547,
+        328,
+        186,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/mahkota-golf-and-country-club/mahkota-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        281,
+        132,
+        300,
+        315,
+        484,
+        369,
+        337,
+        130,
+        453,
+        372,
+        137,
+        470,
+        366,
+        344,
+        525,
+        301,
+        131,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 133,
+          "source": "https://www.golfcore.org/courses/mahkota-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

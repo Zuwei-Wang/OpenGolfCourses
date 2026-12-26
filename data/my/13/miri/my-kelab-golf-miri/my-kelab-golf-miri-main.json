@@ -1,0 +1,145 @@
+{
+  "id": "my-kelab-golf-miri-main",
+  "name": "Main Course",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    7,
+    3,
+    1,
+    9,
+    15,
+    17,
+    2,
+    4,
+    10,
+    6,
+    14,
+    8,
+    16,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        190,
+        418,
+        392,
+        402,
+        404,
+        580,
+        426,
+        516,
+        181,
+        422,
+        395,
+        159,
+        397,
+        367,
+        391,
+        205,
+        533,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/miri-golf-club/miri-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        180,
+        405,
+        375,
+        386,
+        387,
+        553,
+        388,
+        500,
+        167,
+        405,
+        384,
+        144,
+        376,
+        343,
+        369,
+        194,
+        517,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/miri-golf-club/miri-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        162,
+        363,
+        316,
+        361,
+        316,
+        490,
+        342,
+        402,
+        153,
+        375,
+        344,
+        114,
+        326,
+        303,
+        353,
+        174,
+        421,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/miri-golf-club/miri-golf-club"
+        }
+      ]
+    }
+  ]
+}

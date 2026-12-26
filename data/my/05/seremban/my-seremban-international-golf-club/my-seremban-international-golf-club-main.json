@@ -1,0 +1,145 @@
+{
+  "id": "my-seremban-international-golf-club-main",
+  "name": "Seremban International Golf Club",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    9,
+    3,
+    7,
+    5,
+    1,
+    11,
+    17,
+    2,
+    12,
+    8,
+    16,
+    6,
+    18,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        346,
+        171,
+        542,
+        399,
+        395,
+        526,
+        422,
+        389,
+        165,
+        451,
+        494,
+        202,
+        347,
+        405,
+        175,
+        454,
+        442,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 131,
+          "source": "https://vpar.com/courses/seremban-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        159,
+        535,
+        381,
+        388,
+        503,
+        399,
+        376,
+        153,
+        427,
+        475,
+        188,
+        328,
+        394,
+        151,
+        432,
+        422,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 129,
+          "source": "https://vpar.com/courses/seremban-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        151,
+        455,
+        306,
+        306,
+        470,
+        340,
+        350,
+        140,
+        387,
+        434,
+        179,
+        289,
+        311,
+        128,
+        339,
+        335,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "source": "https://golfandtravel.com/golf-courses/negeri-sembilan/seremban/seremban-international-golf-club/"
+        }
+      ]
+    }
+  ]
+}

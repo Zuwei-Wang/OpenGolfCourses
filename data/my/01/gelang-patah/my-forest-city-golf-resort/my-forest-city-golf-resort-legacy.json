@@ -1,0 +1,180 @@
+{
+  "id": "my-forest-city-golf-resort-legacy",
+  "name": "Legacy Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    5,
+    3,
+    17,
+    15,
+    1,
+    11,
+    7,
+    8,
+    14,
+    2,
+    16,
+    12,
+    18,
+    4,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        464,
+        414,
+        587,
+        491,
+        195,
+        346,
+        599,
+        247,
+        388,
+        455,
+        372,
+        616,
+        215,
+        429,
+        188,
+        539,
+        399,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.8,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/legacy"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        431,
+        379,
+        553,
+        462,
+        160,
+        305,
+        584,
+        206,
+        355,
+        425,
+        347,
+        566,
+        185,
+        399,
+        167,
+        497,
+        372,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/legacy"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        399,
+        343,
+        521,
+        422,
+        143,
+        261,
+        539,
+        166,
+        335,
+        393,
+        309,
+        519,
+        165,
+        365,
+        132,
+        457,
+        346,
+        343
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/legacy"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        349,
+        309,
+        462,
+        372,
+        121,
+        229,
+        490,
+        142,
+        292,
+        322,
+        236,
+        454,
+        132,
+        309,
+        114,
+        408,
+        301,
+        308
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 115,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/legacy"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 115,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/legacy"
+        }
+      ]
+    }
+  ]
+}

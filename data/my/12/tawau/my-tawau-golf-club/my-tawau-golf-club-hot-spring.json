@@ -1,0 +1,136 @@
+{
+  "id": "my-tawau-golf-club-hot-spring",
+  "name": "Hot Spring",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    9,
+    11,
+    13,
+    15,
+    17,
+    7,
+    3,
+    5,
+    6,
+    8,
+    12,
+    4,
+    16,
+    10,
+    18,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        456,
+        367,
+        379,
+        194,
+        495,
+        159,
+        407,
+        641,
+        505,
+        319,
+        419,
+        217,
+        596,
+        260,
+        352,
+        264,
+        177,
+        512
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 135,
+          "source": "https://sharkclub.golf/courses/tawau_golf_club_hot_springs.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        422,
+        351,
+        373,
+        179,
+        463,
+        140,
+        339,
+        544,
+        470,
+        305,
+        406,
+        206,
+        557,
+        247,
+        340,
+        234,
+        153,
+        467
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 130,
+          "source": "https://sharkclub.golf/courses/tawau_golf_club_hot_springs.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        376,
+        332,
+        362,
+        165,
+        429,
+        113,
+        335,
+        470,
+        372,
+        278,
+        389,
+        176,
+        513,
+        232,
+        284,
+        219,
+        128,
+        439
+      ],
+      "ratings": []
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "my-eastwood-valley-golf-and-country-club-mulu",
+  "name": "Mulu (Adong Nine & Liku Nine)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    3,
+    9,
+    17,
+    13,
+    5,
+    1,
+    15,
+    7,
+    14,
+    6,
+    16,
+    8,
+    2,
+    10,
+    18,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        566,
+        435,
+        445,
+        240,
+        375,
+        444,
+        225,
+        565,
+        475,
+        414,
+        421,
+        584,
+        226,
+        439,
+        420,
+        160,
+        565,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 130,
+          "source": "https://www.eastwoodvalley.com/adong-nine-liku-nine"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        540,
+        409,
+        420,
+        205,
+        350,
+        422,
+        202,
+        524,
+        448,
+        382,
+        407,
+        554,
+        215,
+        425,
+        414,
+        150,
+        530,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 128,
+          "source": "https://www.eastwoodvalley.com/adong-nine-liku-nine"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        495,
+        381,
+        365,
+        175,
+        320,
+        360,
+        182,
+        490,
+        427,
+        355,
+        390,
+        522,
+        196,
+        390,
+        373,
+        133,
+        500,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/eastwood-valley-golf-and-country-club/adong-liku-new"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        443,
+        360,
+        340,
+        140,
+        297,
+        330,
+        165,
+        441,
+        392,
+        305,
+        362,
+        445,
+        167,
+        362,
+        330,
+        116,
+        471,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 125,
+          "source": "https://www.eastwoodvalley.com/adong-nine-liku-nine"
+        }
+      ]
+    }
+  ]
+}

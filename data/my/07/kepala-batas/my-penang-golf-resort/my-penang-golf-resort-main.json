@@ -1,0 +1,171 @@
+{
+  "id": "my-penang-golf-resort-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    13,
+    3,
+    9,
+    15,
+    11,
+    5,
+    7,
+    6,
+    16,
+    18,
+    8,
+    2,
+    4,
+    14,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        364,
+        623,
+        419,
+        484,
+        217,
+        402,
+        167,
+        451,
+        519,
+        572,
+        357,
+        162,
+        417,
+        456,
+        437,
+        524,
+        190,
+        382
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        344,
+        596,
+        405,
+        453,
+        185,
+        388,
+        153,
+        427,
+        509,
+        547,
+        339,
+        142,
+        394,
+        418,
+        410,
+        509,
+        168,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/penang-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        318,
+        542,
+        379,
+        420,
+        162,
+        372,
+        138,
+        408,
+        475,
+        518,
+        324,
+        127,
+        370,
+        400,
+        389,
+        476,
+        154,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 124,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/penang-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        503,
+        361,
+        388,
+        128,
+        328,
+        126,
+        383,
+        459,
+        470,
+        290,
+        104,
+        339,
+        377,
+        350,
+        459,
+        148,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 124,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/penang-golf-resort"
+        }
+      ]
+    }
+  ]
+}

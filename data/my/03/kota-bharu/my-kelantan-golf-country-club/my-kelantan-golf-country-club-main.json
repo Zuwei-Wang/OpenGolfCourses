@@ -1,0 +1,138 @@
+{
+  "id": "my-kelantan-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    11,
+    5,
+    3,
+    17,
+    1,
+    13,
+    7,
+    8,
+    12,
+    14,
+    2,
+    10,
+    18,
+    4,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        364,
+        150,
+        506,
+        424,
+        386,
+        142,
+        515,
+        350,
+        374,
+        405,
+        538,
+        230,
+        400,
+        517,
+        334,
+        401,
+        205,
+        415
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        351,
+        134,
+        492,
+        410,
+        370,
+        128,
+        500,
+        338,
+        369,
+        389,
+        523,
+        211,
+        385,
+        504,
+        321,
+        391,
+        197,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 123,
+          "source": "https://www.golfcore.org/courses/kelantan-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        96,
+        442,
+        358,
+        324,
+        116,
+        464,
+        306,
+        333,
+        351,
+        492,
+        171,
+        364,
+        468,
+        274,
+        368,
+        161,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 122,
+          "source": "https://www.golfcore.org/courses/kelantan-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

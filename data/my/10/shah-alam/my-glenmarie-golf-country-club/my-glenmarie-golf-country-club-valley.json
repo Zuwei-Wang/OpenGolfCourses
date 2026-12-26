@@ -1,0 +1,174 @@
+{
+  "id": "my-glenmarie-golf-country-club-valley",
+  "name": "Valley Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    13,
+    17,
+    7,
+    3,
+    5,
+    9,
+    11,
+    6,
+    16,
+    10,
+    4,
+    8,
+    12,
+    14,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        417,
+        519,
+        365,
+        179,
+        545,
+        418,
+        382,
+        222,
+        374,
+        408,
+        400,
+        245,
+        427,
+        550,
+        198,
+        374,
+        442,
+        548
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 135,
+          "source": "https://www.glenmarie.com.my/golf/valley-course"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        384,
+        490,
+        331,
+        157,
+        506,
+        371,
+        354,
+        190,
+        344,
+        388,
+        370,
+        222,
+        395,
+        513,
+        170,
+        351,
+        414,
+        518
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 130,
+          "source": "https://www.glenmarie.com.my/golf/valley-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        456,
+        287,
+        148,
+        482,
+        339,
+        339,
+        165,
+        317,
+        352,
+        352,
+        210,
+        361,
+        481,
+        148,
+        329,
+        381,
+        489
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 126,
+          "source": "https://www.glenmarie.com.my/golf/valley-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        388,
+        258,
+        133,
+        445,
+        322,
+        304,
+        142,
+        262,
+        327,
+        320,
+        157,
+        337,
+        449,
+        108,
+        287,
+        363,
+        447
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 125,
+          "source": "https://www.glenmarie.com.my/golf/valley-course"
+        }
+      ]
+    }
+  ]
+}

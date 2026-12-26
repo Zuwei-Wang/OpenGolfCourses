@@ -1,0 +1,145 @@
+{
+  "id": "my-labuan-international-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    1,
+    13,
+    17,
+    11,
+    15,
+    5,
+    7,
+    4,
+    10,
+    6,
+    16,
+    2,
+    8,
+    18,
+    14,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        342,
+        548,
+        536,
+        383,
+        170,
+        419,
+        186,
+        447,
+        417,
+        620,
+        349,
+        405,
+        196,
+        498,
+        353,
+        157,
+        347,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 130,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        313,
+        529,
+        498,
+        357,
+        163,
+        383,
+        168,
+        440,
+        395,
+        594,
+        323,
+        371,
+        168,
+        472,
+        334,
+        145,
+        316,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        230,
+        498,
+        463,
+        293,
+        107,
+        332,
+        140,
+        355,
+        294,
+        462,
+        294,
+        341,
+        137,
+        387,
+        300,
+        124,
+        299,
+        330
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 125,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-international-golf-club"
+        }
+      ]
+    }
+  ]
+}

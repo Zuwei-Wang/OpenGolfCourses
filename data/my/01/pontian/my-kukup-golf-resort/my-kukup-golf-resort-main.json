@@ -1,0 +1,175 @@
+{
+  "id": "my-kukup-golf-resort-main",
+  "name": "Kukup Golf Resort",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    13,
+    1,
+    11,
+    9,
+    7,
+    17,
+    3,
+    10,
+    14,
+    18,
+    12,
+    4,
+    6,
+    16,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        456,
+        348,
+        539,
+        427,
+        179,
+        435,
+        420,
+        162,
+        486,
+        521,
+        374,
+        344,
+        179,
+        416,
+        342,
+        178,
+        413,
+        588
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.9,
+          "slopeRating": 134,
+          "source": "https://www.golflux.com/course/kukup-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        435,
+        299,
+        512,
+        409,
+        148,
+        412,
+        420,
+        147,
+        459,
+        499,
+        350,
+        344,
+        179,
+        394,
+        320,
+        178,
+        413,
+        588
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 126,
+          "source": "https://www.golflux.com/course/kukup-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        409,
+        257,
+        486,
+        393,
+        148,
+        397,
+        401,
+        129,
+        425,
+        486,
+        324,
+        325,
+        152,
+        375,
+        300,
+        149,
+        383,
+        560
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 122,
+          "source": "https://www.golflux.com/course/kukup-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        379,
+        207,
+        466,
+        369,
+        104,
+        382,
+        383,
+        100,
+        364,
+        454,
+        292,
+        300,
+        122,
+        354,
+        266,
+        119,
+        358,
+        529
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "source": "https://www.golflux.com/course/kukup-golf-resort/"
+        }
+      ]
+    }
+  ]
+}

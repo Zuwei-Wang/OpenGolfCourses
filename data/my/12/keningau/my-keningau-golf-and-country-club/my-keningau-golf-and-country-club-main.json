@@ -1,0 +1,79 @@
+{
+  "id": "my-keningau-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    18,
+    14,
+    12,
+    16,
+    8,
+    6,
+    4,
+    10,
+    11,
+    3,
+    15,
+    17,
+    7,
+    13,
+    9,
+    5,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        452,
+        152,
+        373,
+        390,
+        179,
+        526,
+        376,
+        411,
+        459,
+        389,
+        559,
+        188,
+        375,
+        445,
+        223,
+        406,
+        413,
+        509
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129,
+          "source": "https://golfhandicapcalculator.co/courses/keningau-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

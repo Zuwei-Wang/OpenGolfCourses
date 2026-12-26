@@ -1,0 +1,178 @@
+{
+  "id": "my-samarahan-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    16,
+    2,
+    10,
+    18,
+    14,
+    6,
+    8,
+    3,
+    13,
+    17,
+    1,
+    5,
+    11,
+    9,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        404,
+        401,
+        145,
+        529,
+        174,
+        328,
+        342,
+        585,
+        366,
+        412,
+        352,
+        346,
+        434,
+        554,
+        203,
+        430,
+        163,
+        528
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 127,
+          "source": "https://vpar.com/courses/samarahan-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        381,
+        371,
+        138,
+        507,
+        167,
+        313,
+        328,
+        558,
+        348,
+        392,
+        339,
+        338,
+        414,
+        530,
+        196,
+        405,
+        157,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 124,
+          "source": "https://vpar.com/courses/samarahan-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        346,
+        336,
+        126,
+        469,
+        151,
+        291,
+        306,
+        507,
+        319,
+        378,
+        317,
+        328,
+        349,
+        503,
+        167,
+        372,
+        149,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 119,
+          "source": "https://vpar.com/courses/samarahan-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        324,
+        295,
+        119,
+        404,
+        135,
+        270,
+        283,
+        487,
+        293,
+        339,
+        287,
+        295,
+        325,
+        465,
+        143,
+        349,
+        140,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 122,
+          "source": "https://vpar.com/courses/samarahan-country-club"
+        }
+      ]
+    }
+  ]
+}

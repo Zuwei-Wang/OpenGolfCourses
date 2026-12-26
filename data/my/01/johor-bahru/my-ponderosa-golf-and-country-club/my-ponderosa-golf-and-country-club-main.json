@@ -1,0 +1,178 @@
+{
+  "id": "my-ponderosa-golf-and-country-club-main",
+  "name": "Ponderosa Golf & Country Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    17,
+    3,
+    5,
+    13,
+    7,
+    9,
+    1,
+    16,
+    10,
+    12,
+    4,
+    6,
+    14,
+    2,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        459,
+        208,
+        330,
+        460,
+        430,
+        515,
+        217,
+        434,
+        621,
+        359,
+        531,
+        234,
+        371,
+        363,
+        363,
+        441,
+        192,
+        544
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/ponderosa-golf-and-country-club/ponderosa-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        416,
+        191,
+        304,
+        424,
+        407,
+        495,
+        184,
+        398,
+        594,
+        341,
+        500,
+        189,
+        352,
+        331,
+        352,
+        405,
+        170,
+        514
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/ponderosa-golf-and-country-club/ponderosa-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        178,
+        261,
+        376,
+        379,
+        423,
+        173,
+        389,
+        558,
+        316,
+        470,
+        149,
+        315,
+        290,
+        341,
+        361,
+        140,
+        476
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/ponderosa-golf-and-country-club/ponderosa-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        144,
+        222,
+        354,
+        344,
+        397,
+        149,
+        359,
+        507,
+        265,
+        429,
+        124,
+        287,
+        254,
+        308,
+        327,
+        114,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/ponderosa-golf-and-country-club/ponderosa-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

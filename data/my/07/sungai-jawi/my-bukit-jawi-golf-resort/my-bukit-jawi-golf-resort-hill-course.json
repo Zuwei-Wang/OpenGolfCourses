@@ -1,0 +1,151 @@
+{
+  "id": "my-bukit-jawi-golf-resort-hill-course",
+  "name": "Hill Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    3,
+    17,
+    1,
+    11,
+    9,
+    13,
+    5,
+    10,
+    14,
+    16,
+    4,
+    18,
+    2,
+    12,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        437,
+        175,
+        427,
+        355,
+        454,
+        536,
+        361,
+        213,
+        591,
+        536,
+        427,
+        186,
+        383,
+        153,
+        574,
+        219,
+        383,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 137,
+          "source": "https://vpar.com/courses/bukit-jawi-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        394,
+        159,
+        383,
+        339,
+        405,
+        492,
+        334,
+        186,
+        558,
+        492,
+        394,
+        170,
+        350,
+        142,
+        514,
+        197,
+        344,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/bukit-jawi-golf-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/bukit-jawi-golf-resort/hills"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        350,
+        131,
+        344,
+        312,
+        377,
+        470,
+        295,
+        164,
+        499,
+        432,
+        372,
+        148,
+        312,
+        115,
+        481,
+        180,
+        306,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/bukit-jawi-golf-resort/hills"
+        }
+      ]
+    }
+  ]
+}

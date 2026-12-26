@@ -1,0 +1,178 @@
+{
+  "id": "my-gunung-raya-golf-resort-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    7,
+    13,
+    3,
+    17,
+    9,
+    15,
+    1,
+    16,
+    14,
+    2,
+    8,
+    6,
+    18,
+    10,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        375,
+        546,
+        387,
+        212,
+        394,
+        336,
+        226,
+        511,
+        419,
+        547,
+        173,
+        434,
+        400,
+        392,
+        535,
+        393,
+        233,
+        463
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 128,
+          "source": "https://sharkclub.golf/courses/gunung_raya.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        338,
+        515,
+        346,
+        189,
+        357,
+        305,
+        183,
+        477,
+        384,
+        523,
+        168,
+        409,
+        367,
+        361,
+        501,
+        365,
+        203,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 123,
+          "source": "https://sharkclub.golf/courses/gunung_raya.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        308,
+        491,
+        317,
+        170,
+        320,
+        279,
+        162,
+        442,
+        355,
+        504,
+        149,
+        384,
+        343,
+        335,
+        455,
+        337,
+        175,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 115,
+          "source": "https://sharkclub.golf/courses/gunung_raya.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        273,
+        447,
+        289,
+        149,
+        291,
+        255,
+        139,
+        400,
+        291,
+        448,
+        144,
+        341,
+        316,
+        297,
+        417,
+        309,
+        155,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 121,
+          "source": "https://sharkclub.golf/courses/gunung_raya.html"
+        }
+      ]
+    }
+  ]
+}

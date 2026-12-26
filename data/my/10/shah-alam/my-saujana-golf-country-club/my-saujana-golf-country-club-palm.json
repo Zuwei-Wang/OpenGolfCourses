@@ -1,0 +1,168 @@
+{
+  "id": "my-saujana-golf-country-club-palm",
+  "name": "Palm Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    7,
+    15,
+    17,
+    3,
+    5,
+    9,
+    1,
+    10,
+    6,
+    16,
+    18,
+    2,
+    4,
+    14,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        387,
+        195,
+        604,
+        370,
+        203,
+        405,
+        394,
+        534,
+        493,
+        391,
+        420,
+        200,
+        523,
+        498,
+        433,
+        194,
+        373,
+        569
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.1,
+          "slopeRating": 142,
+          "source": "https://sharkclub.golf/courses/saujana_golf_country_club_palm.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        355,
+        187,
+        574,
+        344,
+        175,
+        387,
+        366,
+        507,
+        471,
+        371,
+        402,
+        185,
+        503,
+        413,
+        407,
+        175,
+        363,
+        554
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 140,
+          "source": "https://sharkclub.golf/courses/saujana_golf_country_club_palm.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        163,
+        554,
+        326,
+        166,
+        335,
+        330,
+        455,
+        412,
+        346,
+        342,
+        170,
+        460,
+        384,
+        389,
+        155,
+        341,
+        537
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 137,
+          "source": "https://sharkclub.golf/courses/saujana_golf_country_club_palm.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        243,
+        133,
+        456,
+        305,
+        154,
+        325,
+        288,
+        430,
+        381,
+        319,
+        322,
+        167,
+        433,
+        361,
+        353,
+        146,
+        322,
+        516
+      ],
+      "ratings": []
+    }
+  ]
+}

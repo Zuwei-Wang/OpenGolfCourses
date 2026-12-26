@@ -1,0 +1,144 @@
+{
+  "id": "my-impian-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    13,
+    1,
+    3,
+    17,
+    15,
+    5,
+    7,
+    12,
+    10,
+    14,
+    4,
+    8,
+    2,
+    18,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        422,
+        206,
+        509,
+        471,
+        556,
+        332,
+        185,
+        387,
+        393,
+        418,
+        374,
+        182,
+        364,
+        539,
+        437,
+        184,
+        470,
+        411
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "source": "https://sharkclub.golf/courses/impian_golf_country_club_golden_negara.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        405,
+        186,
+        488,
+        431,
+        531,
+        317,
+        162,
+        366,
+        372,
+        398,
+        341,
+        149,
+        344,
+        522,
+        418,
+        164,
+        428,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 126,
+          "source": "https://vpar.com/courses/impian-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        152,
+        447,
+        351,
+        481,
+        280,
+        127,
+        337,
+        347,
+        336,
+        304,
+        113,
+        280,
+        478,
+        379,
+        138,
+        392,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 126,
+          "source": "https://vpar.com/courses/impian-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

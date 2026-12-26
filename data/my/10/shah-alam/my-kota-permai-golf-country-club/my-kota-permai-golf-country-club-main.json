@@ -1,0 +1,162 @@
+{
+  "id": "my-kota-permai-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    3,
+    11,
+    15,
+    7,
+    13,
+    1,
+    9,
+    12,
+    16,
+    14,
+    4,
+    18,
+    2,
+    6,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        544,
+        362,
+        411,
+        191,
+        387,
+        212,
+        525,
+        441,
+        419,
+        408,
+        369,
+        525,
+        419,
+        165,
+        446,
+        384,
+        207,
+        565
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kota-permai-golf-and-country-club/kota-permai-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        511,
+        349,
+        397,
+        182,
+        362,
+        192,
+        511,
+        410,
+        406,
+        378,
+        340,
+        509,
+        409,
+        143,
+        405,
+        342,
+        185,
+        527
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kota-permai-golf-and-country-club/kota-permai-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        482,
+        335,
+        388,
+        166,
+        348,
+        139,
+        480,
+        399,
+        383,
+        364,
+        320,
+        478,
+        348,
+        133,
+        376,
+        329,
+        160,
+        501
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        465,
+        306,
+        304,
+        140,
+        324,
+        118,
+        425,
+        374,
+        347,
+        332,
+        237,
+        467,
+        315,
+        117,
+        349,
+        283,
+        125,
+        448
+      ],
+      "ratings": []
+    }
+  ]
+}

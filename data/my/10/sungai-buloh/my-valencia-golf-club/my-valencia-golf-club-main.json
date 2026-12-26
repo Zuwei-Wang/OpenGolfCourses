@@ -1,0 +1,103 @@
+{
+  "id": "my-valencia-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    9,
+    3,
+    4,
+    6,
+    7,
+    5,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        388,
+        154,
+        343,
+        305,
+        377,
+        144,
+        515,
+        183,
+        407
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 33.7,
+          "slopeRating": 133,
+          "source": "https://vpar.com/courses/valencia-country-club-sungai"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        131,
+        322,
+        281,
+        362,
+        125,
+        497,
+        166,
+        385
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 32.9,
+          "slopeRating": 130,
+          "source": "https://vpar.com/courses/valencia-country-club-sungai"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        330,
+        107,
+        283,
+        247,
+        314,
+        108,
+        427,
+        147,
+        358
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 33.5,
+          "slopeRating": 132,
+          "source": "https://vpar.com/courses/valencia-country-club-sungai"
+        }
+      ]
+    }
+  ]
+}

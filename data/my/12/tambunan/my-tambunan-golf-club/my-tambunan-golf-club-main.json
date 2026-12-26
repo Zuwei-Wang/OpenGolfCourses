@@ -1,0 +1,110 @@
+{
+  "id": "my-tambunan-golf-club-main",
+  "name": "Main",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    2,
+    4,
+    18,
+    8,
+    6,
+    10,
+    16,
+    9,
+    11,
+    13,
+    1,
+    5,
+    7,
+    17,
+    15,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        547,
+        248,
+        493,
+        308,
+        129,
+        277,
+        297,
+        380,
+        136,
+        249,
+        374,
+        263,
+        511,
+        279,
+        344,
+        84,
+        112,
+        499
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 117,
+          "source": "https://www.grassy.golf/courses/tambunan-golf-club-my-12"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        465,
+        210,
+        453,
+        282,
+        118,
+        218,
+        247,
+        277,
+        116,
+        227,
+        333,
+        201,
+        446,
+        251,
+        310,
+        68,
+        104,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 120,
+          "source": "https://www.grassy.golf/courses/tambunan-golf-club-my-12"
+        }
+      ]
+    }
+  ]
+}

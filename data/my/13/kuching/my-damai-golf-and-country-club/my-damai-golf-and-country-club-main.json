@@ -1,0 +1,145 @@
+{
+  "id": "my-damai-golf-and-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    17,
+    13,
+    1,
+    11,
+    15,
+    9,
+    5,
+    18,
+    4,
+    10,
+    2,
+    12,
+    14,
+    8,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        564,
+        420,
+        147,
+        407,
+        428,
+        219,
+        349,
+        556,
+        410,
+        366,
+        539,
+        389,
+        457,
+        206,
+        395,
+        392,
+        154,
+        513
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/damai-golf-and-country-club/damai-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        536,
+        360,
+        127,
+        386,
+        405,
+        196,
+        301,
+        529,
+        384,
+        328,
+        510,
+        367,
+        432,
+        192,
+        371,
+        365,
+        139,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/damai-golf-and-country-club/damai-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        494,
+        314,
+        102,
+        340,
+        362,
+        173,
+        266,
+        469,
+        341,
+        292,
+        466,
+        319,
+        392,
+        173,
+        342,
+        319,
+        118,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/damai-golf-and-country-club/damai-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

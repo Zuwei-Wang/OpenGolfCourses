@@ -1,0 +1,145 @@
+{
+  "id": "my-royal-perak-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    15,
+    3,
+    17,
+    9,
+    13,
+    1,
+    7,
+    10,
+    6,
+    12,
+    16,
+    4,
+    2,
+    14,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        544,
+        409,
+        171,
+        431,
+        184,
+        522,
+        361,
+        449,
+        399,
+        545,
+        422,
+        363,
+        206,
+        421,
+        427,
+        369,
+        188,
+        564
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 136,
+          "source": "https://www.golfpass.com/travel-advisor/courses/21144-royal-perak-golf-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        527,
+        397,
+        153,
+        413,
+        182,
+        510,
+        346,
+        437,
+        373,
+        531,
+        402,
+        342,
+        194,
+        417,
+        414,
+        354,
+        176,
+        540
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 133,
+          "source": "https://www.golfpass.com/travel-advisor/courses/21144-royal-perak-golf-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        443,
+        347,
+        133,
+        369,
+        154,
+        467,
+        320,
+        416,
+        364,
+        486,
+        338,
+        324,
+        178,
+        382,
+        384,
+        301,
+        162,
+        507
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 132,
+          "source": "https://www.golfpass.com/travel-advisor/courses/21144-royal-perak-golf-club/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

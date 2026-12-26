@@ -1,0 +1,62 @@
+{
+  "id": "my-kelab-golf-raub-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    2,
+    5,
+    3,
+    9,
+    4,
+    1,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        348,
+        390,
+        370,
+        392,
+        139,
+        368,
+        499,
+        194,
+        502
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        252,
+        314,
+        281,
+        304,
+        89,
+        293,
+        440,
+        123,
+        420
+      ],
+      "ratings": []
+    }
+  ]
+}

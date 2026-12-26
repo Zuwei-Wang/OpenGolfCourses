@@ -1,0 +1,181 @@
+{
+  "id": "my-horizon-hills-golf-and-country-club-main",
+  "name": "Horizon Hills Golf & Country Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    15,
+    17,
+    13,
+    5,
+    3,
+    9,
+    7,
+    10,
+    6,
+    14,
+    16,
+    2,
+    8,
+    18,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        405,
+        553,
+        189,
+        361,
+        388,
+        549,
+        444,
+        189,
+        406,
+        389,
+        413,
+        198,
+        539,
+        446,
+        412,
+        314,
+        142,
+        519
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/horizon-hills-golf-and-country-club/horizon-hills-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        378,
+        534,
+        172,
+        350,
+        371,
+        522,
+        419,
+        175,
+        383,
+        375,
+        401,
+        182,
+        505,
+        424,
+        396,
+        297,
+        118,
+        506
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/horizon-hills-golf-and-country-club/horizon-hills-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        516,
+        154,
+        323,
+        354,
+        498,
+        395,
+        164,
+        361,
+        358,
+        381,
+        170,
+        484,
+        404,
+        370,
+        282,
+        102,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/horizon-hills-golf-and-country-club/horizon-hills-golf-and-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/horizon-hills-golf-and-country-club/horizon-hills-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        467,
+        144,
+        301,
+        318,
+        467,
+        361,
+        148,
+        337,
+        312,
+        342,
+        157,
+        446,
+        373,
+        337,
+        268,
+        84,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/horizon-hills-golf-and-country-club/horizon-hills-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

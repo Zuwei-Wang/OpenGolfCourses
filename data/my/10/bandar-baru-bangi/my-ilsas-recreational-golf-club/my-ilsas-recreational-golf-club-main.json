@@ -1,0 +1,106 @@
+{
+  "id": "my-ilsas-recreational-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    9,
+    6,
+    8,
+    7,
+    3,
+    2,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        307,
+        290,
+        151,
+        217,
+        343,
+        170,
+        541,
+        139,
+        252
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 32.5,
+          "slopeRating": 135,
+          "source": "https://www.golfpass.com/travel-advisor/courses/36428-ilsas-recreational-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        299,
+        301,
+        139,
+        202,
+        373,
+        175,
+        536,
+        131,
+        246
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        284,
+        273,
+        136,
+        153,
+        317,
+        164,
+        492,
+        126,
+        219
+      ],
+      "ratings": []
+    }
+  ],
+  "strokeIndex18": [
+    7,
+    13,
+    15,
+    9,
+    5,
+    3,
+    1,
+    17,
+    11,
+    8,
+    14,
+    16,
+    10,
+    6,
+    4,
+    2,
+    18,
+    12
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "my-sandakan-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    18,
+    14,
+    2,
+    12,
+    6,
+    10,
+    16,
+    4,
+    9,
+    17,
+    1,
+    7,
+    15,
+    11,
+    3,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        392,
+        164,
+        349,
+        581,
+        165,
+        539,
+        382,
+        352,
+        393,
+        378,
+        364,
+        585,
+        399,
+        188,
+        554,
+        428,
+        212,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/sandakan-golf-and-country-club/sandakan-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        293,
+        128,
+        306,
+        451,
+        106,
+        448,
+        301,
+        324,
+        328,
+        322,
+        320,
+        482,
+        349,
+        145,
+        445,
+        371,
+        138,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/sandakan-golf-and-country-club/sandakan-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

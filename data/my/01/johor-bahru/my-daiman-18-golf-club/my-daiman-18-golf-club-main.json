@@ -1,0 +1,136 @@
+{
+  "id": "my-daiman-18-golf-club-main",
+  "name": "Daiman 18 Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    15,
+    5,
+    1,
+    17,
+    11,
+    9,
+    7,
+    10,
+    2,
+    16,
+    4,
+    12,
+    8,
+    6,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        290,
+        471,
+        159,
+        353,
+        516,
+        147,
+        306,
+        305,
+        379,
+        370,
+        527,
+        194,
+        616,
+        393,
+        382,
+        455,
+        172,
+        350
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 132,
+          "source": "https://sharkclub.golf/courses/daiman_18_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        259,
+        437,
+        144,
+        317,
+        498,
+        138,
+        284,
+        268,
+        363,
+        327,
+        483,
+        150,
+        576,
+        373,
+        353,
+        428,
+        142,
+        314
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.4,
+          "slopeRating": 126,
+          "source": "https://sharkclub.golf/courses/daiman_18_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        242,
+        409,
+        128,
+        294,
+        466,
+        125,
+        241,
+        268,
+        328,
+        301,
+        466,
+        129,
+        440,
+        347,
+        323,
+        406,
+        120,
+        279
+      ],
+      "ratings": []
+    }
+  ]
+}

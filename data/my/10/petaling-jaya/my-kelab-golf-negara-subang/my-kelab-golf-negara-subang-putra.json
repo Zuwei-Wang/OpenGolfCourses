@@ -1,0 +1,145 @@
+{
+  "id": "my-kelab-golf-negara-subang-putra",
+  "name": "Putra Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    11,
+    13,
+    1,
+    17,
+    15,
+    7,
+    5,
+    4,
+    14,
+    12,
+    16,
+    2,
+    10,
+    8,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        556,
+        443,
+        362,
+        201,
+        433,
+        487,
+        186,
+        397,
+        431,
+        420,
+        563,
+        366,
+        182,
+        422,
+        196,
+        360,
+        495,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 130,
+          "source": "https://vpar.com/courses/kelab-golf-negara-subang"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        531,
+        422,
+        349,
+        187,
+        388,
+        471,
+        164,
+        373,
+        406,
+        395,
+        548,
+        351,
+        149,
+        390,
+        177,
+        339,
+        474,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 128,
+          "source": "https://vpar.com/courses/kelab-golf-negara-subang"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        500,
+        335,
+        327,
+        174,
+        349,
+        457,
+        149,
+        347,
+        392,
+        367,
+        531,
+        335,
+        136,
+        360,
+        140,
+        318,
+        462,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 133,
+          "source": "https://vpar.com/courses/kelab-golf-negara-subang"
+        }
+      ]
+    }
+  ]
+}

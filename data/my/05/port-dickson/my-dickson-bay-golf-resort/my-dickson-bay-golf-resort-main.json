@@ -1,0 +1,178 @@
+{
+  "id": "my-dickson-bay-golf-resort-main",
+  "name": "Dickson Bay Golf Resort",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    9,
+    5,
+    1,
+    7,
+    11,
+    15,
+    13,
+    12,
+    14,
+    4,
+    16,
+    2,
+    18,
+    10,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        354,
+        542,
+        179,
+        421,
+        441,
+        527,
+        408,
+        172,
+        376,
+        551,
+        366,
+        396,
+        159,
+        406,
+        339,
+        197,
+        546,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 123,
+          "source": "https://www.golfcore.org/courses/dickson-bay/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        332,
+        521,
+        164,
+        395,
+        417,
+        504,
+        365,
+        155,
+        359,
+        527,
+        346,
+        369,
+        142,
+        388,
+        328,
+        186,
+        525,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 119,
+          "source": "https://www.golfcore.org/courses/dickson-bay/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        309,
+        500,
+        148,
+        367,
+        393,
+        482,
+        363,
+        150,
+        339,
+        507,
+        328,
+        351,
+        133,
+        372,
+        323,
+        175,
+        504,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 115,
+          "source": "https://www.golfcore.org/courses/dickson-bay/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        280,
+        482,
+        132,
+        338,
+        372,
+        464,
+        336,
+        138,
+        318,
+        489,
+        312,
+        326,
+        122,
+        360,
+        295,
+        161,
+        477,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 123,
+          "source": "https://www.golfcore.org/courses/dickson-bay/"
+        }
+      ]
+    }
+  ]
+}

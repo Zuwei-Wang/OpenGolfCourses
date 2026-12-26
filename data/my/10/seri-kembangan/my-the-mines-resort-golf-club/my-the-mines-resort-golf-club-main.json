@@ -1,0 +1,178 @@
+{
+  "id": "my-the-mines-resort-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    1,
+    7,
+    11,
+    17,
+    15,
+    13,
+    5,
+    10,
+    12,
+    14,
+    2,
+    6,
+    18,
+    16,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        395,
+        557,
+        475,
+        402,
+        194,
+        291,
+        182,
+        523,
+        428,
+        363,
+        170,
+        527,
+        435,
+        424,
+        364,
+        188,
+        410,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132,
+          "source": "https://vpar.com/courses/the-mines-resort-and-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        359,
+        536,
+        447,
+        362,
+        168,
+        280,
+        167,
+        495,
+        397,
+        336,
+        145,
+        497,
+        406,
+        409,
+        329,
+        155,
+        387,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127,
+          "source": "https://vpar.com/courses/the-mines-resort-and-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        319,
+        498,
+        413,
+        331,
+        156,
+        233,
+        160,
+        469,
+        362,
+        306,
+        130,
+        471,
+        379,
+        382,
+        305,
+        125,
+        363,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 123,
+          "source": "https://vpar.com/courses/the-mines-resort-and-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        288,
+        469,
+        366,
+        294,
+        95,
+        190,
+        129,
+        442,
+        330,
+        274,
+        126,
+        435,
+        348,
+        339,
+        289,
+        105,
+        334,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 123,
+          "source": "https://vpar.com/courses/the-mines-resort-and-golf-club"
+        }
+      ]
+    }
+  ]
+}
