@@ -1,0 +1,163 @@
+{
+  "id": "cn-hk-discovery-bay-golf-club-jade-ruby",
+  "name": "Jade / Ruby",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    7,
+    15,
+    9,
+    3,
+    17,
+    11,
+    13,
+    5,
+    2,
+    12,
+    14,
+    8,
+    18,
+    6,
+    16,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        545,
+        435,
+        187,
+        378,
+        426,
+        155,
+        528,
+        178,
+        428,
+        343,
+        192,
+        512,
+        409,
+        391,
+        405,
+        366,
+        145,
+        512
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 129,
+          "group": "men",
+          "source": "https://www.dbgc.hk/icms/File/dbgc/Scorecard/Scorecard_2025_04_Web.pdf"
+        },
+        {
+          "courseRating": 77.4,
+          "slopeRating": 136,
+          "group": "women",
+          "source": "https://www.dbgc.hk/icms/File/dbgc/Scorecard/Scorecard_2025_04_Web.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        520,
+        408,
+        154,
+        330,
+        378,
+        137,
+        509,
+        166,
+        398,
+        329,
+        152,
+        484,
+        368,
+        367,
+        373,
+        351,
+        132,
+        491
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://www.dbgc.hk/icms/File/dbgc/Scorecard/Scorecard_2025_04_Web.pdf"
+        },
+        {
+          "courseRating": 74.6,
+          "slopeRating": 131,
+          "group": "women",
+          "source": "https://www.dbgc.hk/icms/File/dbgc/Scorecard/Scorecard_2025_04_Web.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        485,
+        345,
+        130,
+        278,
+        336,
+        119,
+        450,
+        123,
+        351,
+        305,
+        111,
+        440,
+        308,
+        294,
+        332,
+        326,
+        129,
+        463
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.8,
+          "slopeRating": 118,
+          "group": "men",
+          "source": "https://www.dbgc.hk/icms/File/dbgc/Scorecard/Scorecard_2025_04_Web.pdf"
+        },
+        {
+          "courseRating": 70.6,
+          "slopeRating": 122,
+          "group": "women",
+          "source": "https://www.dbgc.hk/icms/File/dbgc/Scorecard/Scorecard_2025_04_Web.pdf"
+        }
+      ]
+    }
+  ]
+}

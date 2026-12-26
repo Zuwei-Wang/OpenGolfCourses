@@ -1,0 +1,184 @@
+{
+  "id": "cn-mo-macau-international-golf-main",
+  "name": "Macau International Golf",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    1,
+    5,
+    15,
+    3,
+    7,
+    13,
+    17,
+    12,
+    18,
+    4,
+    8,
+    2,
+    14,
+    10,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        375,
+        208,
+        470,
+        603,
+        198,
+        479,
+        529,
+        380,
+        410,
+        178,
+        372,
+        211,
+        568,
+        438,
+        442,
+        163,
+        533,
+        356
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.9,
+          "slopeRating": 128,
+          "group": "men",
+          "source": "https://www.golflux.com/course/macau-international-golf/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        366,
+        176,
+        398,
+        583,
+        147,
+        413,
+        512,
+        350,
+        354,
+        151,
+        346,
+        185,
+        528,
+        420,
+        371,
+        137,
+        493,
+        338
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 116,
+          "group": "men",
+          "source": "https://www.golflux.com/course/macau-international-golf/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        146,
+        388,
+        550,
+        132,
+        386,
+        478,
+        317,
+        331,
+        135,
+        317,
+        160,
+        508,
+        403,
+        366,
+        118,
+        451,
+        321
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.6,
+          "slopeRating": 112,
+          "group": "men",
+          "source": "https://www.golflux.com/course/macau-international-golf/"
+        },
+        {
+          "courseRating": 74.2,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://www.golflux.com/course/macau-international-golf/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        120,
+        368,
+        522,
+        101,
+        352,
+        433,
+        294,
+        300,
+        103,
+        280,
+        140,
+        482,
+        377,
+        312,
+        109,
+        428,
+        293
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 118,
+          "group": "women",
+          "source": "https://www.golflux.com/course/macau-international-golf/"
+        }
+      ]
+    }
+  ]
+}

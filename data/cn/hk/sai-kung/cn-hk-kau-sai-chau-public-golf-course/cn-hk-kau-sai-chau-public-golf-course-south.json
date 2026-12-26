@@ -1,0 +1,157 @@
+{
+  "id": "cn-hk-kau-sai-chau-public-golf-course-south",
+  "name": "South Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    1,
+    17,
+    7,
+    15,
+    9,
+    13,
+    3,
+    16,
+    14,
+    4,
+    10,
+    2,
+    8,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        149,
+        429,
+        285,
+        134,
+        301,
+        307,
+        315,
+        362,
+        317,
+        159,
+        417,
+        377,
+        464,
+        577,
+        198,
+        375,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 125,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/hong-kong/the-jockey-club-kau-sai-chau-public-golf-courses/south"
+        },
+        {
+          "courseRating": 73.5,
+          "slopeRating": 130,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/hong-kong/the-jockey-club-kau-sai-chau-public-golf-courses/south"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        317,
+        130,
+        401,
+        260,
+        131,
+        288,
+        276,
+        292,
+        341,
+        287,
+        139,
+        394,
+        289,
+        425,
+        517,
+        180,
+        356,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 121,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/hong-kong/the-jockey-club-kau-sai-chau-public-golf-courses/south"
+        },
+        {
+          "courseRating": 70.8,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/hong-kong/the-jockey-club-kau-sai-chau-public-golf-courses/south"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        295,
+        116,
+        365,
+        245,
+        123,
+        248,
+        216,
+        270,
+        270,
+        264,
+        117,
+        344,
+        283,
+        394,
+        441,
+        110,
+        338,
+        295
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 117,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/hong-kong/the-jockey-club-kau-sai-chau-public-golf-courses/south"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "cn-hk-shek-o-country-club-main",
+  "name": "Shek O",
+  "pars": [
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    1,
+    15,
+    13,
+    7,
+    9,
+    3,
+    11,
+    2,
+    12,
+    6,
+    14,
+    4,
+    18,
+    10,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "yards": [
+        210,
+        235,
+        414,
+        104,
+        269,
+        201,
+        230,
+        399,
+        209,
+        348,
+        300,
+        175,
+        270,
+        294,
+        250,
+        305,
+        141,
+        299
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 117,
+          "group": "men",
+          "source": "https://www.golfify.io/courses/shek-o-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "pars": [
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "strokeIndex": [
+        5,
+        11,
+        1,
+        17,
+        13,
+        9,
+        15,
+        7,
+        3,
+        14,
+        4,
+        10,
+        6,
+        8,
+        16,
+        12,
+        18,
+        2
+      ],
+      "yards": [
+        192,
+        227,
+        395,
+        100,
+        262,
+        148,
+        220,
+        290,
+        201,
+        273,
+        288,
+        165,
+        254,
+        283,
+        245,
+        296,
+        112,
+        294
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 113,
+          "group": "women",
+          "source": "https://www.golfify.io/courses/shek-o-golf-country-club"
+        }
+      ]
+    }
+  ]
+}

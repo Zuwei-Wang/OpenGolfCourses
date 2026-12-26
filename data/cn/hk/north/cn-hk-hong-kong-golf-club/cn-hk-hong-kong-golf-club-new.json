@@ -1,0 +1,160 @@
+{
+  "id": "cn-hk-hong-kong-golf-club-new",
+  "name": "New Course",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    5,
+    11,
+    3,
+    9,
+    13,
+    15,
+    1,
+    8,
+    12,
+    2,
+    18,
+    14,
+    6,
+    4,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        406,
+        154,
+        530,
+        202,
+        381,
+        380,
+        396,
+        197,
+        447,
+        524,
+        367,
+        466,
+        144,
+        529,
+        395,
+        426,
+        165,
+        411
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 134,
+          "group": "men",
+          "source": "https://hkgolfclub.org/documents/20124/0/HKGC_Scorecard_NEW_Nov24%20(2).pdf/9d4e0f3f-447e-ac02-f505-6235b05fb9c1?t=1733030816138"
+        },
+        {
+          "courseRating": 77.0,
+          "slopeRating": 133,
+          "group": "women",
+          "source": "https://hkgolfclub.org/documents/20124/0/HKGC_Scorecard_NEW_Nov24%20(2).pdf/9d4e0f3f-447e-ac02-f505-6235b05fb9c1?t=1733030816138"
+        }
+      ]
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "yards": [
+        390,
+        138,
+        514,
+        189,
+        368,
+        366,
+        384,
+        186,
+        426,
+        508,
+        357,
+        456,
+        117,
+        513,
+        387,
+        413,
+        158,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 131,
+          "group": "men",
+          "source": "https://hkgolfclub.org/documents/20124/0/HKGC_Scorecard_NEW_Nov24%20(2).pdf/9d4e0f3f-447e-ac02-f505-6235b05fb9c1?t=1733030816138"
+        },
+        {
+          "courseRating": 75.6,
+          "slopeRating": 130,
+          "group": "women",
+          "source": "https://hkgolfclub.org/documents/20124/0/HKGC_Scorecard_NEW_Nov24%20(2).pdf/9d4e0f3f-447e-ac02-f505-6235b05fb9c1?t=1733030816138"
+        }
+      ]
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "yards": [
+        328,
+        121,
+        471,
+        161,
+        351,
+        351,
+        309,
+        179,
+        421,
+        498,
+        294,
+        454,
+        98,
+        437,
+        344,
+        326,
+        144,
+        363
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 119,
+          "group": "men",
+          "source": "https://hkgolfclub.org/documents/20124/0/HKGC_Scorecard_NEW_Nov24%20(2).pdf/9d4e0f3f-447e-ac02-f505-6235b05fb9c1?t=1733030816138"
+        },
+        {
+          "courseRating": 72.2,
+          "slopeRating": 123,
+          "group": "women",
+          "source": "https://hkgolfclub.org/documents/20124/0/HKGC_Scorecard_NEW_Nov24%20(2).pdf/9d4e0f3f-447e-ac02-f505-6235b05fb9c1?t=1733030816138"
+        }
+      ]
+    }
+  ]
+}
