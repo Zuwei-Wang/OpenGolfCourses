@@ -1,0 +1,134 @@
+{
+  "id": "cn-tw-hsing-fu-golf-club-east-north",
+  "name": "East - North",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    11,
+    5,
+    15,
+    3,
+    1,
+    7,
+    9,
+    6,
+    2,
+    10,
+    18,
+    16,
+    14,
+    12,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        380,
+        130,
+        543,
+        415,
+        170,
+        407,
+        423,
+        565,
+        536,
+        410,
+        632,
+        164,
+        339,
+        530,
+        150,
+        315,
+        378,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.1,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/hsing-fu-golf-club/east-north"
+        }
+      ]
+    },
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        355,
+        110,
+        533,
+        375,
+        150,
+        391,
+        402,
+        545,
+        516,
+        381,
+        602,
+        160,
+        311,
+        507,
+        130,
+        301,
+        356,
+        346
+      ],
+      "ratings": []
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        303,
+        84,
+        455,
+        326,
+        140,
+        332,
+        350,
+        517,
+        452,
+        322,
+        504,
+        140,
+        286,
+        444,
+        112,
+        240,
+        293,
+        281
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/hsing-fu-golf-club/east-north"
+        }
+      ]
+    }
+  ]
+}

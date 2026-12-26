@@ -1,0 +1,145 @@
+{
+  "id": "cn-tw-tsai-hsing-elite-club-main",
+  "name": "Tsai Hsing Elite Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    7,
+    13,
+    15,
+    5,
+    9,
+    11,
+    17,
+    10,
+    2,
+    4,
+    14,
+    8,
+    12,
+    16,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        407,
+        416,
+        235,
+        516,
+        510,
+        371,
+        393,
+        186,
+        533,
+        360,
+        588,
+        352,
+        184,
+        416,
+        426,
+        186,
+        519,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 134,
+          "source": "https://www.the-club.com.tw/tw/modules/news/article.php?storyid=10"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        379,
+        391,
+        212,
+        501,
+        460,
+        346,
+        366,
+        170,
+        505,
+        330,
+        561,
+        328,
+        158,
+        393,
+        406,
+        164,
+        516,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 128,
+          "source": "https://www.the-club.com.tw/tw/modules/news/article.php?storyid=10"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        310,
+        328,
+        168,
+        486,
+        330,
+        277,
+        293,
+        153,
+        480,
+        255,
+        479,
+        287,
+        120,
+        321,
+        355,
+        118,
+        493,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 129,
+          "source": "https://www.the-club.com.tw/tw/modules/news/article.php?storyid=10"
+        }
+      ]
+    }
+  ]
+}

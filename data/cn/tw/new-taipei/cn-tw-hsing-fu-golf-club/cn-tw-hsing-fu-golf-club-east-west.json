@@ -1,0 +1,141 @@
+{
+  "id": "cn-tw-hsing-fu-golf-club-east-west",
+  "name": "East - West",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    11,
+    5,
+    15,
+    3,
+    1,
+    7,
+    9,
+    14,
+    12,
+    2,
+    16,
+    10,
+    8,
+    4,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        380,
+        130,
+        543,
+        415,
+        170,
+        407,
+        423,
+        565,
+        536,
+        403,
+        532,
+        398,
+        163,
+        432,
+        209,
+        438,
+        423,
+        517
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.9,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/hsing-fu-golf-club/east-west"
+        }
+      ]
+    },
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        355,
+        110,
+        533,
+        375,
+        150,
+        391,
+        402,
+        545,
+        516,
+        379,
+        513,
+        404,
+        142,
+        412,
+        196,
+        416,
+        403,
+        501
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/hsing-fu-golf-club/east-west"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        303,
+        84,
+        455,
+        326,
+        140,
+        332,
+        350,
+        517,
+        452,
+        301,
+        450,
+        346,
+        126,
+        363,
+        159,
+        343,
+        342,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/hsing-fu-golf-club/east-west"
+        }
+      ]
+    }
+  ]
+}

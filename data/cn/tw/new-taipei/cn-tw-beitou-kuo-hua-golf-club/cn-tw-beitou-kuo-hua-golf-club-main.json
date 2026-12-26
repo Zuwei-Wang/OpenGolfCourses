@@ -1,0 +1,150 @@
+{
+  "id": "cn-tw-beitou-kuo-hua-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    15,
+    1,
+    11,
+    7,
+    13,
+    3,
+    9,
+    12,
+    14,
+    6,
+    16,
+    2,
+    18,
+    10,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        372,
+        433,
+        182,
+        605,
+        215,
+        453,
+        385,
+        586,
+        378,
+        426,
+        185,
+        523,
+        406,
+        398,
+        196,
+        527,
+        432,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/kuohua-golf-club/kuohua-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        284,
+        414,
+        140,
+        565,
+        182,
+        411,
+        371,
+        539,
+        356,
+        406,
+        149,
+        479,
+        377,
+        357,
+        170,
+        484,
+        400,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/kuohua-golf-club/kuohua-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        269,
+        341,
+        126,
+        521,
+        156,
+        321,
+        291,
+        496,
+        307,
+        368,
+        122,
+        407,
+        355,
+        328,
+        148,
+        433,
+        380,
+        310
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 118,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/kuohua-golf-club/kuohua-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/taiwan/kuohua-golf-club/kuohua-golf-club"
+        }
+      ]
+    }
+  ]
+}
