@@ -1,0 +1,178 @@
+{
+ "id": "vn-dalat-palace-golf-club-main",
+ "name": "Main Course",
+ "pars": [
+  3,
+  4,
+  4,
+  4,
+  3,
+  5,
+  4,
+  4,
+  3,
+  4,
+  5,
+  4,
+  5,
+  5,
+  4,
+  4,
+  3,
+  4
+ ],
+ "strokeIndex": [
+  16,
+  10,
+  11,
+  13,
+  9,
+  1,
+  12,
+  6,
+  17,
+  5,
+  18,
+  14,
+  3,
+  2,
+  7,
+  4,
+  8,
+  15
+ ],
+ "tees": [
+  {
+   "id": "black",
+   "name": "Black",
+   "color": "black",
+   "yards": [
+    173,
+    410,
+    392,
+    350,
+    218,
+    508,
+    327,
+    440,
+    164,
+    399,
+    485,
+    304,
+    530,
+    556,
+    398,
+    434,
+    158,
+    350
+   ],
+   "ratings": [
+    {
+     "group": "men",
+     "courseRating": 71.4,
+     "slopeRating": 128,
+     "source": "https://dalatpalacegolf.com/factsheet/"
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "name": "Blue",
+   "color": "blue",
+   "yards": [
+    160,
+    390,
+    370,
+    308,
+    200,
+    462,
+    300,
+    430,
+    149,
+    372,
+    475,
+    294,
+    518,
+    540,
+    367,
+    399,
+    143,
+    335
+   ],
+   "ratings": [
+    {
+     "group": "men",
+     "courseRating": 70.2,
+     "slopeRating": 124,
+     "source": "https://dalatpalacegolf.com/factsheet/"
+    }
+   ]
+  },
+  {
+   "id": "white",
+   "name": "White",
+   "color": "white",
+   "yards": [
+    138,
+    370,
+    338,
+    287,
+    159,
+    424,
+    272,
+    399,
+    127,
+    343,
+    436,
+    268,
+    482,
+    524,
+    348,
+    386,
+    122,
+    310
+   ],
+   "ratings": [
+    {
+     "group": "men",
+     "courseRating": 69.7,
+     "slopeRating": 121,
+     "source": "https://dalatpalacegolf.com/factsheet/"
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "name": "Red",
+   "color": "red",
+   "yards": [
+    113,
+    350,
+    308,
+    268,
+    132,
+    392,
+    250,
+    369,
+    112,
+    323,
+    392,
+    248,
+    449,
+    508,
+    291,
+    359,
+    102,
+    290
+   ],
+   "ratings": [
+    {
+     "group": "women",
+     "courseRating": 72.2,
+     "slopeRating": 125,
+     "source": "https://dalatpalacegolf.com/factsheet/"
+    }
+   ]
+  }
+ ]
+}

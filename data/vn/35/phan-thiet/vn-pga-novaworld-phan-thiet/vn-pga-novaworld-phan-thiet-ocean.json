@@ -1,0 +1,173 @@
+{
+ "id": "vn-pga-novaworld-phan-thiet-ocean",
+ "name": "Ocean Course",
+ "pars": [
+  4,
+  4,
+  4,
+  5,
+  3,
+  4,
+  4,
+  3,
+  5,
+  4,
+  3,
+  4,
+  5,
+  4,
+  5,
+  4,
+  3,
+  4
+ ],
+ "strokeIndex": [
+  17,
+  5,
+  3,
+  7,
+  15,
+  13,
+  1,
+  9,
+  11,
+  8,
+  12,
+  6,
+  14,
+  18,
+  2,
+  10,
+  16,
+  4
+ ],
+ "tees": [
+  {
+   "id": "shark",
+   "name": "Shark",
+   "yards": [
+    467,
+    425,
+    482,
+    576,
+    176,
+    408,
+    479,
+    246,
+    577,
+    422,
+    225,
+    418,
+    538,
+    313,
+    636,
+    409,
+    171,
+    413
+   ],
+   "ratings": [
+    {
+     "courseRating": 75.4,
+     "slopeRating": 145,
+     "source": "https://wingolf.com.vn/en/golf-courses/pga-novaworld-phan-thiet-golf-club"
+    }
+   ]
+  },
+  {
+   "id": "pga",
+   "name": "PGA",
+   "yards": [
+    425,
+    393,
+    444,
+    516,
+    148,
+    383,
+    448,
+    194,
+    546,
+    404,
+    202,
+    394,
+    474,
+    288,
+    584,
+    383,
+    161,
+    389
+   ],
+   "ratings": [
+    {
+     "courseRating": 72.7,
+     "slopeRating": 139,
+     "source": "https://wingolf.com.vn/en/golf-courses/pga-novaworld-phan-thiet-golf-club"
+    }
+   ]
+  },
+  {
+   "id": "white",
+   "name": "White",
+   "color": "white",
+   "yards": [
+    392,
+    334,
+    354,
+    466,
+    127,
+    329,
+    326,
+    177,
+    484,
+    386,
+    176,
+    362,
+    445,
+    247,
+    552,
+    344,
+    115,
+    359
+   ],
+   "ratings": [
+    {
+     "courseRating": 69.1,
+     "slopeRating": 131,
+     "source": "https://wingolf.com.vn/en/golf-courses/pga-novaworld-phan-thiet-golf-club"
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "name": "Red",
+   "color": "red",
+   "yards": [
+    372,
+    300,
+    335,
+    444,
+    113,
+    303,
+    317,
+    142,
+    463,
+    312,
+    119,
+    307,
+    413,
+    218,
+    517,
+    317,
+    95,
+    307
+   ],
+   "ratings": [
+    {
+     "group": "women",
+     "courseRating": 72.1,
+     "slopeRating": 124,
+     "source": "https://wingolf.com.vn/en/golf-courses/pga-novaworld-phan-thiet-golf-club"
+    }
+   ]
+  }
+ ]
+}

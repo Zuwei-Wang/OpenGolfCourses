@@ -1,0 +1,168 @@
+{
+  "id": "vn-vinpearl-golf-phu-quoc-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    15,
+    17,
+    13,
+    9,
+    11,
+    7,
+    3,
+    1,
+    4,
+    10,
+    6,
+    18,
+    2,
+    12,
+    16,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        423,
+        517,
+        145,
+        390,
+        399,
+        402,
+        552,
+        233,
+        460,
+        453,
+        547,
+        441,
+        173,
+        440,
+        191,
+        320,
+        503,
+        439
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        359,
+        472,
+        126,
+        338,
+        356,
+        362,
+        504,
+        200,
+        419,
+        396,
+        495,
+        406,
+        148,
+        393,
+        168,
+        275,
+        503,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 129,
+          "source": "https://vinpearl.com/en/vinpearl-golf-phu-quoc-luxurious-golfing-experiences"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        302,
+        427,
+        103,
+        296,
+        308,
+        289,
+        447,
+        166,
+        369,
+        348,
+        436,
+        358,
+        121,
+        340,
+        153,
+        222,
+        443,
+        324
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.5,
+          "slopeRating": 117,
+          "source": "https://vinpearl.com/en/vinpearl-golf-phu-quoc-luxurious-golfing-experiences"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        260,
+        384,
+        77,
+        258,
+        252,
+        249,
+        404,
+        124,
+        313,
+        300,
+        385,
+        305,
+        94,
+        295,
+        101,
+        188,
+        397,
+        275
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.3,
+          "slopeRating": 114,
+          "source": "https://vinpearl.com/en/vinpearl-golf-phu-quoc-luxurious-golfing-experiences"
+        }
+      ]
+    }
+  ]
+}

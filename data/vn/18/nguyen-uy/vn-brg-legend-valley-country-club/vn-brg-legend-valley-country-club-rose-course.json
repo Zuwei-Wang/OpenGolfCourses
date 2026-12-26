@@ -1,0 +1,165 @@
+{
+  "id": "vn-brg-legend-valley-country-club-rose-course",
+  "name": "Rose Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    1,
+    5,
+    13,
+    17,
+    15,
+    9,
+    7,
+    8,
+    14,
+    2,
+    4,
+    12,
+    16,
+    18,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        483,
+        218,
+        553,
+        489,
+        356,
+        236,
+        396,
+        494,
+        454,
+        435,
+        392,
+        551,
+        290,
+        449,
+        188,
+        319,
+        406,
+        559
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        463,
+        192,
+        519,
+        467,
+        344,
+        213,
+        386,
+        469,
+        392,
+        378,
+        359,
+        534,
+        243,
+        408,
+        177,
+        296,
+        372,
+        531
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/brg-ha-nam-legend-valley-country-club/brg-ha-nam-legend-valley-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        424,
+        155,
+        444,
+        435,
+        324,
+        180,
+        357,
+        453,
+        356,
+        347,
+        304,
+        513,
+        165,
+        385,
+        147,
+        232,
+        351,
+        433
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/brg-ha-nam-legend-valley-country-club/brg-ha-nam-legend-valley-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "yards": [
+        372,
+        136,
+        387,
+        376,
+        267,
+        138,
+        289,
+        382,
+        337,
+        292,
+        264,
+        459,
+        143,
+        318,
+        117,
+        209,
+        307,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.1,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/brg-ha-nam-legend-valley-country-club/brg-ha-nam-legend-valley-country-club"
+        }
+      ]
+    }
+  ]
+}

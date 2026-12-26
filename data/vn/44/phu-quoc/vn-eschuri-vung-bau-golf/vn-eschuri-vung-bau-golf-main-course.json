@@ -1,0 +1,207 @@
+{
+  "id": "vn-eschuri-vung-bau-golf-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    3,
+    1,
+    9,
+    13,
+    17,
+    7,
+    5,
+    4,
+    12,
+    8,
+    18,
+    2,
+    16,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        417,
+        564,
+        485,
+        443,
+        220,
+        546,
+        189,
+        451,
+        443,
+        460,
+        601,
+        441,
+        226,
+        444,
+        343,
+        591,
+        218,
+        426
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.7,
+          "slopeRating": 149,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/eschuri-vung-bau-golf/eschuri-vung-bau-golf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        381,
+        531,
+        427,
+        418,
+        196,
+        520,
+        161,
+        414,
+        410,
+        417,
+        566,
+        384,
+        208,
+        397,
+        324,
+        557,
+        211,
+        404
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.1,
+          "slopeRating": 144,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/eschuri-vung-bau-golf/eschuri-vung-bau-golf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        347,
+        480,
+        416,
+        408,
+        189,
+        487,
+        154,
+        403,
+        399,
+        387,
+        527,
+        372,
+        166,
+        387,
+        316,
+        513,
+        203,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/eschuri-vung-bau-golf/eschuri-vung-bau-golf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        336,
+        446,
+        362,
+        390,
+        167,
+        446,
+        130,
+        368,
+        355,
+        378,
+        478,
+        328,
+        156,
+        339,
+        293,
+        473,
+        178,
+        353
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/eschuri-vung-bau-golf/eschuri-vung-bau-golf"
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        294,
+        413,
+        300,
+        310,
+        156,
+        392,
+        107,
+        340,
+        318,
+        335,
+        407,
+        286,
+        126,
+        284,
+        263,
+        440,
+        150,
+        287
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/eschuri-vung-bau-golf/eschuri-vung-bau-golf"
+        }
+      ]
+    }
+  ]
+}

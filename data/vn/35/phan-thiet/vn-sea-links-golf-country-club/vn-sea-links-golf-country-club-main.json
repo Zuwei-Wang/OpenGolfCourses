@@ -1,0 +1,206 @@
+{
+ "id": "vn-sea-links-golf-country-club-main",
+ "name": "Main Course",
+ "pars": [
+  4,
+  5,
+  3,
+  4,
+  4,
+  5,
+  4,
+  3,
+  4,
+  5,
+  4,
+  4,
+  4,
+  3,
+  4,
+  4,
+  3,
+  5
+ ],
+ "strokeIndex": [
+  15,
+  11,
+  9,
+  1,
+  17,
+  7,
+  5,
+  13,
+  3,
+  10,
+  16,
+  8,
+  6,
+  12,
+  14,
+  2,
+  18,
+  4
+ ],
+ "tees": [
+  {
+   "id": "black",
+   "name": "Black",
+   "color": "black",
+   "yards": [
+    388,
+    578,
+    244,
+    484,
+    366,
+    647,
+    456,
+    223,
+    467,
+    585,
+    394,
+    464,
+    414,
+    241,
+    366,
+    476,
+    202,
+    622
+   ],
+   "ratings": [
+    {
+     "courseRating": 76.4,
+     "slopeRating": 145,
+     "source": "https://www.golfpass.com/travel-advisor/courses/22105-sealinks-golf-country-club/scorecard-and-layout"
+    }
+   ]
+  },
+  {
+   "id": "yellow",
+   "name": "Yellow",
+   "color": "yellow",
+   "yards": [
+    356,
+    552,
+    221,
+    462,
+    339,
+    577,
+    429,
+    202,
+    444,
+    561,
+    366,
+    435,
+    388,
+    220,
+    347,
+    448,
+    179,
+    606
+   ],
+   "ratings": [
+    {
+     "courseRating": 74.2,
+     "slopeRating": 140,
+     "source": "https://www.golfpass.com/travel-advisor/courses/22105-sealinks-golf-country-club/scorecard-and-layout"
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "name": "Blue",
+   "color": "blue",
+   "yards": [
+    333,
+    547,
+    197,
+    426,
+    309,
+    534,
+    397,
+    168,
+    418,
+    530,
+    350,
+    403,
+    365,
+    206,
+    327,
+    443,
+    159,
+    558
+   ],
+   "ratings": [
+    {
+     "courseRating": 72.7,
+     "slopeRating": 138,
+     "source": "https://www.golfpass.com/travel-advisor/courses/22105-sealinks-golf-country-club/scorecard-and-layout"
+    }
+   ]
+  },
+  {
+   "id": "white",
+   "name": "White",
+   "color": "white",
+   "yards": [
+    324,
+    516,
+    167,
+    406,
+    291,
+    512,
+    366,
+    143,
+    390,
+    502,
+    319,
+    387,
+    338,
+    173,
+    297,
+    405,
+    152,
+    505
+   ],
+   "ratings": [
+    {
+     "courseRating": 71.6,
+     "slopeRating": 136,
+     "source": "https://www.golfpass.com/travel-advisor/courses/22105-sealinks-golf-country-club/scorecard-and-layout"
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "name": "Red",
+   "color": "red",
+   "yards": [
+    259,
+    451,
+    136,
+    370,
+    258,
+    487,
+    342,
+    108,
+    311,
+    460,
+    273,
+    354,
+    296,
+    155,
+    237,
+    374,
+    128,
+    483
+   ],
+   "ratings": [
+    {
+     "courseRating": 70.2,
+     "slopeRating": 133,
+     "source": "https://www.golfpass.com/travel-advisor/courses/22105-sealinks-golf-country-club/scorecard-and-layout"
+    }
+   ]
+  }
+ ]
+}

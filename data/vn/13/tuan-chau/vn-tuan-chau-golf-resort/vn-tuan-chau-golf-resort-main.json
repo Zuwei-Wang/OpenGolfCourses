@@ -1,0 +1,174 @@
+{
+  "id": "vn-tuan-chau-golf-resort-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    11,
+    16,
+    8,
+    18,
+    15,
+    7,
+    13,
+    9,
+    3,
+    6,
+    2,
+    12,
+    17,
+    14,
+    1,
+    10,
+    5
+  ],
+  "tees": [
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "yards": [
+        437,
+        413,
+        197,
+        518,
+        318,
+        555,
+        421,
+        190,
+        436,
+        472,
+        195,
+        711,
+        185,
+        308,
+        407,
+        461,
+        596,
+        438
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 142,
+          "source": "https://wingolf.com.vn/en/golf-courses/tuan-chau-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "alligator",
+      "name": "Alligator",
+      "yards": [
+        413,
+        387,
+        180,
+        487,
+        306,
+        530,
+        383,
+        187,
+        433,
+        448,
+        176,
+        663,
+        175,
+        289,
+        388,
+        442,
+        565,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 137,
+          "source": "https://wingolf.com.vn/en/golf-courses/tuan-chau-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "yards": [
+        387,
+        360,
+        160,
+        472,
+        281,
+        500,
+        361,
+        158,
+        365,
+        418,
+        161,
+        622,
+        160,
+        277,
+        365,
+        395,
+        541,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 130,
+          "source": "https://wingolf.com.vn/en/golf-courses/tuan-chau-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "yards": [
+        325,
+        265,
+        135,
+        395,
+        254,
+        413,
+        311,
+        133,
+        373,
+        366,
+        113,
+        558,
+        114,
+        258,
+        315,
+        371,
+        510,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 129,
+          "source": "https://wingolf.com.vn/en/golf-courses/tuan-chau-golf-resort"
+        }
+      ]
+    }
+  ]
+}

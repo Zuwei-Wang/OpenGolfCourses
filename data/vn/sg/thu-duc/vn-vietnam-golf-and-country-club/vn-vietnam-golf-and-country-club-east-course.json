@@ -1,0 +1,175 @@
+{
+  "id": "vn-vietnam-golf-and-country-club-east-course",
+  "name": "East Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    18,
+    10,
+    14,
+    6,
+    4,
+    16,
+    12,
+    7,
+    1,
+    13,
+    17,
+    5,
+    9,
+    3,
+    15,
+    11
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        534,
+        414,
+        143,
+        384,
+        376,
+        577,
+        420,
+        180,
+        406,
+        527,
+        399,
+        405,
+        151,
+        408,
+        413,
+        582,
+        217,
+        405
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 130,
+          "source": "https://www.golfpass.com/courses/22026-vietnam-golf-country-club-east-course/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        510,
+        379,
+        120,
+        354,
+        354,
+        548,
+        388,
+        174,
+        374,
+        504,
+        379,
+        393,
+        140,
+        377,
+        388,
+        552,
+        167,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 124,
+          "source": "https://www.golfpass.com/courses/22026-vietnam-golf-country-club-east-course/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        478,
+        335,
+        97,
+        320,
+        316,
+        511,
+        354,
+        147,
+        331,
+        472,
+        329,
+        361,
+        124,
+        339,
+        348,
+        522,
+        138,
+        342
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 115,
+          "source": "https://www.golfpass.com/courses/22026-vietnam-golf-country-club-east-course/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        444,
+        292,
+        86,
+        283,
+        283,
+        474,
+        319,
+        112,
+        293,
+        433,
+        293,
+        324,
+        101,
+        295,
+        302,
+        490,
+        125,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.1,
+          "slopeRating": 120,
+          "source": "https://www.golfpass.com/courses/22026-vietnam-golf-country-club-east-course/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}
