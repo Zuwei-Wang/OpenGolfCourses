@@ -1,0 +1,202 @@
+{
+  "id": "th-ballyshear-golf-links-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    13,
+    5,
+    3,
+    7,
+    15,
+    11,
+    17,
+    10,
+    6,
+    4,
+    14,
+    18,
+    16,
+    12,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        407,
+        510,
+        206,
+        606,
+        455,
+        407,
+        506,
+        217,
+        330,
+        405,
+        440,
+        465,
+        327,
+        132,
+        381,
+        207,
+        616,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.8,
+          "slopeRating": 138,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        386,
+        490,
+        175,
+        568,
+        437,
+        390,
+        479,
+        200,
+        312,
+        385,
+        408,
+        450,
+        307,
+        110,
+        355,
+        185,
+        585,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        358,
+        460,
+        148,
+        532,
+        409,
+        352,
+        452,
+        179,
+        286,
+        370,
+        381,
+        400,
+        279,
+        100,
+        325,
+        162,
+        543,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        287,
+        392,
+        121,
+        450,
+        364,
+        290,
+        341,
+        162,
+        265,
+        240,
+        315,
+        326,
+        215,
+        86,
+        285,
+        131,
+        451,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.1,
+          "slopeRating": 110,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 114,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/ballyshear-golf-links/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "th-bangpakong-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    8,
+    4,
+    3,
+    9,
+    2,
+    7,
+    5,
+    6
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        418,
+        158,
+        310,
+        339,
+        145,
+        560,
+        300,
+        317,
+        489
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.4,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangpakong-golf-club/bangpakong-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        387,
+        125,
+        272,
+        312,
+        121,
+        484,
+        272,
+        262,
+        408
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 33.6,
+          "slopeRating": 113,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangpakong-golf-club/bangpakong-golf-club"
+        }
+      ]
+    }
+  ]
+}

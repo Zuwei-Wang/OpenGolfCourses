@@ -1,0 +1,82 @@
+{
+  "id": "th-si-borirak-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "men-back",
+      "name": "Men Back",
+      "yards": [
+        360,
+        380,
+        115,
+        550,
+        300,
+        345,
+        350,
+        530,
+        170
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 34.5,
+          "slopeRating": 122,
+          "source": "https://vpar.com/courses/si-borirak-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "men-front",
+      "name": "Men Front",
+      "yards": [
+        345,
+        345,
+        112,
+        540,
+        280,
+        335,
+        345,
+        515,
+        160
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 33.2,
+          "slopeRating": 117,
+          "source": "https://vpar.com/courses/si-borirak-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        295,
+        300,
+        105,
+        495,
+        275,
+        330,
+        320,
+        490,
+        150
+      ],
+      "ratings": []
+    }
+  ]
+}

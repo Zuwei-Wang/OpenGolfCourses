@@ -1,0 +1,163 @@
+{
+  "id": "th-thana-city-golf-and-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    16,
+    10,
+    12,
+    8,
+    2,
+    14,
+    4,
+    11,
+    17,
+    5,
+    13,
+    1,
+    9,
+    15,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        587,
+        394,
+        179,
+        409,
+        353,
+        429,
+        560,
+        195,
+        443,
+        451,
+        312,
+        497,
+        149,
+        517,
+        414,
+        231,
+        451,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/thana-city-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.2,
+          "slopeRating": 142,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/thana-city-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        562,
+        377,
+        154,
+        374,
+        307,
+        391,
+        540,
+        166,
+        396,
+        410,
+        272,
+        450,
+        124,
+        482,
+        360,
+        206,
+        412,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/thana-city-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/thana-city-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        500,
+        328,
+        109,
+        336,
+        294,
+        373,
+        453,
+        136,
+        364,
+        375,
+        235,
+        419,
+        107,
+        428,
+        345,
+        181,
+        345,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.1,
+          "slopeRating": 114,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/thana-city-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/thana-city-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

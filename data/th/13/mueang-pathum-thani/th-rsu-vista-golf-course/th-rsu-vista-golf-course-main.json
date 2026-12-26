@@ -1,0 +1,189 @@
+{
+  "id": "th-rsu-vista-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    2,
+    9,
+    11,
+    17,
+    5,
+    13,
+    3,
+    4,
+    14,
+    6,
+    16,
+    8,
+    18,
+    12,
+    10,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        367,
+        156,
+        454,
+        588,
+        312,
+        134,
+        522,
+        153,
+        355,
+        407,
+        195,
+        490,
+        195,
+        515,
+        142,
+        340,
+        315,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 117,
+          "source": "https://18birdies.com/golf-courses/club/7a37ed60-86ac-11e4-8c28-020000005b00/muang-ake-vista-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 130,
+          "source": "https://18birdies.com/golf-courses/club/7a37ed60-86ac-11e4-8c28-020000005b00/muang-ake-vista-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        356,
+        143,
+        445,
+        538,
+        310,
+        119,
+        498,
+        147,
+        349,
+        380,
+        180,
+        481,
+        190,
+        508,
+        113,
+        332,
+        313,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 113,
+          "source": "https://18birdies.com/golf-courses/club/7a37ed60-86ac-11e4-8c28-020000005b00/muang-ake-vista-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 127,
+          "source": "https://18birdies.com/golf-courses/club/7a37ed60-86ac-11e4-8c28-020000005b00/muang-ake-vista-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        127,
+        410,
+        512,
+        295,
+        111,
+        443,
+        127,
+        314,
+        350,
+        155,
+        450,
+        170,
+        485,
+        103,
+        315,
+        300,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.1,
+          "slopeRating": 107,
+          "source": "https://18birdies.com/golf-courses/club/7a37ed60-86ac-11e4-8c28-020000005b00/muang-ake-vista-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.3,
+          "slopeRating": 122,
+          "source": "https://18birdies.com/golf-courses/club/7a37ed60-86ac-11e4-8c28-020000005b00/muang-ake-vista-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        304,
+        100,
+        403,
+        464,
+        250,
+        93,
+        419,
+        122,
+        284,
+        332,
+        135,
+        417,
+        126,
+        450,
+        91,
+        277,
+        263,
+        310
+      ],
+      "ratings": []
+    }
+  ]
+}

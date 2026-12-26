@@ -1,0 +1,223 @@
+{
+  "id": "th-legacy-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    4,
+    14,
+    18,
+    8,
+    16,
+    10,
+    2,
+    3,
+    11,
+    17,
+    13,
+    1,
+    9,
+    7,
+    15,
+    5
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        415,
+        525,
+        433,
+        397,
+        180,
+        532,
+        215,
+        430,
+        455,
+        360,
+        548,
+        175,
+        381,
+        417,
+        525,
+        424,
+        192,
+        431
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 140,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        375,
+        486,
+        410,
+        375,
+        167,
+        512,
+        195,
+        405,
+        432,
+        317,
+        526,
+        167,
+        358,
+        391,
+        496,
+        378,
+        171,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        466,
+        378,
+        361,
+        134,
+        474,
+        171,
+        373,
+        409,
+        310,
+        490,
+        147,
+        337,
+        379,
+        471,
+        346,
+        151,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 118,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        414,
+        345,
+        325,
+        105,
+        441,
+        164,
+        343,
+        372,
+        268,
+        461,
+        123,
+        311,
+        362,
+        448,
+        312,
+        127,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 112,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        281,
+        384,
+        309,
+        297,
+        83,
+        361,
+        133,
+        302,
+        341,
+        237,
+        438,
+        103,
+        288,
+        333,
+        422,
+        244,
+        107,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/legacy-golf-club/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "th-phokeethra-golf-krabi-course",
+  "name": "Phokeethra Golf Krabi",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    8,
+    3,
+    2,
+    5,
+    6,
+    4,
+    7,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        120,
+        89,
+        135,
+        265,
+        152,
+        157,
+        149,
+        130,
+        170
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        113,
+        83,
+        110,
+        245,
+        142,
+        151,
+        132,
+        120,
+        162
+      ],
+      "ratings": []
+    }
+  ],
+  "isShortCourse": true
+}

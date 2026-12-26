@@ -1,0 +1,163 @@
+{
+  "id": "th-dynasty-main",
+  "name": "Dynasty",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    13,
+    11,
+    5,
+    1,
+    18,
+    2,
+    6,
+    16,
+    8,
+    4,
+    17,
+    3,
+    15,
+    9,
+    7,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        410,
+        380,
+        368,
+        382,
+        522,
+        154,
+        542,
+        447,
+        185,
+        520,
+        461,
+        185,
+        389,
+        363,
+        199,
+        478,
+        411,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 131,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 139,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        347,
+        353,
+        355,
+        500,
+        128,
+        492,
+        409,
+        172,
+        496,
+        446,
+        168,
+        361,
+        334,
+        179,
+        441,
+        394,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 127,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.5,
+          "slopeRating": 133,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        271,
+        290,
+        309,
+        392,
+        115,
+        421,
+        351,
+        118,
+        426,
+        375,
+        113,
+        298,
+        284,
+        123,
+        393,
+        327,
+        268
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 117,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 120,
+          "source": "https://www.golfhandicapp.com/courses/dynasty-golf-country-club"
+        }
+      ]
+    }
+  ]
+}

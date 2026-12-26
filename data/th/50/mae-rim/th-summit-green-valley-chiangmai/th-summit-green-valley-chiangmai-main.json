@@ -1,0 +1,184 @@
+{
+  "id": "th-summit-green-valley-chiangmai-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    10,
+    18,
+    6,
+    12,
+    16,
+    14,
+    4,
+    8,
+    13,
+    3,
+    17,
+    1,
+    5,
+    9,
+    15,
+    7,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        610,
+        400,
+        183,
+        418,
+        520,
+        186,
+        396,
+        426,
+        416,
+        413,
+        532,
+        181,
+        467,
+        423,
+        413,
+        236,
+        446,
+        536
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 142,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chiangmai-green-valley-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        584,
+        380,
+        163,
+        396,
+        505,
+        171,
+        372,
+        421,
+        392,
+        390,
+        507,
+        176,
+        447,
+        403,
+        402,
+        226,
+        418,
+        522
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chiangmai-green-valley-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        537,
+        371,
+        148,
+        375,
+        480,
+        160,
+        350,
+        406,
+        384,
+        366,
+        485,
+        155,
+        429,
+        396,
+        370,
+        207,
+        371,
+        500
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chiangmai-green-valley-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chiangmai-green-valley-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        474,
+        313,
+        108,
+        279,
+        436,
+        108,
+        320,
+        331,
+        335,
+        302,
+        430,
+        100,
+        392,
+        336,
+        310,
+        167,
+        315,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chiangmai-green-valley-country-club/"
+        }
+      ]
+    }
+  ]
+}

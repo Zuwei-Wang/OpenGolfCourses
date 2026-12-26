@@ -1,0 +1,169 @@
+{
+  "id": "th-santiburi-chiang-rai-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    9,
+    17,
+    1,
+    15,
+    7,
+    3,
+    10,
+    16,
+    18,
+    12,
+    8,
+    6,
+    2,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        621,
+        403,
+        216,
+        382,
+        382,
+        573,
+        193,
+        422,
+        432,
+        388,
+        350,
+        159,
+        503,
+        397,
+        421,
+        447,
+        200,
+        545
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        522,
+        373,
+        186,
+        358,
+        333,
+        544,
+        177,
+        338,
+        408,
+        364,
+        335,
+        142,
+        492,
+        371,
+        401,
+        435,
+        130,
+        525
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 122,
+          "source": "http://santiburi.com/chiangrai/course.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        470,
+        335,
+        150,
+        302,
+        280,
+        490,
+        160,
+        306,
+        360,
+        339,
+        295,
+        115,
+        468,
+        348,
+        364,
+        414,
+        106,
+        490
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 114,
+          "source": "http://santiburi.com/chiangrai/course.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        420,
+        313,
+        116,
+        258,
+        254,
+        478,
+        117,
+        251,
+        332,
+        291,
+        270,
+        84,
+        436,
+        309,
+        331,
+        297,
+        111,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 114,
+          "source": "http://santiburi.com/chiangrai/course.html"
+        }
+      ]
+    }
+  ]
+}

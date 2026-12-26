@@ -1,0 +1,90 @@
+{
+  "id": "th-nong-samrong-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    3,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    7,
+    4,
+    9,
+    5,
+    3,
+    8,
+    6,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        330,
+        120,
+        475,
+        150,
+        265,
+        210,
+        145,
+        150,
+        475
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 33.0,
+          "slopeRating": 113,
+          "source": "https://18birdies.com/golf-courses/club/3e67c270-7e68-11ee-b3c3-06780482e2ce/nong-samrong-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 33.3,
+          "slopeRating": 112,
+          "source": "https://18birdies.com/golf-courses/club/3e67c270-7e68-11ee-b3c3-06780482e2ce/nong-samrong-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        260,
+        115,
+        455,
+        120,
+        260,
+        205,
+        135,
+        145,
+        465
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 32.3,
+          "slopeRating": 103,
+          "source": "https://18birdies.com/golf-courses/club/3e67c270-7e68-11ee-b3c3-06780482e2ce/nong-samrong-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 33.0,
+          "slopeRating": 113,
+          "source": "https://18birdies.com/golf-courses/club/3e67c270-7e68-11ee-b3c3-06780482e2ce/nong-samrong-golf-course"
+        }
+      ]
+    }
+  ]
+}

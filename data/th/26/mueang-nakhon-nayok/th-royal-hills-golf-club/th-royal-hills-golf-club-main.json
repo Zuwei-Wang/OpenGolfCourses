@@ -1,0 +1,202 @@
+{
+  "id": "th-royal-hills-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    6,
+    18,
+    14,
+    10,
+    16,
+    2,
+    4,
+    11,
+    9,
+    13,
+    17,
+    3,
+    15,
+    1,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        529,
+        398,
+        455,
+        148,
+        485,
+        405,
+        190,
+        436,
+        419,
+        360,
+        560,
+        207,
+        375,
+        420,
+        203,
+        445,
+        582,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.1,
+          "slopeRating": 147,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 82.4,
+          "slopeRating": 153,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        496,
+        372,
+        430,
+        130,
+        454,
+        351,
+        155,
+        419,
+        381,
+        348,
+        516,
+        190,
+        334,
+        401,
+        182,
+        425,
+        565,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 143,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.2,
+          "slopeRating": 148,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        471,
+        345,
+        390,
+        110,
+        435,
+        338,
+        130,
+        399,
+        358,
+        325,
+        490,
+        164,
+        313,
+        378,
+        165,
+        408,
+        496,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 138,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.7,
+          "slopeRating": 143,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        438,
+        274,
+        326,
+        110,
+        386,
+        320,
+        109,
+        344,
+        285,
+        269,
+        430,
+        151,
+        292,
+        336,
+        131,
+        315,
+        437,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-hills-golf-club/"
+        }
+      ]
+    }
+  ]
+}

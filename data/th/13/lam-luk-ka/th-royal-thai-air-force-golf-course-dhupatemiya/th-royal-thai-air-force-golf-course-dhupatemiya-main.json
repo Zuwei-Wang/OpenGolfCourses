@@ -1,0 +1,196 @@
+{
+  "id": "th-royal-thai-air-force-golf-course-dhupatemiya-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    5,
+    15,
+    3,
+    1,
+    17,
+    11,
+    7,
+    14,
+    6,
+    2,
+    16,
+    4,
+    12,
+    10,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        392,
+        581,
+        436,
+        189,
+        585,
+        442,
+        187,
+        398,
+        451,
+        385,
+        574,
+        433,
+        187,
+        588,
+        398,
+        428,
+        202,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-thai-air-force-golf-course-dhupatemiya/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        364,
+        543,
+        413,
+        166,
+        563,
+        419,
+        155,
+        364,
+        432,
+        362,
+        519,
+        410,
+        169,
+        565,
+        371,
+        389,
+        156,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 116,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-thai-air-force-golf-course-dhupatemiya/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-thai-air-force-golf-course-dhupatemiya/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        334,
+        513,
+        393,
+        150,
+        533,
+        389,
+        140,
+        334,
+        402,
+        332,
+        499,
+        380,
+        159,
+        535,
+        351,
+        368,
+        126,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 111,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-thai-air-force-golf-course-dhupatemiya/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 118,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-thai-air-force-golf-course-dhupatemiya/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        311,
+        475,
+        382,
+        132,
+        486,
+        364,
+        121,
+        301,
+        367,
+        302,
+        458,
+        364,
+        140,
+        471,
+        339,
+        342,
+        102,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.1,
+          "slopeRating": 107,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-thai-air-force-golf-course-dhupatemiya/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 115,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-thai-air-force-golf-course-dhupatemiya/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "th-krungthep-kreetha-sports-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    17,
+    1,
+    13,
+    3,
+    7,
+    9,
+    16,
+    12,
+    6,
+    8,
+    4,
+    14,
+    18,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        377,
+        549,
+        360,
+        152,
+        436,
+        480,
+        454,
+        185,
+        410,
+        340,
+        530,
+        402,
+        363,
+        238,
+        503,
+        163,
+        377,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krungthep-kreetha-sports-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        352,
+        519,
+        334,
+        141,
+        408,
+        462,
+        412,
+        174,
+        369,
+        326,
+        508,
+        376,
+        351,
+        221,
+        488,
+        146,
+        361,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krungthep-kreetha-sports-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krungthep-kreetha-sports-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        328,
+        488,
+        324,
+        121,
+        388,
+        437,
+        383,
+        150,
+        337,
+        315,
+        490,
+        358,
+        333,
+        193,
+        461,
+        135,
+        329,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krungthep-kreetha-sports-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krungthep-kreetha-sports-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        443,
+        300,
+        104,
+        361,
+        412,
+        357,
+        138,
+        307,
+        299,
+        430,
+        329,
+        314,
+        181,
+        417,
+        123,
+        301,
+        302
+      ],
+      "ratings": []
+    }
+  ]
+}

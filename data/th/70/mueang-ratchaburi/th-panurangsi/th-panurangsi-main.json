@@ -1,0 +1,163 @@
+{
+  "id": "th-panurangsi-main",
+  "name": "Panurangsi",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    17,
+    16,
+    8,
+    12,
+    18,
+    4,
+    7,
+    11,
+    14,
+    15,
+    9,
+    1,
+    13,
+    5,
+    2,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        375,
+        485,
+        350,
+        559,
+        363,
+        135,
+        429,
+        184,
+        375,
+        158,
+        385,
+        396,
+        443,
+        326,
+        554,
+        190,
+        396,
+        569
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.3,
+          "slopeRating": 130,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 137,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        460,
+        335,
+        532,
+        350,
+        118,
+        404,
+        167,
+        360,
+        153,
+        359,
+        358,
+        426,
+        317,
+        540,
+        160,
+        384,
+        557
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 127,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 134,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        325,
+        405,
+        300,
+        450,
+        315,
+        91,
+        389,
+        108,
+        315,
+        136,
+        315,
+        292,
+        391,
+        305,
+        430,
+        142,
+        348,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 120,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "source": "https://www.golfhandicapp.com/courses/royal-thai-army-panurangsi-golf-club"
+        }
+      ]
+    }
+  ]
+}

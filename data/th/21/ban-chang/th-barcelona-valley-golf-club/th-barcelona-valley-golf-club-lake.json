@@ -1,0 +1,216 @@
+{
+  "id": "th-barcelona-valley-golf-club-lake",
+  "name": "Lake Course",
+  "pars": [
+    4,
+    4,
+    3,
+    6,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    6,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    1,
+    11,
+    13,
+    15,
+    17,
+    3,
+    5,
+    18,
+    4,
+    12,
+    10,
+    6,
+    8,
+    14,
+    2,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        388,
+        359,
+        210,
+        700,
+        190,
+        352,
+        500,
+        430,
+        417,
+        178,
+        445,
+        380,
+        887,
+        461,
+        405,
+        354,
+        260,
+        530
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.7,
+          "slopeRating": 143,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/st-andrews-2000/"
+        }
+      ]
+    },
+    {
+      "id": "white-1",
+      "name": "White 1",
+      "color": "white",
+      "yards": [
+        362,
+        325,
+        180,
+        660,
+        175,
+        324,
+        488,
+        414,
+        348,
+        160,
+        395,
+        341,
+        816,
+        441,
+        385,
+        337,
+        240,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 138,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/st-andrews-2000/"
+        }
+      ]
+    },
+    {
+      "id": "white-2",
+      "name": "White 2",
+      "color": "white",
+      "yards": [
+        336,
+        287,
+        163,
+        626,
+        146,
+        301,
+        469,
+        385,
+        335,
+        143,
+        374,
+        325,
+        758,
+        417,
+        360,
+        312,
+        210,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/st-andrews-2000/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.2,
+          "slopeRating": 139,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/st-andrews-2000/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        314,
+        254,
+        155,
+        612,
+        137,
+        245,
+        430,
+        321,
+        271,
+        137,
+        364,
+        313,
+        700,
+        399,
+        316,
+        288,
+        175,
+        451
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        225,
+        145,
+        557,
+        125,
+        235,
+        430,
+        321,
+        271,
+        132,
+        315,
+        295,
+        605,
+        316,
+        316,
+        283,
+        155,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 119,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/st-andrews-2000/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/st-andrews-2000/"
+        }
+      ]
+    }
+  ]
+}

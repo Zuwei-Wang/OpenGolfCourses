@@ -1,0 +1,235 @@
+{
+  "id": "th-chee-chan-golf-resort-chee-chan",
+  "name": "Chee Chan",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    15,
+    11,
+    3,
+    13,
+    5,
+    1,
+    9,
+    14,
+    6,
+    18,
+    2,
+    12,
+    16,
+    8,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        398,
+        555,
+        189,
+        424,
+        448,
+        202,
+        450,
+        485,
+        577,
+        380,
+        459,
+        161,
+        472,
+        585,
+        340,
+        578,
+        217,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 138,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 82.2,
+          "slopeRating": 146,
+          "source": "https://www.golfcore.org/courses/chee-chan-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        383,
+        518,
+        175,
+        394,
+        429,
+        182,
+        427,
+        450,
+        563,
+        344,
+        424,
+        145,
+        438,
+        552,
+        327,
+        546,
+        193,
+        391
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.6,
+          "slopeRating": 141,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        497,
+        148,
+        379,
+        415,
+        165,
+        401,
+        433,
+        539,
+        324,
+        406,
+        132,
+        420,
+        536,
+        295,
+        529,
+        177,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        355,
+        434,
+        138,
+        375,
+        357,
+        162,
+        395,
+        361,
+        474,
+        321,
+        402,
+        118,
+        378,
+        482,
+        283,
+        455,
+        172,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        280,
+        422,
+        122,
+        323,
+        354,
+        131,
+        324,
+        357,
+        446,
+        263,
+        348,
+        99,
+        360,
+        460,
+        225,
+        447,
+        132,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/chee-chan-golf-resort/"
+        }
+      ]
+    }
+  ]
+}

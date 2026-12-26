@@ -1,0 +1,190 @@
+{
+  "id": "th-the-pine-golf-and-lodge-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    17,
+    10,
+    6,
+    7,
+    5,
+    3,
+    9,
+    1,
+    11,
+    8,
+    16,
+    13,
+    14,
+    15,
+    18,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        398,
+        353,
+        564,
+        220,
+        413,
+        573,
+        438,
+        187,
+        428,
+        399,
+        523,
+        144,
+        409,
+        396,
+        175,
+        525,
+        379,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 126,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/the-pine-golf-lodge/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        324,
+        527,
+        207,
+        378,
+        539,
+        411,
+        171,
+        417,
+        386,
+        509,
+        132,
+        393,
+        385,
+        164,
+        511,
+        355,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/the-pine-golf-lodge/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        359,
+        306,
+        506,
+        183,
+        362,
+        516,
+        392,
+        162,
+        404,
+        369,
+        495,
+        119,
+        374,
+        362,
+        155,
+        497,
+        342,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 121,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/the-pine-golf-lodge/"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.7,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/the-pine-golf-lodge/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        306,
+        275,
+        445,
+        169,
+        320,
+        465,
+        343,
+        154,
+        391,
+        331,
+        430,
+        108,
+        324,
+        306,
+        145,
+        458,
+        291,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.6,
+          "slopeRating": 114,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/the-pine-golf-lodge/"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/the-pine-golf-lodge/"
+        }
+      ]
+    }
+  ]
+}

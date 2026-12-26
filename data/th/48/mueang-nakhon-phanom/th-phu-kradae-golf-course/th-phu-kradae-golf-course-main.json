@@ -1,0 +1,52 @@
+{
+  "id": "th-phu-kradae-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "tee-1",
+      "name": "White",
+      "yards": [
+        513,
+        290,
+        158,
+        350,
+        325,
+        143,
+        340,
+        318,
+        476
+      ],
+      "ratings": [],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        480,
+        247,
+        132,
+        296,
+        233,
+        128,
+        301,
+        281,
+        388
+      ],
+      "ratings": []
+    }
+  ]
+}

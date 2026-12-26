@@ -1,0 +1,190 @@
+{
+  "id": "th-krung-kavee-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    11,
+    9,
+    15,
+    3,
+    7,
+    1,
+    17,
+    10,
+    8,
+    12,
+    18,
+    14,
+    16,
+    2,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        416,
+        375,
+        490,
+        515,
+        191,
+        460,
+        435,
+        470,
+        190,
+        210,
+        550,
+        394,
+        352,
+        370,
+        192,
+        573,
+        450,
+        449
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krung-kavee-golf-course-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        400,
+        355,
+        470,
+        475,
+        170,
+        420,
+        420,
+        450,
+        139,
+        193,
+        532,
+        376,
+        326,
+        340,
+        175,
+        548,
+        415,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 114,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krung-kavee-golf-course-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        360,
+        300,
+        425,
+        455,
+        151,
+        386,
+        392,
+        432,
+        110,
+        170,
+        501,
+        350,
+        285,
+        306,
+        150,
+        519,
+        381,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 108,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krung-kavee-golf-course-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 122,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krung-kavee-golf-course-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        265,
+        401,
+        402,
+        150,
+        355,
+        360,
+        400,
+        85,
+        154,
+        481,
+        325,
+        258,
+        289,
+        137,
+        483,
+        347,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 103,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krung-kavee-golf-course-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 114,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/krung-kavee-golf-course-country-club/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "th-khao-sai-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    6,
+    4,
+    5,
+    2,
+    7,
+    1,
+    8,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        372,
+        367,
+        162,
+        510,
+        326,
+        142,
+        514,
+        263,
+        346
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 36.1,
+          "slopeRating": 118,
+          "source": "https://www.golfcore.org/courses/khao-sai-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 36.9,
+          "slopeRating": 125,
+          "source": "https://www.golfcore.org/courses/khao-sai-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.2,
+          "slopeRating": 114,
+          "source": "https://www.golfcore.org/courses/khao-sai-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 35.8,
+          "slopeRating": 121,
+          "source": "https://www.golfcore.org/courses/khao-sai-golf-course/"
+        }
+      ]
+    }
+  ]
+}

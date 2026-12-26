@@ -1,0 +1,209 @@
+{
+  "id": "th-cascata-golf-club-c-a",
+  "name": "Course C/A",
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        572,
+        447,
+        581,
+        183,
+        413,
+        452,
+        431,
+        214,
+        414,
+        382,
+        193,
+        453,
+        620,
+        446,
+        410,
+        565,
+        211,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.5,
+          "slopeRating": 149,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 82.5,
+          "slopeRating": 153,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        546,
+        402,
+        556,
+        171,
+        388,
+        422,
+        378,
+        180,
+        361,
+        365,
+        165,
+        434,
+        582,
+        423,
+        392,
+        536,
+        192,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 140,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.4,
+          "slopeRating": 146,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        514,
+        355,
+        537,
+        153,
+        346,
+        387,
+        335,
+        159,
+        314,
+        352,
+        146,
+        407,
+        566,
+        404,
+        352,
+        497,
+        174,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 140,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        475,
+        310,
+        509,
+        135,
+        308,
+        361,
+        282,
+        129,
+        284,
+        331,
+        124,
+        343,
+        530,
+        373,
+        304,
+        474,
+        155,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 118,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/cascata-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        444,
+        289,
+        487,
+        130,
+        287,
+        299,
+        269,
+        120,
+        253,
+        290,
+        118,
+        333,
+        479,
+        338,
+        289,
+        416,
+        139,
+        304
+      ],
+      "ratings": []
+    }
+  ]
+}

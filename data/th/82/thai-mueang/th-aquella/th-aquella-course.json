@@ -1,0 +1,143 @@
+{
+  "id": "th-aquella-course",
+  "name": "Aquella Golf & Country Club",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    5,
+    7,
+    2,
+    6,
+    8,
+    16,
+    4,
+    11,
+    15,
+    1,
+    9,
+    17,
+    13,
+    3,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        516,
+        162,
+        556,
+        414,
+        399,
+        424,
+        412,
+        203,
+        440,
+        354,
+        185,
+        493,
+        192,
+        524,
+        351,
+        443,
+        565,
+        385
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 128,
+          "source": "https://www.portfoliomagsg.com/article/aquella-golf-country-club.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        486,
+        139,
+        534,
+        395,
+        366,
+        405,
+        394,
+        165,
+        432,
+        333,
+        157,
+        416,
+        175,
+        485,
+        335,
+        433,
+        521,
+        361
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "source": "https://www.portfoliomagsg.com/article/aquella-golf-country-club.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        445,
+        106,
+        472,
+        302,
+        331,
+        357,
+        339,
+        102,
+        347,
+        266,
+        99,
+        374,
+        135,
+        453,
+        286,
+        279,
+        442,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 119,
+          "source": "https://www.portfoliomagsg.com/article/aquella-golf-country-club.html"
+        }
+      ]
+    }
+  ]
+}

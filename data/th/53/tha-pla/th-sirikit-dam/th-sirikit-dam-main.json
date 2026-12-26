@@ -1,0 +1,136 @@
+{
+  "id": "th-sirikit-dam-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    9,
+    5,
+    11,
+    13,
+    15,
+    1,
+    3,
+    2,
+    18,
+    16,
+    8,
+    10,
+    12,
+    14,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        450,
+        105,
+        422,
+        370,
+        522,
+        355,
+        375,
+        190,
+        390,
+        451,
+        310,
+        330,
+        470,
+        185,
+        362,
+        360,
+        105,
+        496
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 119,
+          "source": "https://sharkclub.golf/courses/sirikit_dam_golf_course.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        440,
+        95,
+        410,
+        360,
+        510,
+        348,
+        365,
+        178,
+        371,
+        440,
+        285,
+        320,
+        465,
+        172,
+        340,
+        344,
+        100,
+        486
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 118,
+          "source": "https://sharkclub.golf/courses/sirikit_dam_golf_course.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        420,
+        86,
+        391,
+        350,
+        491,
+        333,
+        360,
+        155,
+        362,
+        410,
+        235,
+        239,
+        410,
+        152,
+        315,
+        323,
+        90,
+        465
+      ],
+      "ratings": []
+    }
+  ]
+}

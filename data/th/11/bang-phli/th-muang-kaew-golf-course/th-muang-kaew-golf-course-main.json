@@ -1,0 +1,163 @@
+{
+  "id": "th-muang-kaew-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    13,
+    15,
+    1,
+    11,
+    17,
+    3,
+    7,
+    12,
+    18,
+    4,
+    2,
+    10,
+    8,
+    6,
+    14,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        412,
+        403,
+        143,
+        476,
+        440,
+        539,
+        139,
+        395,
+        415,
+        380,
+        455,
+        419,
+        576,
+        204,
+        448,
+        200,
+        170,
+        515
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/muang-kaew-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.8,
+          "slopeRating": 142,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/muang-kaew-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        387,
+        382,
+        136,
+        456,
+        395,
+        515,
+        123,
+        377,
+        394,
+        334,
+        440,
+        400,
+        548,
+        176,
+        401,
+        169,
+        147,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 125,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/muang-kaew-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 136,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/muang-kaew-golf-course/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        323,
+        123,
+        407,
+        326,
+        456,
+        103,
+        328,
+        369,
+        252,
+        405,
+        361,
+        490,
+        116,
+        349,
+        150,
+        110,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 115,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/muang-kaew-golf-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 126,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/muang-kaew-golf-course/"
+        }
+      ]
+    }
+  ]
+}

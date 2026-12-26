@@ -1,0 +1,196 @@
+{
+  "id": "th-khao-kheow-country-club-a-b",
+  "name": "A / B",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    13,
+    1,
+    15,
+    9,
+    11,
+    3,
+    5,
+    12,
+    6,
+    14,
+    10,
+    18,
+    8,
+    4,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        354,
+        592,
+        194,
+        462,
+        175,
+        433,
+        364,
+        489,
+        430,
+        430,
+        553,
+        199,
+        426,
+        375,
+        560,
+        465,
+        146,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 134,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/khao-kheow-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        298,
+        533,
+        184,
+        417,
+        132,
+        384,
+        296,
+        459,
+        404,
+        371,
+        526,
+        168,
+        382,
+        340,
+        510,
+        424,
+        128,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/khao-kheow-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 135,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/khao-kheow-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        279,
+        501,
+        157,
+        362,
+        122,
+        347,
+        262,
+        406,
+        379,
+        327,
+        490,
+        155,
+        350,
+        306,
+        458,
+        389,
+        124,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/khao-kheow-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/khao-kheow-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        232,
+        438,
+        123,
+        329,
+        93,
+        309,
+        239,
+        347,
+        331,
+        311,
+        449,
+        123,
+        285,
+        295,
+        413,
+        319,
+        104,
+        307
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.7,
+          "slopeRating": 109,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/khao-kheow-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/khao-kheow-country-club/"
+        }
+      ]
+    }
+  ]
+}

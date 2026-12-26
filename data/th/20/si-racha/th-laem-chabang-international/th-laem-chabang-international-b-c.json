@@ -1,0 +1,261 @@
+{
+  "id": "th-laem-chabang-international-b-c",
+  "name": "Lake / Valley",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    6,
+    4,
+    18,
+    14,
+    2,
+    12,
+    16,
+    8,
+    7,
+    5,
+    3,
+    1,
+    15,
+    11,
+    13,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        380,
+        518,
+        422,
+        363,
+        212,
+        441,
+        378,
+        184,
+        521,
+        438,
+        538,
+        420,
+        454,
+        205,
+        550,
+        419,
+        168,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        361,
+        505,
+        407,
+        348,
+        191,
+        425,
+        354,
+        165,
+        506,
+        420,
+        515,
+        397,
+        424,
+        195,
+        520,
+        414,
+        156,
+        415
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.5,
+          "slopeRating": 139,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        333,
+        488,
+        368,
+        313,
+        167,
+        402,
+        330,
+        143,
+        488,
+        398,
+        482,
+        374,
+        401,
+        180,
+        491,
+        392,
+        143,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 121,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 134,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        295,
+        457,
+        331,
+        285,
+        144,
+        379,
+        286,
+        127,
+        464,
+        378,
+        454,
+        338,
+        372,
+        149,
+        463,
+        372,
+        130,
+        371
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        293,
+        455,
+        329,
+        283,
+        142,
+        377,
+        284,
+        125,
+        462,
+        376,
+        452,
+        336,
+        370,
+        147,
+        461,
+        370,
+        128,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 115,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 127,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        280,
+        442,
+        279,
+        252,
+        123,
+        355,
+        236,
+        83,
+        390,
+        350,
+        424,
+        301,
+        336,
+        121,
+        440,
+        348,
+        108,
+        276
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.9,
+          "slopeRating": 108,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/laem-chabang-international-country-club/"
+        }
+      ]
+    }
+  ]
+}

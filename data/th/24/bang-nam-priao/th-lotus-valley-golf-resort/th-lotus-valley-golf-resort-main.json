@@ -1,0 +1,202 @@
+{
+  "id": "th-lotus-valley-golf-resort-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    15,
+    11,
+    17,
+    1,
+    5,
+    13,
+    7,
+    10,
+    4,
+    16,
+    2,
+    18,
+    14,
+    8,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        434,
+        529,
+        164,
+        386,
+        311,
+        437,
+        587,
+        212,
+        413,
+        352,
+        510,
+        202,
+        467,
+        351,
+        410,
+        415,
+        236,
+        599
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 133,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.6,
+          "slopeRating": 147,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        367,
+        512,
+        158,
+        352,
+        285,
+        412,
+        560,
+        172,
+        386,
+        328,
+        477,
+        186,
+        456,
+        332,
+        373,
+        392,
+        216,
+        563
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.4,
+          "slopeRating": 142,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        499,
+        138,
+        333,
+        262,
+        392,
+        555,
+        139,
+        362,
+        307,
+        459,
+        175,
+        430,
+        316,
+        350,
+        378,
+        200,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 137,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        318,
+        480,
+        94,
+        308,
+        230,
+        340,
+        517,
+        113,
+        337,
+        283,
+        440,
+        147,
+        368,
+        294,
+        332,
+        345,
+        127,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 117,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 129,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/lotus-valley-golf-resort/"
+        }
+      ]
+    }
+  ]
+}

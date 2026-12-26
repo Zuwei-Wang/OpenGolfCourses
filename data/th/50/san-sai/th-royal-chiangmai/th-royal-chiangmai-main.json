@@ -1,0 +1,157 @@
+{
+  "id": "th-royal-chiangmai-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    9,
+    1,
+    5,
+    3,
+    13,
+    15,
+    7,
+    6,
+    12,
+    16,
+    8,
+    18,
+    4,
+    14,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        396,
+        361,
+        160,
+        438,
+        563,
+        202,
+        358,
+        543,
+        428,
+        397,
+        172,
+        565,
+        409,
+        374,
+        584,
+        418,
+        173,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 130,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-chiangmai-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        335,
+        139,
+        410,
+        542,
+        171,
+        321,
+        511,
+        369,
+        367,
+        148,
+        530,
+        383,
+        328,
+        548,
+        390,
+        162,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 128,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-chiangmai-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.4,
+          "slopeRating": 132,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-chiangmai-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        286,
+        115,
+        360,
+        482,
+        129,
+        286,
+        462,
+        335,
+        327,
+        116,
+        491,
+        338,
+        292,
+        509,
+        349,
+        113,
+        318
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 120,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-chiangmai-golf-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 123,
+          "source": "https://www.tga.or.th/tga2024/course-slope-rating/royal-chiangmai-golf-club/"
+        }
+      ]
+    }
+  ]
+}

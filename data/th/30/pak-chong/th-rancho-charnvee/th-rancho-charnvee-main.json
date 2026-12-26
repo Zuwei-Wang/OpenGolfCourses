@@ -1,0 +1,143 @@
+{
+  "id": "th-rancho-charnvee-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    1,
+    7,
+    15,
+    3,
+    13,
+    5,
+    9,
+    14,
+    8,
+    6,
+    16,
+    2,
+    12,
+    4,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        390,
+        520,
+        470,
+        205,
+        580,
+        450,
+        162,
+        410,
+        445,
+        416,
+        432,
+        565,
+        200,
+        540,
+        428,
+        410,
+        178,
+        330
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.6,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/rancho-charnvee-golf-course/rancho-charnvee-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        470,
+        425,
+        188,
+        535,
+        410,
+        147,
+        385,
+        410,
+        382,
+        405,
+        530,
+        172,
+        505,
+        390,
+        370,
+        160,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/rancho-charnvee-golf-course/rancho-charnvee-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        425,
+        370,
+        172,
+        495,
+        360,
+        133,
+        355,
+        370,
+        345,
+        380,
+        492,
+        145,
+        466,
+        365,
+        333,
+        130,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/thailand/rancho-charnvee-golf-course/rancho-charnvee-golf-course"
+        }
+      ]
+    }
+  ]
+}
