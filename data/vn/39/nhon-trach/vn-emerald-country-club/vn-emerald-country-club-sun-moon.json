@@ -1,0 +1,201 @@
+{
+  "id": "vn-emerald-country-club-sun-moon",
+  "name": "Sun/Moon",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    16,
+    10,
+    2,
+    18,
+    12,
+    8,
+    6,
+    4,
+    13,
+    1,
+    15,
+    17,
+    5,
+    11,
+    9,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        371,
+        580,
+        212,
+        366,
+        355,
+        572,
+        220,
+        468,
+        414,
+        397,
+        464,
+        563,
+        418,
+        183,
+        481,
+        445,
+        201,
+        585
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 125,
+          "source": "https://www.golfpass.com/courses/36437-taekwang-jeongsan-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        347,
+        559,
+        178,
+        340,
+        306,
+        544,
+        196,
+        439,
+        399,
+        381,
+        447,
+        541,
+        390,
+        170,
+        456,
+        419,
+        185,
+        553
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 123,
+          "source": "https://www.golfpass.com/courses/36437-taekwang-jeongsan-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        311,
+        525,
+        164,
+        318,
+        285,
+        506,
+        166,
+        395,
+        375,
+        351,
+        416,
+        512,
+        376,
+        166,
+        431,
+        405,
+        171,
+        519
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 119,
+          "source": "https://www.golfpass.com/courses/36437-taekwang-jeongsan-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        296,
+        503,
+        141,
+        293,
+        271,
+        477,
+        143,
+        363,
+        354,
+        323,
+        387,
+        481,
+        361,
+        156,
+        398,
+        365,
+        149,
+        480
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red-ladies",
+      "name": "Red Ladies",
+      "color": "red",
+      "yards": [
+        264,
+        483,
+        113,
+        259,
+        238,
+        451,
+        121,
+        329,
+        302,
+        295,
+        350,
+        435,
+        336,
+        140,
+        357,
+        329,
+        126,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 114,
+          "source": "https://www.golfpass.com/courses/36437-taekwang-jeongsan-country-club/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "vn-vinpearl-golf-nha-trang-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    15,
+    1,
+    7,
+    3,
+    5,
+    9,
+    13,
+    18,
+    10,
+    14,
+    16,
+    6,
+    2,
+    12,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        436,
+        371,
+        167,
+        469,
+        512,
+        564,
+        430,
+        202,
+        388,
+        178,
+        530,
+        318,
+        189,
+        426,
+        472,
+        202,
+        544,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 141,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/vinpearl-golf-nha-trang/vinpearl-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        402,
+        344,
+        143,
+        424,
+        480,
+        538,
+        400,
+        192,
+        362,
+        170,
+        486,
+        291,
+        150,
+        401,
+        440,
+        172,
+        510,
+        372
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        354,
+        295,
+        117,
+        376,
+        448,
+        492,
+        358,
+        153,
+        309,
+        129,
+        416,
+        257,
+        127,
+        360,
+        398,
+        145,
+        457,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/vinpearl-golf-nha-trang/vinpearl-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        306,
+        262,
+        94,
+        325,
+        399,
+        416,
+        300,
+        116,
+        253,
+        112,
+        376,
+        220,
+        100,
+        279,
+        360,
+        118,
+        413,
+        290
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.1,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/vinpearl-golf-nha-trang/vinpearl-golf-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "vn-kn-golf-links-cam-ranh-links-course",
+  "name": "Links Course",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    16,
+    18,
+    14,
+    2,
+    10,
+    6,
+    12,
+    4,
+    17,
+    11,
+    7,
+    3,
+    1,
+    5,
+    15,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        596,
+        207,
+        354,
+        189,
+        451,
+        553,
+        409,
+        388,
+        471,
+        405,
+        384,
+        240,
+        416,
+        568,
+        386,
+        193,
+        570,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/kn-golf-links/links-course"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        560,
+        193,
+        322,
+        160,
+        436,
+        526,
+        388,
+        370,
+        453,
+        386,
+        367,
+        221,
+        396,
+        548,
+        369,
+        178,
+        554,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/kn-golf-links/links-course"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        535,
+        174,
+        283,
+        144,
+        417,
+        499,
+        363,
+        347,
+        415,
+        354,
+        331,
+        207,
+        373,
+        517,
+        350,
+        153,
+        532,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/kn-golf-links/links-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        496,
+        156,
+        270,
+        123,
+        393,
+        454,
+        339,
+        325,
+        390,
+        326,
+        305,
+        186,
+        356,
+        484,
+        327,
+        138,
+        516,
+        333
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/kn-golf-links/links-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        472,
+        137,
+        245,
+        105,
+        350,
+        435,
+        311,
+        302,
+        360,
+        308,
+        278,
+        164,
+        336,
+        457,
+        302,
+        114,
+        495,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/vietnam/kn-golf-links/links-course"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "vn-laguna-golf-lang-co-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    9,
+    1,
+    13,
+    7,
+    5,
+    17,
+    15,
+    4,
+    18,
+    16,
+    6,
+    14,
+    12,
+    2,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        422,
+        381,
+        564,
+        471,
+        206,
+        406,
+        363,
+        162,
+        334,
+        446,
+        167,
+        383,
+        422,
+        201,
+        545,
+        410,
+        457,
+        621
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 144,
+          "source": "https://www.lagunalangco.com/wp-content/uploads/2025/02/ScoreCard_ENG.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        411,
+        348,
+        545,
+        405,
+        159,
+        389,
+        315,
+        152,
+        318,
+        409,
+        156,
+        349,
+        360,
+        179,
+        536,
+        389,
+        419,
+        568
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 138,
+          "source": "https://www.lagunalangco.com/wp-content/uploads/2025/02/ScoreCard_ENG.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        398,
+        332,
+        530,
+        393,
+        128,
+        357,
+        282,
+        115,
+        291,
+        363,
+        152,
+        344,
+        361,
+        171,
+        472,
+        349,
+        390,
+        551
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 135,
+          "source": "https://www.lagunalangco.com/wp-content/uploads/2025/02/ScoreCard_ENG.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        310,
+        320,
+        443,
+        341,
+        122,
+        347,
+        256,
+        85,
+        237,
+        300,
+        120,
+        243,
+        282,
+        149,
+        434,
+        331,
+        361,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 134,
+          "source": "https://www.lagunalangco.com/wp-content/uploads/2025/02/ScoreCard_ENG.pdf"
+        }
+      ],
+      "strokeIndex": [
+        11,
+        3,
+        9,
+        7,
+        13,
+        1,
+        5,
+        17,
+        15,
+        4,
+        18,
+        16,
+        12,
+        14,
+        6,
+        2,
+        8,
+        10
+      ]
+    }
+  ]
+}

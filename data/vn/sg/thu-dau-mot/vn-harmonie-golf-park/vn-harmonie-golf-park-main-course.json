@@ -1,0 +1,160 @@
+{
+  "id": "vn-harmonie-golf-park-main-course",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    12,
+    4,
+    8,
+    2,
+    14,
+    16,
+    10,
+    1,
+    9,
+    15,
+    11,
+    7,
+    5,
+    13,
+    17,
+    3
+  ],
+  "tees": [
+    {
+      "id": "shark",
+      "name": "Shark",
+      "yards": [
+        574,
+        179,
+        434,
+        477,
+        373,
+        452,
+        215,
+        553,
+        410,
+        457,
+        430,
+        217,
+        564,
+        421,
+        430,
+        222,
+        372,
+        568
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 137,
+          "source": "https://www.golfpass.com/travel-advisor/courses/38667-harmonie-golf-park/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "harmonie",
+      "name": "Harmonie",
+      "yards": [
+        531,
+        153,
+        393,
+        442,
+        344,
+        427,
+        179,
+        493,
+        410,
+        413,
+        430,
+        174,
+        522,
+        378,
+        430,
+        195,
+        314,
+        501
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 130,
+          "source": "https://www.golfpass.com/travel-advisor/courses/38667-harmonie-golf-park/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        531,
+        153,
+        393,
+        404,
+        303,
+        393,
+        179,
+        493,
+        362,
+        354,
+        379,
+        174,
+        522,
+        378,
+        365,
+        174,
+        314,
+        501
+      ],
+      "ratings": []
+    },
+    {
+      "id": "resort-ladies",
+      "name": "Resort Ladies",
+      "yards": [
+        489,
+        125,
+        311,
+        364,
+        264,
+        350,
+        140,
+        402,
+        324,
+        311,
+        337,
+        110,
+        480,
+        338,
+        314,
+        110,
+        261,
+        452
+      ],
+      "ratings": []
+    }
+  ]
+}
