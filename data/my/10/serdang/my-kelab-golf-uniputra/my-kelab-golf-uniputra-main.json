@@ -1,0 +1,138 @@
+{
+  "id": "my-kelab-golf-uniputra-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    15,
+    1,
+    5,
+    7,
+    3,
+    17,
+    9,
+    4,
+    16,
+    6,
+    8,
+    14,
+    10,
+    2,
+    12,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        535,
+        402,
+        395,
+        405,
+        529,
+        200,
+        410,
+        187,
+        414,
+        409,
+        179,
+        387,
+        420,
+        365,
+        398,
+        546,
+        184,
+        529
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 133,
+          "source": "https://vpar.com/courses/uniputra-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        509,
+        372,
+        372,
+        394,
+        483,
+        190,
+        399,
+        174,
+        400,
+        387,
+        157,
+        374,
+        409,
+        346,
+        381,
+        530,
+        175,
+        479
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        470,
+        359,
+        350,
+        361,
+        467,
+        166,
+        355,
+        153,
+        378,
+        341,
+        155,
+        352,
+        389,
+        339,
+        354,
+        474,
+        160,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/uniputra-golf-club"
+        }
+      ]
+    }
+  ]
+}

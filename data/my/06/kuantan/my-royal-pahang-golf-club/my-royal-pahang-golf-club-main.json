@@ -1,0 +1,142 @@
+{
+  "id": "my-royal-pahang-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    1,
+    9,
+    15,
+    5,
+    13,
+    17,
+    3,
+    14,
+    16,
+    6,
+    4,
+    8,
+    2,
+    18,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        520,
+        405,
+        446,
+        396,
+        181,
+        568,
+        375,
+        184,
+        423,
+        523,
+        204,
+        406,
+        374,
+        370,
+        453,
+        161,
+        388,
+        521
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 132,
+          "source": "https://sharkclub.golf/courses/royal_pahang_golf_club_gps_update_17_oct_2020_akram.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        509,
+        377,
+        417,
+        372,
+        158,
+        540,
+        350,
+        169,
+        372,
+        475,
+        184,
+        393,
+        350,
+        355,
+        426,
+        139,
+        355,
+        499
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 128,
+          "source": "https://sharkclub.golf/courses/royal_pahang_golf_club_gps_update_17_oct_2020_akram.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        490,
+        349,
+        389,
+        318,
+        138,
+        469,
+        306,
+        127,
+        328,
+        423,
+        158,
+        354,
+        316,
+        274,
+        396,
+        112,
+        340,
+        432
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 125,
+          "source": "https://sharkclub.golf/courses/royal_pahang_golf_club_gps_update_17_oct_2020_akram.html"
+        }
+      ]
+    }
+  ]
+}

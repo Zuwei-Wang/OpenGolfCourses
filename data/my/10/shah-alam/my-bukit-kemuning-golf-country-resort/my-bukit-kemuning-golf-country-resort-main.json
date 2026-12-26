@@ -1,0 +1,163 @@
+{
+  "id": "my-bukit-kemuning-golf-country-resort-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    15,
+    1,
+    5,
+    13,
+    17,
+    9,
+    11,
+    12,
+    8,
+    6,
+    18,
+    16,
+    10,
+    4,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        441,
+        227,
+        518,
+        420,
+        412,
+        168,
+        344,
+        414,
+        575,
+        365,
+        405,
+        516,
+        155,
+        386,
+        202,
+        589,
+        384,
+        443
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        431,
+        205,
+        502,
+        410,
+        398,
+        161,
+        330,
+        399,
+        561,
+        346,
+        392,
+        506,
+        153,
+        373,
+        191,
+        574,
+        373,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 129,
+          "source": "https://sharkclub.golf/courses/bukit_kemuning_golf_country_club_bukit_kemuning_golf_course.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        419,
+        183,
+        488,
+        401,
+        383,
+        150,
+        315,
+        386,
+        528,
+        326,
+        379,
+        492,
+        139,
+        359,
+        177,
+        556,
+        361,
+        409
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        365,
+        167,
+        423,
+        372,
+        362,
+        122,
+        285,
+        326,
+        494,
+        267,
+        340,
+        504,
+        113,
+        326,
+        151,
+        486,
+        328,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 127,
+          "source": "https://sharkclub.golf/courses/bukit_kemuning_golf_country_club_bukit_kemuning_golf_course.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "my-dalit-bay-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    5,
+    15,
+    9,
+    13,
+    3,
+    11,
+    1,
+    16,
+    18,
+    8,
+    2,
+    6,
+    4,
+    14,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        371,
+        394,
+        537,
+        154,
+        579,
+        371,
+        425,
+        190,
+        419,
+        416,
+        185,
+        545,
+        395,
+        558,
+        425,
+        398,
+        198,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 136,
+          "source": "https://golfhandicapcalculator.co/courses/dalit-bay-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        361,
+        374,
+        523,
+        144,
+        539,
+        343,
+        406,
+        171,
+        384,
+        358,
+        155,
+        512,
+        350,
+        548,
+        416,
+        371,
+        179,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 134,
+          "source": "https://golfhandicapcalculator.co/courses/dalit-bay-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        326,
+        354,
+        502,
+        122,
+        514,
+        314,
+        387,
+        163,
+        366,
+        331,
+        148,
+        487,
+        326,
+        524,
+        399,
+        350,
+        161,
+        369
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 130,
+          "source": "https://golfhandicapcalculator.co/courses/dalit-bay-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        331,
+        468,
+        100,
+        441,
+        294,
+        353,
+        136,
+        328,
+        303,
+        141,
+        453,
+        269,
+        484,
+        341,
+        327,
+        135,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 127,
+          "source": "https://golfhandicapcalculator.co/courses/dalit-bay-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

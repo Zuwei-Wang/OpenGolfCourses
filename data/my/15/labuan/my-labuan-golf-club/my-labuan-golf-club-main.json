@@ -1,0 +1,178 @@
+{
+  "id": "my-labuan-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    4,
+    2,
+    8,
+    9,
+    7,
+    3,
+    6,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        388,
+        561,
+        424,
+        184,
+        320,
+        524,
+        381,
+        195,
+        419
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 36.0,
+          "slopeRating": 124,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        384,
+        556,
+        419,
+        178,
+        316,
+        518,
+        375,
+        189,
+        413
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.8,
+          "slopeRating": 123,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        371,
+        547,
+        413,
+        173,
+        311,
+        513,
+        370,
+        184,
+        408
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.5,
+          "slopeRating": 122,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "color": "brown",
+      "yards": [
+        365,
+        541,
+        408,
+        167,
+        304,
+        507,
+        364,
+        178,
+        402
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.2,
+          "slopeRating": 121,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        327,
+        494,
+        338,
+        142,
+        293,
+        471,
+        349,
+        144,
+        331
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 36.2,
+          "slopeRating": 123,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        325,
+        492,
+        332,
+        138,
+        290,
+        468,
+        344,
+        140,
+        328
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 36.0,
+          "slopeRating": 122,
+          "source": "https://www.allsquaregolf.com/golf-courses/malaysia/labuan-golf-club"
+        }
+      ]
+    }
+  ]
+}

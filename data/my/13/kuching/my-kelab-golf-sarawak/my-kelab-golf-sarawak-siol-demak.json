@@ -1,0 +1,145 @@
+{
+  "id": "my-kelab-golf-sarawak-siol-demak",
+  "name": "Siol/Demak",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    11,
+    13,
+    17,
+    3,
+    15,
+    1,
+    9,
+    5,
+    14,
+    6,
+    12,
+    2,
+    18,
+    10,
+    4,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        540,
+        367,
+        362,
+        195,
+        406,
+        180,
+        523,
+        379,
+        425,
+        510,
+        427,
+        371,
+        417,
+        192,
+        393,
+        528,
+        208,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 129,
+          "source": "https://golfhandicapcalculator.co/courses/kelab-golf-sarawak-sioldemak/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        498,
+        341,
+        332,
+        174,
+        359,
+        161,
+        480,
+        338,
+        387,
+        474,
+        390,
+        340,
+        387,
+        172,
+        364,
+        487,
+        172,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 126,
+          "source": "https://golfhandicapcalculator.co/courses/kelab-golf-sarawak-sioldemak/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        440,
+        281,
+        284,
+        148,
+        328,
+        138,
+        453,
+        293,
+        351,
+        455,
+        357,
+        308,
+        361,
+        152,
+        331,
+        455,
+        147,
+        323
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 130,
+          "source": "https://golfhandicapcalculator.co/courses/kelab-golf-sarawak-sioldemak/"
+        }
+      ]
+    }
+  ]
+}

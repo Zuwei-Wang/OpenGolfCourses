@@ -1,0 +1,145 @@
+{
+  "id": "my-bukit-unggul-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    15,
+    5,
+    9,
+    11,
+    7,
+    13,
+    1,
+    3,
+    10,
+    2,
+    14,
+    6,
+    18,
+    8,
+    12,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        361,
+        164,
+        487,
+        399,
+        295,
+        400,
+        184,
+        410,
+        388,
+        541,
+        443,
+        366,
+        372,
+        131,
+        514,
+        360,
+        175,
+        416
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 125,
+          "source": "https://sharkclub.golf/courses/bukit_unggul.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        342,
+        147,
+        468,
+        360,
+        262,
+        364,
+        148,
+        381,
+        364,
+        521,
+        411,
+        336,
+        347,
+        107,
+        488,
+        344,
+        155,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 119,
+          "source": "https://sharkclub.golf/courses/bukit_unggul.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        126,
+        432,
+        327,
+        234,
+        334,
+        124,
+        366,
+        326,
+        497,
+        371,
+        311,
+        322,
+        87,
+        470,
+        314,
+        130,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 122,
+          "source": "https://favs.golf/course/bukit-unggul-country-club"
+        }
+      ]
+    }
+  ]
+}

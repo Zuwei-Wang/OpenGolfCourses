@@ -1,0 +1,185 @@
+{
+  "id": "my-borneo-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    11,
+    5,
+    17,
+    1,
+    7,
+    15,
+    9,
+    12,
+    4,
+    16,
+    2,
+    8,
+    10,
+    18,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        400,
+        470,
+        536,
+        416,
+        188,
+        556,
+        395,
+        215,
+        439,
+        405,
+        562,
+        418,
+        408,
+        188,
+        422,
+        157,
+        521,
+        464
+      ],
+      "ratings": []
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "yards": [
+        379,
+        439,
+        521,
+        390,
+        160,
+        537,
+        367,
+        199,
+        416,
+        369,
+        535,
+        388,
+        375,
+        171,
+        392,
+        144,
+        510,
+        440
+      ],
+      "ratings": []
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        347,
+        406,
+        493,
+        374,
+        130,
+        519,
+        357,
+        178,
+        386,
+        349,
+        509,
+        367,
+        357,
+        148,
+        382,
+        125,
+        489,
+        408
+      ],
+      "ratings": []
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "yards": [
+        313,
+        362,
+        472,
+        346,
+        107,
+        506,
+        336,
+        155,
+        360,
+        318,
+        484,
+        348,
+        331,
+        130,
+        363,
+        100,
+        471,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "source": "https://www.golfcore.org/courses/borneo-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        265,
+        307,
+        434,
+        314,
+        80,
+        409,
+        282,
+        101,
+        291,
+        279,
+        423,
+        273,
+        274,
+        109,
+        331,
+        86,
+        402,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.9,
+          "slopeRating": 109,
+          "source": "https://www.golfcore.org/courses/borneo-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

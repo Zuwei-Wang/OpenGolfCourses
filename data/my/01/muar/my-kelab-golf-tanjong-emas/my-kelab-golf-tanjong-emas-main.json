@@ -1,0 +1,52 @@
+{
+  "id": "my-kelab-golf-tanjong-emas-main",
+  "name": "Kelab Golf Tanjong Emas",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    2,
+    1,
+    9,
+    6,
+    4,
+    8,
+    3
+  ],
+  "tees": [
+    {
+      "id": "men",
+      "name": "Men",
+      "yards": [
+        179,
+        338,
+        375,
+        393,
+        136,
+        386,
+        527,
+        303,
+        396
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.0,
+          "slopeRating": 120,
+          "source": "https://flyawaygolf.com/golfs/tanjong-emas-golf-club"
+        }
+      ]
+    }
+  ]
+}

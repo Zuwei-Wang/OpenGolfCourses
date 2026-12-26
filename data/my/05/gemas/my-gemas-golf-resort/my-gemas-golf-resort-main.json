@@ -1,0 +1,79 @@
+{
+  "id": "my-gemas-golf-resort-main",
+  "name": "Gemas Golf Resort",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    5,
+    3,
+    17,
+    11,
+    7,
+    1,
+    13,
+    15,
+    8,
+    14,
+    12,
+    16,
+    4,
+    6,
+    2,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        321,
+        386,
+        482,
+        172,
+        312,
+        307,
+        439,
+        162,
+        264,
+        389,
+        328,
+        456,
+        161,
+        431,
+        367,
+        474,
+        152,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/gemas-golf-resort-and-country-club/gemas-golf-resort-and-country-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "my-sungai-long-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    5,
+    1,
+    3,
+    11,
+    15,
+    13,
+    7,
+    18,
+    8,
+    12,
+    2,
+    16,
+    6,
+    10,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        373,
+        560,
+        219,
+        459,
+        586,
+        382,
+        358,
+        184,
+        446,
+        383,
+        435,
+        527,
+        420,
+        162,
+        550,
+        393,
+        198,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 135,
+          "source": "https://sharkclub.golf/courses/sungai_long_sungai_long.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        352,
+        534,
+        195,
+        432,
+        562,
+        358,
+        322,
+        170,
+        414,
+        356,
+        414,
+        511,
+        374,
+        140,
+        533,
+        361,
+        176,
+        356
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 131,
+          "source": "https://sharkclub.golf/courses/sungai_long_sungai_long.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        511,
+        176,
+        405,
+        553,
+        346,
+        302,
+        161,
+        368,
+        338,
+        381,
+        487,
+        341,
+        121,
+        522,
+        338,
+        157,
+        335
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 128,
+          "source": "https://sharkclub.golf/courses/sungai_long_sungai_long.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        292,
+        449,
+        164,
+        365,
+        533,
+        326,
+        272,
+        144,
+        357,
+        316,
+        348,
+        436,
+        330,
+        107,
+        499,
+        314,
+        145,
+        311
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 129,
+          "source": "https://favs.golf/course/sungai-long-golf-country-club"
+        }
+      ]
+    }
+  ]
+}

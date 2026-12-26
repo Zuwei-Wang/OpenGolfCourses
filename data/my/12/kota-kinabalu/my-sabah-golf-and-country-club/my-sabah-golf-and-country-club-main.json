@@ -1,0 +1,178 @@
+{
+  "id": "my-sabah-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    2,
+    14,
+    12,
+    18,
+    6,
+    4,
+    16,
+    10,
+    11,
+    5,
+    17,
+    15,
+    1,
+    7,
+    3,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        365,
+        574,
+        313,
+        400,
+        176,
+        580,
+        451,
+        200,
+        374,
+        395,
+        432,
+        182,
+        361,
+        618,
+        396,
+        442,
+        180,
+        502
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 138,
+          "source": "https://golfhandicapcalculator.co/courses/sabah-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        347,
+        560,
+        293,
+        390,
+        157,
+        559,
+        427,
+        188,
+        357,
+        381,
+        418,
+        155,
+        343,
+        601,
+        382,
+        424,
+        166,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 136,
+          "source": "https://golfhandicapcalculator.co/courses/sabah-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        338,
+        534,
+        289,
+        373,
+        148,
+        551,
+        419,
+        150,
+        350,
+        372,
+        399,
+        150,
+        338,
+        588,
+        370,
+        410,
+        151,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 134,
+          "source": "https://golfhandicapcalculator.co/courses/sabah-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        467,
+        234,
+        278,
+        135,
+        407,
+        349,
+        117,
+        323,
+        342,
+        394,
+        128,
+        302,
+        547,
+        296,
+        293,
+        130,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "source": "https://golfhandicapcalculator.co/courses/sabah-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

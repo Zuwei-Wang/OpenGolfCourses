@@ -1,0 +1,130 @@
+{
+  "id": "my-kelab-golf-perkhidmatan-awam-hill-forest",
+  "name": "Hill/Forest",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    9,
+    13,
+    17,
+    5,
+    1,
+    11,
+    7,
+    15,
+    8,
+    14,
+    4,
+    12,
+    2,
+    16,
+    18,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        395,
+        507,
+        354,
+        145,
+        401,
+        586,
+        191,
+        197,
+        476,
+        376,
+        300,
+        544,
+        173,
+        396,
+        307,
+        490,
+        160,
+        347
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 128,
+          "source": "https://sharkclub.golf/courses/kgpa_kelab_golf_perkhidmatan_awam.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        377,
+        492,
+        331,
+        142,
+        379,
+        540,
+        170,
+        177,
+        454,
+        348,
+        280,
+        505,
+        144,
+        362,
+        284,
+        459,
+        148,
+        330
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        292,
+        466,
+        309,
+        126,
+        364,
+        488,
+        137,
+        165,
+        427,
+        325,
+        266,
+        482,
+        126,
+        304,
+        223,
+        417,
+        132,
+        304
+      ],
+      "ratings": []
+    }
+  ]
+}

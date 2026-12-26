@@ -1,0 +1,178 @@
+{
+  "id": "my-tpc-kuala-lumpur-west",
+  "name": "West Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    5,
+    3,
+    17,
+    1,
+    9,
+    11,
+    13,
+    7,
+    4,
+    10,
+    14,
+    2,
+    6,
+    16,
+    12,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        401,
+        444,
+        503,
+        140,
+        518,
+        420,
+        386,
+        203,
+        404,
+        539,
+        226,
+        479,
+        459,
+        358,
+        199,
+        318,
+        336,
+        634
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 136,
+          "source": "https://vpar.com/courses/tpc-kuala-lumpur"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        384,
+        428,
+        489,
+        129,
+        500,
+        395,
+        375,
+        188,
+        384,
+        516,
+        202,
+        448,
+        413,
+        338,
+        180,
+        294,
+        324,
+        618
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/tpc-kuala-lumpur"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        346,
+        411,
+        457,
+        120,
+        468,
+        388,
+        340,
+        170,
+        359,
+        474,
+        173,
+        427,
+        365,
+        318,
+        155,
+        284,
+        291,
+        562
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "source": "https://vpar.com/courses/tpc-kuala-lumpur"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        337,
+        390,
+        419,
+        113,
+        447,
+        363,
+        322,
+        143,
+        314,
+        421,
+        142,
+        388,
+        332,
+        299,
+        127,
+        264,
+        276,
+        521
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 126,
+          "source": "https://vpar.com/courses/tpc-kuala-lumpur"
+        }
+      ]
+    }
+  ]
+}

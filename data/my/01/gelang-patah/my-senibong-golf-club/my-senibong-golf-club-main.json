@@ -1,0 +1,136 @@
+{
+  "id": "my-senibong-golf-club-main",
+  "name": "Senibong Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    1,
+    15,
+    13,
+    7,
+    9,
+    3,
+    12,
+    18,
+    16,
+    2,
+    6,
+    8,
+    4,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        357,
+        194,
+        277,
+        410,
+        147,
+        375,
+        572,
+        191,
+        499,
+        365,
+        301,
+        373,
+        499,
+        527,
+        598,
+        395,
+        378,
+        171
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 127,
+          "source": "https://sharkclub.golf/courses/senibong_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        170,
+        244,
+        379,
+        118,
+        341,
+        531,
+        170,
+        464,
+        325,
+        284,
+        337,
+        469,
+        492,
+        535,
+        363,
+        324,
+        142
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 121,
+          "source": "https://sharkclub.golf/courses/senibong_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        291,
+        129,
+        213,
+        352,
+        86,
+        313,
+        495,
+        110,
+        395,
+        289,
+        262,
+        268,
+        433,
+        459,
+        466,
+        309,
+        278,
+        91
+      ],
+      "ratings": []
+    }
+  ]
+}

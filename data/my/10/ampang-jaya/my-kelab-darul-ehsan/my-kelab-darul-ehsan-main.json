@@ -1,0 +1,148 @@
+{
+  "id": "my-kelab-darul-ehsan-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    9,
+    3,
+    8,
+    4,
+    1,
+    5,
+    7,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        412,
+        140,
+        330,
+        120,
+        497,
+        540,
+        370,
+        195,
+        471
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.5,
+          "slopeRating": 123,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/malaysia/kelab-darul-ehsan"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        432,
+        122,
+        344,
+        94,
+        516,
+        518,
+        386,
+        174,
+        480
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 34.6,
+          "slopeRating": 121,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/malaysia/kelab-darul-ehsan"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        362,
+        85,
+        305,
+        87,
+        482,
+        486,
+        359,
+        143,
+        432
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 35.9,
+          "slopeRating": 126,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/malaysia/kelab-darul-ehsan"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        338,
+        75,
+        299,
+        70,
+        470,
+        480,
+        340,
+        114,
+        416
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 35.5,
+          "slopeRating": 123,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/malaysia/kelab-darul-ehsan"
+        }
+      ]
+    }
+  ],
+  "strokeIndex18": [
+    4,
+    17,
+    6,
+    15,
+    8,
+    1,
+    10,
+    13,
+    12,
+    3,
+    18,
+    5,
+    16,
+    7,
+    2,
+    9,
+    14,
+    11
+  ]
+}

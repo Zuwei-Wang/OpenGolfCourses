@@ -1,0 +1,130 @@
+{
+  "id": "my-clearwater-sanctuary-golf-resort-raintree-lakes",
+  "name": "Raintree and Lakes Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    13,
+    9,
+    3,
+    11,
+    17,
+    5,
+    1,
+    2,
+    18,
+    16,
+    14,
+    4,
+    8,
+    6,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        394,
+        417,
+        179,
+        591,
+        402,
+        506,
+        166,
+        453,
+        465,
+        416,
+        153,
+        359,
+        556,
+        420,
+        423,
+        440,
+        191,
+        559
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 135,
+          "source": "https://deemples.com/my/course/clearwater-sanctuary-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        383,
+        387,
+        159,
+        537,
+        377,
+        446,
+        153,
+        444,
+        441,
+        396,
+        150,
+        335,
+        493,
+        399,
+        395,
+        399,
+        165,
+        549
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        344,
+        142,
+        480,
+        338,
+        439,
+        112,
+        388,
+        405,
+        362,
+        132,
+        311,
+        443,
+        364,
+        366,
+        344,
+        151,
+        504
+      ],
+      "ratings": []
+    }
+  ]
+}

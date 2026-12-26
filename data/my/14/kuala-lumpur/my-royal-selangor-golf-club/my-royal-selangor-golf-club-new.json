@@ -1,0 +1,178 @@
+{
+  "id": "my-royal-selangor-golf-club-new",
+  "name": "New Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    13,
+    11,
+    17,
+    5,
+    9,
+    15,
+    1,
+    18,
+    4,
+    10,
+    12,
+    16,
+    6,
+    8,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        382,
+        415,
+        513,
+        189,
+        495,
+        188,
+        419,
+        331,
+        392,
+        340,
+        413,
+        202,
+        569,
+        375,
+        553,
+        443,
+        212,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "source": "https://www.1golf.eu/en/club/royal-selangor-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        366,
+        407,
+        494,
+        167,
+        483,
+        171,
+        410,
+        324,
+        365,
+        329,
+        402,
+        186,
+        554,
+        357,
+        522,
+        412,
+        196,
+        464
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 128,
+          "source": "https://www.1golf.eu/en/club/royal-selangor-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        387,
+        479,
+        133,
+        466,
+        162,
+        393,
+        302,
+        353,
+        316,
+        371,
+        166,
+        506,
+        334,
+        508,
+        369,
+        175,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.6,
+          "slopeRating": 133,
+          "source": "https://www.1golf.eu/en/club/royal-selangor-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        299,
+        351,
+        428,
+        122,
+        424,
+        146,
+        350,
+        284,
+        327,
+        281,
+        326,
+        148,
+        443,
+        298,
+        475,
+        316,
+        152,
+        364
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 126,
+          "source": "https://www.1golf.eu/en/club/royal-selangor-golf-club/"
+        }
+      ]
+    }
+  ]
+}

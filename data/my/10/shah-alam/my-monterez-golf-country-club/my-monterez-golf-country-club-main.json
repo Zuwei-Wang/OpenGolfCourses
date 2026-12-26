@@ -1,0 +1,130 @@
+{
+  "id": "my-monterez-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    1,
+    11,
+    3,
+    13,
+    17,
+    9,
+    7,
+    15,
+    2,
+    12,
+    14,
+    18,
+    8,
+    16,
+    6,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        325,
+        384,
+        196,
+        548,
+        213,
+        335,
+        378,
+        398,
+        339,
+        513,
+        329,
+        159,
+        452,
+        330,
+        177,
+        361,
+        355,
+        374
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/monterez-golf-and-country-club/monterez-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        292,
+        341,
+        175,
+        526,
+        197,
+        320,
+        337,
+        361,
+        309,
+        470,
+        308,
+        142,
+        412,
+        312,
+        166,
+        350,
+        328,
+        353
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        281,
+        328,
+        164,
+        506,
+        159,
+        309,
+        320,
+        327,
+        290,
+        448,
+        273,
+        131,
+        386,
+        301,
+        154,
+        317,
+        304,
+        328
+      ],
+      "ratings": []
+    }
+  ]
+}

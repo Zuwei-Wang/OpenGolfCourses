@@ -1,0 +1,138 @@
+{
+  "id": "my-bukit-jalil-golf-country-resort-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    9,
+    11,
+    15,
+    3,
+    13,
+    5,
+    17,
+    7,
+    16,
+    12,
+    2,
+    14,
+    18,
+    8,
+    10,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        374,
+        397,
+        516,
+        208,
+        417,
+        377,
+        437,
+        140,
+        503,
+        361,
+        526,
+        388,
+        131,
+        348,
+        407,
+        194,
+        541,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 124,
+          "source": "https://vpar.com/courses/bukit-jalil-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        357,
+        474,
+        186,
+        384,
+        346,
+        405,
+        114,
+        470,
+        339,
+        492,
+        364,
+        113,
+        317,
+        373,
+        174,
+        503,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 120,
+          "source": "https://vpar.com/courses/bukit-jalil-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        302,
+        328,
+        416,
+        142,
+        335,
+        302,
+        350,
+        94,
+        404,
+        306,
+        432,
+        329,
+        97,
+        293,
+        337,
+        153,
+        470,
+        301
+      ],
+      "ratings": []
+    }
+  ]
+}

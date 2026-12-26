@@ -1,0 +1,138 @@
+{
+  "id": "my-kelab-golf-country-kuala-kubu-bharu-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    13,
+    15,
+    1,
+    11,
+    17,
+    9,
+    3,
+    4,
+    14,
+    8,
+    6,
+    18,
+    10,
+    16,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        394,
+        405,
+        213,
+        332,
+        553,
+        300,
+        212,
+        210,
+        572,
+        412,
+        173,
+        360,
+        343,
+        135,
+        363,
+        280,
+        518,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 133,
+          "source": "https://vpar.com/courses/kuala-kubu-bharu-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        364,
+        180,
+        314,
+        537,
+        289,
+        183,
+        200,
+        557,
+        399,
+        164,
+        347,
+        328,
+        113,
+        347,
+        280,
+        503,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 129,
+          "source": "https://vpar.com/courses/kuala-kubu-bharu-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        323,
+        174,
+        311,
+        460,
+        278,
+        168,
+        182,
+        487,
+        364,
+        156,
+        337,
+        306,
+        104,
+        331,
+        278,
+        464,
+        294
+      ],
+      "ratings": []
+    }
+  ]
+}

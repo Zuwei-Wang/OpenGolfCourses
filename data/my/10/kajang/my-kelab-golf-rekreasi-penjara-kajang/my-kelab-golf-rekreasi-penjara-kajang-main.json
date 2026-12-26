@@ -1,0 +1,58 @@
+{
+  "id": "my-kelab-golf-rekreasi-penjara-kajang-main",
+  "name": "Main Course",
+  "pars": [
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    4,
+    3,
+    5,
+    2,
+    8,
+    6,
+    7
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        141,
+        518,
+        257,
+        230,
+        254,
+        454,
+        150,
+        183,
+        175
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 33.1,
+          "slopeRating": 112,
+          "source": "https://www.golfpass.com/courses/44044-kelab-golf-rekreasi-penjara-kajang/scorecard-and-layout"
+        },
+        {
+          "group": "women",
+          "courseRating": 34.0,
+          "slopeRating": 114,
+          "source": "https://www.golfpass.com/courses/44044-kelab-golf-rekreasi-penjara-kajang/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "my-forest-city-golf-resort-classic",
+  "name": "Classic Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    2,
+    8,
+    12,
+    14,
+    6,
+    16,
+    4,
+    10,
+    11,
+    13,
+    3,
+    5,
+    7,
+    9,
+    15,
+    17,
+    1
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        409,
+        585,
+        202,
+        432,
+        402,
+        182,
+        399,
+        552,
+        399,
+        399,
+        216,
+        432,
+        529,
+        419,
+        430,
+        403,
+        168,
+        580
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/classic"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        375,
+        555,
+        176,
+        388,
+        379,
+        162,
+        372,
+        512,
+        368,
+        375,
+        192,
+        405,
+        495,
+        376,
+        405,
+        366,
+        149,
+        539
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/classic"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        345,
+        521,
+        148,
+        370,
+        355,
+        150,
+        339,
+        480,
+        328,
+        338,
+        155,
+        368,
+        460,
+        345,
+        373,
+        332,
+        136,
+        511
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.0,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/classic"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        319,
+        468,
+        108,
+        331,
+        325,
+        108,
+        303,
+        443,
+        289,
+        300,
+        116,
+        335,
+        425,
+        312,
+        333,
+        298,
+        109,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/forest-city-golf-resort/classic"
+        }
+      ]
+    }
+  ]
+}

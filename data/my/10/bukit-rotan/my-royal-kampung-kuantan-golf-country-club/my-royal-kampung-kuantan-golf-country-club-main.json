@@ -1,0 +1,145 @@
+{
+  "id": "my-royal-kampung-kuantan-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    13,
+    9,
+    7,
+    3,
+    5,
+    17,
+    1,
+    11,
+    2,
+    16,
+    8,
+    6,
+    12,
+    4,
+    14,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        359,
+        522,
+        197,
+        340,
+        432,
+        421,
+        148,
+        547,
+        346,
+        416,
+        161,
+        512,
+        208,
+        503,
+        418,
+        366,
+        156,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 133,
+          "source": "https://vpar.com/courses/the-royal-kampung-kuantan-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        337,
+        489,
+        176,
+        313,
+        399,
+        386,
+        127,
+        510,
+        328,
+        402,
+        150,
+        492,
+        191,
+        492,
+        400,
+        350,
+        133,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 124,
+          "source": "https://vpar.com/courses/the-royal-kampung-kuantan-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        309,
+        456,
+        160,
+        292,
+        350,
+        360,
+        113,
+        476,
+        294,
+        352,
+        131,
+        465,
+        164,
+        405,
+        361,
+        301,
+        130,
+        266
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 129,
+          "source": "https://vpar.com/courses/the-royal-kampung-kuantan-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "my-glenmarie-golf-country-club-garden",
+  "name": "Garden Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    15,
+    1,
+    11,
+    3,
+    13,
+    5,
+    7,
+    12,
+    16,
+    14,
+    2,
+    4,
+    10,
+    6,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        390,
+        170,
+        537,
+        429,
+        207,
+        550,
+        394,
+        402,
+        407,
+        410,
+        534,
+        161,
+        421,
+        409,
+        408,
+        566,
+        201,
+        408
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 137,
+          "source": "https://www.glenmarie.com.my/golf/garden-course"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        361,
+        148,
+        511,
+        402,
+        180,
+        519,
+        364,
+        378,
+        378,
+        382,
+        512,
+        148,
+        376,
+        389,
+        384,
+        539,
+        173,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 132,
+          "source": "https://www.glenmarie.com.my/golf/garden-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        327,
+        126,
+        472,
+        371,
+        157,
+        479,
+        339,
+        347,
+        339,
+        350,
+        484,
+        130,
+        343,
+        363,
+        357,
+        505,
+        149,
+        372
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 128,
+          "source": "https://www.glenmarie.com.my/golf/garden-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        299,
+        106,
+        451,
+        340,
+        141,
+        436,
+        316,
+        320,
+        316,
+        320,
+        471,
+        114,
+        307,
+        348,
+        340,
+        487,
+        127,
+        336
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 123,
+          "source": "https://www.glenmarie.com.my/golf/garden-course"
+        }
+      ]
+    }
+  ]
+}

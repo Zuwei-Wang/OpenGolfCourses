@@ -1,0 +1,175 @@
+{
+  "id": "my-templer-park-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    1,
+    7,
+    5,
+    17,
+    13,
+    9,
+    3,
+    16,
+    12,
+    6,
+    10,
+    14,
+    2,
+    18,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        544,
+        190,
+        430,
+        395,
+        430,
+        396,
+        567,
+        196,
+        420,
+        405,
+        200,
+        560,
+        420,
+        400,
+        575,
+        160,
+        440,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.5,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/templer-park-country-club/templer-park-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        535,
+        160,
+        400,
+        365,
+        410,
+        382,
+        554,
+        169,
+        395,
+        370,
+        180,
+        530,
+        385,
+        385,
+        540,
+        145,
+        425,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/templer-park-country-club/templer-park-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        505,
+        145,
+        370,
+        340,
+        385,
+        363,
+        542,
+        143,
+        370,
+        355,
+        155,
+        520,
+        360,
+        370,
+        535,
+        125,
+        380,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/templer-park-country-club/templer-park-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        440,
+        120,
+        350,
+        315,
+        335,
+        290,
+        440,
+        125,
+        320,
+        290,
+        120,
+        445,
+        340,
+        315,
+        445,
+        100,
+        340,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 126,
+          "source": "https://favs.golf/course/templer-park-country-club"
+        }
+      ]
+    }
+  ]
+}

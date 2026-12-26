@@ -1,0 +1,138 @@
+{
+  "id": "my-port-klang-golf-resort-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    17,
+    3,
+    13,
+    5,
+    15,
+    1,
+    9,
+    8,
+    2,
+    6,
+    16,
+    4,
+    14,
+    12,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        503,
+        402,
+        218,
+        516,
+        188,
+        422,
+        383,
+        434,
+        429,
+        366,
+        385,
+        559,
+        190,
+        538,
+        377,
+        199,
+        388,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 126,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/malaysia/port-klang-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        475,
+        377,
+        196,
+        495,
+        166,
+        384,
+        358,
+        410,
+        409,
+        347,
+        367,
+        535,
+        168,
+        522,
+        340,
+        182,
+        369,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 123,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/malaysia/port-klang-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        430,
+        362,
+        177,
+        460,
+        154,
+        366,
+        326,
+        352,
+        399,
+        308,
+        316,
+        464,
+        151,
+        487,
+        299,
+        160,
+        323,
+        344
+      ],
+      "ratings": []
+    }
+  ]
+}

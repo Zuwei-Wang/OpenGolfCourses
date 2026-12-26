@@ -1,0 +1,78 @@
+{
+  "id": "my-sibuga-golf-club-main",
+  "name": "Main",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    18,
+    10,
+    2,
+    8,
+    16,
+    12,
+    14,
+    3,
+    7,
+    17,
+    11,
+    1,
+    9,
+    15,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        465,
+        380,
+        310,
+        170,
+        405,
+        340,
+        260,
+        180,
+        115,
+        495,
+        350,
+        335,
+        150,
+        435,
+        325,
+        285,
+        165,
+        135
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.1,
+          "slopeRating": 115,
+          "source": "https://ryzegolf.com/course/sibuga-golf-club-644add4fcf14d6c8ef78c209"
+        }
+      ]
+    }
+  ]
+}

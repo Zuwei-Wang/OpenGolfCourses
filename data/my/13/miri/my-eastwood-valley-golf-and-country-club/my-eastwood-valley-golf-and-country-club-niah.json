@@ -1,0 +1,211 @@
+{
+  "id": "my-eastwood-valley-golf-and-country-club-niah",
+  "name": "Niah (Miri Nine & City Nine)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    9,
+    15,
+    7,
+    1,
+    3,
+    11,
+    17,
+    6,
+    16,
+    18,
+    14,
+    2,
+    8,
+    12,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        389,
+        444,
+        390,
+        208,
+        585,
+        442,
+        432,
+        232,
+        526,
+        427,
+        557,
+        180,
+        394,
+        412,
+        596,
+        416,
+        248,
+        445
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.5,
+          "slopeRating": 132,
+          "source": "https://www.eastwoodvalley.com/miri-nine-city-nine"
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        366,
+        407,
+        369,
+        192,
+        561,
+        427,
+        410,
+        214,
+        512,
+        408,
+        527,
+        170,
+        382,
+        401,
+        572,
+        402,
+        224,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 132,
+          "source": "https://www.eastwoodvalley.com/miri-nine-city-nine"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        358,
+        397,
+        353,
+        166,
+        536,
+        417,
+        393,
+        197,
+        488,
+        388,
+        514,
+        157,
+        357,
+        388,
+        559,
+        363,
+        211,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 128,
+          "source": "https://www.eastwoodvalley.com/miri-nine-city-nine"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        387,
+        323,
+        157,
+        497,
+        389,
+        352,
+        185,
+        477,
+        372,
+        493,
+        136,
+        348,
+        372,
+        509,
+        338,
+        187,
+        367
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 123,
+          "source": "https://www.eastwoodvalley.com/miri-nine-city-nine"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        330,
+        353,
+        287,
+        152,
+        446,
+        362,
+        292,
+        144,
+        464,
+        338,
+        430,
+        126,
+        317,
+        327,
+        444,
+        307,
+        131,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 123,
+          "source": "https://www.eastwoodvalley.com/miri-nine-city-nine"
+        }
+      ]
+    }
+  ]
+}

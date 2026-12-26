@@ -1,0 +1,151 @@
+{
+  "id": "my-bukit-jawi-golf-resort-lake-course",
+  "name": "Lake Course",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    7,
+    11,
+    13,
+    1,
+    15,
+    3,
+    5,
+    18,
+    8,
+    12,
+    16,
+    4,
+    10,
+    2,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        558,
+        208,
+        339,
+        180,
+        334,
+        421,
+        344,
+        421,
+        596,
+        355,
+        509,
+        186,
+        481,
+        427,
+        186,
+        427,
+        344,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 132,
+          "source": "https://vpar.com/courses/bukit-jawi-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        503,
+        186,
+        323,
+        164,
+        323,
+        394,
+        334,
+        399,
+        569,
+        334,
+        481,
+        170,
+        465,
+        405,
+        164,
+        383,
+        334,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 124,
+          "source": "https://vpar.com/courses/bukit-jawi-golf-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/bukit-jawi-golf-resort/lakes"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        416,
+        164,
+        306,
+        142,
+        306,
+        366,
+        317,
+        361,
+        514,
+        295,
+        361,
+        153,
+        427,
+        372,
+        153,
+        317,
+        295,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/bukit-jawi-golf-resort/lakes"
+        }
+      ]
+    }
+  ]
+}

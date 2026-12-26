@@ -1,0 +1,137 @@
+{
+  "id": "my-orchard-golf-and-country-club-main",
+  "name": "Orchard Golf & Country Club",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    7,
+    5,
+    17,
+    3,
+    13,
+    9,
+    15,
+    6,
+    14,
+    2,
+    16,
+    10,
+    12,
+    8,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        515,
+        439,
+        378,
+        370,
+        168,
+        591,
+        351,
+        221,
+        360,
+        607,
+        425,
+        434,
+        194,
+        412,
+        402,
+        558,
+        140,
+        423
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/orchard-golf-and-country-club/orchard-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        475,
+        412,
+        360,
+        346,
+        150,
+        563,
+        335,
+        186,
+        329,
+        571,
+        337,
+        408,
+        167,
+        386,
+        376,
+        531,
+        114,
+        397
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        444,
+        385,
+        334,
+        314,
+        145,
+        533,
+        312,
+        154,
+        297,
+        535,
+        255,
+        382,
+        141,
+        360,
+        350,
+        505,
+        87,
+        371
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/orchard-golf-and-country-club/orchard-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

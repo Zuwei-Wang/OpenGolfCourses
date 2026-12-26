@@ -1,0 +1,168 @@
+{
+  "id": "my-permaipura-golf-and-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    17,
+    15,
+    3,
+    9,
+    1,
+    13,
+    11,
+    6,
+    4,
+    8,
+    14,
+    18,
+    16,
+    2,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        398,
+        408,
+        189,
+        348,
+        512,
+        190,
+        531,
+        363,
+        402,
+        407,
+        312,
+        354,
+        187,
+        360,
+        184,
+        511,
+        384,
+        517
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 130,
+          "source": "https://sharkclub.golf/courses/permaipura_golf_country_club.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        379,
+        389,
+        174,
+        328,
+        492,
+        168,
+        509,
+        337,
+        378,
+        390,
+        304,
+        332,
+        162,
+        339,
+        164,
+        490,
+        363,
+        497
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.6,
+          "slopeRating": 129,
+          "source": "https://sharkclub.golf/courses/permaipura_golf_country_club.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        366,
+        154,
+        308,
+        467,
+        162,
+        487,
+        314,
+        350,
+        371,
+        278,
+        305,
+        139,
+        318,
+        144,
+        463,
+        346,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.0,
+          "slopeRating": 124,
+          "source": "https://sharkclub.golf/courses/permaipura_golf_country_club.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        338,
+        324,
+        131,
+        278,
+        422,
+        136,
+        430,
+        290,
+        299,
+        346,
+        258,
+        281,
+        129,
+        299,
+        131,
+        433,
+        328,
+        451
+      ],
+      "ratings": []
+    }
+  ]
+}

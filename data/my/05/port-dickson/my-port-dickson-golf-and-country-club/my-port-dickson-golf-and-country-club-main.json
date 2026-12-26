@@ -1,0 +1,143 @@
+{
+  "id": "my-port-dickson-golf-and-country-club-main",
+  "name": "Port Dickson Golf & Country Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    11,
+    15,
+    13,
+    17,
+    5,
+    3,
+    7,
+    6,
+    18,
+    2,
+    14,
+    12,
+    8,
+    4,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        386,
+        408,
+        361,
+        212,
+        370,
+        175,
+        545,
+        399,
+        547,
+        507,
+        342,
+        556,
+        200,
+        374,
+        378,
+        408,
+        148,
+        354
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 124,
+          "source": "https://www.golflux.com/course/port-dickson-golf-and-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        372,
+        394,
+        318,
+        179,
+        347,
+        148,
+        502,
+        376,
+        506,
+        468,
+        268,
+        510,
+        175,
+        339,
+        354,
+        374,
+        129,
+        319
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 118,
+          "source": "https://www.golflux.com/course/port-dickson-golf-and-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        347,
+        366,
+        288,
+        157,
+        319,
+        140,
+        469,
+        349,
+        492,
+        443,
+        247,
+        470,
+        152,
+        314,
+        339,
+        360,
+        120,
+        302
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 125,
+          "source": "https://www.golflux.com/course/port-dickson-golf-and-country-club/"
+        }
+      ]
+    }
+  ]
+}

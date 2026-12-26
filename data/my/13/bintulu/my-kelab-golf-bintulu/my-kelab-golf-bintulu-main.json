@@ -1,0 +1,145 @@
+{
+  "id": "my-kelab-golf-bintulu-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    15,
+    5,
+    13,
+    9,
+    17,
+    7,
+    3,
+    12,
+    18,
+    14,
+    6,
+    16,
+    10,
+    8,
+    2,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        490,
+        444,
+        185,
+        436,
+        350,
+        350,
+        187,
+        384,
+        540,
+        354,
+        173,
+        337,
+        397,
+        341,
+        552,
+        196,
+        426,
+        540
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 134,
+          "source": "https://www.golfcore.org/courses/kelab-golf-bintulu/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        465,
+        408,
+        182,
+        392,
+        326,
+        330,
+        178,
+        335,
+        536,
+        343,
+        124,
+        331,
+        386,
+        333,
+        492,
+        180,
+        411,
+        533
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 127,
+          "source": "https://www.golfcore.org/courses/kelab-golf-bintulu/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        456,
+        372,
+        155,
+        370,
+        265,
+        315,
+        155,
+        328,
+        470,
+        310,
+        113,
+        319,
+        317,
+        324,
+        450,
+        149,
+        381,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 122,
+          "source": "https://www.golfcore.org/courses/kelab-golf-bintulu/"
+        }
+      ]
+    }
+  ]
+}

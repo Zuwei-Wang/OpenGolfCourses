@@ -1,0 +1,151 @@
+{
+  "id": "my-royal-seri-menanti-golf-and-country-club-main",
+  "name": "Royal Seri Menanti Golf & Country Club",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    3,
+    1,
+    13,
+    7,
+    17,
+    9,
+    5,
+    2,
+    18,
+    4,
+    16,
+    12,
+    8,
+    14,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        519,
+        349,
+        219,
+        372,
+        383,
+        386,
+        514,
+        338,
+        189,
+        535,
+        162,
+        354,
+        339,
+        369,
+        378,
+        125,
+        296,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/royal-seri-menanti-golf-and-country-club/royal-seri-menanti-golf-and-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 127,
+          "source": "https://www.golfcore.org/courses/royal-seri-menanti-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        507,
+        328,
+        209,
+        363,
+        360,
+        379,
+        489,
+        316,
+        183,
+        529,
+        153,
+        348,
+        330,
+        343,
+        370,
+        116,
+        290,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/royal-seri-menanti-golf-and-country-club/royal-seri-menanti-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        471,
+        290,
+        194,
+        293,
+        300,
+        322,
+        423,
+        265,
+        167,
+        492,
+        144,
+        282,
+        293,
+        260,
+        292,
+        95,
+        201,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/royal-seri-menanti-golf-and-country-club/royal-seri-menanti-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

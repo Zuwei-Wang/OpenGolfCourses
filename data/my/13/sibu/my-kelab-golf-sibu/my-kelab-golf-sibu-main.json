@@ -1,0 +1,145 @@
+{
+  "id": "my-kelab-golf-sibu-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    2,
+    10,
+    12,
+    6,
+    4,
+    18,
+    16,
+    8,
+    1,
+    9,
+    3,
+    15,
+    17,
+    11,
+    7,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        321,
+        478,
+        174,
+        337,
+        524,
+        530,
+        167,
+        160,
+        379,
+        444,
+        357,
+        544,
+        174,
+        183,
+        344,
+        405,
+        197,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kelab-golf-sibu/kelab-golf-sibu"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        305,
+        455,
+        150,
+        318,
+        502,
+        460,
+        158,
+        143,
+        359,
+        424,
+        336,
+        526,
+        168,
+        165,
+        334,
+        363,
+        177,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 113,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kelab-golf-sibu/kelab-golf-sibu"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        290,
+        432,
+        117,
+        299,
+        480,
+        433,
+        150,
+        126,
+        302,
+        405,
+        315,
+        508,
+        162,
+        148,
+        325,
+        321,
+        158,
+        290
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.1,
+          "slopeRating": 109,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kelab-golf-sibu/kelab-golf-sibu"
+        }
+      ]
+    }
+  ]
+}

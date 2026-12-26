@@ -1,0 +1,175 @@
+{
+  "id": "my-kudat-golf-and-marina-resort-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    8,
+    2,
+    14,
+    16,
+    4,
+    6,
+    18,
+    12,
+    11,
+    13,
+    1,
+    7,
+    17,
+    3,
+    15,
+    5,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        376,
+        350,
+        414,
+        533,
+        174,
+        352,
+        389,
+        164,
+        527,
+        357,
+        152,
+        571,
+        397,
+        137,
+        411,
+        376,
+        396,
+        475
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kudat-golf-and-marina-resort/kudat-golf-and-marina-resort"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        342,
+        318,
+        399,
+        493,
+        149,
+        328,
+        366,
+        145,
+        488,
+        335,
+        143,
+        557,
+        381,
+        125,
+        385,
+        354,
+        381,
+        462
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kudat-golf-and-marina-resort/kudat-golf-and-marina-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        326,
+        296,
+        370,
+        470,
+        131,
+        305,
+        346,
+        132,
+        464,
+        318,
+        133,
+        544,
+        369,
+        113,
+        288,
+        335,
+        360,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kudat-golf-and-marina-resort/kudat-golf-and-marina-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        273,
+        338,
+        454,
+        128,
+        289,
+        331,
+        114,
+        412,
+        306,
+        122,
+        529,
+        354,
+        102,
+        273,
+        327,
+        346,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/kudat-golf-and-marina-resort/kudat-golf-and-marina-resort"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "my-kinabalu-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    9,
+    5,
+    15,
+    7,
+    1,
+    17,
+    11,
+    14,
+    4,
+    10,
+    6,
+    16,
+    8,
+    2,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        338,
+        403,
+        357,
+        390,
+        196,
+        373,
+        549,
+        140,
+        344,
+        338,
+        403,
+        357,
+        390,
+        98,
+        373,
+        549,
+        175,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/the-kinabalu-golf-club/the-kinabalu-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        318,
+        295,
+        317,
+        357,
+        184,
+        332,
+        519,
+        120,
+        273,
+        318,
+        295,
+        317,
+        357,
+        87,
+        332,
+        519,
+        155,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.1,
+          "slopeRating": 109,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/the-kinabalu-golf-club/the-kinabalu-golf-club"
+        }
+      ]
+    }
+  ]
+}

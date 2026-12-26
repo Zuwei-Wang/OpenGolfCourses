@@ -1,0 +1,181 @@
+{
+  "id": "my-shan-shui-golf-and-country-resort-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    15,
+    3,
+    5,
+    11,
+    9,
+    7,
+    1,
+    4,
+    14,
+    2,
+    8,
+    18,
+    10,
+    16,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        411,
+        371,
+        182,
+        432,
+        581,
+        429,
+        512,
+        237,
+        459,
+        585,
+        417,
+        452,
+        535,
+        198,
+        418,
+        210,
+        423,
+        416
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.2,
+          "slopeRating": 141,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/shan-shui-golf-and-country-resort/shan-shui-golf-and-country-resort"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        384,
+        358,
+        171,
+        405,
+        552,
+        423,
+        493,
+        226,
+        421,
+        580,
+        395,
+        424,
+        502,
+        178,
+        405,
+        199,
+        407,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.6,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/shan-shui-golf-and-country-resort/shan-shui-golf-and-country-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        301,
+        149,
+        392,
+        519,
+        407,
+        484,
+        199,
+        383,
+        563,
+        362,
+        413,
+        486,
+        160,
+        372,
+        165,
+        402,
+        372
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/shan-shui-golf-and-country-resort/shan-shui-golf-and-country-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.8,
+          "slopeRating": 142,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/shan-shui-golf-and-country-resort/shan-shui-golf-and-country-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        343,
+        266,
+        127,
+        372,
+        465,
+        374,
+        481,
+        166,
+        340,
+        525,
+        335,
+        370,
+        453,
+        141,
+        347,
+        113,
+        330,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/malaysia/shan-shui-golf-and-country-resort/shan-shui-golf-and-country-resort"
+        }
+      ]
+    }
+  ]
+}
