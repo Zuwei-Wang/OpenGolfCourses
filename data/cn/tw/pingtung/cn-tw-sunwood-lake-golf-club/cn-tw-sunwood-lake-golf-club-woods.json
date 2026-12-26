@@ -1,0 +1,79 @@
+{
+  "id": "cn-tw-sunwood-lake-golf-club-woods",
+  "name": "Woods",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    6,
+    9,
+    5,
+    3,
+    7,
+    8,
+    1,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        557,
+        389,
+        179,
+        393,
+        541,
+        382,
+        201,
+        456,
+        414
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        500,
+        346,
+        154,
+        356,
+        508,
+        351,
+        176,
+        423,
+        372
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        441,
+        309,
+        115,
+        319,
+        448,
+        308,
+        142,
+        369,
+        331
+      ],
+      "ratings": []
+    }
+  ]
+}
