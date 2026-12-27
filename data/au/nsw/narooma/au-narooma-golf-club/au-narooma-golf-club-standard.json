@@ -1,0 +1,194 @@
+{
+  "id": "au-narooma-golf-club-standard",
+  "name": "Narooma",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    5,
+    9,
+    3,
+    18,
+    16,
+    4,
+    14,
+    10,
+    7,
+    11,
+    12,
+    1,
+    13,
+    6,
+    15,
+    17,
+    8
+  ],
+  "tees": [
+    {
+      "id": "seahorse",
+      "name": "Seahorse",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "montague",
+      "name": "Montague",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "wagonga",
+      "name": "Wagonga",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "gulaga",
+      "name": "Gulaga",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

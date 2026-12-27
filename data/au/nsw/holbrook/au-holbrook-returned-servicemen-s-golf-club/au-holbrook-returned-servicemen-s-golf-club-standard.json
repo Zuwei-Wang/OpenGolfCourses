@@ -1,0 +1,101 @@
+{
+  "id": "au-holbrook-returned-servicemen-s-golf-club-standard",
+  "name": "Holbrook Returned Servicemen's",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        365,
+        492,
+        186,
+        529,
+        220,
+        392,
+        409,
+        573,
+        197,
+        290,
+        377,
+        358,
+        421,
+        209,
+        583,
+        172,
+        565,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

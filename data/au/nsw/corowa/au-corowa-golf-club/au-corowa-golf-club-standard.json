@@ -1,0 +1,138 @@
+{
+  "id": "au-corowa-golf-club-standard",
+  "name": "East",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        557,
+        440,
+        388,
+        150,
+        439,
+        400,
+        407,
+        575,
+        360,
+        385,
+        549,
+        150,
+        483,
+        433,
+        564,
+        240,
+        411,
+        165
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

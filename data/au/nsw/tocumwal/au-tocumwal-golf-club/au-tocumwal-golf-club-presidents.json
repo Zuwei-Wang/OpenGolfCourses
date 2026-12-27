@@ -1,0 +1,274 @@
+{
+  "id": "au-tocumwal-golf-club-presidents",
+  "name": "Presidents",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    18,
+    8,
+    16,
+    13,
+    7,
+    4,
+    14,
+    1,
+    2,
+    11,
+    10,
+    15,
+    17,
+    3,
+    6,
+    5,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        361,
+        164,
+        533,
+        354,
+        514,
+        404,
+        569,
+        197,
+        425,
+        401,
+        349,
+        365,
+        494,
+        148,
+        419,
+        361,
+        388,
+        166
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        350,
+        145,
+        514,
+        336,
+        488,
+        383,
+        539,
+        175,
+        414,
+        383,
+        338,
+        351,
+        478,
+        131,
+        401,
+        339,
+        377,
+        161
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        290,
+        131,
+        470,
+        328,
+        437,
+        361,
+        492,
+        164,
+        361,
+        344,
+        335,
+        312,
+        472,
+        143,
+        411,
+        350,
+        314,
+        143
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.0,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 64.0,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

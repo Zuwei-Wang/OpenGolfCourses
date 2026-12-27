@@ -1,0 +1,189 @@
+{
+  "id": "au-cobram-barooga-golf-club-old",
+  "name": "Old",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    2,
+    6,
+    4,
+    15,
+    9,
+    3,
+    1,
+    17,
+    14,
+    5,
+    7,
+    12,
+    16,
+    8,
+    18,
+    10,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        512,
+        422,
+        210,
+        404,
+        142,
+        513,
+        407,
+        451,
+        159,
+        546,
+        399,
+        390,
+        352,
+        167,
+        521,
+        254,
+        389,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        494,
+        413,
+        198,
+        375,
+        121,
+        502,
+        399,
+        410,
+        145,
+        488,
+        371,
+        384,
+        344,
+        153,
+        512,
+        241,
+        378,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        437,
+        279,
+        176,
+        347,
+        115,
+        465,
+        392,
+        373,
+        141,
+        455,
+        314,
+        362,
+        328,
+        132,
+        437,
+        197,
+        337,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 62.0,
+          "slopeRating": 101
+        }
+      ]
+    }
+  ]
+}

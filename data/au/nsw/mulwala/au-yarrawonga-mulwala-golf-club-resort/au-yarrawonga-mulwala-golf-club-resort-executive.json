@@ -1,0 +1,87 @@
+{
+  "id": "au-yarrawonga-mulwala-golf-club-resort-executive",
+  "name": "Executive",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.5,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        292,
+        114,
+        300,
+        106,
+        300,
+        142,
+        432,
+        136,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 31.0,
+          "slopeRating": 105
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 32.0,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

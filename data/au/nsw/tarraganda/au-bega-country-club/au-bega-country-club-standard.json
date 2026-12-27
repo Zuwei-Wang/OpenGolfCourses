@@ -1,0 +1,189 @@
+{
+  "id": "au-bega-country-club-standard",
+  "name": "Bega",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    8,
+    3,
+    16,
+    1,
+    7,
+    10,
+    9,
+    2,
+    11,
+    17,
+    18,
+    14,
+    4,
+    5,
+    6,
+    15,
+    13,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue-long",
+      "name": "Blue (Long)",
+      "color": "blue",
+      "yards": [
+        502,
+        387,
+        466,
+        446,
+        379,
+        332,
+        199,
+        408,
+        192,
+        340,
+        459,
+        155,
+        404,
+        483,
+        189,
+        488,
+        329,
+        197
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white-intermediate",
+      "name": "White (Intermediate)",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red-middle",
+      "name": "Red (Middle)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow-short",
+      "name": "Yellow (Short)",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}
