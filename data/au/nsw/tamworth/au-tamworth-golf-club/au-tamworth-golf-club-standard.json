@@ -1,0 +1,91 @@
+{
+  "id": "au-tamworth-golf-club-standard",
+  "name": "Tamworth",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        603,
+        401,
+        137,
+        381,
+        229,
+        432,
+        435,
+        639,
+        180,
+        370,
+        431,
+        456,
+        222,
+        610,
+        414,
+        188,
+        445,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

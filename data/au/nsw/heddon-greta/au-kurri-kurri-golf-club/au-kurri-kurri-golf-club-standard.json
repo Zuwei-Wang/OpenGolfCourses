@@ -1,0 +1,101 @@
+{
+  "id": "au-kurri-kurri-golf-club-standard",
+  "name": "Kurri Kurri",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        385,
+        394,
+        384,
+        388,
+        563,
+        159,
+        410,
+        170,
+        552,
+        371,
+        413,
+        544,
+        372,
+        159,
+        373,
+        411,
+        182,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

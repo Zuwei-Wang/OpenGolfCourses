@@ -1,0 +1,110 @@
+{
+  "id": "au-denman-golf-club-standard",
+  "name": "Denman",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    11,
+    13,
+    15,
+    17,
+    1,
+    9,
+    3,
+    8,
+    10,
+    16,
+    12,
+    18,
+    14,
+    2,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        505,
+        363,
+        230,
+        362,
+        155,
+        237,
+        562,
+        386,
+        417,
+        510,
+        364,
+        194,
+        361,
+        122,
+        277,
+        566,
+        413,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

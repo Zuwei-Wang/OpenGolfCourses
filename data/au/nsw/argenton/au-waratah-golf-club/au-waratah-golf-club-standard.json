@@ -1,0 +1,249 @@
+{
+  "id": "au-waratah-golf-club-standard",
+  "name": "Waratah",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    15,
+    1,
+    5,
+    7,
+    13,
+    9,
+    11,
+    8,
+    18,
+    16,
+    4,
+    10,
+    2,
+    14,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        400,
+        155,
+        361,
+        443,
+        184,
+        395,
+        307,
+        548,
+        164,
+        577,
+        118,
+        481,
+        385,
+        178,
+        226,
+        488,
+        373,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 137
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        5,
+        4,
+        3,
+        3,
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        394,
+        138,
+        344,
+        432,
+        167,
+        377,
+        252,
+        452,
+        120,
+        471,
+        118,
+        479,
+        375,
+        159,
+        190,
+        458,
+        351,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        5,
+        4,
+        3,
+        3,
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 116
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        5,
+        4,
+        3,
+        3,
+        5,
+        4,
+        4
+      ]
+    }
+  ]
+}
