@@ -1,0 +1,197 @@
+{
+  "id": "au-massey-park-golf-club-standard",
+  "name": "Standard",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    7,
+    12,
+    13,
+    6,
+    9,
+    16,
+    10,
+    5,
+    11,
+    15,
+    3,
+    14,
+    8,
+    4,
+    17,
+    18,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        4,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        448,
+        178,
+        278,
+        270,
+        501,
+        157,
+        331,
+        322,
+        171,
+        330,
+        154,
+        224,
+        287,
+        184,
+        131,
+        285,
+        292,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        427,
+        173,
+        271,
+        269,
+        492,
+        137,
+        326,
+        291,
+        164,
+        319,
+        149,
+        213,
+        280,
+        175,
+        129,
+        280,
+        281,
+        399
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        4,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}
