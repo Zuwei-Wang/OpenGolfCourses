@@ -1,0 +1,101 @@
+{
+  "id": "au-goroke-golf-club-standard",
+  "name": "Goroke",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        311,
+        298,
+        149,
+        371,
+        150,
+        481,
+        504,
+        400,
+        130,
+        365,
+        160,
+        416,
+        325,
+        528,
+        340,
+        173,
+        346,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        270,
+        289,
+        139,
+        286,
+        145,
+        436,
+        448,
+        342,
+        121,
+        331,
+        156,
+        410,
+        318,
+        476,
+        333,
+        166,
+        301,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

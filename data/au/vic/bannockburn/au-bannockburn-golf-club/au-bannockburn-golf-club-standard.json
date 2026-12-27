@@ -1,0 +1,231 @@
+{
+  "id": "au-bannockburn-golf-club-standard",
+  "name": "Bannockburn",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    15,
+    5,
+    9,
+    8,
+    7,
+    16,
+    4,
+    10,
+    18,
+    2,
+    12,
+    6,
+    11,
+    3,
+    13,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        154,
+        406,
+        162,
+        405,
+        359,
+        547,
+        422,
+        315,
+        360,
+        525,
+        115,
+        401,
+        360,
+        353,
+        184,
+        425,
+        317,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        150,
+        400,
+        153,
+        394,
+        353,
+        541,
+        399,
+        309,
+        343,
+        523,
+        106,
+        394,
+        360,
+        349,
+        177,
+        422,
+        313,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        150,
+        367,
+        153,
+        303,
+        342,
+        506,
+        375,
+        309,
+        299,
+        469,
+        115,
+        300,
+        336,
+        349,
+        149,
+        425,
+        243,
+        243
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        145,
+        367,
+        147,
+        303,
+        342,
+        506,
+        364,
+        305,
+        299,
+        464,
+        106,
+        300,
+        300,
+        344,
+        144,
+        409,
+        198,
+        237
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 103
+        }
+      ]
+    }
+  ]
+}

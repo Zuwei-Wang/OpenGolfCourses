@@ -1,0 +1,120 @@
+{
+  "id": "au-racv-healesville-country-club-standard",
+  "name": "RACV Healesville",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    10,
+    5,
+    4,
+    9,
+    1,
+    12,
+    16,
+    15,
+    6,
+    18,
+    14,
+    2,
+    8,
+    17,
+    11,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        359,
+        147,
+        366,
+        192,
+        384,
+        330,
+        381,
+        463,
+        314,
+        142,
+        178,
+        290,
+        154,
+        373,
+        460,
+        137,
+        326,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        306,
+        100,
+        341,
+        128,
+        374,
+        297,
+        371,
+        417,
+        248,
+        113,
+        161,
+        256,
+        137,
+        350,
+        423,
+        108,
+        296,
+        246
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}
