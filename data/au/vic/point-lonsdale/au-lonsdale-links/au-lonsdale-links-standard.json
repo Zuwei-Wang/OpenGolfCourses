@@ -1,0 +1,230 @@
+{
+  "id": "au-lonsdale-links-standard",
+  "name": "Lonsdale Links",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    11,
+    7,
+    17,
+    4,
+    5,
+    16,
+    2,
+    12,
+    9,
+    15,
+    13,
+    6,
+    18,
+    8,
+    14,
+    1,
+    3
+  ],
+  "tees": [
+    {
+      "id": "course-1",
+      "name": "Course #1",
+      "yards": [
+        334,
+        180,
+        530,
+        295,
+        366,
+        186,
+        142,
+        416,
+        301,
+        377,
+        492,
+        186,
+        569,
+        142,
+        399,
+        301,
+        421,
+        383
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        3,
+        5,
+        4,
+        4,
+        5,
+        3,
+        6,
+        3,
+        5,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "course-2",
+      "name": "Course #2",
+      "yards": [
+        323,
+        164,
+        509,
+        273,
+        361,
+        164,
+        131,
+        399,
+        295,
+        361,
+        481,
+        175,
+        530,
+        137,
+        388,
+        273,
+        405,
+        372
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        5,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "course-3",
+      "name": "Course #3",
+      "yards": [
+        290,
+        153,
+        498,
+        252,
+        334,
+        142,
+        126,
+        388,
+        284,
+        306,
+        470,
+        164,
+        487,
+        126,
+        366,
+        262,
+        388,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "course-4",
+      "name": "Course #4",
+      "yards": [
+        284,
+        131,
+        443,
+        224,
+        323,
+        126,
+        109,
+        350,
+        268,
+        306,
+        454,
+        153,
+        487,
+        115,
+        328,
+        235,
+        361,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

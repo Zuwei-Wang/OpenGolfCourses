@@ -1,0 +1,194 @@
+{
+  "id": "au-the-national-golf-club-gunnamatta",
+  "name": "Gunnamatta",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    18,
+    16,
+    1,
+    6,
+    7,
+    10,
+    8,
+    12,
+    3,
+    2,
+    11,
+    15,
+    5,
+    9,
+    4,
+    14,
+    17
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        536,
+        372,
+        388,
+        443,
+        210,
+        595,
+        363,
+        374,
+        408,
+        470,
+        227,
+        404,
+        561,
+        428,
+        359,
+        205,
+        296,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 82.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        495,
+        313,
+        341,
+        431,
+        174,
+        566,
+        334,
+        351,
+        337,
+        430,
+        227,
+        395,
+        500,
+        409,
+        347,
+        194,
+        294,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        470,
+        299,
+        313,
+        402,
+        174,
+        486,
+        291,
+        296,
+        287,
+        357,
+        162,
+        361,
+        469,
+        338,
+        312,
+        117,
+        272,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "color": "burgundy",
+      "yards": [
+        435,
+        281,
+        276,
+        350,
+        154,
+        486,
+        281,
+        252,
+        261,
+        357,
+        135,
+        343,
+        382,
+        316,
+        266,
+        117,
+        235,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

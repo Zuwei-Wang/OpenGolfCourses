@@ -1,0 +1,251 @@
+{
+  "id": "au-woodlands-golf-club-standard",
+  "name": "Woodlands",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    16,
+    10,
+    18,
+    11,
+    9,
+    7,
+    3,
+    5,
+    1,
+    15,
+    6,
+    12,
+    4,
+    8,
+    2,
+    14,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        390,
+        525,
+        328,
+        274,
+        184,
+        559,
+        373,
+        215,
+        447,
+        437,
+        152,
+        382,
+        323,
+        414,
+        559,
+        441,
+        168,
+        511
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        334,
+        437,
+        295,
+        264,
+        143,
+        483,
+        316,
+        175,
+        425,
+        405,
+        128,
+        364,
+        306,
+        370,
+        448,
+        358,
+        127,
+        481
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "color": "jade",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

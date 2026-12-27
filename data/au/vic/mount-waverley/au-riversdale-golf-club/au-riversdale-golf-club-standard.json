@@ -1,0 +1,395 @@
+{
+  "id": "au-riversdale-golf-club-standard",
+  "name": "Riversdale",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    6,
+    17,
+    10,
+    1,
+    9,
+    7,
+    11,
+    13,
+    16,
+    2,
+    18,
+    12,
+    14,
+    8,
+    5,
+    3,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        217,
+        377,
+        159,
+        346,
+        416,
+        534,
+        514,
+        385,
+        335,
+        274,
+        376,
+        292,
+        554,
+        163,
+        549,
+        444,
+        205,
+        308
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        202,
+        362,
+        142,
+        328,
+        396,
+        502,
+        482,
+        378,
+        320,
+        262,
+        347,
+        283,
+        542,
+        151,
+        522,
+        422,
+        190,
+        293
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        142,
+        342,
+        136,
+        282,
+        409,
+        476,
+        451,
+        367,
+        322,
+        256,
+        338,
+        285,
+        514,
+        122,
+        395,
+        396,
+        151,
+        262
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

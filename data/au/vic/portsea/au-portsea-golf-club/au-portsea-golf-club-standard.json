@@ -1,0 +1,236 @@
+{
+  "id": "au-portsea-golf-club-standard",
+  "name": "Portsea",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    14,
+    1,
+    10,
+    8,
+    15,
+    12,
+    5,
+    13,
+    17,
+    7,
+    9,
+    3,
+    11,
+    16,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        337,
+        165,
+        477,
+        432,
+        343,
+        361,
+        185,
+        529,
+        370,
+        280,
+        489,
+        407,
+        165,
+        445,
+        292,
+        173,
+        399,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        322,
+        149,
+        477,
+        421,
+        324,
+        358,
+        170,
+        522,
+        357,
+        257,
+        482,
+        372,
+        149,
+        413,
+        280,
+        173,
+        389,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "color": "grey",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        311,
+        132,
+        416,
+        411,
+        315,
+        337,
+        164,
+        509,
+        331,
+        234,
+        432,
+        361,
+        129,
+        361,
+        259,
+        144,
+        367,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        311,
+        132,
+        416,
+        411,
+        315,
+        337,
+        164,
+        509,
+        331,
+        234,
+        432,
+        361,
+        129,
+        361,
+        259,
+        144,
+        367,
+        340
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

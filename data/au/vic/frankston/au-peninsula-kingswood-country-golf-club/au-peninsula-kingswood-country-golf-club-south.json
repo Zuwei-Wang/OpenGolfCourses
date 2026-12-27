@@ -1,0 +1,281 @@
+{
+  "id": "au-peninsula-kingswood-country-golf-club-south",
+  "name": "South",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    15,
+    1,
+    13,
+    7,
+    17,
+    3,
+    5,
+    10,
+    16,
+    12,
+    14,
+    4,
+    8,
+    6,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        416,
+        416,
+        213,
+        437,
+        498,
+        421,
+        323,
+        563,
+        197,
+        394,
+        366,
+        323,
+        443,
+        159,
+        530,
+        552,
+        131,
+        443
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        388,
+        186,
+        427,
+        487,
+        377,
+        312,
+        541,
+        164,
+        377,
+        344,
+        312,
+        410,
+        148,
+        519,
+        514,
+        120,
+        421
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        306,
+        332,
+        159,
+        401,
+        452,
+        323,
+        260,
+        492,
+        148,
+        350,
+        287,
+        291,
+        365,
+        129,
+        470,
+        475,
+        98,
+        389
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        284,
+        277,
+        153,
+        350,
+        389,
+        280,
+        257,
+        427,
+        112,
+        319,
+        208,
+        241,
+        262,
+        127,
+        416,
+        427,
+        87,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "au-settlers-run-golf-and-country-club-settlers-run",
+  "name": "Settlers Run",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    12,
+    3,
+    14,
+    15,
+    7,
+    17,
+    10,
+    5,
+    6,
+    18,
+    8,
+    13,
+    4,
+    9,
+    11,
+    16,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        581,
+        189,
+        466,
+        396,
+        381,
+        411,
+        410,
+        192,
+        581,
+        417,
+        163,
+        408,
+        362,
+        471,
+        458,
+        565,
+        331,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        539,
+        171,
+        395,
+        347,
+        361,
+        381,
+        374,
+        189,
+        526,
+        381,
+        140,
+        371,
+        335,
+        425,
+        417,
+        518,
+        303,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        529,
+        163,
+        374,
+        338,
+        351,
+        361,
+        346,
+        175,
+        502,
+        359,
+        131,
+        341,
+        318,
+        404,
+        407,
+        495,
+        293,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "color": "jade",
+      "yards": [
+        500,
+        130,
+        324,
+        295,
+        316,
+        324,
+        313,
+        133,
+        452,
+        340,
+        95,
+        311,
+        267,
+        372,
+        358,
+        456,
+        270,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 64.0,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

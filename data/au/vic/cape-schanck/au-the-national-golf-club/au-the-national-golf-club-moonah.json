@@ -1,0 +1,254 @@
+{
+  "id": "au-the-national-golf-club-moonah",
+  "name": "Moonah",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    4,
+    2,
+    14,
+    6,
+    10,
+    16,
+    18,
+    13,
+    17,
+    11,
+    15,
+    5,
+    9,
+    1,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        402,
+        544,
+        431,
+        439,
+        164,
+        398,
+        549,
+        153,
+        342,
+        409,
+        393,
+        582,
+        186,
+        462,
+        573,
+        489,
+        223,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 142
+        },
+        {
+          "group": "women",
+          "courseRating": 82.0,
+          "slopeRating": 151
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        372,
+        502,
+        399,
+        410,
+        159,
+        382,
+        527,
+        148,
+        316,
+        389,
+        365,
+        558,
+        174,
+        459,
+        541,
+        462,
+        186,
+        423
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        5,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 135
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        364,
+        476,
+        372,
+        381,
+        149,
+        317,
+        495,
+        152,
+        268,
+        365,
+        328,
+        535,
+        148,
+        419,
+        497,
+        414,
+        161,
+        369
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        5,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "color": "burgundy",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        5,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

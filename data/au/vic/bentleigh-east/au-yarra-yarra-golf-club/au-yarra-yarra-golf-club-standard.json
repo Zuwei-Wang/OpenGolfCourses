@@ -1,0 +1,251 @@
+{
+  "id": "au-yarra-yarra-golf-club-standard",
+  "name": "Yarra Yarra",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    14,
+    18,
+    2,
+    16,
+    4,
+    10,
+    12,
+    9,
+    7,
+    15,
+    1,
+    3,
+    17,
+    5,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        361,
+        437,
+        220,
+        395,
+        320,
+        128,
+        406,
+        548,
+        526,
+        342,
+        191,
+        443,
+        456,
+        405,
+        170,
+        514,
+        397,
+        463
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        361,
+        440,
+        222,
+        400,
+        324,
+        132,
+        407,
+        552,
+        535,
+        335,
+        183,
+        402,
+        459,
+        377,
+        160,
+        494,
+        400,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}
