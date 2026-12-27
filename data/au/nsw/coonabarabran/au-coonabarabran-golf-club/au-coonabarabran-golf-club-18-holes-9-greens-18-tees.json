@@ -1,0 +1,126 @@
+{
+  "id": "au-coonabarabran-golf-club-18-holes-9-greens-18-tees",
+  "name": "18 holes (9 greens, 18 tees)",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        478,
+        386,
+        470,
+        159,
+        405,
+        350,
+        404,
+        208,
+        488,
+        441,
+        512,
+        387,
+        213,
+        516,
+        397,
+        357,
+        191,
+        409
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 36.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.5,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 36.5,
+          "slopeRating": 138
+        }
+      ]
+    }
+  ]
+}

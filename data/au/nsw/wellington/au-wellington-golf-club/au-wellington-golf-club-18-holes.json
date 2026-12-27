@@ -1,0 +1,120 @@
+{
+  "id": "au-wellington-golf-club-18-holes",
+  "name": "18 holes",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    2,
+    1,
+    12,
+    15,
+    5,
+    9,
+    18,
+    7,
+    17,
+    14,
+    10,
+    8,
+    4,
+    3,
+    11,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        531,
+        413,
+        234,
+        355,
+        489,
+        399,
+        336,
+        157,
+        375,
+        334,
+        514,
+        376,
+        385,
+        215,
+        367,
+        175,
+        329,
+        573
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        479,
+        353,
+        179,
+        355,
+        437,
+        379,
+        299,
+        116,
+        328,
+        334,
+        474,
+        280,
+        357,
+        173,
+        337,
+        175,
+        329,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}
