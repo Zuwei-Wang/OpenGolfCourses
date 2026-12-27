@@ -1,0 +1,274 @@
+{
+  "id": "au-huntingdale-golf-club-standard",
+  "name": "Huntingdale",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    10,
+    8,
+    17,
+    7,
+    15,
+    16,
+    14,
+    5,
+    9,
+    4,
+    18,
+    2,
+    12,
+    11,
+    6,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        427,
+        350,
+        175,
+        399,
+        328,
+        585,
+        536,
+        131,
+        328,
+        421,
+        399,
+        421,
+        492,
+        437,
+        175,
+        350,
+        607,
+        443
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 146
+        },
+        {
+          "group": "women",
+          "courseRating": 82.0,
+          "slopeRating": 154
+        }
+      ]
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "color": "light blue",
+      "yards": [
+        404,
+        330,
+        151,
+        384,
+        311,
+        568,
+        513,
+        112,
+        316,
+        411,
+        383,
+        393,
+        474,
+        419,
+        161,
+        327,
+        588,
+        420
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 141
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "navy-blue",
+      "name": "Navy Blue",
+      "color": "navy blue",
+      "yards": [
+        405,
+        273,
+        133,
+        306,
+        267,
+        497,
+        488,
+        102,
+        303,
+        388,
+        347,
+        362,
+        459,
+        375,
+        141,
+        277,
+        470,
+        341
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        393,
+        273,
+        126,
+        246,
+        267,
+        439,
+        435,
+        95,
+        294,
+        325,
+        326,
+        362,
+        398,
+        342,
+        132,
+        277,
+        470,
+        341
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 133
+        }
+      ]
+    }
+  ]
+}

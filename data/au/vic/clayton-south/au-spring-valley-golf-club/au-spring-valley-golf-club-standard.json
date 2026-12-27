@@ -1,0 +1,226 @@
+{
+  "id": "au-spring-valley-golf-club-standard",
+  "name": "Spring Valley",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    17,
+    7,
+    13,
+    9,
+    15,
+    11,
+    1,
+    12,
+    14,
+    16,
+    10,
+    6,
+    4,
+    8,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        412,
+        422,
+        164,
+        362,
+        170,
+        398,
+        524,
+        388,
+        451,
+        147,
+        363,
+        528,
+        381,
+        219,
+        417,
+        446,
+        522,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        399,
+        397,
+        148,
+        353,
+        159,
+        377,
+        511,
+        363,
+        437,
+        133,
+        354,
+        519,
+        373,
+        206,
+        404,
+        425,
+        509,
+        412
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        400,
+        342,
+        131,
+        342,
+        152,
+        325,
+        477,
+        308,
+        423,
+        130,
+        353,
+        483,
+        354,
+        179,
+        363,
+        411,
+        454,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 98
+        },
+        {
+          "group": "women",
+          "courseRating": 64.0,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

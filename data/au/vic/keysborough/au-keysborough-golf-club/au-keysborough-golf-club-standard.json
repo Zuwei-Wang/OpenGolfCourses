@@ -1,0 +1,251 @@
+{
+  "id": "au-keysborough-golf-club-standard",
+  "name": "Keysborough",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    2,
+    14,
+    7,
+    16,
+    9,
+    10,
+    17,
+    5,
+    15,
+    8,
+    11,
+    1,
+    3,
+    12,
+    18,
+    13,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        557,
+        545,
+        162,
+        400,
+        318,
+        379,
+        500,
+        149,
+        439,
+        335,
+        421,
+        194,
+        422,
+        406,
+        213,
+        490,
+        525,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        528,
+        531,
+        148,
+        388,
+        311,
+        367,
+        480,
+        137,
+        421,
+        335,
+        407,
+        171,
+        406,
+        383,
+        199,
+        476,
+        525,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        476,
+        478,
+        133,
+        303,
+        300,
+        360,
+        471,
+        118,
+        365,
+        299,
+        394,
+        147,
+        355,
+        338,
+        186,
+        334,
+        446,
+        421
+      ],
+      "pars": [
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold-new",
+      "name": "Gold, New",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        390,
+        388,
+        98,
+        277,
+        206,
+        285,
+        339,
+        109,
+        288,
+        186,
+        301,
+        139,
+        246,
+        326,
+        115,
+        312,
+        366,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

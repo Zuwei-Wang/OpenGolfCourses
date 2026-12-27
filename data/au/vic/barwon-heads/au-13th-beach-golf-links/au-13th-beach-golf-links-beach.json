@@ -1,0 +1,226 @@
+{
+  "id": "au-13th-beach-golf-links-beach",
+  "name": "Beach",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    10,
+    12,
+    8,
+    16,
+    4,
+    18,
+    6,
+    2,
+    5,
+    3,
+    15,
+    7,
+    11,
+    13,
+    17,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        377,
+        417,
+        197,
+        533,
+        351,
+        548,
+        173,
+        443,
+        447,
+        395,
+        528,
+        167,
+        343,
+        584,
+        383,
+        122,
+        445,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        338,
+        406,
+        179,
+        523,
+        331,
+        524,
+        161,
+        428,
+        434,
+        372,
+        514,
+        159,
+        332,
+        540,
+        372,
+        114,
+        416,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 150
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        328,
+        393,
+        164,
+        505,
+        317,
+        488,
+        144,
+        416,
+        402,
+        357,
+        458,
+        131,
+        323,
+        484,
+        363,
+        114,
+        405,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        319,
+        358,
+        151,
+        457,
+        242,
+        442,
+        129,
+        341,
+        370,
+        325,
+        405,
+        109,
+        323,
+        429,
+        344,
+        101,
+        352,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        209,
+        284,
+        151,
+        386,
+        142,
+        299,
+        122,
+        282,
+        295,
+        267,
+        350,
+        109,
+        190,
+        383,
+        266,
+        101,
+        252,
+        235
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

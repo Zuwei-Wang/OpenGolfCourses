@@ -1,0 +1,241 @@
+{
+  "id": "au-metropolitan-golf-club-standard",
+  "name": "Metropolitan",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    4,
+    18,
+    6,
+    16,
+    10,
+    14,
+    2,
+    3,
+    15,
+    9,
+    11,
+    17,
+    1,
+    13,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        470,
+        175,
+        423,
+        521,
+        413,
+        514,
+        220,
+        521,
+        432,
+        457,
+        168,
+        405,
+        137,
+        597,
+        467,
+        377,
+        449,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        416,
+        175,
+        413,
+        521,
+        413,
+        514,
+        220,
+        521,
+        432,
+        457,
+        168,
+        383,
+        137,
+        550,
+        467,
+        349,
+        449,
+        470
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        407,
+        156,
+        402,
+        486,
+        372,
+        500,
+        197,
+        503,
+        422,
+        433,
+        153,
+        355,
+        121,
+        541,
+        448,
+        326,
+        409,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        399,
+        129,
+        351,
+        425,
+        365,
+        497,
+        174,
+        499,
+        414,
+        392,
+        153,
+        361,
+        143,
+        468,
+        369,
+        289,
+        347,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        371,
+        120,
+        351,
+        425,
+        342,
+        486,
+        174,
+        437,
+        414,
+        417,
+        135,
+        327,
+        107,
+        446,
+        369,
+        289,
+        347,
+        355
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        5,
+        5,
+        5,
+        3,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

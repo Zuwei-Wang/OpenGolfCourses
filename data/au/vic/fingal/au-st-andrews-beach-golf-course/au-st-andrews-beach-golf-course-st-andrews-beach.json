@@ -1,0 +1,194 @@
+{
+  "id": "au-st-andrews-beach-golf-course-st-andrews-beach",
+  "name": "St Andrews Beach",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    18,
+    2,
+    6,
+    4,
+    12,
+    8,
+    14,
+    10,
+    3,
+    15,
+    7,
+    1,
+    13,
+    11,
+    9,
+    17,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 139
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 150
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        494,
+        287,
+        398,
+        201,
+        392,
+        137,
+        382,
+        363,
+        358,
+        400,
+        161,
+        378,
+        466,
+        302,
+        359,
+        199,
+        470,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 135
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        436,
+        259,
+        369,
+        145,
+        342,
+        114,
+        340,
+        307,
+        341,
+        340,
+        149,
+        326,
+        348,
+        280,
+        264,
+        145,
+        417,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

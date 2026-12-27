@@ -1,0 +1,229 @@
+{
+  "id": "au-clifton-springs-golf-club-standard",
+  "name": "Clifton Springs",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    1,
+    11,
+    5,
+    13,
+    9,
+    15,
+    7,
+    8,
+    12,
+    16,
+    14,
+    2,
+    18,
+    4,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        410,
+        300,
+        444,
+        372,
+        388,
+        137,
+        393,
+        340,
+        185,
+        525,
+        173,
+        328,
+        523,
+        379,
+        338,
+        530,
+        177,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        399,
+        284,
+        431,
+        354,
+        366,
+        120,
+        382,
+        326,
+        173,
+        512,
+        155,
+        308,
+        509,
+        369,
+        322,
+        405,
+        160,
+        350
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        346,
+        291,
+        375,
+        354,
+        373,
+        126,
+        367,
+        336,
+        151,
+        489,
+        142,
+        324,
+        471,
+        342,
+        330,
+        427,
+        143,
+        322
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 97
+        },
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}
