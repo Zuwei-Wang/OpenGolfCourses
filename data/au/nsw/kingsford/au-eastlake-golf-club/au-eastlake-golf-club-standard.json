@@ -1,0 +1,157 @@
+{
+  "id": "au-eastlake-golf-club-standard",
+  "name": "Eastlake",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    7,
+    17,
+    6,
+    9,
+    3,
+    12,
+    2,
+    13,
+    15,
+    1,
+    4,
+    8,
+    18,
+    14,
+    11,
+    10,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        280,
+        311,
+        297,
+        495,
+        313,
+        412,
+        544,
+        358,
+        164,
+        331,
+        414,
+        547,
+        160,
+        256,
+        489,
+        164,
+        165,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        269,
+        277,
+        296,
+        410,
+        306,
+        390,
+        470,
+        350,
+        149,
+        344,
+        334,
+        425,
+        142,
+        258,
+        489,
+        157,
+        144,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 137
+        }
+      ]
+    }
+  ]
+}

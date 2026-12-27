@@ -1,0 +1,333 @@
+{
+  "id": "au-st-michaels-golf-club-standard",
+  "name": "St Michael's",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    12,
+    3,
+    7,
+    17,
+    13,
+    10,
+    16,
+    6,
+    9,
+    14,
+    15,
+    18,
+    11,
+    5,
+    1,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        436,
+        347,
+        186,
+        378,
+        222,
+        548,
+        574,
+        435,
+        326,
+        410,
+        408,
+        192,
+        516,
+        372,
+        225,
+        419,
+        545,
+        440
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "color": "light blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        413,
+        331,
+        182,
+        318,
+        186,
+        474,
+        526,
+        427,
+        314,
+        402,
+        371,
+        170,
+        500,
+        364,
+        219,
+        389,
+        487,
+        410
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        413,
+        318,
+        145,
+        297,
+        164,
+        465,
+        504,
+        435,
+        301,
+        336,
+        359,
+        150,
+        421,
+        309,
+        196,
+        369,
+        441,
+        354
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        384,
+        317,
+        142,
+        300,
+        141,
+        465,
+        441,
+        413,
+        288,
+        334,
+        355,
+        148,
+        421,
+        354,
+        187,
+        365,
+        440,
+        351
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        413,
+        241,
+        145,
+        297,
+        110,
+        465,
+        427,
+        435,
+        197,
+        336,
+        257,
+        150,
+        421,
+        309,
+        196,
+        305,
+        355,
+        290
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

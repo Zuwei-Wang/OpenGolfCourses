@@ -1,0 +1,165 @@
+{
+  "id": "au-strathfield-golf-club-standard",
+  "name": "Strathfield",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        467,
+        148,
+        556,
+        346,
+        191,
+        195,
+        382,
+        527,
+        363,
+        218,
+        544,
+        412,
+        200,
+        364,
+        583,
+        160,
+        420,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        431,
+        128,
+        544,
+        337,
+        180,
+        184,
+        366,
+        516,
+        355,
+        202,
+        524,
+        396,
+        177,
+        343,
+        561,
+        148,
+        404,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        421,
+        118,
+        486,
+        327,
+        151,
+        143,
+        318,
+        448,
+        328,
+        168,
+        476,
+        350,
+        160,
+        320,
+        468,
+        130,
+        370,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

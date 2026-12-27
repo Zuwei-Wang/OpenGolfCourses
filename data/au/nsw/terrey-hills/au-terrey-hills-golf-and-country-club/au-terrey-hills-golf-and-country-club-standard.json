@@ -1,0 +1,206 @@
+{
+  "id": "au-terrey-hills-golf-and-country-club-standard",
+  "name": "Terrey Hills",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        538,
+        377,
+        419,
+        170,
+        439,
+        205,
+        427,
+        382,
+        561,
+        425,
+        430,
+        170,
+        428,
+        558,
+        192,
+        541,
+        441,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        516,
+        357,
+        400,
+        153,
+        412,
+        185,
+        411,
+        363,
+        541,
+        399,
+        409,
+        147,
+        404,
+        539,
+        175,
+        513,
+        412,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        487,
+        344,
+        371,
+        137,
+        370,
+        168,
+        379,
+        352,
+        522,
+        375,
+        410,
+        133,
+        392,
+        517,
+        159,
+        488,
+        390,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        418,
+        296,
+        323,
+        114,
+        329,
+        148,
+        341,
+        317,
+        487,
+        307,
+        336,
+        106,
+        319,
+        411,
+        124,
+        411,
+        326,
+        311
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

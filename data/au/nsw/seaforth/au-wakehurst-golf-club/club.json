@@ -1,0 +1,25 @@
+{
+  "id": "au-wakehurst-golf-club",
+  "name": "Wakehurst Golf Club",
+  "address": "Upper Clontarf Street, Seaforth NSW 2092",
+  "reviewed": "2026-12-27",
+  "sources": [
+    "https://golfer.com.au/clubs/wakehurst-golf-club",
+    "https://greatclubreview.com/wakehurst-golf-club-review/",
+    "https://www.wakehurstgolf.com.au/cms/course/hole-2/",
+    "https://www.openstreetmap.org/way/175535033"
+  ],
+  "code": "au",
+  "region": "nsw",
+  "cityId": "seaforth",
+  "district": "seaforth",
+  "city": {
+    "en": "Seaforth"
+  },
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-27). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Distances converted from published metres to yards (divided by 0.9144, rounded once). Australian integer Scratch Ratings recorded as courseRating (e.g. 72.0) per maintainer decision 2026-12-27: they are Golf Australia's official WHS ratings rounded to whole numbers. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": -33.7752262,
+    "longitude": 151.2421752
+  },
+  "locationSource": "https://www.openstreetmap.org/way/175535033"
+}
