@@ -1,0 +1,174 @@
+{
+  "id": "tr-samsun-golf-club-main",
+  "name": "Samsun Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    18,
+    2,
+    10,
+    14,
+    16,
+    4,
+    8,
+    3,
+    17,
+    11,
+    9,
+    13,
+    1,
+    5,
+    15,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        429,
+        295,
+        149,
+        514,
+        377,
+        342,
+        325,
+        212,
+        523,
+        441,
+        150,
+        315,
+        196,
+        535,
+        581,
+        505,
+        342,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "source": "https://www.luxurytourturkey.com/samsun-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        408,
+        287,
+        125,
+        480,
+        348,
+        326,
+        292,
+        190,
+        510,
+        413,
+        135,
+        299,
+        170,
+        511,
+        518,
+        479,
+        327,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 124,
+          "source": "https://www.luxurytourturkey.com/samsun-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        388,
+        273,
+        114,
+        459,
+        322,
+        301,
+        278,
+        167,
+        481,
+        387,
+        135,
+        283,
+        142,
+        488,
+        499,
+        457,
+        309,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 135,
+          "source": "https://www.luxurytourturkey.com/samsun-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        377,
+        264,
+        98,
+        399,
+        257,
+        274,
+        220,
+        149,
+        459,
+        332,
+        120,
+        283,
+        107,
+        435,
+        413,
+        420,
+        279,
+        314
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 120,
+          "source": "https://www.luxurytourturkey.com/samsun-golf-club/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "tr-lykia-links-antalya-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    14,
+    2,
+    6,
+    12,
+    8,
+    10,
+    18,
+    16,
+    7,
+    9,
+    5,
+    1,
+    15,
+    13,
+    11,
+    3,
+    17
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        471,
+        524,
+        478,
+        219,
+        510,
+        606,
+        367,
+        192,
+        465,
+        477,
+        449,
+        436,
+        599,
+        424,
+        215,
+        503,
+        301,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 78.0,
+          "slopeRating": 140,
+          "source": "https://owltourism.com/uploads/Lykia-Slope-Rating-Playing-Handicap.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        439,
+        516,
+        431,
+        205,
+        464,
+        549,
+        322,
+        162,
+        395,
+        420,
+        427,
+        400,
+        558,
+        394,
+        190,
+        464,
+        262,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 133,
+          "source": "https://owltourism.com/uploads/Lykia-Slope-Rating-Playing-Handicap.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        383,
+        464,
+        381,
+        176,
+        379,
+        463,
+        291,
+        156,
+        366,
+        378,
+        395,
+        388,
+        546,
+        339,
+        168,
+        459,
+        241,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 126,
+          "source": "https://owltourism.com/uploads/Lykia-Slope-Rating-Playing-Handicap.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        340,
+        390,
+        346,
+        154,
+        302,
+        424,
+        266,
+        131,
+        344,
+        348,
+        365,
+        360,
+        511,
+        296,
+        165,
+        398,
+        213,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 130,
+          "source": "https://owltourism.com/uploads/Lykia-Slope-Rating-Playing-Handicap.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        334,
+        384,
+        338,
+        127,
+        267,
+        416,
+        266,
+        131,
+        306,
+        323,
+        309,
+        335,
+        502,
+        271,
+        128,
+        363,
+        177,
+        232
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.7,
+          "slopeRating": 115,
+          "source": "https://owltourism.com/uploads/Lykia-Slope-Rating-Playing-Handicap.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "source": "https://owltourism.com/uploads/Lykia-Slope-Rating-Playing-Handicap.pdf"
+        }
+      ]
+    }
+  ]
+}

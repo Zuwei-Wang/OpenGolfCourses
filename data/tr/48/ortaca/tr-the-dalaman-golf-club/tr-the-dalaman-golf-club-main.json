@@ -1,0 +1,180 @@
+{
+  "id": "tr-the-dalaman-golf-club-main",
+  "name": "The Dalaman Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    14,
+    4,
+    18,
+    2,
+    8,
+    6,
+    16,
+    12,
+    11,
+    5,
+    17,
+    15,
+    1,
+    7,
+    13,
+    3,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        339,
+        338,
+        500,
+        141,
+        402,
+        371,
+        401,
+        167,
+        445,
+        405,
+        404,
+        176,
+        396,
+        244,
+        580,
+        406,
+        372,
+        610
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 138,
+          "source": "https://vpar.com/courses/the-dalaman-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        312,
+        302,
+        471,
+        119,
+        377,
+        339,
+        329,
+        136,
+        417,
+        374,
+        361,
+        153,
+        361,
+        230,
+        527,
+        341,
+        350,
+        547
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 124,
+          "source": "https://vpar.com/courses/the-dalaman-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        287,
+        272,
+        442,
+        104,
+        350,
+        315,
+        295,
+        125,
+        384,
+        328,
+        327,
+        117,
+        326,
+        195,
+        458,
+        311,
+        342,
+        513
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 112,
+          "source": "https://vpar.com/courses/the-dalaman-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 126,
+          "source": "https://vpar.com/courses/the-dalaman-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        262,
+        240,
+        410,
+        80,
+        271,
+        295,
+        268,
+        97,
+        351,
+        302,
+        303,
+        95,
+        304,
+        178,
+        423,
+        281,
+        326,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 118,
+          "source": "https://vpar.com/courses/the-dalaman-golf-club"
+        }
+      ]
+    }
+  ]
+}

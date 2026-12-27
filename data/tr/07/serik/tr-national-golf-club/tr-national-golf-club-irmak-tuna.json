@@ -1,0 +1,174 @@
+{
+  "id": "tr-national-golf-club-irmak-tuna",
+  "name": "Irmak–Tuna Course",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    9,
+    1,
+    15,
+    13,
+    3,
+    11,
+    5,
+    14,
+    18,
+    4,
+    10,
+    2,
+    8,
+    16,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        585,
+        203,
+        413,
+        569,
+        191,
+        357,
+        460,
+        419,
+        479,
+        376,
+        172,
+        560,
+        427,
+        524,
+        527,
+        219,
+        401,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 150,
+          "source": "https://vpar.com/courses/national-golf-club-turkey-serik-belek"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        554,
+        141,
+        394,
+        497,
+        183,
+        313,
+        401,
+        398,
+        423,
+        340,
+        155,
+        536,
+        367,
+        511,
+        504,
+        189,
+        393,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 143,
+          "source": "https://vpar.com/courses/national-golf-club-turkey-serik-belek"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        541,
+        127,
+        322,
+        453,
+        160,
+        300,
+        385,
+        328,
+        406,
+        328,
+        147,
+        521,
+        334,
+        491,
+        489,
+        151,
+        350,
+        306
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 132,
+          "source": "https://vpar.com/courses/national-golf-club-turkey-serik-belek"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        486,
+        101,
+        306,
+        418,
+        153,
+        289,
+        353,
+        299,
+        372,
+        308,
+        109,
+        512,
+        297,
+        407,
+        475,
+        119,
+        324,
+        272
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "source": "https://vpar.com/courses/national-golf-club-turkey-serik-belek"
+        }
+      ]
+    }
+  ]
+}

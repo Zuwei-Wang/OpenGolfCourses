@@ -1,0 +1,173 @@
+{
+  "id": "tr-antalya-golf-club-pasha",
+  "name": "Pasha Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    13,
+    9,
+    11,
+    3,
+    15,
+    5,
+    1,
+    6,
+    14,
+    16,
+    4,
+    12,
+    2,
+    8,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        383,
+        151,
+        319,
+        323,
+        151,
+        504,
+        155,
+        499,
+        456,
+        509,
+        290,
+        335,
+        494,
+        367,
+        416,
+        392,
+        144,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 130,
+          "source": "https://owltourism.com/uploads/The-Pasha-EGA-Handicap-Slope-Rating.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        370,
+        129,
+        297,
+        304,
+        120,
+        476,
+        138,
+        477,
+        436,
+        481,
+        267,
+        307,
+        476,
+        338,
+        392,
+        370,
+        128,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 123,
+          "source": "https://owltourism.com/uploads/The-Pasha-EGA-Handicap-Slope-Rating.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 134,
+          "source": "https://owltourism.com/uploads/The-Pasha-EGA-Handicap-Slope-Rating.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        342,
+        116,
+        253,
+        282,
+        112,
+        431,
+        118,
+        449,
+        412,
+        453,
+        237,
+        280,
+        429,
+        307,
+        360,
+        341,
+        125,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 128,
+          "source": "https://owltourism.com/uploads/The-Pasha-EGA-Handicap-Slope-Rating.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        285,
+        116,
+        217,
+        252,
+        87,
+        362,
+        98,
+        401,
+        361,
+        410,
+        209,
+        252,
+        401,
+        271,
+        339,
+        292,
+        104,
+        273
+      ],
+      "ratings": []
+    }
+  ]
+}

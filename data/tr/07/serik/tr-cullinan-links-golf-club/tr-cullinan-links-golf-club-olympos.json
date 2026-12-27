@@ -1,0 +1,148 @@
+{
+  "id": "tr-cullinan-links-golf-club-olympos",
+  "name": "Olympos Course",
+  "pars": [
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    9,
+    11,
+    7,
+    1,
+    17,
+    15,
+    5,
+    4,
+    10,
+    14,
+    6,
+    16,
+    18,
+    2,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        430,
+        171,
+        563,
+        142,
+        464,
+        411,
+        495,
+        154,
+        358,
+        341,
+        153,
+        282,
+        323,
+        317,
+        135,
+        477,
+        149,
+        531
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 122,
+          "source": "https://vpar.com/courses/cullinan-links-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        404,
+        148,
+        544,
+        135,
+        456,
+        377,
+        469,
+        135,
+        344,
+        330,
+        138,
+        271,
+        290,
+        278,
+        121,
+        449,
+        120,
+        491
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.7,
+          "slopeRating": 114,
+          "source": "https://vpar.com/courses/cullinan-links-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 126,
+          "source": "https://vpar.com/courses/cullinan-links-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        377,
+        116,
+        511,
+        108,
+        383,
+        350,
+        414,
+        101,
+        306,
+        315,
+        128,
+        232,
+        206,
+        250,
+        108,
+        401,
+        98,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 113,
+          "source": "https://vpar.com/courses/cullinan-links-golf-club"
+        }
+      ]
+    }
+  ]
+}

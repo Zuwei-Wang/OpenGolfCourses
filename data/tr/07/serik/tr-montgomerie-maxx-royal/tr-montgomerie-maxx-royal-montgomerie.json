@@ -1,0 +1,180 @@
+{
+  "id": "tr-montgomerie-maxx-royal-montgomerie",
+  "name": "Montgomerie Course",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    13,
+    9,
+    11,
+    1,
+    5,
+    15,
+    3,
+    16,
+    10,
+    2,
+    8,
+    14,
+    6,
+    18,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        571,
+        162,
+        401,
+        576,
+        224,
+        482,
+        459,
+        182,
+        446,
+        362,
+        570,
+        490,
+        564,
+        176,
+        337,
+        180,
+        392,
+        558
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 143,
+          "source": "https://vpar.com/courses/montgomerie-maxx-royal-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "yards": [
+        514,
+        143,
+        336,
+        502,
+        202,
+        413,
+        439,
+        160,
+        404,
+        318,
+        522,
+        435,
+        506,
+        150,
+        304,
+        172,
+        361,
+        530
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 136,
+          "source": "https://vpar.com/courses/montgomerie-maxx-royal-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        484,
+        143,
+        312,
+        468,
+        168,
+        388,
+        419,
+        160,
+        382,
+        293,
+        501,
+        412,
+        486,
+        150,
+        304,
+        148,
+        336,
+        491
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 125,
+          "source": "https://vpar.com/courses/montgomerie-maxx-royal-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 142,
+          "source": "https://greenfee365.com/golf-course/the-montgomerie-maxx-royal"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        448,
+        117,
+        277,
+        413,
+        96,
+        367,
+        351,
+        132,
+        351,
+        269,
+        468,
+        372,
+        460,
+        130,
+        257,
+        119,
+        313,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 139,
+          "source": "https://vpar.com/courses/montgomerie-maxx-royal-golf-course"
+        }
+      ]
+    }
+  ]
+}

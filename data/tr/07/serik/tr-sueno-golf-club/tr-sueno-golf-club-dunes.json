@@ -1,0 +1,174 @@
+{
+  "id": "tr-sueno-golf-club-dunes",
+  "name": "Dunes Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    15,
+    6,
+    18,
+    2,
+    8,
+    4,
+    1,
+    14,
+    9,
+    16,
+    5,
+    3,
+    7,
+    13,
+    17,
+    11,
+    12
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        378,
+        350,
+        295,
+        133,
+        412,
+        393,
+        203,
+        378,
+        361,
+        371,
+        337,
+        209,
+        583,
+        444,
+        350,
+        324,
+        254,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 139,
+          "source": "https://prices.beyond50.golf/turkey/sueno-golf-club-dunes/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        351,
+        328,
+        277,
+        115,
+        396,
+        372,
+        183,
+        358,
+        339,
+        346,
+        314,
+        188,
+        560,
+        421,
+        326,
+        299,
+        231,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.8,
+          "slopeRating": 134,
+          "source": "https://prices.beyond50.golf/turkey/sueno-golf-club-dunes/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        315,
+        301,
+        256,
+        82,
+        367,
+        343,
+        161,
+        332,
+        305,
+        315,
+        291,
+        150,
+        538,
+        394,
+        301,
+        269,
+        210,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 135,
+          "source": "https://prices.beyond50.golf/turkey/sueno-golf-club-dunes/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        282,
+        262,
+        232,
+        null,
+        330,
+        304,
+        115,
+        292,
+        270,
+        283,
+        253,
+        null,
+        501,
+        355,
+        262,
+        227,
+        179,
+        304
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.5,
+          "slopeRating": 125,
+          "source": "https://prices.beyond50.golf/turkey/sueno-golf-club-dunes/"
+        }
+      ]
+    }
+  ]
+}
