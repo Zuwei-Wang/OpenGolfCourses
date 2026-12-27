@@ -1,0 +1,184 @@
+{
+  "id": "au-cohuna-golf-club-standard",
+  "name": "Cohuna",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    11,
+    7,
+    13,
+    10,
+    5,
+    15,
+    14,
+    17,
+    16,
+    2,
+    6,
+    1,
+    3,
+    9,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        383,
+        168,
+        334,
+        394,
+        509,
+        342,
+        378,
+        195,
+        503,
+        538,
+        148,
+        430,
+        355,
+        441,
+        370,
+        503,
+        180,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        366,
+        149,
+        268,
+        348,
+        443,
+        334,
+        341,
+        172,
+        459,
+        514,
+        131,
+        400,
+        348,
+        399,
+        316,
+        412,
+        168,
+        309
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}
