@@ -1,0 +1,91 @@
+{
+  "id": "au-moree-golf-club-standard",
+  "name": "Moree",
+  "pars": [
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        190,
+        383,
+        538,
+        341,
+        446,
+        419,
+        162,
+        377,
+        553,
+        389,
+        325,
+        417,
+        197,
+        398,
+        502,
+        405,
+        155,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

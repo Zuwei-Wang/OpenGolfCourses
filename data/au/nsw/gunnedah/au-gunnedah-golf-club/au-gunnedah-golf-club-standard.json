@@ -1,0 +1,167 @@
+{
+  "id": "au-gunnedah-golf-club-standard",
+  "name": "Gunnedah",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    14,
+    17,
+    8,
+    16,
+    12,
+    3,
+    2,
+    1,
+    6,
+    11,
+    7,
+    10,
+    5,
+    13,
+    9,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        402,
+        132,
+        351,
+        476,
+        406,
+        509,
+        175,
+        427,
+        448,
+        437,
+        397,
+        183,
+        384,
+        408,
+        406,
+        179,
+        421,
+        311
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        347,
+        121,
+        273,
+        440,
+        334,
+        441,
+        138,
+        388,
+        431,
+        416,
+        332,
+        157,
+        362,
+        366,
+        329,
+        161,
+        410,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4
+      ]
+    }
+  ]
+}

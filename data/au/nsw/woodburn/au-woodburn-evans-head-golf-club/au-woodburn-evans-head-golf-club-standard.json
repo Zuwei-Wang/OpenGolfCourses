@@ -1,0 +1,91 @@
+{
+  "id": "au-woodburn-evans-head-golf-club-standard",
+  "name": "Woodburn-Evans Head",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        536,
+        208,
+        327,
+        337,
+        160,
+        529,
+        359,
+        401,
+        171,
+        552,
+        202,
+        326,
+        347,
+        131,
+        553,
+        354,
+        375,
+        190
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

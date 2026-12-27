@@ -1,0 +1,204 @@
+{
+  "id": "au-armidale-golf-club-standard",
+  "name": "Armidale",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    5,
+    3,
+    5,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    3,
+    17,
+    7,
+    15,
+    9,
+    1,
+    13,
+    10,
+    14,
+    6,
+    12,
+    4,
+    18,
+    16,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        369,
+        433,
+        390,
+        163,
+        533,
+        353,
+        187,
+        454,
+        463,
+        383,
+        188,
+        205,
+        501,
+        159,
+        515,
+        468,
+        399,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        369,
+        433,
+        390,
+        130,
+        533,
+        331,
+        165,
+        454,
+        422,
+        383,
+        188,
+        205,
+        501,
+        137,
+        493,
+        468,
+        377,
+        404
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        370,
+        354,
+        379,
+        145,
+        491,
+        351,
+        130,
+        446,
+        382,
+        339,
+        161,
+        176,
+        500,
+        125,
+        507,
+        395,
+        376,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        3,
+        5,
+        3,
+        5,
+        5,
+        4,
+        4
+      ]
+    }
+  ]
+}

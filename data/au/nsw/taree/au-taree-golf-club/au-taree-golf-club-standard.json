@@ -1,0 +1,91 @@
+{
+  "id": "au-taree-golf-club-standard",
+  "name": "Taree",
+  "pars": [
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        205,
+        427,
+        484,
+        188,
+        516,
+        324,
+        350,
+        519,
+        329,
+        382,
+        352,
+        180,
+        367,
+        142,
+        369,
+        165,
+        359,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.7,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}
