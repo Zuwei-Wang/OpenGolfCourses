@@ -1,0 +1,194 @@
+{
+  "id": "au-parkes-golf-club-18-holes",
+  "name": "18 holes",
+  "pars": [
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    1,
+    13,
+    5,
+    11,
+    17,
+    9,
+    3,
+    8,
+    16,
+    6,
+    14,
+    4,
+    10,
+    12,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        207,
+        443,
+        559,
+        149,
+        398,
+        418,
+        472,
+        512,
+        290,
+        396,
+        162,
+        388,
+        549,
+        396,
+        301,
+        434,
+        161,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        202,
+        421,
+        547,
+        138,
+        387,
+        404,
+        456,
+        499,
+        282,
+        386,
+        154,
+        377,
+        530,
+        387,
+        284,
+        416,
+        150,
+        499
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        191,
+        396,
+        525,
+        121,
+        371,
+        382,
+        433,
+        486,
+        244,
+        358,
+        144,
+        328,
+        480,
+        324,
+        268,
+        389,
+        139,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        189,
+        377,
+        500,
+        108,
+        322,
+        357,
+        405,
+        443,
+        219,
+        354,
+        110,
+        278,
+        437,
+        288,
+        244,
+        374,
+        128,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

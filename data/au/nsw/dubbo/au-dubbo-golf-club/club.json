@@ -1,0 +1,25 @@
+{
+  "id": "au-dubbo-golf-club",
+  "name": "Dubbo Golf Club",
+  "address": "171 Whylandra Street, Dubbo NSW 2830",
+  "reviewed": "2026-12-27",
+  "sources": [
+    "https://golfmarket.com.au/clubs/dubbo-golf-club",
+    "https://thegrint.com/golf-courses/rest-of-world/australia/dubbo-golf-club/1-9-10-18",
+    "https://thegrint.com/golf-courses/rest-of-world/australia/dubbo-golf-club/10-18-19-27",
+    "https://www.golfhandicapp.com/courses/dubbo-golf-club"
+  ],
+  "code": "au",
+  "region": "nsw",
+  "cityId": "dubbo",
+  "district": "dubbo",
+  "city": {
+    "en": "Dubbo"
+  },
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-27). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Distances converted from published metres to yards (divided by 0.9144, rounded once) unless the source published yards directly. Australian integer Scratch Ratings recorded as courseRating (e.g. 72.0) per maintainer decision 2026-12-27: they are Golf Australia's official WHS ratings rounded to whole numbers. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": -32.2635131,
+    "longitude": 148.5803064
+  },
+  "locationSource": "https://www.openstreetmap.org/relation/7521237"
+}
