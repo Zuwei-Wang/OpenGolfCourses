@@ -1,0 +1,251 @@
+{
+  "id": "au-the-dunes-golf-links-dunes",
+  "name": "Dunes",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    18,
+    15,
+    10,
+    17,
+    14,
+    3,
+    9,
+    12,
+    16,
+    2,
+    7,
+    8,
+    6,
+    11,
+    4,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        447,
+        416,
+        162,
+        339,
+        517,
+        227,
+        570,
+        429,
+        411,
+        388,
+        341,
+        587,
+        175,
+        387,
+        527,
+        471,
+        196,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        447,
+        399,
+        148,
+        339,
+        517,
+        227,
+        522,
+        429,
+        411,
+        372,
+        328,
+        549,
+        175,
+        387,
+        498,
+        439,
+        196,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 135
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        418,
+        339,
+        122,
+        295,
+        400,
+        184,
+        476,
+        373,
+        346,
+        296,
+        287,
+        447,
+        130,
+        311,
+        434,
+        364,
+        116,
+        312
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

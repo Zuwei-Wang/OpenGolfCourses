@@ -1,0 +1,217 @@
+{
+  "id": "au-ivanhoe-golf-course-standard",
+  "name": "Ivanhoe",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    8,
+    7,
+    15,
+    11,
+    4,
+    6,
+    12,
+    5,
+    13,
+    18,
+    1,
+    17,
+    16,
+    3,
+    14,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        324,
+        414,
+        293,
+        132,
+        301,
+        476,
+        167,
+        324,
+        282,
+        365,
+        265,
+        107,
+        389,
+        255,
+        138,
+        347,
+        233,
+        126
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        324,
+        414,
+        293,
+        132,
+        301,
+        476,
+        167,
+        324,
+        282,
+        365,
+        265,
+        107,
+        389,
+        255,
+        135,
+        347,
+        233,
+        126
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

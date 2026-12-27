@@ -1,0 +1,263 @@
+{
+  "id": "au-sanctuary-lakes-golf-club-standard",
+  "name": "Sanctuary Lakes",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    10,
+    14,
+    5,
+    13,
+    16,
+    15,
+    4,
+    11,
+    12,
+    9,
+    18,
+    2,
+    8,
+    17,
+    3,
+    6,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        414,
+        170,
+        374,
+        547,
+        430,
+        171,
+        401,
+        585,
+        398,
+        425,
+        185,
+        565,
+        443,
+        398,
+        344,
+        572,
+        221,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        405,
+        160,
+        332,
+        530,
+        397,
+        162,
+        379,
+        558,
+        389,
+        405,
+        176,
+        531,
+        419,
+        389,
+        337,
+        561,
+        221,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        132,
+        322,
+        525,
+        350,
+        149,
+        354,
+        527,
+        361,
+        375,
+        155,
+        522,
+        411,
+        358,
+        311,
+        537,
+        170,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "color": "pink",
+      "yards": [
+        355,
+        132,
+        293,
+        472,
+        350,
+        149,
+        326,
+        527,
+        339,
+        347,
+        155,
+        498,
+        369,
+        324,
+        311,
+        510,
+        170,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 64.0,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

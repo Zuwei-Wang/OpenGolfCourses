@@ -1,0 +1,155 @@
+{
+  "id": "au-the-eastern-golf-club-eastern-waters",
+  "name": "Eastern Waters",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        511,
+        417,
+        150,
+        550,
+        379,
+        339,
+        184,
+        422,
+        346,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        477,
+        364,
+        138,
+        518,
+        369,
+        302,
+        165,
+        409,
+        316,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        464,
+        351,
+        120,
+        482,
+        336,
+        269,
+        152,
+        361,
+        264,
+        167,
+        152,
+        141,
+        131,
+        112,
+        143,
+        182,
+        121,
+        151
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 102
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        422,
+        305,
+        89,
+        443,
+        305,
+        235,
+        120,
+        357,
+        259,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 63.0,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

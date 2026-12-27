@@ -1,0 +1,120 @@
+{
+  "id": "au-cardinia-beaconhills-golf-links-cardinia",
+  "name": "Cardinia",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    1,
+    15,
+    14,
+    17,
+    4,
+    3,
+    10,
+    6,
+    2,
+    7,
+    8,
+    12,
+    18,
+    13,
+    16,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        531,
+        201,
+        417,
+        171,
+        492,
+        152,
+        363,
+        382,
+        339,
+        215,
+        398,
+        189,
+        347,
+        339,
+        359,
+        476,
+        353,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        446,
+        182,
+        371,
+        154,
+        441,
+        139,
+        312,
+        354,
+        315,
+        208,
+        397,
+        155,
+        297,
+        331,
+        328,
+        430,
+        318,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

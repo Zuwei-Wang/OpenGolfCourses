@@ -1,0 +1,194 @@
+{
+  "id": "au-eagle-ridge-golf-course-standard",
+  "name": "Eagle Ridge",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    2,
+    6,
+    11,
+    12,
+    5,
+    18,
+    14,
+    1,
+    15,
+    9,
+    16,
+    10,
+    3,
+    8,
+    7,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        334,
+        393,
+        434,
+        418,
+        377,
+        186,
+        528,
+        170,
+        484,
+        462,
+        167,
+        399,
+        297,
+        385,
+        382,
+        487,
+        223,
+        571
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        306,
+        341,
+        414,
+        396,
+        358,
+        165,
+        497,
+        147,
+        456,
+        414,
+        151,
+        376,
+        284,
+        350,
+        329,
+        449,
+        206,
+        535
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        308,
+        313,
+        396,
+        366,
+        348,
+        153,
+        470,
+        126,
+        444,
+        401,
+        142,
+        319,
+        260,
+        334,
+        314,
+        435,
+        190,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        283,
+        303,
+        371,
+        375,
+        339,
+        132,
+        466,
+        126,
+        439,
+        394,
+        121,
+        315,
+        252,
+        337,
+        287,
+        435,
+        171,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

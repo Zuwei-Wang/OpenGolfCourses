@@ -1,0 +1,194 @@
+{
+  "id": "au-rosanna-golf-club-standard",
+  "name": "Rosanna",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    13,
+    1,
+    7,
+    11,
+    3,
+    9,
+    15,
+    4,
+    6,
+    10,
+    16,
+    18,
+    12,
+    2,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        352,
+        379,
+        142,
+        417,
+        434,
+        168,
+        462,
+        401,
+        516,
+        223,
+        427,
+        514,
+        322,
+        347,
+        188,
+        456,
+        382,
+        505
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        336,
+        342,
+        119,
+        399,
+        420,
+        156,
+        441,
+        383,
+        509,
+        215,
+        406,
+        506,
+        308,
+        334,
+        167,
+        444,
+        359,
+        494
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        314,
+        302,
+        102,
+        382,
+        409,
+        135,
+        435,
+        314,
+        449,
+        183,
+        376,
+        455,
+        283,
+        289,
+        139,
+        361,
+        339,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        306,
+        250,
+        63,
+        282,
+        318,
+        80,
+        327,
+        288,
+        385,
+        130,
+        308,
+        370,
+        168,
+        272,
+        132,
+        350,
+        284,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

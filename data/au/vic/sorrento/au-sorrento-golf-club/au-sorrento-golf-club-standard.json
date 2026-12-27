@@ -1,0 +1,189 @@
+{
+  "id": "au-sorrento-golf-club-standard",
+  "name": "Sorrento",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    8,
+    16,
+    12,
+    4,
+    10,
+    6,
+    2,
+    14,
+    11,
+    13,
+    1,
+    5,
+    3,
+    7,
+    15,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        326,
+        154,
+        499,
+        300,
+        210,
+        359,
+        413,
+        453,
+        579,
+        418,
+        531,
+        454,
+        184,
+        421,
+        196,
+        361,
+        160,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        308,
+        148,
+        487,
+        289,
+        201,
+        329,
+        408,
+        431,
+        564,
+        399,
+        527,
+        441,
+        170,
+        408,
+        182,
+        350,
+        149,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        142,
+        469,
+        280,
+        195,
+        313,
+        402,
+        400,
+        546,
+        371,
+        524,
+        427,
+        159,
+        400,
+        163,
+        323,
+        140,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        138,
+        440,
+        285,
+        191,
+        301,
+        389,
+        367,
+        525,
+        348,
+        490,
+        437,
+        142,
+        385,
+        141,
+        285,
+        128,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}
