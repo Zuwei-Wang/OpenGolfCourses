@@ -1,0 +1,272 @@
+{
+  "id": "au-kew-country-club-standard",
+  "name": "Kew",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    13,
+    15,
+    1,
+    5,
+    9,
+    11,
+    17,
+    14,
+    8,
+    18,
+    6,
+    2,
+    12,
+    16,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blackbutt",
+      "name": "Blackbutt",
+      "yards": [
+        358,
+        402,
+        203,
+        358,
+        421,
+        552,
+        411,
+        372,
+        153,
+        150,
+        561,
+        129,
+        410,
+        381,
+        198,
+        510,
+        376,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "blue-gum",
+      "name": "Blue Gum",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "tallowood",
+      "name": "Tallowood",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white-beech",
+      "name": "White Beech",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "wattle",
+      "name": "Wattle",
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        3,
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red-cedar",
+      "name": "Red Cedar",
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        3,
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

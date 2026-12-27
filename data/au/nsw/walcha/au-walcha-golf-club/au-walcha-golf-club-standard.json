@@ -1,0 +1,91 @@
+{
+  "id": "au-walcha-golf-club-standard",
+  "name": "Walcha",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        211,
+        414,
+        118,
+        387,
+        406,
+        530,
+        256,
+        482,
+        161,
+        372,
+        394,
+        587,
+        363,
+        322,
+        556,
+        166,
+        389,
+        167
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 110
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

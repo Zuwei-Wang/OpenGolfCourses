@@ -1,0 +1,226 @@
+{
+  "id": "au-bonville-golf-resort-standard",
+  "name": "Bonville",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    12,
+    8,
+    14,
+    18,
+    6,
+    16,
+    4,
+    10,
+    13,
+    9,
+    1,
+    3,
+    15,
+    7,
+    5,
+    11,
+    17
+  ],
+  "tees": [
+    {
+      "id": "blackbutt",
+      "name": "Blackbutt",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 146
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "tallowwood",
+      "name": "Tallowwood",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 143
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 151
+        }
+      ]
+    },
+    {
+      "id": "bloodwood",
+      "name": "Bloodwood",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "ironbark",
+      "name": "Ironbark",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "flooded-gums",
+      "name": "Flooded Gums",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

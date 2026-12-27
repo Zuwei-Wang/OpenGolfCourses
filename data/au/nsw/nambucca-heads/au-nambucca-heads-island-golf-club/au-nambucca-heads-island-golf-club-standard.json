@@ -1,0 +1,167 @@
+{
+  "id": "au-nambucca-heads-island-golf-club-standard",
+  "name": "Nambucca Heads Island",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    15,
+    7,
+    3,
+    13,
+    5,
+    11,
+    1,
+    9,
+    6,
+    10,
+    12,
+    2,
+    8,
+    14,
+    16,
+    4,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        394,
+        527,
+        315,
+        502,
+        157,
+        359,
+        195,
+        172,
+        409,
+        361,
+        540,
+        330,
+        140,
+        367,
+        168,
+        424,
+        349,
+        136
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        5,
+        4,
+        5,
+        3,
+        4,
+        3,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        381,
+        518,
+        309,
+        494,
+        131,
+        341,
+        140,
+        161,
+        341,
+        339,
+        509,
+        304,
+        122,
+        317,
+        159,
+        420,
+        335,
+        125
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

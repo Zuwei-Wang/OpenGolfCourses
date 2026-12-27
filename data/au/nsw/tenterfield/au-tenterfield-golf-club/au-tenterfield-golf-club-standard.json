@@ -1,0 +1,214 @@
+{
+  "id": "au-tenterfield-golf-club-standard",
+  "name": "Tenterfield",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        267,
+        348,
+        339,
+        390,
+        424,
+        184,
+        491,
+        564,
+        159,
+        379,
+        481,
+        420,
+        161,
+        195,
+        405,
+        527,
+        323,
+        147
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        267,
+        313,
+        331,
+        384,
+        417,
+        178,
+        484,
+        554,
+        140,
+        376,
+        469,
+        406,
+        137,
+        178,
+        405,
+        514,
+        323,
+        131
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        267,
+        322,
+        332,
+        318,
+        311,
+        182,
+        413,
+        476,
+        159,
+        337,
+        436,
+        367,
+        116,
+        148,
+        405,
+        451,
+        323,
+        112
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        3,
+        5,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "color": "pink",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 96
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

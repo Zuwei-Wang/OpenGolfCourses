@@ -1,0 +1,324 @@
+{
+  "id": "au-ocean-shores-country-club-standard",
+  "name": "Ocean Shores",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    18,
+    6,
+    8,
+    16,
+    10,
+    12,
+    2,
+    11,
+    9,
+    7,
+    3,
+    5,
+    13,
+    1,
+    17,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        534,
+        402,
+        156,
+        528,
+        377,
+        174,
+        381,
+        176,
+        600,
+        431,
+        595,
+        203,
+        402,
+        608,
+        203,
+        443,
+        186,
+        540
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 148
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 152
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        515,
+        381,
+        136,
+        526,
+        354,
+        174,
+        365,
+        154,
+        569,
+        398,
+        563,
+        189,
+        372,
+        577,
+        189,
+        417,
+        167,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 139
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        475,
+        317,
+        105,
+        421,
+        324,
+        163,
+        338,
+        132,
+        457,
+        350,
+        459,
+        178,
+        336,
+        464,
+        180,
+        365,
+        139,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "par-3",
+      "name": "Par 3",
+      "pars": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 53.0,
+          "slopeRating": 85
+        },
+        {
+          "group": "women",
+          "courseRating": 55.0,
+          "slopeRating": 88
+        }
+      ]
+    }
+  ]
+}
