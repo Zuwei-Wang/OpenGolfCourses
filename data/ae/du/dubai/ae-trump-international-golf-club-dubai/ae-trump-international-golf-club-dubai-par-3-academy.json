@@ -1,0 +1,79 @@
+{
+  "id": "ae-trump-international-golf-club-dubai-par-3-academy",
+  "name": "Par 3 Academy Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 26.9,
+          "slopeRating": 81,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 28.1,
+          "slopeRating": 92,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 25.6,
+          "slopeRating": 69,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 26.7,
+          "slopeRating": 72,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        }
+      ]
+    }
+  ],
+  "isShortCourse": true
+}

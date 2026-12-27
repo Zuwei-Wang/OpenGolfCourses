@@ -1,0 +1,190 @@
+{
+  "id": "sa-rolling-hills-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    14,
+    2,
+    6,
+    10,
+    18,
+    16,
+    8,
+    4,
+    1,
+    7,
+    15,
+    13,
+    3,
+    5,
+    9,
+    17,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        432,
+        577,
+        436,
+        213,
+        383,
+        582,
+        370,
+        152,
+        397,
+        431,
+        188,
+        550,
+        338,
+        192,
+        378,
+        382,
+        533,
+        385
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        348,
+        577,
+        436,
+        213,
+        383,
+        519,
+        346,
+        152,
+        397,
+        431,
+        188,
+        532,
+        338,
+        192,
+        378,
+        382,
+        533,
+        342
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/saudi-arabia/rolling-hills-golf-club/rolling-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        329,
+        543,
+        413,
+        198,
+        353,
+        481,
+        308,
+        137,
+        361,
+        373,
+        174,
+        512,
+        306,
+        179,
+        367,
+        352,
+        478,
+        327
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.2,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/saudi-arabia/rolling-hills-golf-club/rolling-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        292,
+        511,
+        337,
+        129,
+        329,
+        431,
+        290,
+        129,
+        326,
+        347,
+        134,
+        458,
+        285,
+        165,
+        340,
+        309,
+        448,
+        289
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        292,
+        511,
+        288,
+        129,
+        329,
+        398,
+        290,
+        129,
+        280,
+        347,
+        134,
+        407,
+        285,
+        165,
+        340,
+        309,
+        385,
+        289
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/saudi-arabia/rolling-hills-golf-club/rolling-hills-golf-club"
+        }
+      ]
+    }
+  ]
+}

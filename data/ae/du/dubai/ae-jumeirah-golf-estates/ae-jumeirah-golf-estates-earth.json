@@ -1,0 +1,224 @@
+{
+  "id": "ae-jumeirah-golf-estates-earth",
+  "name": "Earth Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    5,
+    15,
+    7,
+    17,
+    11,
+    3,
+    1,
+    8,
+    12,
+    4,
+    18,
+    10,
+    16,
+    6,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        454,
+        583,
+        452,
+        245,
+        407,
+        186,
+        572,
+        461,
+        499,
+        437,
+        401,
+        476,
+        204,
+        626,
+        371,
+        486,
+        195,
+        651
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 78.1,
+          "slopeRating": 154,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        }
+      ]
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "yards": [
+        416,
+        544,
+        403,
+        221,
+        376,
+        184,
+        513,
+        444,
+        464,
+        404,
+        377,
+        398,
+        178,
+        569,
+        322,
+        448,
+        178,
+        606
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.1,
+          "slopeRating": 149,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        }
+      ]
+    },
+    {
+      "id": "composite",
+      "name": "Composite",
+      "yards": [
+        416,
+        513,
+        403,
+        173,
+        376,
+        174,
+        513,
+        410,
+        434,
+        404,
+        377,
+        366,
+        178,
+        536,
+        322,
+        448,
+        149,
+        573
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 146,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        },
+        {
+          "group": "women",
+          "courseRating": 80.3,
+          "slopeRating": 149,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "name": "Signature",
+      "yards": [
+        391,
+        513,
+        373,
+        173,
+        337,
+        174,
+        475,
+        410,
+        434,
+        366,
+        350,
+        366,
+        158,
+        536,
+        283,
+        412,
+        149,
+        573
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 143,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.7,
+          "slopeRating": 145,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        }
+      ]
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "yards": [
+        356,
+        437,
+        331,
+        133,
+        299,
+        102,
+        417,
+        366,
+        353,
+        324,
+        318,
+        332,
+        138,
+        425,
+        248,
+        330,
+        93,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 120,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 133,
+          "source": "https://egfgolf.ae/courses/jumeirah-golf-estates"
+        }
+      ]
+    }
+  ]
+}

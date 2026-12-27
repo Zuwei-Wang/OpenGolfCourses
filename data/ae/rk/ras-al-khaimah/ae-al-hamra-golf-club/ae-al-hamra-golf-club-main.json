@@ -1,0 +1,212 @@
+{
+  "id": "ae-al-hamra-golf-club-main",
+  "name": "Al Hamra Golf Club",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    4,
+    16,
+    12,
+    8,
+    18,
+    10,
+    2,
+    1,
+    13,
+    3,
+    15,
+    17,
+    11,
+    9,
+    7,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        373,
+        416,
+        576,
+        163,
+        355,
+        441,
+        166,
+        606,
+        479,
+        455,
+        189,
+        486,
+        353,
+        582,
+        218,
+        469,
+        458,
+        576
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 137,
+          "source": "https://egfgolf.ae/courses/al-hamra-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        343,
+        394,
+        560,
+        154,
+        336,
+        428,
+        156,
+        588,
+        470,
+        443,
+        177,
+        443,
+        339,
+        536,
+        198,
+        437,
+        440,
+        550
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 133,
+          "source": "https://egfgolf.ae/courses/al-hamra-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        337,
+        372,
+        543,
+        133,
+        323,
+        412,
+        148,
+        564,
+        459,
+        418,
+        166,
+        422,
+        319,
+        521,
+        167,
+        424,
+        402,
+        532
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 126,
+          "source": "https://egfgolf.ae/courses/al-hamra-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        331,
+        358,
+        527,
+        128,
+        306,
+        365,
+        133,
+        507,
+        407,
+        377,
+        153,
+        383,
+        289,
+        455,
+        142,
+        376,
+        363,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 119,
+          "source": "https://egfgolf.ae/courses/al-hamra-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 133,
+          "source": "https://egfgolf.ae/courses/al-hamra-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        288,
+        336,
+        511,
+        118,
+        295,
+        323,
+        122,
+        465,
+        392,
+        355,
+        145,
+        356,
+        272,
+        444,
+        116,
+        329,
+        304,
+        463
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 125,
+          "source": "https://egfgolf.ae/courses/al-hamra-golf-club"
+        }
+      ]
+    }
+  ]
+}

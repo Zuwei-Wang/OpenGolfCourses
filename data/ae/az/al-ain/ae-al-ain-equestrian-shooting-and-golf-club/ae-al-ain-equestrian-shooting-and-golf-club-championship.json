@@ -1,0 +1,174 @@
+{
+  "id": "ae-al-ain-equestrian-shooting-and-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    10,
+    14,
+    16,
+    4,
+    18,
+    12,
+    2,
+    1,
+    3,
+    11,
+    9,
+    15,
+    17,
+    5,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        424,
+        449,
+        193,
+        304,
+        387,
+        433,
+        510,
+        168,
+        455,
+        678,
+        460,
+        406,
+        200,
+        370,
+        160,
+        421,
+        172,
+        574
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 135,
+          "source": "https://egfgolf.ae/courses/al-ain-equestrian-shooting-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        391,
+        424,
+        181,
+        288,
+        360,
+        412,
+        485,
+        148,
+        415,
+        638,
+        428,
+        373,
+        157,
+        309,
+        144,
+        379,
+        152,
+        535
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 132,
+          "source": "https://egfgolf.ae/courses/al-ain-equestrian-shooting-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        370,
+        402,
+        165,
+        264,
+        340,
+        383,
+        440,
+        138,
+        383,
+        603,
+        404,
+        330,
+        139,
+        272,
+        115,
+        336,
+        136,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.5,
+          "slopeRating": 129,
+          "source": "https://egfgolf.ae/courses/al-ain-equestrian-shooting-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        342,
+        372,
+        152,
+        247,
+        316,
+        351,
+        422,
+        122,
+        349,
+        567,
+        369,
+        291,
+        134,
+        244,
+        112,
+        305,
+        119,
+        473
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.8,
+          "slopeRating": 129,
+          "source": "https://egfgolf.ae/courses/al-ain-equestrian-shooting-golf-club"
+        }
+      ]
+    }
+  ]
+}

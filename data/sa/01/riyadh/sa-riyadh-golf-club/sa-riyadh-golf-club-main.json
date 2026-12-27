@@ -1,0 +1,174 @@
+{
+  "id": "sa-riyadh-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    2,
+    14,
+    4,
+    6,
+    18,
+    12,
+    16,
+    8,
+    15,
+    7,
+    3,
+    11,
+    13,
+    5,
+    1,
+    9,
+    17
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        424,
+        670,
+        445,
+        453,
+        586,
+        172,
+        419,
+        162,
+        433,
+        402,
+        409,
+        580,
+        439,
+        206,
+        599,
+        451,
+        191,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 149,
+          "source": "https://vpar.com/courses/riyadh-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        387,
+        637,
+        414,
+        421,
+        555,
+        145,
+        381,
+        136,
+        399,
+        361,
+        383,
+        558,
+        413,
+        164,
+        569,
+        413,
+        166,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 139,
+          "source": "https://vpar.com/courses/riyadh-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        361,
+        562,
+        383,
+        397,
+        510,
+        141,
+        329,
+        135,
+        385,
+        287,
+        380,
+        546,
+        373,
+        140,
+        542,
+        386,
+        143,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 136,
+          "source": "https://vpar.com/courses/riyadh-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        321,
+        491,
+        357,
+        364,
+        378,
+        104,
+        324,
+        93,
+        336,
+        303,
+        320,
+        498,
+        353,
+        109,
+        514,
+        354,
+        129,
+        288
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 138,
+          "source": "https://vpar.com/courses/riyadh-golf-club"
+        }
+      ]
+    }
+  ]
+}

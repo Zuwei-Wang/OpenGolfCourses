@@ -1,0 +1,142 @@
+{
+  "id": "sa-nofa-golf-resort-main",
+  "name": "Main",
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    16,
+    13,
+    4,
+    8,
+    3,
+    17,
+    15,
+    1,
+    6,
+    5,
+    10,
+    14,
+    11,
+    2,
+    9,
+    12,
+    18,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        515,
+        334,
+        540,
+        201,
+        374,
+        154,
+        546,
+        430,
+        434,
+        422,
+        386,
+        153,
+        593,
+        418,
+        387,
+        200,
+        323,
+        510
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 138,
+          "source": "https://vpar.com/courses/nofa-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        489,
+        322,
+        483,
+        171,
+        351,
+        146,
+        510,
+        395,
+        394,
+        386,
+        302,
+        116,
+        552,
+        397,
+        350,
+        169,
+        309,
+        493
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/nofa-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        469,
+        275,
+        463,
+        139,
+        326,
+        128,
+        472,
+        356,
+        352,
+        364,
+        279,
+        90,
+        502,
+        366,
+        311,
+        137,
+        292,
+        467
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/nofa-golf-resort"
+        }
+      ]
+    }
+  ]
+}

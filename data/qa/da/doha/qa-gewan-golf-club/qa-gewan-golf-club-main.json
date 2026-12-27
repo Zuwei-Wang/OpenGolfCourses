@@ -1,0 +1,122 @@
+{
+  "id": "qa-gewan-golf-club-main",
+  "name": "Gewan Par-3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    7,
+    5,
+    9,
+    3,
+    8,
+    4,
+    1,
+    2
+  ],
+  "isShortCourse": true,
+  "tees": [
+    {
+      "id": "white-i",
+      "name": "White I",
+      "color": "white",
+      "yards": [
+        95,
+        66,
+        117,
+        49,
+        70,
+        88,
+        94,
+        148,
+        140
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 25.6,
+          "slopeRating": 75,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/gewan-golf-club/gewan-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 26.9,
+          "slopeRating": 77,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/gewan-golf-club/gewan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white-ii",
+      "name": "White II",
+      "color": "white",
+      "yards": [
+        95,
+        66,
+        104,
+        49,
+        70,
+        88,
+        94,
+        148,
+        125
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 25.3,
+          "slopeRating": 73,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/gewan-golf-club/gewan-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 25.5,
+          "slopeRating": 76,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/gewan-golf-club/gewan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        70,
+        45,
+        81,
+        43,
+        50,
+        67,
+        71,
+        116,
+        101
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 24.1,
+          "slopeRating": 70,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/gewan-golf-club/gewan-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 24.4,
+          "slopeRating": 74,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/gewan-golf-club/gewan-golf-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "il-caesarea-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    9,
+    1,
+    11,
+    17,
+    3,
+    5,
+    13,
+    10,
+    2,
+    14,
+    12,
+    18,
+    4,
+    8,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        409,
+        320,
+        545,
+        449,
+        379,
+        183,
+        603,
+        454,
+        208,
+        425,
+        566,
+        192,
+        360,
+        540,
+        400,
+        460,
+        207,
+        476
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.2,
+          "slopeRating": 141,
+          "source": "https://www.golfcore.org/courses/caesarea-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        387,
+        285,
+        492,
+        412,
+        352,
+        177,
+        551,
+        416,
+        183,
+        378,
+        531,
+        164,
+        343,
+        483,
+        385,
+        419,
+        185,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 139,
+          "source": "https://www.golfcore.org/courses/caesarea-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        273,
+        447,
+        387,
+        325,
+        138,
+        500,
+        362,
+        147,
+        359,
+        478,
+        139,
+        325,
+        472,
+        358,
+        362,
+        154,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 133,
+          "source": "https://www.golfcore.org/courses/caesarea-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        314,
+        245,
+        414,
+        312,
+        296,
+        114,
+        437,
+        336,
+        120,
+        324,
+        428,
+        120,
+        307,
+        416,
+        324,
+        307,
+        110,
+        322
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.5,
+          "slopeRating": 125,
+          "source": "https://www.golfcore.org/courses/caesarea-golf-club/"
+        }
+      ]
+    }
+  ]
+}

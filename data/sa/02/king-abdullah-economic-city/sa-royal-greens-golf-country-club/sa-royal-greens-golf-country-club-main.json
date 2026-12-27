@@ -1,0 +1,174 @@
+{
+  "id": "sa-royal-greens-golf-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    8,
+    10,
+    4,
+    2,
+    16,
+    18,
+    14,
+    17,
+    15,
+    1,
+    9,
+    7,
+    3,
+    11,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "purple",
+      "name": "Purple",
+      "yards": [
+        361,
+        394,
+        208,
+        569,
+        427,
+        470,
+        339,
+        153,
+        525,
+        372,
+        164,
+        459,
+        525,
+        394,
+        427,
+        180,
+        350,
+        569
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/saudi-arabia/royal-greens-golf-club/royal-greens-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        344,
+        366,
+        197,
+        536,
+        388,
+        443,
+        317,
+        142,
+        498,
+        350,
+        142,
+        432,
+        492,
+        366,
+        399,
+        159,
+        334,
+        541
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/saudi-arabia/royal-greens-golf-club/royal-greens-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        317,
+        334,
+        178,
+        503,
+        361,
+        410,
+        295,
+        126,
+        459,
+        323,
+        126,
+        399,
+        459,
+        334,
+        372,
+        142,
+        306,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/saudi-arabia/royal-greens-golf-club/royal-greens-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        273,
+        293,
+        148,
+        427,
+        323,
+        355,
+        246,
+        109,
+        405,
+        284,
+        107,
+        350,
+        394,
+        295,
+        328,
+        120,
+        268,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/saudi-arabia/royal-greens-golf-club/royal-greens-golf-club"
+        }
+      ]
+    }
+  ]
+}

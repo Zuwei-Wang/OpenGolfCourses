@@ -1,0 +1,211 @@
+{
+  "id": "jo-ayla-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    13,
+    15,
+    3,
+    7,
+    9,
+    1,
+    5,
+    16,
+    6,
+    12,
+    2,
+    14,
+    10,
+    18,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        556,
+        194,
+        399,
+        446,
+        430,
+        219,
+        382,
+        469,
+        531,
+        422,
+        465,
+        185,
+        549,
+        328,
+        363,
+        210,
+        539,
+        465
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 138,
+          "source": "https://www.1golf.eu/en/club/ayla-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        537,
+        181,
+        371,
+        419,
+        402,
+        195,
+        359,
+        436,
+        487,
+        396,
+        443,
+        155,
+        498,
+        310,
+        336,
+        191,
+        505,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 133,
+          "source": "https://www.1golf.eu/en/club/ayla-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        507,
+        162,
+        353,
+        392,
+        373,
+        168,
+        321,
+        423,
+        458,
+        365,
+        435,
+        149,
+        483,
+        270,
+        314,
+        179,
+        491,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 128,
+          "source": "https://www.1golf.eu/en/club/ayla-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        477,
+        143,
+        323,
+        360,
+        341,
+        137,
+        304,
+        382,
+        429,
+        351,
+        394,
+        125,
+        454,
+        239,
+        275,
+        154,
+        470,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 117,
+          "source": "https://www.1golf.eu/en/club/ayla-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        443,
+        103,
+        285,
+        325,
+        309,
+        107,
+        259,
+        350,
+        397,
+        314,
+        363,
+        94,
+        423,
+        207,
+        245,
+        118,
+        437,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 122,
+          "source": "https://www.1golf.eu/en/club/ayla-golf-club/"
+        }
+      ]
+    }
+  ]
+}

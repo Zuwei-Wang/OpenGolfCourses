@@ -1,0 +1,256 @@
+{
+  "id": "ae-emirates-golf-club-faldo",
+  "name": "Faldo Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    17,
+    9,
+    11,
+    3,
+    1,
+    15,
+    13,
+    16,
+    2,
+    14,
+    18,
+    10,
+    8,
+    4,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        432,
+        206,
+        546,
+        375,
+        555,
+        439,
+        426,
+        173,
+        363,
+        509,
+        450,
+        158,
+        352,
+        389,
+        433,
+        597,
+        231,
+        485
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.6,
+          "slopeRating": 154,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        411,
+        200,
+        515,
+        345,
+        523,
+        427,
+        403,
+        153,
+        355,
+        489,
+        403,
+        150,
+        346,
+        367,
+        399,
+        571,
+        218,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 149,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "yards": [
+        411,
+        172,
+        460,
+        345,
+        469,
+        427,
+        363,
+        153,
+        355,
+        489,
+        363,
+        150,
+        275,
+        367,
+        399,
+        534,
+        186,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 146,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        369,
+        172,
+        460,
+        318,
+        469,
+        349,
+        363,
+        132,
+        329,
+        473,
+        363,
+        114,
+        275,
+        332,
+        357,
+        534,
+        186,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 142,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.8,
+          "slopeRating": 146,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        332,
+        138,
+        409,
+        280,
+        416,
+        315,
+        317,
+        114,
+        262,
+        411,
+        316,
+        88,
+        255,
+        302,
+        319,
+        467,
+        143,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 123,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 138,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "yards": [
+        252,
+        124,
+        341,
+        201,
+        347,
+        236,
+        253,
+        108,
+        259,
+        353,
+        247,
+        84,
+        253,
+        297,
+        311,
+        378,
+        127,
+        267
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.2,
+          "slopeRating": 113,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 126,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    }
+  ]
+}

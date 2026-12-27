@@ -1,0 +1,174 @@
+{
+  "id": "ae-abu-dhabi-golf-club-national",
+  "name": "National Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    13,
+    17,
+    1,
+    3,
+    15,
+    7,
+    5,
+    14,
+    10,
+    16,
+    4,
+    2,
+    18,
+    8,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        405,
+        600,
+        439,
+        174,
+        469,
+        469,
+        200,
+        597,
+        456,
+        582,
+        417,
+        186,
+        414,
+        490,
+        177,
+        475,
+        483,
+        567
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.2,
+          "slopeRating": 141,
+          "source": "https://egfgolf.ae/courses/abu-dhabi-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "yards": [
+        366,
+        551,
+        334,
+        158,
+        440,
+        400,
+        187,
+        541,
+        422,
+        517,
+        355,
+        169,
+        391,
+        447,
+        165,
+        421,
+        417,
+        515
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 136,
+          "source": "https://egfgolf.ae/courses/abu-dhabi-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        347,
+        517,
+        314,
+        134,
+        408,
+        366,
+        153,
+        510,
+        390,
+        488,
+        333,
+        151,
+        367,
+        419,
+        147,
+        362,
+        385,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 130,
+          "source": "https://egfgolf.ae/courses/abu-dhabi-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        317,
+        490,
+        291,
+        111,
+        379,
+        333,
+        127,
+        476,
+        362,
+        459,
+        306,
+        130,
+        342,
+        384,
+        145,
+        334,
+        365,
+        451
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 131,
+          "source": "https://egfgolf.ae/courses/abu-dhabi-golf-club"
+        }
+      ]
+    }
+  ]
+}

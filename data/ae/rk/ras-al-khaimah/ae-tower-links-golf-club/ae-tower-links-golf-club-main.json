@@ -1,0 +1,174 @@
+{
+  "id": "ae-tower-links-golf-club-main",
+  "name": "Tower Links Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    7,
+    17,
+    1,
+    3,
+    9,
+    13,
+    5,
+    10,
+    8,
+    18,
+    2,
+    12,
+    14,
+    16,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        405,
+        414,
+        379,
+        199,
+        553,
+        428,
+        616,
+        209,
+        445,
+        420,
+        360,
+        161,
+        570,
+        379,
+        371,
+        184,
+        422,
+        583
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 139,
+          "source": "https://egfgolf.ae/courses/tower-links-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "yards": [
+        371,
+        383,
+        354,
+        184,
+        513,
+        397,
+        591,
+        194,
+        417,
+        393,
+        354,
+        151,
+        537,
+        367,
+        341,
+        152,
+        414,
+        531
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 135,
+          "source": "https://egfgolf.ae/courses/tower-links-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        343,
+        354,
+        330,
+        178,
+        513,
+        372,
+        565,
+        179,
+        377,
+        332,
+        317,
+        138,
+        511,
+        325,
+        309,
+        147,
+        400,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 133,
+          "source": "https://egfgolf.ae/courses/tower-links-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        313,
+        311,
+        306,
+        135,
+        499,
+        322,
+        498,
+        142,
+        327,
+        291,
+        278,
+        122,
+        485,
+        302,
+        273,
+        133,
+        298,
+        461
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "source": "https://egfgolf.ae/courses/tower-links-golf-club"
+        }
+      ]
+    }
+  ]
+}
