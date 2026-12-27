@@ -1,0 +1,217 @@
+{
+  "id": "au-phillip-island-golf-club-standard",
+  "name": "Phillip Island",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    13,
+    11,
+    15,
+    3,
+    17,
+    1,
+    5,
+    10,
+    8,
+    14,
+    12,
+    16,
+    4,
+    18,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        400,
+        523,
+        344,
+        175,
+        387,
+        153,
+        350,
+        408,
+        175,
+        560,
+        360,
+        319,
+        514,
+        457,
+        400,
+        185,
+        498
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        339,
+        350,
+        441,
+        289,
+        160,
+        386,
+        142,
+        335,
+        406,
+        152,
+        481,
+        255,
+        306,
+        472,
+        385,
+        307,
+        136,
+        478
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "au-echuca-back-nine-golf-course-standard",
+  "name": "Echuca Back Nine",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    2,
+    6,
+    8,
+    5,
+    9,
+    4,
+    1,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        347,
+        372,
+        500,
+        164,
+        404,
+        138,
+        383,
+        439,
+        548
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.6,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        346,
+        421,
+        162,
+        400,
+        136,
+        335,
+        355,
+        486
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 35.1,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

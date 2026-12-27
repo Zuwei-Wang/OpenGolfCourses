@@ -1,0 +1,120 @@
+{
+  "id": "au-korumburra-golf-club-standard",
+  "name": "Korumburra",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    8,
+    12,
+    4,
+    14,
+    6,
+    10,
+    2,
+    16,
+    5,
+    11,
+    3,
+    15,
+    7,
+    13,
+    1,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        135,
+        467,
+        305,
+        317,
+        379,
+        361,
+        177,
+        511,
+        337,
+        224,
+        344,
+        446,
+        155,
+        323,
+        393,
+        306,
+        394,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        131,
+        466,
+        301,
+        313,
+        377,
+        312,
+        168,
+        417,
+        334,
+        223,
+        249,
+        405,
+        131,
+        244,
+        377,
+        276,
+        394,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

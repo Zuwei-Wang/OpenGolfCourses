@@ -1,0 +1,96 @@
+{
+  "id": "au-euroa-golf-club-standard",
+  "name": "Euroa",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        490,
+        372,
+        494,
+        416,
+        185,
+        519,
+        365,
+        142,
+        375,
+        541,
+        352,
+        168,
+        489,
+        422,
+        229,
+        373,
+        362,
+        140
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        414,
+        306,
+        453,
+        326,
+        159,
+        428,
+        299,
+        126,
+        352,
+        456,
+        278,
+        135,
+        431,
+        384,
+        189,
+        347,
+        339,
+        124
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

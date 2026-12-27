@@ -1,0 +1,231 @@
+{
+  "id": "au-leongatha-golf-club-standard",
+  "name": "Leongatha",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    14,
+    18,
+    8,
+    16,
+    10,
+    6,
+    12,
+    2,
+    3,
+    1,
+    5,
+    15,
+    17,
+    7,
+    13,
+    11,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        405,
+        351,
+        323,
+        182,
+        334,
+        519,
+        203,
+        346,
+        449,
+        422,
+        460,
+        396,
+        341,
+        150,
+        389,
+        160,
+        373,
+        524
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        389,
+        341,
+        312,
+        172,
+        325,
+        512,
+        186,
+        335,
+        441,
+        410,
+        454,
+        387,
+        334,
+        140,
+        382,
+        151,
+        361,
+        514
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        378,
+        338,
+        306,
+        171,
+        324,
+        443,
+        166,
+        325,
+        434,
+        326,
+        453,
+        386,
+        328,
+        132,
+        324,
+        145,
+        295,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "color": "pink",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 106
+        }
+      ]
+    }
+  ]
+}

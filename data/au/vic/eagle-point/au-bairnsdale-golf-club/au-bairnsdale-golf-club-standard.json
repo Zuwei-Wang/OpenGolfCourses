@@ -1,0 +1,214 @@
+{
+  "id": "au-bairnsdale-golf-club-standard",
+  "name": "Bairnsdale",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    12,
+    10,
+    16,
+    18,
+    2,
+    4,
+    14,
+    8,
+    13,
+    17,
+    3,
+    11,
+    5,
+    9,
+    1,
+    7,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        383,
+        352,
+        537,
+        147,
+        338,
+        453,
+        422,
+        172,
+        381,
+        349,
+        157,
+        441,
+        550,
+        384,
+        376,
+        454,
+        213,
+        490
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        335,
+        303,
+        465,
+        137,
+        324,
+        442,
+        365,
+        130,
+        326,
+        303,
+        116,
+        404,
+        471,
+        285,
+        328,
+        432,
+        160,
+        390
+      ],
+      "pars": [
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 80
+        },
+        {
+          "group": "women",
+          "courseRating": 62.0,
+          "slopeRating": 93
+        }
+      ]
+    }
+  ]
+}

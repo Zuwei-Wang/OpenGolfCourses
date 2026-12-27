@@ -1,0 +1,147 @@
+{
+  "id": "au-black-bull-golf-course-standard",
+  "name": "Black Bull",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    6,
+    5,
+    14,
+    10,
+    12,
+    1,
+    16,
+    7,
+    13,
+    9,
+    4,
+    8,
+    11,
+    18,
+    2,
+    17,
+    3,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        360,
+        557,
+        393,
+        196,
+        386,
+        427,
+        507,
+        220,
+        384,
+        407,
+        430,
+        387,
+        536,
+        166,
+        420,
+        164,
+        381,
+        523
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        338,
+        530,
+        363,
+        179,
+        364,
+        406,
+        483,
+        198,
+        360,
+        392,
+        414,
+        365,
+        511,
+        136,
+        393,
+        144,
+        365,
+        494
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        285,
+        488,
+        308,
+        113,
+        311,
+        367,
+        433,
+        163,
+        316,
+        328,
+        385,
+        334,
+        466,
+        119,
+        331,
+        127,
+        289,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

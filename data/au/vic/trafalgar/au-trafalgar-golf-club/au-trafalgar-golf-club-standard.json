@@ -1,0 +1,167 @@
+{
+  "id": "au-trafalgar-golf-club-standard",
+  "name": "Trafalgar",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    12,
+    7,
+    6,
+    18,
+    14,
+    17,
+    8,
+    3,
+    2,
+    13,
+    15,
+    16,
+    9,
+    10,
+    11,
+    5,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        421,
+        192,
+        370,
+        416,
+        122,
+        476,
+        304,
+        357,
+        414,
+        581,
+        168,
+        330,
+        170,
+        487,
+        189,
+        365,
+        413,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        412,
+        164,
+        301,
+        387,
+        113,
+        451,
+        281,
+        302,
+        400,
+        509,
+        133,
+        301,
+        157,
+        465,
+        157,
+        306,
+        372,
+        334
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}
