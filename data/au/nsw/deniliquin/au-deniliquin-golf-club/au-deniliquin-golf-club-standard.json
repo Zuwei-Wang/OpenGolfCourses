@@ -1,0 +1,138 @@
+{
+  "id": "au-deniliquin-golf-club-standard",
+  "name": "Deniliquin",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        469,
+        236,
+        355,
+        370,
+        139,
+        401,
+        393,
+        471,
+        186,
+        423,
+        186,
+        487,
+        165,
+        531,
+        413,
+        331,
+        313,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "gold-short",
+      "name": "Gold Short",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 64.0,
+          "slopeRating": 108
+        }
+      ]
+    }
+  ]
+}

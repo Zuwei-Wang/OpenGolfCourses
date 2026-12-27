@@ -1,0 +1,91 @@
+{
+  "id": "au-henty-golf-club-standard",
+  "name": "Henty",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        273,
+        376,
+        395,
+        378,
+        564,
+        376,
+        131,
+        215,
+        373,
+        354,
+        293,
+        313,
+        139,
+        431,
+        198,
+        505,
+        343,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}
