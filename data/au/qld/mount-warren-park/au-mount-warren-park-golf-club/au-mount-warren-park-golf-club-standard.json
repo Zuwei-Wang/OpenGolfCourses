@@ -1,0 +1,184 @@
+{
+  "id": "au-mount-warren-park-golf-club-standard",
+  "name": "Mount Warren Park",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    18,
+    2,
+    10,
+    6,
+    16,
+    14,
+    12,
+    1,
+    5,
+    11,
+    9,
+    15,
+    7,
+    17,
+    3,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        569,
+        490,
+        154,
+        371,
+        191,
+        357,
+        497,
+        395,
+        175,
+        197,
+        499,
+        386,
+        377,
+        343,
+        393,
+        182,
+        523,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        506,
+        467,
+        153,
+        370,
+        185,
+        353,
+        487,
+        372,
+        162,
+        175,
+        478,
+        341,
+        365,
+        327,
+        383,
+        150,
+        503,
+        325
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        500,
+        373,
+        148,
+        320,
+        150,
+        353,
+        437,
+        332,
+        150,
+        164,
+        420,
+        324,
+        343,
+        334,
+        346,
+        176,
+        463,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

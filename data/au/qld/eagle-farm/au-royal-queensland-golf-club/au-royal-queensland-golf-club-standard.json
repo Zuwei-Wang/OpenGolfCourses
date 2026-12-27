@@ -1,0 +1,278 @@
+{
+  "id": "au-royal-queensland-golf-club-standard",
+  "name": "Royal Queensland",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    13,
+    15,
+    1,
+    11,
+    5,
+    3,
+    9,
+    6,
+    10,
+    14,
+    4,
+    2,
+    8,
+    18,
+    16,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black-championship",
+      "name": "Black Championship",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        388,
+        319,
+        437,
+        175,
+        443,
+        375,
+        560,
+        221,
+        524,
+        501,
+        171,
+        319,
+        405,
+        446,
+        525,
+        372,
+        137,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        371,
+        319,
+        399,
+        150,
+        348,
+        344,
+        523,
+        183,
+        492,
+        483,
+        157,
+        309,
+        392,
+        419,
+        488,
+        358,
+        137,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "green-composite",
+      "name": "Green Composite",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}
