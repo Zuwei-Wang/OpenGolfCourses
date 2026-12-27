@@ -1,0 +1,271 @@
+{
+  "id": "au-royal-sydney-golf-club-championship",
+  "name": "Championship",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    14,
+    11,
+    1,
+    18,
+    16,
+    4,
+    6,
+    7,
+    10,
+    8,
+    13,
+    17,
+    5,
+    3,
+    12,
+    2
+  ],
+  "tees": [
+    {
+      "id": "open",
+      "name": "Open",
+      "color": "red",
+      "yards": [
+        314,
+        484,
+        187,
+        435,
+        449,
+        121,
+        349,
+        419,
+        594,
+        229,
+        393,
+        533,
+        332,
+        359,
+        571,
+        481,
+        211,
+        428
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        3,
+        4
+      ],
+      "strokeIndex": [
+        16,
+        1,
+        12,
+        6,
+        3,
+        18,
+        15,
+        5,
+        10,
+        7,
+        8,
+        14,
+        13,
+        17,
+        11,
+        2,
+        9,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 82.0,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "color": "blue",
+      "yards": [
+        290,
+        484,
+        167,
+        412,
+        439,
+        115,
+        306,
+        411,
+        556,
+        212,
+        374,
+        519,
+        300,
+        313,
+        558,
+        451,
+        187,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "name": "Links",
+      "color": "white",
+      "yards": [
+        259,
+        455,
+        155,
+        388,
+        384,
+        109,
+        295,
+        367,
+        521,
+        189,
+        352,
+        454,
+        288,
+        303,
+        544,
+        424,
+        178,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "royal",
+      "name": "Royal",
+      "color": "black",
+      "yards": [
+        246,
+        446,
+        136,
+        362,
+        342,
+        96,
+        268,
+        343,
+        488,
+        176,
+        332,
+        443,
+        243,
+        280,
+        492,
+        417,
+        163,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "heath",
+      "name": "Heath",
+      "color": "green",
+      "yards": [
+        223,
+        363,
+        118,
+        328,
+        337,
+        86,
+        256,
+        332,
+        424,
+        165,
+        317,
+        435,
+        233,
+        271,
+        483,
+        365,
+        152,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

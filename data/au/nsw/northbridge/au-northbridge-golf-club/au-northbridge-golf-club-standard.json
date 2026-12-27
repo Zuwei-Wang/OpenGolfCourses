@@ -1,0 +1,175 @@
+{
+  "id": "au-northbridge-golf-club-standard",
+  "name": "Northbridge",
+  "pars": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        172,
+        199,
+        160,
+        312,
+        201,
+        208,
+        268,
+        262,
+        297,
+        375,
+        252,
+        340,
+        453,
+        346,
+        138,
+        154,
+        120,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        160,
+        177,
+        151,
+        293,
+        161,
+        195,
+        255,
+        253,
+        289,
+        359,
+        232,
+        326,
+        435,
+        335,
+        131,
+        144,
+        113,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 64.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 62.0,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

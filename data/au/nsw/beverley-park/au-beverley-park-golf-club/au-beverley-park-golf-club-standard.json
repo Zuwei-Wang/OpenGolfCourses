@@ -1,0 +1,219 @@
+{
+  "id": "au-beverley-park-golf-club-standard",
+  "name": "Beverley Park",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    15,
+    14,
+    9,
+    10,
+    3,
+    8,
+    5,
+    11,
+    7,
+    2,
+    16,
+    13,
+    17,
+    1,
+    6,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        513,
+        402,
+        167,
+        370,
+        371,
+        363,
+        385,
+        410,
+        402,
+        323,
+        167,
+        531,
+        137,
+        352,
+        323,
+        405,
+        176,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        487,
+        402,
+        163,
+        350,
+        338,
+        363,
+        355,
+        410,
+        402,
+        323,
+        167,
+        493,
+        137,
+        352,
+        306,
+        405,
+        176,
+        272
+      ],
+      "pars": [
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

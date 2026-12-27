@@ -1,0 +1,294 @@
+{
+  "id": "au-pymble-golf-club-standard",
+  "name": "Pymble",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    18,
+    7,
+    12,
+    5,
+    1,
+    11,
+    17,
+    10,
+    3,
+    6,
+    16,
+    14,
+    15,
+    13,
+    9,
+    2,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "yards": [
+        502,
+        544,
+        166,
+        445,
+        352,
+        318,
+        501,
+        172,
+        392,
+        429,
+        119,
+        465,
+        340,
+        498,
+        179,
+        352,
+        390,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        466,
+        480,
+        172,
+        441,
+        360,
+        299,
+        483,
+        127,
+        372,
+        433,
+        126,
+        451,
+        295,
+        475,
+        177,
+        359,
+        342,
+        133
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        435,
+        480,
+        155,
+        425,
+        352,
+        296,
+        470,
+        122,
+        366,
+        418,
+        101,
+        430,
+        295,
+        457,
+        136,
+        350,
+        338,
+        125
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        435,
+        399,
+        155,
+        425,
+        257,
+        257,
+        470,
+        122,
+        296,
+        315,
+        101,
+        376,
+        295,
+        457,
+        136,
+        226,
+        276,
+        125
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

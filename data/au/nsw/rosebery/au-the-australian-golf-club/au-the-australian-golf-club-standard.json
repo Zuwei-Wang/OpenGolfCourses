@@ -1,0 +1,248 @@
+{
+  "id": "au-the-australian-golf-club-standard",
+  "name": "The Australian",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    16,
+    6,
+    14,
+    12,
+    10,
+    8,
+    4,
+    2,
+    5,
+    17,
+    9,
+    7,
+    15,
+    11,
+    3,
+    1,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        504,
+        217,
+        372,
+        211,
+        605,
+        413,
+        429,
+        481,
+        464,
+        417,
+        188,
+        421,
+        396,
+        530,
+        206,
+        470,
+        436,
+        531
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        488,
+        182,
+        359,
+        186,
+        549,
+        409,
+        408,
+        435,
+        428,
+        404,
+        172,
+        395,
+        381,
+        517,
+        189,
+        433,
+        413,
+        515
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        470,
+        157,
+        349,
+        165,
+        538,
+        404,
+        387,
+        425,
+        384,
+        397,
+        162,
+        389,
+        362,
+        504,
+        180,
+        413,
+        405,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        439,
+        140,
+        317,
+        126,
+        498,
+        399,
+        342,
+        370,
+        316,
+        311,
+        139,
+        306,
+        335,
+        467,
+        164,
+        405,
+        348,
+        442
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}
