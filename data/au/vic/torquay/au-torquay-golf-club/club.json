@@ -1,0 +1,25 @@
+{
+  "id": "au-torquay-golf-club",
+  "name": "Torquay Golf Club",
+  "address": "1 Great Ocean Road, Torquay VIC 3228",
+  "reviewed": "2026-12-27",
+  "sources": [
+    "https://torquay.miclub.com.au/cms/golf/tour/",
+    "https://golfer.com.au/clubs/torquay-golf-club",
+    "https://thegrint.com/golf-courses/rest-of-world/australia/racv-torquay/racv-torquay",
+    "https://www.openstreetmap.org/way/41694788"
+  ],
+  "code": "au",
+  "region": "vic",
+  "cityId": "torquay",
+  "district": "torquay",
+  "city": {
+    "en": "Torquay"
+  },
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-27). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Distances converted from published metres to yards (divided by 0.9144, rounded once). Australian integer Scratch Ratings recorded as courseRating (e.g. 72.0) per maintainer decision 2026-12-27: they are Golf Australia's official WHS ratings rounded to whole numbers. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": -38.34161,
+    "longitude": 144.31237
+  },
+  "locationSource": "https://www.openstreetmap.org/way/41694788"
+}

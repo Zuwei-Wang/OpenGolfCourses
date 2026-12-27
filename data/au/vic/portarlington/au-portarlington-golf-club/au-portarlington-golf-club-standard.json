@@ -1,0 +1,331 @@
+{
+  "id": "au-portarlington-golf-club-standard",
+  "name": "Portarlington",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    7,
+    4,
+    5,
+    12,
+    9,
+    8,
+    10,
+    17,
+    3,
+    15,
+    6,
+    18,
+    2,
+    1,
+    14,
+    11,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        284,
+        194,
+        401,
+        388,
+        180,
+        536,
+        389,
+        361,
+        484,
+        405,
+        528,
+        361,
+        264,
+        442,
+        422,
+        352,
+        156,
+        348
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        284,
+        175,
+        390,
+        373,
+        166,
+        511,
+        362,
+        328,
+        474,
+        395,
+        517,
+        344,
+        253,
+        422,
+        371,
+        335,
+        98,
+        337
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        273,
+        174,
+        388,
+        358,
+        114,
+        411,
+        346,
+        312,
+        484,
+        353,
+        503,
+        331,
+        264,
+        437,
+        339,
+        317,
+        126,
+        332
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        273,
+        161,
+        385,
+        351,
+        108,
+        408,
+        340,
+        308,
+        464,
+        346,
+        501,
+        325,
+        171,
+        396,
+        332,
+        293,
+        98,
+        278
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        252,
+        93,
+        241,
+        252,
+        98,
+        339,
+        246,
+        142,
+        252,
+        148,
+        306,
+        87,
+        142,
+        284,
+        257,
+        235,
+        98,
+        262
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.0,
+          "slopeRating": 95
+        },
+        {
+          "group": "women",
+          "courseRating": 62.0,
+          "slopeRating": 101
+        }
+      ]
+    }
+  ]
+}

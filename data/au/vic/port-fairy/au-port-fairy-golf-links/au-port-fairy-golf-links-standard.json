@@ -1,0 +1,120 @@
+{
+  "id": "au-port-fairy-golf-links-standard",
+  "name": "Port Fairy",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    12,
+    16,
+    10,
+    14,
+    8,
+    2,
+    15,
+    7,
+    9,
+    11,
+    17,
+    18,
+    1,
+    6,
+    4,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        506,
+        357,
+        332,
+        183,
+        490,
+        358,
+        404,
+        133,
+        388,
+        350,
+        154,
+        509,
+        304,
+        446,
+        195,
+        399,
+        401,
+        529
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        462,
+        245,
+        254,
+        157,
+        442,
+        294,
+        352,
+        130,
+        378,
+        308,
+        131,
+        423,
+        292,
+        366,
+        153,
+        355,
+        354,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

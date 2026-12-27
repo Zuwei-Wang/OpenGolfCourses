@@ -1,0 +1,120 @@
+{
+  "id": "au-terang-golf-club-standard",
+  "name": "Terang",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    6,
+    10,
+    2,
+    17,
+    4,
+    9,
+    14,
+    13,
+    16,
+    18,
+    12,
+    3,
+    7,
+    5,
+    11,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        359,
+        323,
+        152,
+        503,
+        401,
+        162,
+        547,
+        186,
+        343,
+        470,
+        140,
+        317,
+        336,
+        549,
+        352,
+        355,
+        354,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        354,
+        295,
+        100,
+        465,
+        347,
+        151,
+        448,
+        166,
+        335,
+        402,
+        124,
+        315,
+        288,
+        484,
+        238,
+        282,
+        312,
+        311
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

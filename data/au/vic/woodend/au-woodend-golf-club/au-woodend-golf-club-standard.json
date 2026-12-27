@@ -1,0 +1,83 @@
+{
+  "id": "au-woodend-golf-club-standard",
+  "name": "Woodend",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    3,
+    14,
+    1,
+    8,
+    13,
+    6,
+    5,
+    9,
+    7,
+    15,
+    18,
+    4,
+    2,
+    16,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        357,
+        114,
+        379,
+        145,
+        189,
+        325,
+        348,
+        365,
+        405,
+        314,
+        179,
+        320,
+        277,
+        203,
+        348,
+        453,
+        151,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}
