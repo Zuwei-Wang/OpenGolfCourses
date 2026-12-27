@@ -1,0 +1,96 @@
+{
+  "id": "ph-the-cliffs-golf-and-beach-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    6,
+    2,
+    8,
+    4,
+    9,
+    7,
+    1,
+    5
+  ],
+  "tees": [
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        379,
+        406,
+        569,
+        157,
+        426,
+        172,
+        334,
+        548,
+        381
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        343,
+        377,
+        530,
+        140,
+        350,
+        143,
+        299,
+        512,
+        346
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        297,
+        331,
+        490,
+        128,
+        328,
+        121,
+        248,
+        464,
+        301
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        229,
+        273,
+        451,
+        102,
+        293,
+        109,
+        201,
+        406,
+        250
+      ],
+      "ratings": []
+    }
+  ]
+}

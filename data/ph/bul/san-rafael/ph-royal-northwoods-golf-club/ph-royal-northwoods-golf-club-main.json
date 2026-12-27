@@ -1,0 +1,190 @@
+{
+  "id": "ph-royal-northwoods-golf-club-main",
+  "name": "Main",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    15,
+    3,
+    9,
+    11,
+    17,
+    7,
+    5,
+    8,
+    14,
+    18,
+    2,
+    4,
+    10,
+    16,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        533,
+        417,
+        163,
+        422,
+        574,
+        391,
+        167,
+        421,
+        427,
+        437,
+        374,
+        172,
+        520,
+        439,
+        558,
+        196,
+        381,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 136,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/royal-northwoods-golf-club/royal-northwoods-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        497,
+        391,
+        150,
+        395,
+        545,
+        369,
+        148,
+        381,
+        410,
+        416,
+        344,
+        152,
+        496,
+        401,
+        531,
+        173,
+        367,
+        366
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 133,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/royal-northwoods-golf-club/royal-northwoods-golf-club"
+        },
+        {
+          "courseRating": 77.7,
+          "slopeRating": 134,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/royal-northwoods-golf-club/royal-northwoods-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        477,
+        378,
+        139,
+        380,
+        519,
+        357,
+        128,
+        365,
+        385,
+        396,
+        329,
+        135,
+        465,
+        384,
+        514,
+        160,
+        346,
+        349
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 130,
+          "group": "men",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/royal-northwoods-golf-club/royal-northwoods-golf-club"
+        },
+        {
+          "courseRating": 75.1,
+          "slopeRating": 131,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/royal-northwoods-golf-club/royal-northwoods-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        422,
+        362,
+        122,
+        348,
+        456,
+        337,
+        102,
+        336,
+        372,
+        346,
+        314,
+        119,
+        436,
+        344,
+        475,
+        139,
+        321,
+        331
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 125,
+          "group": "women",
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/royal-northwoods-golf-club/royal-northwoods-golf-club"
+        }
+      ]
+    }
+  ]
+}

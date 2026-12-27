@@ -1,0 +1,62 @@
+{
+  "id": "ph-western-command-golf-club-main",
+  "name": "Western Front",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    2,
+    7,
+    8,
+    9,
+    5,
+    1,
+    6,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white-front",
+      "name": "White - Front",
+      "color": "white",
+      "yards": [
+        416,
+        185,
+        375,
+        412,
+        475,
+        420,
+        157,
+        330,
+        425
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white-back",
+      "name": "White - Back",
+      "color": "white",
+      "yards": [
+        395,
+        172,
+        368,
+        402,
+        463,
+        410,
+        151,
+        319,
+        415
+      ],
+      "ratings": []
+    }
+  ]
+}

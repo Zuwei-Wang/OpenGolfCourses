@@ -1,0 +1,136 @@
+{
+  "id": "ph-canlubang-golf-and-country-club-north",
+  "name": "North Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    9,
+    3,
+    11,
+    13,
+    15,
+    5,
+    17,
+    1,
+    14,
+    12,
+    10,
+    2,
+    16,
+    18,
+    8,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        424,
+        563,
+        400,
+        172,
+        370,
+        179,
+        382,
+        344,
+        552,
+        360,
+        192,
+        379,
+        455,
+        494,
+        187,
+        426,
+        564,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 136,
+          "source": "https://www.golfpass.com/travel-advisor/courses/32221-canlubang-golf-country-club-north-course/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        525,
+        358,
+        168,
+        329,
+        164,
+        348,
+        326,
+        514,
+        357,
+        163,
+        359,
+        423,
+        451,
+        164,
+        388,
+        545,
+        394
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 131,
+          "source": "https://www.golfpass.com/travel-advisor/courses/32221-canlubang-golf-country-club-north-course/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        345,
+        477,
+        321,
+        111,
+        299,
+        141,
+        331,
+        308,
+        505,
+        283,
+        143,
+        332,
+        329,
+        421,
+        134,
+        373,
+        515,
+        330
+      ],
+      "ratings": []
+    }
+  ]
+}

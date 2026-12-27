@@ -1,0 +1,211 @@
+{
+  "id": "ph-the-orchard-golf-and-country-club-palmer",
+  "name": "Palmer Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    13,
+    5,
+    17,
+    1,
+    15,
+    3,
+    7,
+    2,
+    14,
+    18,
+    12,
+    8,
+    4,
+    16,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        440,
+        521,
+        455,
+        487,
+        191,
+        506,
+        199,
+        404,
+        413,
+        403,
+        345,
+        152,
+        385,
+        535,
+        427,
+        206,
+        405,
+        574
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 141,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/the-palmer"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        413,
+        490,
+        359,
+        456,
+        177,
+        470,
+        179,
+        382,
+        394,
+        373,
+        324,
+        140,
+        360,
+        485,
+        403,
+        187,
+        384,
+        537
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/the-palmer"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        373,
+        454,
+        352,
+        427,
+        153,
+        431,
+        152,
+        339,
+        356,
+        342,
+        300,
+        118,
+        341,
+        468,
+        366,
+        168,
+        348,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.6,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/the-palmer"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        406,
+        330,
+        363,
+        138,
+        389,
+        132,
+        303,
+        319,
+        332,
+        283,
+        103,
+        320,
+        445,
+        317,
+        150,
+        318,
+        455
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/the-palmer"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        335,
+        381,
+        303,
+        337,
+        120,
+        359,
+        86,
+        270,
+        290,
+        290,
+        266,
+        88,
+        265,
+        406,
+        286,
+        140,
+        280,
+        421
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.3,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/the-palmer"
+        }
+      ]
+    }
+  ]
+}

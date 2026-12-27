@@ -1,0 +1,204 @@
+{
+  "id": "ph-the-orchard-golf-and-country-club-player",
+  "name": "Player Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    17,
+    1,
+    15,
+    7,
+    13,
+    11,
+    5,
+    10,
+    16,
+    2,
+    4,
+    18,
+    8,
+    14,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        359,
+        381,
+        196,
+        513,
+        208,
+        396,
+        367,
+        372,
+        578,
+        426,
+        163,
+        610,
+        357,
+        179,
+        465,
+        381,
+        449,
+        503
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/player"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        329,
+        354,
+        169,
+        494,
+        195,
+        378,
+        360,
+        317,
+        538,
+        391,
+        159,
+        562,
+        340,
+        160,
+        441,
+        319,
+        429,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/player"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        320,
+        340,
+        160,
+        469,
+        182,
+        350,
+        330,
+        283,
+        510,
+        375,
+        155,
+        532,
+        322,
+        154,
+        412,
+        299,
+        420,
+        458
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        312,
+        333,
+        156,
+        455,
+        177,
+        340,
+        324,
+        252,
+        500,
+        367,
+        151,
+        509,
+        285,
+        140,
+        390,
+        275,
+        405,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/player"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        293,
+        313,
+        124,
+        448,
+        172,
+        303,
+        318,
+        228,
+        462,
+        324,
+        100,
+        480,
+        251,
+        128,
+        363,
+        244,
+        386,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/the-orchard-golf-and-country-club/player"
+        }
+      ]
+    }
+  ]
+}

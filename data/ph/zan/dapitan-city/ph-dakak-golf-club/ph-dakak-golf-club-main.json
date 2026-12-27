@@ -1,0 +1,174 @@
+{
+  "id": "ph-dakak-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    1,
+    7,
+    5,
+    15,
+    9,
+    13,
+    3,
+    10,
+    4,
+    18,
+    6,
+    16,
+    12,
+    8,
+    14,
+    2
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        347,
+        220,
+        484,
+        400,
+        419,
+        174,
+        329,
+        190,
+        502,
+        337,
+        525,
+        161,
+        373,
+        340,
+        215,
+        389,
+        170,
+        507
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 128,
+          "source": "https://www.golfcore.org/courses/dakak-golf-club-inc/"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        327,
+        205,
+        454,
+        388,
+        398,
+        150,
+        304,
+        148,
+        487,
+        319,
+        473,
+        146,
+        345,
+        330,
+        205,
+        358,
+        160,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 124,
+          "source": "https://www.golfcore.org/courses/dakak-golf-club-inc/"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "yards": [
+        300,
+        127,
+        434,
+        358,
+        383,
+        140,
+        287,
+        133,
+        472,
+        285,
+        458,
+        120,
+        325,
+        319,
+        187,
+        335,
+        142,
+        468
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 118,
+          "source": "https://www.golfcore.org/courses/dakak-golf-club-inc/"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "Front",
+      "yards": [
+        295,
+        104,
+        400,
+        328,
+        368,
+        105,
+        262,
+        100,
+        457,
+        259,
+        443,
+        120,
+        305,
+        300,
+        167,
+        283,
+        100,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 120,
+          "source": "https://www.golfcore.org/courses/dakak-golf-club-inc/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "ph-brittannika-golf-club-main",
+  "name": "Main",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    2,
+    1,
+    4,
+    6,
+    7,
+    16,
+    9,
+    10,
+    17,
+    8,
+    5,
+    3,
+    14,
+    11,
+    12,
+    15,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        205,
+        380,
+        340,
+        350,
+        302,
+        161,
+        270,
+        265,
+        145,
+        235,
+        115,
+        190,
+        139,
+        223,
+        182,
+        125,
+        140,
+        271
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 110,
+          "source": "https://www.golfcore.org/courses/brittannika-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        200,
+        372,
+        325,
+        344,
+        298,
+        155,
+        270,
+        263,
+        143,
+        225,
+        112,
+        185,
+        136,
+        215,
+        180,
+        125,
+        140,
+        266
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.6,
+          "slopeRating": 109,
+          "source": "https://www.golfcore.org/courses/brittannika-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        168,
+        275,
+        255,
+        272,
+        257,
+        128,
+        220,
+        241,
+        118,
+        190,
+        105,
+        160,
+        127,
+        213,
+        175,
+        119,
+        130,
+        216
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 60.0,
+          "slopeRating": 102,
+          "source": "https://www.golfcore.org/courses/brittannika-golf-club/"
+        }
+      ]
+    }
+  ]
+}

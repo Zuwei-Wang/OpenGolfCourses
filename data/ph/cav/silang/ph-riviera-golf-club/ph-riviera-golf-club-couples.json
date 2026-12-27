@@ -1,0 +1,203 @@
+{
+  "id": "ph-riviera-golf-club-couples",
+  "name": "Couples Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    17,
+    3,
+    1,
+    13,
+    7,
+    5,
+    9,
+    16,
+    4,
+    6,
+    8,
+    18,
+    2,
+    10,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        390,
+        544,
+        373,
+        457,
+        459,
+        190,
+        567,
+        226,
+        427,
+        343,
+        528,
+        389,
+        441,
+        140,
+        459,
+        540,
+        173,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/riviera-golf-club/couples"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        355,
+        507,
+        348,
+        406,
+        418,
+        172,
+        530,
+        206,
+        394,
+        331,
+        514,
+        346,
+        405,
+        117,
+        434,
+        518,
+        154,
+        367
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/riviera-golf-club/couples"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        355,
+        507,
+        348,
+        375,
+        380,
+        172,
+        492,
+        186,
+        345,
+        331,
+        476,
+        290,
+        365,
+        117,
+        376,
+        518,
+        154,
+        367
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        315,
+        471,
+        300,
+        375,
+        380,
+        146,
+        492,
+        186,
+        345,
+        295,
+        476,
+        290,
+        365,
+        94,
+        376,
+        488,
+        133,
+        331
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.4,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/riviera-golf-club/couples"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        296,
+        433,
+        254,
+        319,
+        315,
+        99,
+        443,
+        115,
+        300,
+        252,
+        320,
+        274,
+        335,
+        63,
+        325,
+        432,
+        100,
+        270
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/riviera-golf-club/couples"
+        }
+      ]
+    }
+  ]
+}

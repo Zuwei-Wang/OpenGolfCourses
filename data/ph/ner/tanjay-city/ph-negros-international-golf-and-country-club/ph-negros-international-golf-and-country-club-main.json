@@ -1,0 +1,144 @@
+{
+  "id": "ph-negros-international-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    10,
+    2,
+    4,
+    8,
+    16,
+    6,
+    12,
+    17,
+    11,
+    13,
+    5,
+    3,
+    9,
+    15,
+    7,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        367,
+        173,
+        342,
+        385,
+        507,
+        400,
+        132,
+        513,
+        368,
+        500,
+        525,
+        200,
+        407,
+        400,
+        340,
+        228,
+        493,
+        420
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        330,
+        159,
+        342,
+        380,
+        490,
+        368,
+        132,
+        470,
+        332,
+        363,
+        498,
+        192,
+        371,
+        380,
+        332,
+        203,
+        453,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 134,
+          "source": "https://www.golfpass.com/travel-advisor/courses/32192-negros-international-golf-and-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        271,
+        122,
+        292,
+        250,
+        380,
+        342,
+        132,
+        362,
+        283,
+        313,
+        464,
+        153,
+        338,
+        280,
+        326,
+        195,
+        373,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.2,
+          "slopeRating": 111,
+          "source": "https://www.golfpass.com/travel-advisor/courses/32192-negros-international-golf-and-country-club/scorecard-and-layout"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 114,
+          "source": "https://www.golfpass.com/travel-advisor/courses/32192-negros-international-golf-and-country-club/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

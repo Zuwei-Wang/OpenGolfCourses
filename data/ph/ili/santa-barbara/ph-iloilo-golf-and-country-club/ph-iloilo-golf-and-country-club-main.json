@@ -1,0 +1,137 @@
+{
+  "id": "ph-iloilo-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    7,
+    9,
+    17,
+    15,
+    11,
+    1,
+    13,
+    14,
+    6,
+    12,
+    16,
+    2,
+    4,
+    18,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        402,
+        445,
+        309,
+        516,
+        166,
+        319,
+        333,
+        421,
+        303,
+        170,
+        389,
+        261,
+        179,
+        540,
+        428,
+        165,
+        381,
+        326
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/iloilo-golf-and-country-club/iloilo-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        395,
+        419,
+        286,
+        499,
+        156,
+        314,
+        317,
+        410,
+        285,
+        156,
+        377,
+        250,
+        150,
+        529,
+        409,
+        152,
+        365,
+        309
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        392,
+        391,
+        273,
+        458,
+        150,
+        307,
+        290,
+        372,
+        276,
+        145,
+        370,
+        241,
+        143,
+        488,
+        364,
+        146,
+        311,
+        296
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/iloilo-golf-and-country-club/iloilo-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

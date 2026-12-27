@@ -1,0 +1,178 @@
+{
+  "id": "ph-summit-point-golf-and-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    9,
+    11,
+    3,
+    15,
+    1,
+    17,
+    5,
+    12,
+    4,
+    10,
+    16,
+    6,
+    14,
+    2,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        391,
+        169,
+        511,
+        419,
+        580,
+        195,
+        425,
+        192,
+        546,
+        369,
+        472,
+        416,
+        184,
+        572,
+        365,
+        593,
+        186,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/summit-point-golf-and-country-club/summit-point-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        358,
+        146,
+        479,
+        382,
+        557,
+        187,
+        403,
+        158,
+        516,
+        350,
+        434,
+        407,
+        162,
+        550,
+        350,
+        565,
+        151,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/summit-point-golf-and-country-club/summit-point-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        326,
+        121,
+        446,
+        345,
+        535,
+        159,
+        380,
+        137,
+        490,
+        317,
+        406,
+        339,
+        122,
+        513,
+        285,
+        536,
+        122,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.1,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/summit-point-golf-and-country-club/summit-point-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        296,
+        102,
+        419,
+        301,
+        508,
+        133,
+        359,
+        115,
+        466,
+        294,
+        368,
+        313,
+        117,
+        469,
+        248,
+        511,
+        98,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/summit-point-golf-and-country-club/summit-point-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}
