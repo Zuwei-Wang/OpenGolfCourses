@@ -1,0 +1,194 @@
+{
+  "id": "au-charlestown-golf-club-standard",
+  "name": "Charlestown",
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    15,
+    10,
+    16,
+    2,
+    13,
+    6,
+    17,
+    11,
+    12,
+    7,
+    1,
+    9,
+    4,
+    14,
+    8,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 140
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        301,
+        139,
+        495,
+        483,
+        387,
+        185,
+        329,
+        339,
+        305,
+        171,
+        331,
+        414,
+        202,
+        382,
+        346,
+        523,
+        394,
+        551
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 135
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        220,
+        126,
+        441,
+        470,
+        340,
+        179,
+        312,
+        328,
+        291,
+        153,
+        296,
+        387,
+        180,
+        347,
+        332,
+        453,
+        249,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "au-highlands-golf-club-standard",
+  "name": "Highlands",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    11,
+    17,
+    1,
+    13,
+    3,
+    9,
+    15,
+    12,
+    6,
+    16,
+    4,
+    8,
+    10,
+    14,
+    2,
+    18
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        361,
+        594,
+        376,
+        200,
+        515,
+        409,
+        270,
+        414,
+        412,
+        320,
+        364,
+        170,
+        361,
+        475,
+        159,
+        358,
+        227,
+        116
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        347,
+        569,
+        365,
+        192,
+        510,
+        386,
+        270,
+        404,
+        409,
+        309,
+        332,
+        170,
+        359,
+        469,
+        151,
+        358,
+        227,
+        114
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        354,
+        467,
+        365,
+        184,
+        509,
+        381,
+        255,
+        396,
+        405,
+        290,
+        273,
+        170,
+        354,
+        402,
+        151,
+        357,
+        227,
+        108
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        288,
+        467,
+        313,
+        183,
+        494,
+        312,
+        255,
+        372,
+        330,
+        290,
+        273,
+        145,
+        350,
+        402,
+        135,
+        352,
+        223,
+        102
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}
