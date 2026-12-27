@@ -1,0 +1,178 @@
+{
+  "id": "bn-rba-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    10,
+    14,
+    12,
+    16,
+    2,
+    4,
+    6,
+    18,
+    7,
+    11,
+    17,
+    1,
+    9,
+    3,
+    13,
+    5,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        544,
+        184,
+        355,
+        413,
+        191,
+        553,
+        431,
+        408,
+        367,
+        405,
+        396,
+        172,
+        609,
+        218,
+        442,
+        188,
+        559,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 135,
+          "source": "https://sharkclub.golf/courses/rba_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        522,
+        161,
+        331,
+        381,
+        171,
+        521,
+        395,
+        376,
+        327,
+        372,
+        365,
+        143,
+        573,
+        199,
+        412,
+        173,
+        518,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 132,
+          "source": "https://sharkclub.golf/courses/rba_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        480,
+        136,
+        297,
+        344,
+        148,
+        481,
+        363,
+        354,
+        287,
+        338,
+        325,
+        114,
+        531,
+        166,
+        382,
+        159,
+        487,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.3,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/royal-brunei-airlines-golf-club/royal-brunei-airlines-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        437,
+        116,
+        259,
+        303,
+        129,
+        456,
+        342,
+        338,
+        250,
+        303,
+        295,
+        90,
+        497,
+        144,
+        350,
+        149,
+        457,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/royal-brunei-airlines-golf-club/royal-brunei-airlines-golf-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "id-modern-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    9,
+    17,
+    7,
+    11,
+    1,
+    5,
+    13,
+    14,
+    6,
+    18,
+    2,
+    4,
+    16,
+    12,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        523,
+        418,
+        187,
+        365,
+        522,
+        180,
+        443,
+        413,
+        362,
+        392,
+        172,
+        387,
+        448,
+        565,
+        372,
+        398,
+        208,
+        547
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.4,
+          "slopeRating": 134,
+          "source": "https://makamura.id/en/golf/course/modern-golf-country-club-17?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        501,
+        394,
+        139,
+        349,
+        497,
+        165,
+        419,
+        383,
+        334,
+        371,
+        152,
+        359,
+        420,
+        529,
+        339,
+        365,
+        179,
+        518
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.5,
+          "slopeRating": 132,
+          "source": "https://makamura.id/en/golf/course/modern-golf-country-club-17?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        466,
+        374,
+        135,
+        329,
+        470,
+        153,
+        404,
+        352,
+        315,
+        344,
+        137,
+        339,
+        395,
+        505,
+        317,
+        354,
+        163,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 130,
+          "source": "https://makamura.id/en/golf/course/modern-golf-country-club-17?tab=hole"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        445,
+        354,
+        126,
+        296,
+        448,
+        140,
+        384,
+        320,
+        284,
+        320,
+        119,
+        297,
+        365,
+        456,
+        284,
+        327,
+        135,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 132,
+          "source": "https://makamura.id/en/golf/course/modern-golf-country-club-17?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

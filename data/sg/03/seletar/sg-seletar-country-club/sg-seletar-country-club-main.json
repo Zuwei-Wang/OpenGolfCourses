@@ -1,0 +1,197 @@
+{
+  "id": "sg-seletar-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    1,
+    9,
+    17,
+    13,
+    3,
+    11,
+    5,
+    12,
+    14,
+    4,
+    18,
+    6,
+    2,
+    8,
+    16,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        424,
+        214,
+        457,
+        547,
+        315,
+        222,
+        547,
+        404,
+        436,
+        535,
+        195,
+        460,
+        161,
+        526,
+        427,
+        401,
+        389,
+        410
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        393,
+        196,
+        434,
+        512,
+        301,
+        201,
+        529,
+        386,
+        421,
+        521,
+        186,
+        445,
+        140,
+        516,
+        416,
+        378,
+        370,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 138,
+          "source": "https://seletar-country-club.b-cdn.net/wp-content/uploads/2026/10/TOC-MonthlyMedals2026-StrokeplayV3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        361,
+        175,
+        401,
+        483,
+        272,
+        175,
+        514,
+        361,
+        383,
+        502,
+        171,
+        417,
+        124,
+        502,
+        395,
+        346,
+        350,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 137,
+          "source": "https://seletar-country-club.b-cdn.net/wp-content/uploads/2026/10/TOC-MonthlyMedals2026-StrokeplayV3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        316,
+        156,
+        335,
+        437,
+        252,
+        156,
+        441,
+        342,
+        329,
+        417,
+        119,
+        402,
+        114,
+        462,
+        343,
+        318,
+        338,
+        309
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        155,
+        334,
+        436,
+        250,
+        155,
+        440,
+        341,
+        328,
+        416,
+        118,
+        401,
+        113,
+        460,
+        342,
+        317,
+        337,
+        308
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 133,
+          "source": "https://seletar-country-club.b-cdn.net/wp-content/uploads/2026/10/TOC-MonthlyMedals2026-StrokeplayV3.pdf"
+        }
+      ]
+    }
+  ]
+}

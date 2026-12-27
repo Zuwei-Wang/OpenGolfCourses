@@ -1,0 +1,174 @@
+{
+  "id": "id-padang-golf-sukajadi-sukajadi",
+  "name": "Padang Golf Sukajadi",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    2,
+    16,
+    6,
+    4,
+    12,
+    10,
+    18,
+    15,
+    13,
+    5,
+    9,
+    17,
+    3,
+    11,
+    1,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        411,
+        454,
+        514,
+        178,
+        355,
+        379,
+        352,
+        538,
+        187,
+        194,
+        377,
+        420,
+        384,
+        208,
+        599,
+        352,
+        439,
+        574
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/padang-golf-sukajadi/hole-15-green-a"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        381,
+        388,
+        549,
+        155,
+        324,
+        334,
+        322,
+        509,
+        170,
+        194,
+        347,
+        397,
+        344,
+        166,
+        566,
+        343,
+        410,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 137,
+          "source": "https://sharkclub.golf/courses/padang_golf_sukajadi_batam.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        369,
+        379,
+        535,
+        147,
+        312,
+        320,
+        309,
+        497,
+        159,
+        172,
+        316,
+        387,
+        330,
+        152,
+        539,
+        334,
+        389,
+        516
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 134,
+          "source": "https://sharkclub.golf/courses/padang_golf_sukajadi_batam.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        329,
+        352,
+        502,
+        118,
+        277,
+        284,
+        269,
+        454,
+        131,
+        150,
+        279,
+        332,
+        301,
+        140,
+        528,
+        314,
+        352,
+        482
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/padang-golf-sukajadi/hole-15-green-a"
+        }
+      ]
+    }
+  ]
+}

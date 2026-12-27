@@ -1,0 +1,138 @@
+{
+  "id": "id-arcamanik-city-golf-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    15,
+    17,
+    7,
+    5,
+    3,
+    11,
+    9,
+    8,
+    10,
+    16,
+    2,
+    12,
+    4,
+    18,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        360,
+        372,
+        596,
+        202,
+        401,
+        406,
+        155,
+        571,
+        352,
+        393,
+        551,
+        424,
+        217,
+        368,
+        174,
+        541,
+        389,
+        366
+      ],
+      "ratings": [],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        343,
+        358,
+        562,
+        185,
+        387,
+        377,
+        131,
+        556,
+        330,
+        380,
+        535,
+        399,
+        203,
+        355,
+        159,
+        528,
+        370,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/arcamanik-city-golf/arcamanik-city-golf"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        299,
+        300,
+        516,
+        162,
+        334,
+        330,
+        109,
+        501,
+        291,
+        307,
+        498,
+        335,
+        153,
+        309,
+        155,
+        453,
+        324,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/arcamanik-city-golf/arcamanik-city-golf"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

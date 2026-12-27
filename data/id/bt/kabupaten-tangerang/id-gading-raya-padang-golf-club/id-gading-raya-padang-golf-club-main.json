@@ -1,0 +1,178 @@
+{
+  "id": "id-gading-raya-padang-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    16,
+    12,
+    2,
+    18,
+    14,
+    10,
+    6,
+    17,
+    3,
+    7,
+    9,
+    15,
+    5,
+    1,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        425,
+        575,
+        171,
+        392,
+        421,
+        374,
+        211,
+        536,
+        401,
+        539,
+        416,
+        203,
+        399,
+        180,
+        414,
+        448,
+        372,
+        542
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.2,
+          "slopeRating": 138,
+          "source": "https://makamura.id/en/golf/course/gading-raya-padang-golf-club-13?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        401,
+        537,
+        157,
+        375,
+        389,
+        348,
+        183,
+        510,
+        375,
+        518,
+        394,
+        183,
+        365,
+        163,
+        392,
+        416,
+        351,
+        494
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 133,
+          "source": "https://makamura.id/en/golf/course/gading-raya-padang-golf-club-13?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        378,
+        515,
+        145,
+        359,
+        359,
+        328,
+        159,
+        481,
+        341,
+        500,
+        365,
+        159,
+        348,
+        147,
+        377,
+        381,
+        329,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.3,
+          "slopeRating": 130,
+          "source": "https://makamura.id/en/golf/course/gading-raya-padang-golf-club-13?tab=hole"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        357,
+        482,
+        135,
+        299,
+        332,
+        291,
+        139,
+        447,
+        300,
+        460,
+        341,
+        135,
+        304,
+        140,
+        346,
+        351,
+        278,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 131,
+          "source": "https://makamura.id/en/golf/course/gading-raya-padang-golf-club-13?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

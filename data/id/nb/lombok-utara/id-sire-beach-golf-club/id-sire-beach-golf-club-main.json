@@ -1,0 +1,140 @@
+{
+  "id": "id-sire-beach-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    2,
+    12,
+    8,
+    10,
+    16,
+    6,
+    4,
+    11,
+    7,
+    1,
+    15,
+    3,
+    5,
+    17,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "champion",
+      "name": "Champion",
+      "yards": [
+        405,
+        159,
+        604,
+        357,
+        328,
+        547,
+        153,
+        392,
+        414,
+        359,
+        441,
+        591,
+        187,
+        418,
+        519,
+        160,
+        362,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 126,
+          "source": "https://www.allsquaregolf.com/golf-courses/indonesia/sire-beach-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "name": "Regular",
+      "yards": [
+        377,
+        139,
+        593,
+        318,
+        294,
+        500,
+        126,
+        364,
+        387,
+        328,
+        408,
+        563,
+        162,
+        390,
+        492,
+        143,
+        347,
+        410
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 122,
+          "source": "https://www.allsquaregolf.com/golf-courses/indonesia/sire-beach-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        312,
+        131,
+        524,
+        260,
+        270,
+        471,
+        105,
+        340,
+        349,
+        296,
+        349,
+        515,
+        136,
+        350,
+        464,
+        117,
+        322,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 129,
+          "source": "https://www.allsquaregolf.com/golf-courses/indonesia/sire-beach-golf-club"
+        }
+      ]
+    }
+  ]
+}

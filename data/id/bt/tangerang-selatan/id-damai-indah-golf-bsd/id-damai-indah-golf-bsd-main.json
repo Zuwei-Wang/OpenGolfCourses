@@ -1,0 +1,207 @@
+{
+  "id": "id-damai-indah-golf-bsd-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    10,
+    14,
+    12,
+    18,
+    16,
+    6,
+    2,
+    3,
+    5,
+    11,
+    9,
+    17,
+    7,
+    1,
+    15,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        418,
+        445,
+        193,
+        530,
+        435,
+        319,
+        173,
+        534,
+        453,
+        447,
+        201,
+        412,
+        566,
+        191,
+        425,
+        480,
+        394,
+        536
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.2,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/bumi-serpong-damai"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        394,
+        424,
+        166,
+        506,
+        408,
+        308,
+        153,
+        504,
+        435,
+        425,
+        186,
+        393,
+        542,
+        177,
+        407,
+        444,
+        355,
+        517
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/bumi-serpong-damai"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        371,
+        403,
+        144,
+        495,
+        378,
+        288,
+        130,
+        470,
+        411,
+        398,
+        163,
+        367,
+        510,
+        161,
+        379,
+        414,
+        333,
+        491
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/bumi-serpong-damai"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 146,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/bumi-serpong-damai"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        337,
+        361,
+        121,
+        483,
+        343,
+        257,
+        108,
+        459,
+        382,
+        363,
+        164,
+        335,
+        449,
+        150,
+        345,
+        380,
+        306,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/bumi-serpong-damai"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        302,
+        309,
+        97,
+        431,
+        304,
+        230,
+        96,
+        429,
+        317,
+        304,
+        139,
+        283,
+        426,
+        126,
+        295,
+        327,
+        263,
+        359
+      ],
+      "ratings": [],
+      "color": "yellow"
+    }
+  ]
+}

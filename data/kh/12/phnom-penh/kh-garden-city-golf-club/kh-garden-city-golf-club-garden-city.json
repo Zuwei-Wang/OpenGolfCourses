@@ -1,0 +1,206 @@
+{
+  "id": "kh-garden-city-golf-club-garden-city",
+  "name": "Garden City Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    5,
+    13,
+    3,
+    8,
+    1,
+    15,
+    10,
+    2,
+    18,
+    14,
+    16,
+    12,
+    6,
+    9,
+    11,
+    7,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        408,
+        566,
+        210,
+        479,
+        412,
+        439,
+        196,
+        604,
+        444,
+        386,
+        530,
+        378,
+        163,
+        413,
+        176,
+        406,
+        610,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 129,
+          "source": "https://favs.golf/course/garden-city-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        378,
+        559,
+        188,
+        437,
+        367,
+        398,
+        175,
+        568,
+        410,
+        328,
+        503,
+        358,
+        152,
+        385,
+        156,
+        369,
+        547,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.4,
+          "slopeRating": 125,
+          "source": "https://favs.golf/course/garden-city-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        346,
+        554,
+        166,
+        401,
+        330,
+        366,
+        153,
+        531,
+        402,
+        321,
+        475,
+        335,
+        122,
+        341,
+        150,
+        342,
+        499,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 121,
+          "source": "https://favs.golf/course/garden-city-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        326,
+        514,
+        160,
+        361,
+        304,
+        355,
+        147,
+        518,
+        361,
+        288,
+        443,
+        324,
+        104,
+        326,
+        133,
+        332,
+        457,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.8,
+          "slopeRating": 118,
+          "source": "https://favs.golf/course/garden-city-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        295,
+        477,
+        135,
+        329,
+        295,
+        307,
+        122,
+        477,
+        334,
+        260,
+        433,
+        304,
+        95,
+        285,
+        124,
+        305,
+        449,
+        323
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 118,
+          "source": "https://favs.golf/course/garden-city-golf-club"
+        }
+      ]
+    }
+  ]
+}

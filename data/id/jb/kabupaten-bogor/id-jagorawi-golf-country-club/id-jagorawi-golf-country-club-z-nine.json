@@ -1,0 +1,101 @@
+{
+  "id": "id-jagorawi-golf-country-club-z-nine",
+  "name": "Z Nine",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    6,
+    4,
+    8,
+    1,
+    5,
+    9,
+    3,
+    2,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        341,
+        397,
+        194,
+        530,
+        383,
+        155,
+        519,
+        498,
+        225
+      ],
+      "ratings": [],
+      "color": "blue",
+      "nineHoleRatings": [
+        {
+          "courseRating": 36.5,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jagorawi-golf-and-country-club/z-nine"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        325,
+        387,
+        173,
+        465,
+        363,
+        143,
+        478,
+        476,
+        178
+      ],
+      "ratings": [],
+      "color": "white",
+      "nineHoleRatings": [
+        {
+          "courseRating": 35.5,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jagorawi-golf-and-country-club/z-nine"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        236,
+        369,
+        150,
+        418,
+        327,
+        118,
+        456,
+        416,
+        130
+      ],
+      "ratings": [],
+      "color": "red",
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 36.7,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jagorawi-golf-and-country-club/z-nine"
+        }
+      ]
+    }
+  ]
+}

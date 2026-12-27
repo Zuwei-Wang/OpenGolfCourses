@@ -1,0 +1,167 @@
+{
+  "id": "id-tering-bay-tering-bay",
+  "name": "Tering Bay Golf & Country Club",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    5,
+    13,
+    15,
+    3,
+    9,
+    11,
+    1,
+    6,
+    14,
+    10,
+    12,
+    8,
+    18,
+    4,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        349,
+        583,
+        422,
+        165,
+        326,
+        423,
+        209,
+        534,
+        436,
+        465,
+        525,
+        362,
+        142,
+        376,
+        173,
+        447,
+        531,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.5,
+          "slopeRating": 133,
+          "source": "https://sharkclub.golf/courses/batam_island_country_club_nongsa.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        334,
+        564,
+        412,
+        156,
+        312,
+        397,
+        194,
+        511,
+        410,
+        444,
+        491,
+        346,
+        124,
+        354,
+        167,
+        389,
+        492,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 127,
+          "source": "https://sharkclub.golf/courses/batam_island_country_club_nongsa.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        307,
+        500,
+        396,
+        151,
+        294,
+        372,
+        171,
+        475,
+        355,
+        401,
+        462,
+        322,
+        117,
+        331,
+        141,
+        360,
+        474,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 122,
+          "source": "https://sharkclub.golf/courses/batam_island_country_club_nongsa.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        289,
+        452,
+        353,
+        135,
+        278,
+        314,
+        129,
+        427,
+        320,
+        354,
+        430,
+        295,
+        104,
+        305,
+        128,
+        354,
+        445,
+        349
+      ],
+      "ratings": []
+    }
+  ]
+}

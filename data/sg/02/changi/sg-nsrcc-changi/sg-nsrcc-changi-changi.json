@@ -1,0 +1,151 @@
+{
+  "id": "sg-nsrcc-changi-changi",
+  "name": "Changi Course",
+  "pars": [
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    13,
+    9,
+    3,
+    11,
+    15,
+    7,
+    5,
+    17,
+    18,
+    2,
+    16,
+    6,
+    12,
+    8,
+    14,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        432,
+        522,
+        515,
+        387,
+        394,
+        214,
+        372,
+        341,
+        186,
+        379,
+        424,
+        183,
+        392,
+        540,
+        208,
+        329,
+        392,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/national-service-resort-and-country-club/national-service-resort-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        399,
+        493,
+        488,
+        360,
+        367,
+        183,
+        348,
+        312,
+        164,
+        334,
+        392,
+        156,
+        362,
+        507,
+        175,
+        299,
+        342,
+        505
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/national-service-resort-and-country-club/national-service-resort-and-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.6,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/national-service-resort-and-country-club/national-service-resort-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        335,
+        428,
+        429,
+        293,
+        307,
+        151,
+        289,
+        268,
+        135,
+        303,
+        341,
+        116,
+        335,
+        474,
+        142,
+        261,
+        301,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/national-service-resort-and-country-club/national-service-resort-and-country-club"
+        }
+      ]
+    }
+  ]
+}

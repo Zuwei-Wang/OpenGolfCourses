@@ -1,0 +1,142 @@
+{
+  "id": "id-karang-joang-karang-joang",
+  "name": "Karang Joang Golf & Country Club",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    13,
+    3,
+    7,
+    1,
+    5,
+    17,
+    11,
+    8,
+    14,
+    18,
+    6,
+    12,
+    10,
+    2,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        355,
+        383,
+        334,
+        547,
+        191,
+        366,
+        514,
+        180,
+        366,
+        350,
+        180,
+        355,
+        574,
+        180,
+        405,
+        432,
+        388,
+        596
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 133,
+          "source": "https://www.golfpass.com/travel-advisor/courses/38220-karang-joang-golf-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        323,
+        350,
+        301,
+        503,
+        159,
+        312,
+        459,
+        148,
+        334,
+        323,
+        153,
+        328,
+        525,
+        153,
+        355,
+        383,
+        344,
+        541
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 125,
+          "source": "https://www.golfpass.com/travel-advisor/courses/38220-karang-joang-golf-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        279,
+        317,
+        273,
+        465,
+        131,
+        268,
+        421,
+        127,
+        273,
+        290,
+        131,
+        295,
+        470,
+        131,
+        323,
+        355,
+        295,
+        487
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 128,
+          "source": "https://www.golfpass.com/travel-advisor/courses/38220-karang-joang-golf-country-club/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

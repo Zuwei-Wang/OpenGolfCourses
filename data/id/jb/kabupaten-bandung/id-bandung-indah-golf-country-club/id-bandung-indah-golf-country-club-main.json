@@ -1,0 +1,162 @@
+{
+  "id": "id-bandung-indah-golf-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    5,
+    11,
+    1,
+    3,
+    13,
+    7,
+    17,
+    10,
+    14,
+    12,
+    18,
+    8,
+    2,
+    16,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        416,
+        170,
+        387,
+        525,
+        453,
+        364,
+        213,
+        440,
+        527,
+        425,
+        172,
+        416,
+        373,
+        547,
+        432,
+        184,
+        564,
+        432
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 130,
+          "source": "https://www.golfify.io/courses/bandung-indah-golf-and-country-club"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        386,
+        157,
+        359,
+        493,
+        427,
+        342,
+        195,
+        407,
+        493,
+        395,
+        157,
+        385,
+        334,
+        521,
+        393,
+        164,
+        527,
+        397
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 126,
+          "source": "https://www.golfify.io/courses/bandung-indah-golf-and-country-club"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        358,
+        143,
+        337,
+        464,
+        397,
+        326,
+        186,
+        371,
+        462,
+        369,
+        147,
+        357,
+        292,
+        489,
+        362,
+        153,
+        497,
+        371
+      ],
+      "ratings": [],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        332,
+        133,
+        315,
+        435,
+        370,
+        307,
+        175,
+        352,
+        430,
+        347,
+        138,
+        328,
+        261,
+        464,
+        339,
+        140,
+        470,
+        351
+      ],
+      "ratings": [],
+      "color": "red"
+    }
+  ]
+}

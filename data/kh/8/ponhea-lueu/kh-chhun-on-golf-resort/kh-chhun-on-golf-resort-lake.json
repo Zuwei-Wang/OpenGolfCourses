@@ -1,0 +1,206 @@
+{
+  "id": "kh-chhun-on-golf-resort-lake",
+  "name": "Lake Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    11,
+    7,
+    15,
+    1,
+    17,
+    9,
+    3,
+    8,
+    10,
+    6,
+    18,
+    2,
+    16,
+    4,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        591,
+        485,
+        400,
+        398,
+        160,
+        484,
+        347,
+        201,
+        610,
+        396,
+        598,
+        411,
+        157,
+        441,
+        384,
+        481,
+        251,
+        555
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 139,
+          "source": "https://anyflip.com/lilph/vldw/basic"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        536,
+        430,
+        369,
+        362,
+        142,
+        428,
+        311,
+        188,
+        580,
+        371,
+        546,
+        395,
+        146,
+        409,
+        367,
+        428,
+        208,
+        528
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 134,
+          "source": "https://anyflip.com/lilph/vldw/basic"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        494,
+        395,
+        330,
+        327,
+        132,
+        383,
+        292,
+        176,
+        557,
+        352,
+        505,
+        360,
+        128,
+        393,
+        316,
+        380,
+        191,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 128,
+          "source": "https://anyflip.com/lilph/vldw/basic"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        461,
+        359,
+        298,
+        294,
+        125,
+        335,
+        266,
+        146,
+        502,
+        322,
+        456,
+        326,
+        117,
+        363,
+        280,
+        345,
+        156,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 120,
+          "source": "https://anyflip.com/lilph/vldw/basic"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        430,
+        321,
+        275,
+        270,
+        116,
+        295,
+        243,
+        132,
+        443,
+        242,
+        423,
+        284,
+        104,
+        332,
+        248,
+        274,
+        128,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.5,
+          "slopeRating": 120,
+          "source": "https://anyflip.com/lilph/vldw/basic"
+        }
+      ]
+    }
+  ]
+}

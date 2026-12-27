@@ -1,0 +1,187 @@
+{
+  "id": "id-jatinangor-national-golf-resort-giri-gahana",
+  "name": "Giri / Gahana",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    18,
+    2,
+    12,
+    14,
+    10,
+    6,
+    8,
+    16,
+    9,
+    17,
+    15,
+    3,
+    1,
+    11,
+    5,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        457,
+        554,
+        411,
+        176,
+        516,
+        190,
+        470,
+        212,
+        533,
+        434,
+        573,
+        210,
+        434,
+        410,
+        208,
+        413,
+        439,
+        536
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 137,
+          "source": "https://www.golfhandicapp.com/courses/jatinangor-national-golf-resort"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        427,
+        522,
+        402,
+        154,
+        505,
+        175,
+        447,
+        186,
+        502,
+        400,
+        541,
+        190,
+        397,
+        390,
+        189,
+        393,
+        389,
+        505
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 131,
+          "source": "https://www.golfhandicapp.com/courses/jatinangor-national-golf-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 138,
+          "source": "https://www.golfhandicapp.com/courses/jatinangor-national-golf-resort"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        393,
+        509,
+        376,
+        136,
+        478,
+        154,
+        421,
+        140,
+        479,
+        374,
+        516,
+        164,
+        364,
+        363,
+        164,
+        371,
+        371,
+        475
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 125,
+          "source": "https://www.golfhandicapp.com/courses/jatinangor-national-golf-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.1,
+          "slopeRating": 133,
+          "source": "https://www.golfhandicapp.com/courses/jatinangor-national-golf-resort"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        370,
+        492,
+        345,
+        121,
+        455,
+        133,
+        393,
+        113,
+        451,
+        349,
+        494,
+        140,
+        354,
+        331,
+        125,
+        340,
+        336,
+        436
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 136,
+          "source": "https://www.golfhandicapp.com/courses/jatinangor-national-golf-resort"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "id-riverside-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    13,
+    3,
+    15,
+    7,
+    9,
+    1,
+    17,
+    5,
+    6,
+    14,
+    2,
+    18,
+    10,
+    16,
+    4,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        582,
+        209,
+        404,
+        171,
+        428,
+        359,
+        517,
+        326,
+        582,
+        424,
+        190,
+        417,
+        405,
+        188,
+        335,
+        436,
+        436,
+        562
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 143,
+          "source": "https://makamura.id/en/golf/course/riverside-golf-club-63?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        566,
+        199,
+        382,
+        159,
+        408,
+        340,
+        505,
+        305,
+        576,
+        408,
+        176,
+        398,
+        375,
+        175,
+        320,
+        357,
+        417,
+        540
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/riverside-golf-club/riverside-golf-club"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        561,
+        175,
+        351,
+        142,
+        372,
+        304,
+        482,
+        271,
+        546,
+        393,
+        153,
+        386,
+        337,
+        153,
+        301,
+        334,
+        371,
+        523
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 131,
+          "source": "https://makamura.id/en/golf/course/riverside-golf-club-63?tab=hole"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/riverside-golf-club/riverside-golf-club"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        491,
+        137,
+        327,
+        129,
+        338,
+        274,
+        445,
+        230,
+        493,
+        340,
+        117,
+        340,
+        283,
+        110,
+        249,
+        303,
+        350,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 133,
+          "source": "https://makamura.id/en/golf/course/riverside-golf-club-63?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

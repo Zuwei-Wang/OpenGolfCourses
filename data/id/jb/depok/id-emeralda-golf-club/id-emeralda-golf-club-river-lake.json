@@ -1,0 +1,207 @@
+{
+  "id": "id-emeralda-golf-club-river-lake",
+  "name": "River / Lake",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    5,
+    17,
+    3,
+    1,
+    9,
+    13,
+    11,
+    16,
+    2,
+    14,
+    6,
+    4,
+    12,
+    10,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        546,
+        386,
+        445,
+        184,
+        441,
+        467,
+        536,
+        203,
+        434,
+        347,
+        468,
+        585,
+        209,
+        428,
+        377,
+        209,
+        534,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 145,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/emeralda-golf-club/river-lake"
+        }
+      ],
+      "color": "gold"
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        512,
+        369,
+        437,
+        165,
+        416,
+        434,
+        507,
+        197,
+        410,
+        338,
+        444,
+        571,
+        196,
+        414,
+        362,
+        195,
+        510,
+        381
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/emeralda-golf-club/river-lake"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        471,
+        361,
+        421,
+        140,
+        379,
+        393,
+        460,
+        170,
+        389,
+        297,
+        394,
+        548,
+        175,
+        394,
+        334,
+        182,
+        452,
+        350
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/emeralda-golf-club/river-lake"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        422,
+        342,
+        387,
+        135,
+        331,
+        367,
+        420,
+        145,
+        355,
+        283,
+        348,
+        492,
+        154,
+        361,
+        306,
+        162,
+        409,
+        304
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.8,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/emeralda-golf-club/river-lake"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        388,
+        297,
+        353,
+        112,
+        308,
+        339,
+        389,
+        131,
+        311,
+        221,
+        311,
+        434,
+        141,
+        314,
+        268,
+        136,
+        382,
+        278
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/emeralda-golf-club/river-lake"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

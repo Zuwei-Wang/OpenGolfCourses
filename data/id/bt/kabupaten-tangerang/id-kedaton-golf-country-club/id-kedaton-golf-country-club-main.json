@@ -1,0 +1,178 @@
+{
+  "id": "id-kedaton-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    9,
+    3,
+    11,
+    7,
+    15,
+    5,
+    17,
+    1,
+    6,
+    14,
+    16,
+    4,
+    10,
+    8,
+    12,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        382,
+        554,
+        431,
+        373,
+        198,
+        520,
+        389,
+        166,
+        411,
+        407,
+        382,
+        176,
+        443,
+        550,
+        367,
+        206,
+        513,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 135,
+          "source": "https://makamura.id/en/golf/course/kedaton-golf-country-club-15?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        367,
+        529,
+        398,
+        352,
+        165,
+        493,
+        356,
+        149,
+        382,
+        353,
+        351,
+        146,
+        407,
+        516,
+        340,
+        183,
+        486,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 132,
+          "source": "https://makamura.id/en/golf/course/kedaton-golf-country-club-15?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        347,
+        493,
+        358,
+        327,
+        165,
+        475,
+        316,
+        143,
+        355,
+        317,
+        319,
+        146,
+        371,
+        487,
+        306,
+        183,
+        476,
+        380
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 125,
+          "source": "https://makamura.id/en/golf/course/kedaton-golf-country-club-15?tab=hole"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        318,
+        458,
+        325,
+        289,
+        123,
+        400,
+        272,
+        143,
+        309,
+        291,
+        280,
+        115,
+        340,
+        451,
+        274,
+        152,
+        416,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 126,
+          "source": "https://makamura.id/en/golf/course/kedaton-golf-country-club-15?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

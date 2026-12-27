@@ -1,0 +1,208 @@
+{
+  "id": "id-suvarna-jakarta-golf-club-red-blue",
+  "name": "Red-Blue",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    13,
+    17,
+    5,
+    7,
+    3,
+    11,
+    9,
+    12,
+    16,
+    2,
+    10,
+    4,
+    18,
+    14,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        331,
+        435,
+        566,
+        162,
+        614,
+        209,
+        417,
+        241,
+        578,
+        583,
+        172,
+        457,
+        417,
+        425,
+        150,
+        509,
+        216,
+        630
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.3,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/suvarna-jakarta-golf-club/red-blue"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        318,
+        412,
+        538,
+        146,
+        580,
+        191,
+        395,
+        182,
+        556,
+        561,
+        154,
+        436,
+        393,
+        398,
+        129,
+        492,
+        199,
+        595
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/suvarna-jakarta-golf-club/red-blue"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        298,
+        388,
+        503,
+        133,
+        545,
+        166,
+        366,
+        164,
+        523,
+        532,
+        134,
+        404,
+        358,
+        359,
+        109,
+        469,
+        180,
+        553
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/suvarna-jakarta-golf-club/red-blue"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        282,
+        355,
+        460,
+        117,
+        505,
+        139,
+        335,
+        145,
+        457,
+        493,
+        119,
+        368,
+        324,
+        322,
+        97,
+        439,
+        133,
+        485
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/suvarna-jakarta-golf-club/red-blue"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        251,
+        319,
+        412,
+        100,
+        454,
+        118,
+        305,
+        127,
+        383,
+        433,
+        102,
+        331,
+        296,
+        261,
+        85,
+        404,
+        115,
+        458
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.9,
+          "slopeRating": 109,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/suvarna-jakarta-golf-club/red-blue"
+        }
+      ],
+      "color": "yellow"
+    }
+  ]
+}

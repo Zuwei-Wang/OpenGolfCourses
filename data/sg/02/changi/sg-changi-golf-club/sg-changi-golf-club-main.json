@@ -1,0 +1,113 @@
+{
+  "id": "sg-changi-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    3,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        201,
+        206,
+        305,
+        144,
+        503,
+        272,
+        392,
+        366,
+        316
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 33.3,
+          "slopeRating": 122,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        201,
+        176,
+        278,
+        137,
+        488,
+        253,
+        376,
+        364,
+        311
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 32.9,
+          "slopeRating": 121,
+          "source": "https://www.golfify.io/courses/changi-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        164,
+        149,
+        274,
+        131,
+        480,
+        247,
+        376,
+        354,
+        304
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 35.1,
+          "slopeRating": 132,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    }
+  ],
+  "strokeIndex18": [
+    5,
+    11,
+    7,
+    17,
+    1,
+    15,
+    9,
+    3,
+    13,
+    6,
+    14,
+    8,
+    18,
+    2,
+    16,
+    10,
+    4,
+    12
+  ]
+}

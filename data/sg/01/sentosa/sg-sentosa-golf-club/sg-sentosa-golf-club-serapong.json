@@ -1,0 +1,184 @@
+{
+  "id": "sg-sentosa-golf-club-serapong",
+  "name": "Serapong Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    17,
+    1,
+    5,
+    3,
+    7,
+    9,
+    15,
+    11,
+    12,
+    14,
+    18,
+    2,
+    10,
+    4,
+    6,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        427,
+        168,
+        495,
+        587,
+        486,
+        444,
+        587,
+        217,
+        453,
+        402,
+        412,
+        493,
+        451,
+        202,
+        429,
+        412,
+        183,
+        563
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.2,
+          "slopeRating": 147,
+          "source": "https://vpar.com/courses/sentosa-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        399,
+        168,
+        463,
+        565,
+        444,
+        392,
+        522,
+        191,
+        418,
+        376,
+        374,
+        483,
+        411,
+        194,
+        400,
+        398,
+        168,
+        514
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 142,
+          "source": "https://vpar.com/courses/sentosa-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        381,
+        153,
+        411,
+        557,
+        409,
+        352,
+        488,
+        174,
+        402,
+        343,
+        360,
+        472,
+        397,
+        184,
+        378,
+        384,
+        149,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 137,
+          "source": "https://vpar.com/courses/sentosa-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.4,
+          "slopeRating": 142,
+          "source": "https://vpar.com/courses/sentosa-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        341,
+        137,
+        364,
+        506,
+        355,
+        274,
+        436,
+        154,
+        354,
+        311,
+        328,
+        437,
+        372,
+        147,
+        353,
+        352,
+        129,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 134,
+          "source": "https://vpar.com/courses/sentosa-golf-club"
+        }
+      ]
+    }
+  ]
+}

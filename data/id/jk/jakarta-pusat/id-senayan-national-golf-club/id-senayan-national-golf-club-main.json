@@ -1,0 +1,178 @@
+{
+  "id": "id-senayan-national-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    9,
+    13,
+    17,
+    3,
+    15,
+    7,
+    5,
+    11,
+    12,
+    2,
+    16,
+    18,
+    8,
+    6,
+    14,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        536,
+        268,
+        216,
+        140,
+        545,
+        161,
+        428,
+        411,
+        291,
+        190,
+        515,
+        178,
+        142,
+        380,
+        369,
+        180,
+        314,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 129,
+          "source": "https://makamura.id/en/golf/course/senayan-national-golf-club-23?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        508,
+        257,
+        179,
+        124,
+        522,
+        146,
+        406,
+        392,
+        275,
+        168,
+        494,
+        160,
+        128,
+        360,
+        349,
+        166,
+        297,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.2,
+          "slopeRating": 125,
+          "source": "https://makamura.id/en/golf/course/senayan-national-golf-club-23?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        491,
+        246,
+        162,
+        117,
+        508,
+        132,
+        393,
+        370,
+        262,
+        153,
+        482,
+        147,
+        119,
+        348,
+        336,
+        150,
+        280,
+        338
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.4,
+          "slopeRating": 122,
+          "source": "https://makamura.id/en/golf/course/senayan-national-golf-club-23?tab=hole"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        444,
+        227,
+        142,
+        104,
+        464,
+        116,
+        347,
+        316,
+        242,
+        94,
+        431,
+        127,
+        106,
+        309,
+        307,
+        120,
+        256,
+        283
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.4,
+          "slopeRating": 126,
+          "source": "https://makamura.id/en/golf/course/senayan-national-golf-club-23?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

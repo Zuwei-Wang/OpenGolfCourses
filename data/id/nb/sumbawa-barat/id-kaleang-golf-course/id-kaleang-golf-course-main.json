@@ -1,0 +1,79 @@
+{
+  "id": "id-kaleang-golf-course-main",
+  "name": "9-Hole Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    7,
+    3,
+    8,
+    1,
+    5,
+    9,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        338,
+        215,
+        337,
+        324,
+        552,
+        360,
+        166,
+        490,
+        394
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        201,
+        268,
+        302,
+        531,
+        350,
+        161,
+        475,
+        388
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        294,
+        175,
+        246,
+        259,
+        470,
+        262,
+        153,
+        432,
+        290
+      ],
+      "ratings": []
+    }
+  ]
+}

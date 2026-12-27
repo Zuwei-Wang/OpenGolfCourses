@@ -1,0 +1,181 @@
+{
+  "id": "id-jababeka-golf-country-club-main",
+  "name": "Main",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    15,
+    11,
+    1,
+    3,
+    9,
+    13,
+    7,
+    5,
+    10,
+    18,
+    6,
+    14,
+    4,
+    2,
+    16,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        466,
+        208,
+        411,
+        469,
+        446,
+        218,
+        514,
+        408,
+        458,
+        397,
+        491,
+        463,
+        208,
+        560,
+        451,
+        503,
+        218,
+        420
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.0,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jababeka-golf-and-country-club/jababeka-golf-and-country-club"
+        }
+      ],
+      "color": "gold"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        443,
+        201,
+        387,
+        453,
+        408,
+        198,
+        500,
+        370,
+        430,
+        365,
+        364,
+        392,
+        177,
+        535,
+        425,
+        467,
+        190,
+        386
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jababeka-golf-and-country-club/jababeka-golf-and-country-club"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        418,
+        179,
+        358,
+        422,
+        376,
+        180,
+        486,
+        336,
+        397,
+        322,
+        325,
+        393,
+        160,
+        504,
+        369,
+        432,
+        157,
+        373
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jababeka-golf-and-country-club/jababeka-golf-and-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.1,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jababeka-golf-and-country-club/jababeka-golf-and-country-club"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        373,
+        150,
+        305,
+        370,
+        376,
+        180,
+        486,
+        336,
+        397,
+        278,
+        291,
+        326,
+        137,
+        452,
+        305,
+        399,
+        154,
+        347
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jababeka-golf-and-country-club/jababeka-golf-and-country-club"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

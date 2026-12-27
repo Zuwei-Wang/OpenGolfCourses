@@ -1,0 +1,199 @@
+{
+  "id": "id-bintan-lagoon-sea-view",
+  "name": "Jack Nicklaus Sea View Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    7,
+    17,
+    3,
+    11,
+    5,
+    15,
+    9,
+    14,
+    2,
+    16,
+    6,
+    4,
+    18,
+    10,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        359,
+        463,
+        497,
+        173,
+        536,
+        436,
+        414,
+        202,
+        443,
+        363,
+        579,
+        174,
+        381,
+        449,
+        184,
+        516,
+        409,
+        444
+      ],
+      "ratings": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        343,
+        435,
+        497,
+        153,
+        507,
+        413,
+        379,
+        183,
+        408,
+        338,
+        552,
+        174,
+        381,
+        424,
+        184,
+        516,
+        395,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 135,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/indonesia/bintan-lagoon"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        328,
+        413,
+        477,
+        130,
+        486,
+        392,
+        350,
+        165,
+        384,
+        317,
+        538,
+        155,
+        350,
+        416,
+        161,
+        498,
+        374,
+        395
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 133,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/indonesia/bintan-lagoon"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        289,
+        367,
+        463,
+        113,
+        475,
+        366,
+        318,
+        147,
+        344,
+        297,
+        511,
+        130,
+        317,
+        387,
+        142,
+        466,
+        331,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 125,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/indonesia/bintan-lagoon"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        242,
+        297,
+        451,
+        90,
+        436,
+        277,
+        292,
+        129,
+        285,
+        253,
+        459,
+        97,
+        276,
+        344,
+        118,
+        408,
+        270,
+        303
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.7,
+          "slopeRating": 127,
+          "source": "https://allsquare-web-staging.herokuapp.com/golf-courses/indonesia/bintan-lagoon"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "id-new-kuta-golf-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    5,
+    11,
+    9,
+    13,
+    3,
+    17,
+    7,
+    12,
+    14,
+    16,
+    2,
+    10,
+    18,
+    6,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        374,
+        572,
+        457,
+        355,
+        396,
+        178,
+        465,
+        203,
+        580,
+        407,
+        452,
+        213,
+        481,
+        444,
+        153,
+        574,
+        434,
+        603
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.7,
+          "slopeRating": 144,
+          "source": "https://sharkclub.golf/courses/new_kuta_golf.html"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        330,
+        554,
+        432,
+        323,
+        369,
+        168,
+        418,
+        170,
+        552,
+        361,
+        428,
+        208,
+        443,
+        420,
+        138,
+        563,
+        401,
+        577
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 138,
+          "source": "https://sharkclub.golf/courses/new_kuta_golf.html"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        304,
+        541,
+        423,
+        302,
+        363,
+        153,
+        386,
+        159,
+        509,
+        336,
+        383,
+        175,
+        408,
+        389,
+        128,
+        521,
+        372,
+        549
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.8,
+          "slopeRating": 132,
+          "source": "https://sharkclub.golf/courses/new_kuta_golf.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        285,
+        516,
+        401,
+        276,
+        339,
+        139,
+        360,
+        136,
+        478,
+        325,
+        344,
+        150,
+        377,
+        351,
+        115,
+        465,
+        334,
+        518
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 124,
+          "source": "https://sharkclub.golf/courses/new_kuta_golf.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        257,
+        486,
+        379,
+        247,
+        312,
+        120,
+        297,
+        117,
+        445,
+        281,
+        319,
+        131,
+        355,
+        328,
+        93,
+        427,
+        303,
+        479
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.3,
+          "slopeRating": 124,
+          "source": "https://sharkclub.golf/courses/new_kuta_golf.html"
+        }
+      ]
+    }
+  ]
+}

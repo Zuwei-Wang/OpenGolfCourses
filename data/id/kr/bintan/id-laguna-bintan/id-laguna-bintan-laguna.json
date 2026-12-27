@@ -1,0 +1,177 @@
+{
+  "id": "id-laguna-bintan-laguna",
+  "name": "Laguna Golf Bintan",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    18,
+    16,
+    10,
+    8,
+    4,
+    14,
+    12,
+    2,
+    5,
+    9,
+    1,
+    15,
+    17,
+    11,
+    3,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        364,
+        336,
+        171,
+        409,
+        556,
+        401,
+        471,
+        202,
+        459,
+        443,
+        566,
+        451,
+        154,
+        303,
+        570,
+        476,
+        183,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/laguna-bintan-golf-club/laguna-bintan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        347,
+        319,
+        153,
+        399,
+        539,
+        392,
+        430,
+        188,
+        380,
+        425,
+        558,
+        419,
+        146,
+        293,
+        516,
+        428,
+        172,
+        356
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/laguna-bintan-golf-club/laguna-bintan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        321,
+        300,
+        138,
+        372,
+        502,
+        386,
+        427,
+        180,
+        372,
+        409,
+        490,
+        398,
+        134,
+        269,
+        496,
+        405,
+        109,
+        347
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/laguna-bintan-golf-club/laguna-bintan-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/laguna-bintan-golf-club/laguna-bintan-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        297,
+        269,
+        106,
+        344,
+        465,
+        317,
+        393,
+        152,
+        354,
+        382,
+        442,
+        369,
+        119,
+        253,
+        458,
+        373,
+        101,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.2,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/laguna-bintan-golf-club/laguna-bintan-golf-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "id-bukit-darmo-golf-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    17,
+    3,
+    9,
+    7,
+    5,
+    13,
+    1,
+    4,
+    18,
+    8,
+    12,
+    2,
+    6,
+    16,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        515,
+        383,
+        170,
+        421,
+        381,
+        383,
+        557,
+        176,
+        402,
+        423,
+        437,
+        192,
+        164,
+        423,
+        384,
+        177,
+        498,
+        463
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/bukit-darmo-golf/bukit-darmo-golf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        492,
+        362,
+        161,
+        375,
+        355,
+        357,
+        528,
+        149,
+        377,
+        389,
+        421,
+        175,
+        147,
+        409,
+        369,
+        166,
+        467,
+        446
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/bukit-darmo-golf/bukit-darmo-golf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        476,
+        350,
+        151,
+        366,
+        342,
+        319,
+        503,
+        140,
+        364,
+        341,
+        394,
+        157,
+        131,
+        352,
+        346,
+        157,
+        447,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.5,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/bukit-darmo-golf/bukit-darmo-golf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        435,
+        315,
+        122,
+        332,
+        295,
+        284,
+        457,
+        120,
+        316,
+        309,
+        366,
+        138,
+        116,
+        284,
+        307,
+        120,
+        399,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/bukit-darmo-golf/bukit-darmo-golf"
+        }
+      ]
+    }
+  ]
+}

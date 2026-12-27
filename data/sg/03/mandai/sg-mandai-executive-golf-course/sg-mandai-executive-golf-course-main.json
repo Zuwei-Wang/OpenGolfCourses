@@ -1,0 +1,125 @@
+{
+  "id": "sg-mandai-executive-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        175,
+        250,
+        150,
+        150,
+        330,
+        130,
+        165,
+        110,
+        175
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 28.3,
+          "slopeRating": 90,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/mandai-executive-golf-course/mandai-executive-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        160,
+        250,
+        130,
+        142,
+        300,
+        93,
+        154,
+        105,
+        128
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 82,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/mandai-executive-golf-course/mandai-executive-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        135,
+        233,
+        110,
+        116,
+        273,
+        83,
+        125,
+        90,
+        112
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 26.3,
+          "slopeRating": 75,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/mandai-executive-golf-course/mandai-executive-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 28.5,
+          "slopeRating": 77,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/mandai-executive-golf-course/mandai-executive-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        88,
+        215,
+        90,
+        95,
+        232,
+        69,
+        115,
+        77,
+        98
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 26.1,
+          "slopeRating": 74,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/mandai-executive-golf-course/mandai-executive-golf-course"
+        }
+      ]
+    }
+  ],
+  "isShortCourse": true
+}

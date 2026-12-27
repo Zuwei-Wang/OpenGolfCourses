@@ -1,0 +1,184 @@
+{
+  "id": "id-pondok-cabe-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    3,
+    7,
+    9,
+    15,
+    11,
+    13,
+    1,
+    5,
+    14,
+    6,
+    8,
+    2,
+    18,
+    16,
+    4,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        410,
+        533,
+        387,
+        198,
+        367,
+        372,
+        206,
+        386,
+        572,
+        377,
+        582,
+        399,
+        381,
+        373,
+        173,
+        387,
+        196,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 137,
+          "source": "https://makamura.id/en/golf/course/pondok-cabe-golf-country-club-20?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        385,
+        510,
+        366,
+        188,
+        349,
+        351,
+        190,
+        367,
+        556,
+        366,
+        561,
+        376,
+        350,
+        362,
+        151,
+        376,
+        177,
+        517
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 134,
+          "source": "https://makamura.id/en/golf/course/pondok-cabe-golf-country-club-20?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        351,
+        498,
+        358,
+        175,
+        341,
+        338,
+        161,
+        340,
+        545,
+        353,
+        547,
+        354,
+        341,
+        343,
+        144,
+        363,
+        165,
+        506
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 129,
+          "source": "https://makamura.id/en/golf/course/pondok-cabe-golf-country-club-20?tab=hole"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pondok-cabe-golf-course/pondok-cabe-golf-course"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        329,
+        454,
+        292,
+        159,
+        300,
+        271,
+        132,
+        303,
+        511,
+        329,
+        514,
+        329,
+        324,
+        297,
+        135,
+        318,
+        138,
+        474
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 132,
+          "source": "https://makamura.id/en/golf/course/pondok-cabe-golf-country-club-20?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

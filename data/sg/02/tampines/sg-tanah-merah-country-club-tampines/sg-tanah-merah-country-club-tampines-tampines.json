@@ -1,0 +1,196 @@
+{
+  "id": "sg-tanah-merah-country-club-tampines-tampines",
+  "name": "Tampines Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    3,
+    7,
+    11,
+    1,
+    15,
+    5,
+    9,
+    17,
+    4,
+    12,
+    14,
+    8,
+    16,
+    2,
+    18,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        385,
+        513,
+        444,
+        254,
+        635,
+        173,
+        429,
+        569,
+        334,
+        598,
+        420,
+        435,
+        427,
+        195,
+        506,
+        156,
+        434,
+        626
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.6,
+          "slopeRating": 141,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        367,
+        481,
+        413,
+        208,
+        596,
+        150,
+        412,
+        548,
+        313,
+        582,
+        395,
+        402,
+        395,
+        172,
+        459,
+        138,
+        405,
+        588
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 136,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.7,
+          "slopeRating": 153,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/tanah-merah-country-club/tampines-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        341,
+        445,
+        387,
+        192,
+        560,
+        133,
+        350,
+        519,
+        297,
+        551,
+        370,
+        390,
+        375,
+        165,
+        432,
+        122,
+        376,
+        562
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 133,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.6,
+          "slopeRating": 144,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        315,
+        406,
+        341,
+        168,
+        493,
+        114,
+        323,
+        481,
+        250,
+        521,
+        330,
+        354,
+        343,
+        122,
+        375,
+        96,
+        336,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/tanah-merah-country-club/tampines-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.4,
+          "slopeRating": 134,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        }
+      ]
+    }
+  ]
+}

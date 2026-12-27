@@ -1,0 +1,207 @@
+{
+  "id": "id-imperial-klub-golf-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    1,
+    9,
+    5,
+    13,
+    7,
+    17,
+    11,
+    3,
+    12,
+    10,
+    8,
+    4,
+    18,
+    6,
+    14,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        417,
+        453,
+        416,
+        392,
+        157,
+        600,
+        162,
+        453,
+        563,
+        357,
+        546,
+        409,
+        433,
+        205,
+        445,
+        185,
+        429,
+        584
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.4,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/imperial-klub-golf/imperial-klub-golf"
+        }
+      ],
+      "color": "gold"
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        381,
+        419,
+        416,
+        353,
+        157,
+        535,
+        162,
+        407,
+        563,
+        357,
+        514,
+        409,
+        397,
+        205,
+        445,
+        175,
+        384,
+        584
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 141,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/imperial-klub-golf/imperial-klub-golf"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        349,
+        385,
+        384,
+        339,
+        139,
+        495,
+        133,
+        346,
+        507,
+        333,
+        485,
+        375,
+        370,
+        163,
+        415,
+        171,
+        355,
+        559
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/imperial-klub-golf/imperial-klub-golf"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        320,
+        358,
+        356,
+        328,
+        126,
+        465,
+        100,
+        322,
+        482,
+        319,
+        453,
+        354,
+        362,
+        141,
+        383,
+        150,
+        339,
+        548
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/imperial-klub-golf/imperial-klub-golf"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        297,
+        334,
+        308,
+        283,
+        78,
+        433,
+        73,
+        294,
+        445,
+        257,
+        421,
+        331,
+        330,
+        105,
+        345,
+        114,
+        300,
+        462
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/imperial-klub-golf/imperial-klub-golf"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

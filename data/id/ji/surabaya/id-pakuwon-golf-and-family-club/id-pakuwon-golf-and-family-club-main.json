@@ -1,0 +1,118 @@
+{
+  "id": "id-pakuwon-golf-and-family-club-main",
+  "name": "Main Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    9,
+    1,
+    15,
+    13,
+    7,
+    3,
+    5,
+    11,
+    18,
+    16,
+    14,
+    12,
+    6,
+    2,
+    10,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        73,
+        109,
+        130,
+        95,
+        52,
+        93,
+        142,
+        81,
+        104,
+        162,
+        140,
+        102,
+        115,
+        71,
+        184,
+        103,
+        167,
+        131
+      ],
+      "ratings": [
+        {
+          "courseRating": 52.4,
+          "slopeRating": 105,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pakuwon-golf-and-family-club/pakuwon-golf-and-family-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        73,
+        92,
+        82,
+        95,
+        52,
+        74,
+        105,
+        81,
+        90,
+        109,
+        90,
+        82,
+        85,
+        56,
+        121,
+        84,
+        143,
+        77
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 50.4,
+          "slopeRating": 100,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pakuwon-golf-and-family-club/pakuwon-golf-and-family-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 52.2,
+          "slopeRating": 102,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pakuwon-golf-and-family-club/pakuwon-golf-and-family-club"
+        }
+      ]
+    }
+  ],
+  "isShortCourse": true
+}

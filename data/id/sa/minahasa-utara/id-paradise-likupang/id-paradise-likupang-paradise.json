@@ -1,0 +1,174 @@
+{
+  "id": "id-paradise-likupang-paradise",
+  "name": "Paradise Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    15,
+    11,
+    17,
+    1,
+    5,
+    7,
+    3,
+    8,
+    14,
+    18,
+    16,
+    2,
+    12,
+    10,
+    4,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        431,
+        525,
+        155,
+        409,
+        387,
+        448,
+        207,
+        533,
+        481,
+        431,
+        528,
+        382,
+        185,
+        404,
+        190,
+        387,
+        506,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.5,
+          "slopeRating": 143,
+          "source": "https://www.golflux.com/course/paradise-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        409,
+        493,
+        137,
+        394,
+        363,
+        425,
+        197,
+        522,
+        416,
+        405,
+        513,
+        374,
+        156,
+        392,
+        159,
+        362,
+        495,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 139,
+          "source": "https://www.golflux.com/course/paradise-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        390,
+        466,
+        122,
+        375,
+        348,
+        394,
+        157,
+        475,
+        389,
+        388,
+        492,
+        324,
+        137,
+        365,
+        148,
+        308,
+        486,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.9,
+          "slopeRating": 136,
+          "source": "https://www.golflux.com/course/paradise-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        325,
+        446,
+        95,
+        352,
+        315,
+        344,
+        125,
+        397,
+        327,
+        322,
+        398,
+        289,
+        104,
+        306,
+        143,
+        276,
+        446,
+        297
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 134,
+          "source": "https://www.golflux.com/course/paradise-golf-club/"
+        }
+      ]
+    }
+  ]
+}

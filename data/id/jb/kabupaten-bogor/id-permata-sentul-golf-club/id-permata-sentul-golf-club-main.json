@@ -1,0 +1,178 @@
+{
+  "id": "id-permata-sentul-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    1,
+    5,
+    9,
+    17,
+    7,
+    13,
+    15,
+    12,
+    14,
+    8,
+    4,
+    6,
+    16,
+    2,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        414,
+        514,
+        431,
+        408,
+        562,
+        142,
+        395,
+        195,
+        155,
+        374,
+        125,
+        315,
+        402,
+        397,
+        148,
+        506,
+        416,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.2,
+          "slopeRating": 140,
+          "source": "https://makamura.id/en/golf/course/permata-sentul-golf-club-59?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        386,
+        492,
+        404,
+        381,
+        528,
+        131,
+        362,
+        166,
+        137,
+        347,
+        115,
+        311,
+        383,
+        389,
+        131,
+        482,
+        392,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 136,
+          "source": "https://makamura.id/en/golf/course/permata-sentul-golf-club-59?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        378,
+        472,
+        390,
+        371,
+        514,
+        121,
+        352,
+        156,
+        127,
+        332,
+        109,
+        306,
+        362,
+        382,
+        120,
+        469,
+        379,
+        467
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 133,
+          "source": "https://makamura.id/en/golf/course/permata-sentul-golf-club-59?tab=hole"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        358,
+        449,
+        366,
+        336,
+        482,
+        93,
+        323,
+        128,
+        102,
+        313,
+        104,
+        220,
+        315,
+        281,
+        109,
+        430,
+        316,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 129,
+          "source": "https://makamura.id/en/golf/course/permata-sentul-golf-club-59?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}
