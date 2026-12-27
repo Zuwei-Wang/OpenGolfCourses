@@ -1,0 +1,184 @@
+{
+  "id": "au-anglesea-golf-club-standard",
+  "name": "Anglesea",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    10,
+    12,
+    9,
+    3,
+    6,
+    8,
+    16,
+    5,
+    15,
+    7,
+    4,
+    18,
+    2,
+    11,
+    14,
+    1,
+    17
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        474,
+        576,
+        174,
+        407,
+        370,
+        192,
+        328,
+        504,
+        385,
+        317,
+        363,
+        517,
+        133,
+        443,
+        396,
+        136,
+        399,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        462,
+        563,
+        159,
+        387,
+        350,
+        175,
+        328,
+        486,
+        364,
+        317,
+        365,
+        519,
+        133,
+        446,
+        377,
+        131,
+        389,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        453,
+        477,
+        139,
+        328,
+        304,
+        157,
+        293,
+        456,
+        339,
+        305,
+        357,
+        452,
+        118,
+        364,
+        318,
+        121,
+        373,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}
