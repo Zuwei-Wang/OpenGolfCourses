@@ -1,0 +1,77 @@
+{
+  "id": "in-eco-park-golf-arena-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "isShortCourse": true,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        396,
+        79,
+        121,
+        98,
+        85,
+        98,
+        69,
+        87,
+        369
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.1,
+          "slopeRating": 94,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/epga-golf-course/epga-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 32.1,
+          "slopeRating": 95,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/epga-golf-course/epga-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        353,
+        66,
+        101,
+        81,
+        64,
+        77,
+        50,
+        69,
+        330
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 29.3,
+          "slopeRating": 92,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/epga-golf-course/epga-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 31.4,
+          "slopeRating": 93,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/epga-golf-course/epga-golf-course"
+        }
+      ]
+    }
+  ]
+}

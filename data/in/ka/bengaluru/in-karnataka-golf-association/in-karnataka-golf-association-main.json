@@ -1,0 +1,219 @@
+{
+  "id": "in-karnataka-golf-association-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    9,
+    15,
+    7,
+    5,
+    3,
+    13,
+    1,
+    14,
+    8,
+    10,
+    16,
+    4,
+    18,
+    2,
+    12,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        334,
+        434,
+        392,
+        197,
+        561,
+        430,
+        479,
+        161,
+        622,
+        348,
+        528,
+        390,
+        211,
+        591,
+        196,
+        431,
+        440,
+        474
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.9,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        307,
+        418,
+        375,
+        185,
+        528,
+        419,
+        459,
+        147,
+        595,
+        334,
+        515,
+        381,
+        198,
+        568,
+        184,
+        415,
+        418,
+        447
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "yards": [
+        305,
+        393,
+        364,
+        162,
+        509,
+        398,
+        445,
+        131,
+        569,
+        312,
+        493,
+        367,
+        177,
+        551,
+        166,
+        394,
+        379,
+        427
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association"
+        },
+        {
+          "courseRating": 77.2,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "yards": [
+        292,
+        372,
+        344,
+        153,
+        481,
+        367,
+        422,
+        113,
+        538,
+        304,
+        485,
+        345,
+        162,
+        539,
+        154,
+        383,
+        354,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association"
+        },
+        {
+          "courseRating": 75.0,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        274,
+        352,
+        327,
+        141,
+        460,
+        344,
+        403,
+        101,
+        505,
+        289,
+        467,
+        321,
+        143,
+        520,
+        140,
+        371,
+        338,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.3,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association"
+        },
+        {
+          "courseRating": 73.1,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/karnataka-golf-association/karnataka-golf-association",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

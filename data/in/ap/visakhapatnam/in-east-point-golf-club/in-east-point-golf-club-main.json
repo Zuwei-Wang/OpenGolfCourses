@@ -1,0 +1,151 @@
+{
+  "id": "in-east-point-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    3,
+    11,
+    5,
+    1,
+    15,
+    17,
+    9,
+    4,
+    18,
+    12,
+    16,
+    2,
+    14,
+    6,
+    10,
+    8
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        510,
+        193,
+        473,
+        402,
+        406,
+        484,
+        477,
+        153,
+        384,
+        570,
+        144,
+        527,
+        185,
+        551,
+        378,
+        210,
+        376,
+        448
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/east-point-golf-club/east-point-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        480,
+        160,
+        426,
+        354,
+        375,
+        449,
+        429,
+        125,
+        358,
+        553,
+        128,
+        477,
+        147,
+        530,
+        333,
+        177,
+        366,
+        406
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.9,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/east-point-golf-club/east-point-golf-club"
+        },
+        {
+          "courseRating": 74.5,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/east-point-golf-club/east-point-golf-club",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        465,
+        122,
+        386,
+        337,
+        353,
+        429,
+        393,
+        100,
+        318,
+        518,
+        110,
+        452,
+        113,
+        459,
+        295,
+        117,
+        334,
+        379
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.1,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/east-point-golf-club/east-point-golf-club"
+        },
+        {
+          "courseRating": 73.2,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/east-point-golf-club/east-point-golf-club",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

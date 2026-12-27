@@ -1,0 +1,180 @@
+{
+  "id": "in-prestige-golfshire-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    5,
+    3,
+    11,
+    15,
+    13,
+    9,
+    7,
+    8,
+    10,
+    18,
+    4,
+    6,
+    14,
+    2,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        430,
+        205,
+        563,
+        422,
+        519,
+        191,
+        361,
+        334,
+        392,
+        438,
+        416,
+        399,
+        567,
+        413,
+        207,
+        524,
+        224,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 136,
+          "source": "https://www.golfcore.org/courses/prestige-golfshire-prestige-golfshire-2018/",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        403,
+        173,
+        541,
+        402,
+        494,
+        166,
+        343,
+        317,
+        368,
+        393,
+        393,
+        370,
+        549,
+        345,
+        180,
+        500,
+        200,
+        379
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 134,
+          "source": "https://www.golfcore.org/courses/prestige-golfshire-prestige-golfshire-2018/",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "yards": [
+        371,
+        150,
+        513,
+        372,
+        468,
+        145,
+        316,
+        299,
+        336,
+        376,
+        364,
+        339,
+        522,
+        322,
+        150,
+        469,
+        171,
+        352
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.6,
+          "slopeRating": 127,
+          "source": "https://www.golfcore.org/courses/prestige-golfshire-prestige-golfshire-2018/",
+          "group": "men"
+        },
+        {
+          "courseRating": 74.4,
+          "slopeRating": 137,
+          "source": "https://www.golfcore.org/courses/prestige-golfshire-prestige-golfshire-2018/",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        340,
+        133,
+        485,
+        326,
+        441,
+        134,
+        288,
+        290,
+        298,
+        349,
+        338,
+        306,
+        491,
+        298,
+        117,
+        436,
+        138,
+        317
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 131,
+          "source": "https://www.golfcore.org/courses/prestige-golfshire-prestige-golfshire-2018/",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "pk-karachi-golf-club-red-yellow",
+  "name": "Red/Yellow",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    13,
+    3,
+    11,
+    1,
+    9,
+    15,
+    5,
+    6,
+    14,
+    16,
+    10,
+    8,
+    2,
+    18,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        383,
+        524,
+        169,
+        573,
+        391,
+        429,
+        170,
+        387,
+        413,
+        571,
+        169,
+        341,
+        356,
+        533,
+        397,
+        119,
+        344,
+        459
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 130,
+          "source": "https://sharkclub.golf/courses/karachi_golf_club_red_yellow.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        372,
+        505,
+        156,
+        551,
+        377,
+        417,
+        160,
+        373,
+        384,
+        555,
+        152,
+        328,
+        347,
+        518,
+        382,
+        107,
+        322,
+        448
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.0,
+          "slopeRating": 128,
+          "source": "https://sharkclub.golf/courses/karachi_golf_club_red_yellow.html"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        345,
+        448,
+        142,
+        533,
+        338,
+        394,
+        146,
+        355,
+        359,
+        537,
+        133,
+        313,
+        324,
+        488,
+        341,
+        98,
+        289,
+        413
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 122,
+          "source": "https://sharkclub.golf/courses/karachi_golf_club_red_yellow.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        324,
+        440,
+        118,
+        497,
+        312,
+        316,
+        139,
+        298,
+        332,
+        501,
+        127,
+        303,
+        301,
+        401,
+        334,
+        92,
+        262,
+        389
+      ],
+      "ratings": []
+    }
+  ]
+}

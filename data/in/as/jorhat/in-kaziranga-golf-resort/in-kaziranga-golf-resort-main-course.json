@@ -1,0 +1,183 @@
+{
+  "id": "in-kaziranga-golf-resort-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    5,
+    1,
+    15,
+    11,
+    3,
+    13,
+    7,
+    4,
+    10,
+    16,
+    2,
+    14,
+    6,
+    18,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        410,
+        185,
+        425,
+        565,
+        200,
+        420,
+        415,
+        395,
+        520,
+        555,
+        410,
+        210,
+        465,
+        190,
+        525,
+        145,
+        380,
+        415
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kaziranga-golf-resort/kaziranga-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        395,
+        175,
+        415,
+        555,
+        195,
+        405,
+        395,
+        380,
+        480,
+        530,
+        405,
+        205,
+        445,
+        165,
+        520,
+        140,
+        375,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kaziranga-golf-resort/kaziranga-golf-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.6,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kaziranga-golf-resort/kaziranga-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        360,
+        135,
+        355,
+        415,
+        175,
+        375,
+        365,
+        360,
+        440,
+        500,
+        350,
+        180,
+        395,
+        115,
+        440,
+        120,
+        325,
+        370
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kaziranga-golf-resort/kaziranga-golf-resort"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kaziranga-golf-resort/kaziranga-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        345,
+        120,
+        330,
+        395,
+        160,
+        370,
+        350,
+        305,
+        415,
+        450,
+        325,
+        160,
+        360,
+        70,
+        390,
+        105,
+        300,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.2,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kaziranga-golf-resort/kaziranga-golf-resort"
+        }
+      ]
+    }
+  ]
+}

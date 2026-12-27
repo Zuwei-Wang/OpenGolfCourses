@@ -1,0 +1,177 @@
+{
+  "id": "in-chandigarh-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    15,
+    3,
+    7,
+    13,
+    1,
+    17,
+    5,
+    8,
+    16,
+    4,
+    6,
+    18,
+    2,
+    10,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "in-chandigarh-golf-club-blue",
+      "name": "Blue",
+      "yards": [
+        416,
+        508,
+        187,
+        411,
+        410,
+        361,
+        607,
+        161,
+        428,
+        406,
+        187,
+        415,
+        486,
+        191,
+        474,
+        577,
+        361,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.2,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/chandigarh-golf-club/chandigarh-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "in-chandigarh-golf-club-white",
+      "name": "White",
+      "yards": [
+        398,
+        487,
+        180,
+        393,
+        395,
+        338,
+        575,
+        149,
+        410,
+        380,
+        165,
+        393,
+        473,
+        150,
+        457,
+        541,
+        335,
+        365
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/chandigarh-golf-club/chandigarh-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "in-chandigarh-golf-club-green",
+      "name": "Green",
+      "yards": [
+        378,
+        471,
+        160,
+        381,
+        385,
+        323,
+        556,
+        140,
+        391,
+        363,
+        153,
+        370,
+        445,
+        137,
+        434,
+        500,
+        316,
+        350
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/chandigarh-golf-club/chandigarh-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.3,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/chandigarh-golf-club/chandigarh-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "in-chandigarh-golf-club-red-ladies",
+      "name": "Red Ladies",
+      "yards": [
+        357,
+        457,
+        154,
+        320,
+        336,
+        300,
+        508,
+        133,
+        350,
+        342,
+        142,
+        342,
+        430,
+        130,
+        395,
+        473,
+        304,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/chandigarh-golf-club/chandigarh-golf-club"
+        }
+      ]
+    }
+  ]
+}

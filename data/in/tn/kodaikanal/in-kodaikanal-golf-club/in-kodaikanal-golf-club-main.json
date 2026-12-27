@@ -1,0 +1,151 @@
+{
+  "id": "in-kodaikanal-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    11,
+    9,
+    5,
+    1,
+    15,
+    17,
+    3,
+    14,
+    10,
+    2,
+    4,
+    18,
+    8,
+    12,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        365,
+        218,
+        231,
+        392,
+        322,
+        441,
+        489,
+        167,
+        496,
+        304,
+        162,
+        256,
+        344,
+        185,
+        561,
+        524,
+        160,
+        522
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.1,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kodaikanal-golf-club/kodaikanal-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        330,
+        200,
+        210,
+        352,
+        307,
+        408,
+        465,
+        160,
+        454,
+        286,
+        150,
+        236,
+        313,
+        178,
+        530,
+        487,
+        143,
+        477
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 116,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kodaikanal-golf-club/kodaikanal-golf-club"
+        },
+        {
+          "courseRating": 71.2,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kodaikanal-golf-club/kodaikanal-golf-club",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        292,
+        195,
+        185,
+        333,
+        260,
+        372,
+        460,
+        158,
+        439,
+        244,
+        145,
+        226,
+        302,
+        173,
+        516,
+        464,
+        140,
+        424
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.8,
+          "slopeRating": 112,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kodaikanal-golf-club/kodaikanal-golf-club"
+        },
+        {
+          "courseRating": 69.0,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/kodaikanal-golf-club/kodaikanal-golf-club",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

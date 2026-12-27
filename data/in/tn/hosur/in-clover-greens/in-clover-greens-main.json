@@ -1,0 +1,177 @@
+{
+  "id": "in-clover-greens-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    7,
+    9,
+    13,
+    3,
+    1,
+    5,
+    17,
+    14,
+    10,
+    6,
+    4,
+    16,
+    18,
+    2,
+    8,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        385,
+        530,
+        560,
+        200,
+        390,
+        405,
+        610,
+        425,
+        270,
+        420,
+        195,
+        610,
+        370,
+        160,
+        310,
+        490,
+        420,
+        200
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.8,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/clover-greens-golf-course/clover-greens-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        375,
+        425,
+        540,
+        170,
+        350,
+        370,
+        590,
+        415,
+        260,
+        380,
+        175,
+        595,
+        345,
+        150,
+        290,
+        470,
+        400,
+        165
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.3,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/clover-greens-golf-course/clover-greens-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        325,
+        405,
+        500,
+        155,
+        320,
+        315,
+        550,
+        380,
+        250,
+        315,
+        140,
+        550,
+        320,
+        120,
+        260,
+        390,
+        370,
+        120
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.9,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/clover-greens-golf-course/clover-greens-golf-course"
+        },
+        {
+          "courseRating": 72.9,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/clover-greens-golf-course/clover-greens-golf-course",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        310,
+        390,
+        480,
+        145,
+        310,
+        300,
+        520,
+        310,
+        250,
+        290,
+        125,
+        510,
+        295,
+        100,
+        230,
+        360,
+        360,
+        100
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/clover-greens-golf-course/clover-greens-golf-course",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

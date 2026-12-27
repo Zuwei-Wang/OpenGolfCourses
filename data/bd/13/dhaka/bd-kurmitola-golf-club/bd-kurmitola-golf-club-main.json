@@ -1,0 +1,160 @@
+{
+  "id": "bd-kurmitola-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    4,
+    14,
+    2,
+    18,
+    12,
+    6,
+    16,
+    10,
+    7,
+    5,
+    17,
+    3,
+    11,
+    9,
+    15,
+    1,
+    13
+  ],
+  "tees": [
+    {
+      "id": "bd-kurmitola-golf-club-black",
+      "name": "Black",
+      "yards": [
+        416,
+        409,
+        483,
+        412,
+        299,
+        177,
+        527,
+        173,
+        332,
+        392,
+        370,
+        158,
+        352,
+        499,
+        422,
+        212,
+        564,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 132,
+          "source": "https://www.golfcore.org/courses/kurmitola-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "bd-kurmitola-golf-club-blue",
+      "name": "Blue",
+      "yards": [
+        403,
+        380,
+        465,
+        391,
+        287,
+        163,
+        515,
+        165,
+        314,
+        381,
+        346,
+        153,
+        326,
+        473,
+        405,
+        204,
+        557,
+        363
+      ],
+      "ratings": []
+    },
+    {
+      "id": "bd-kurmitola-golf-club-yellow",
+      "name": "Yellow",
+      "yards": [
+        334,
+        328,
+        405,
+        357,
+        252,
+        127,
+        468,
+        150,
+        258,
+        348,
+        307,
+        136,
+        278,
+        427,
+        342,
+        151,
+        500,
+        326
+      ],
+      "ratings": []
+    },
+    {
+      "id": "bd-kurmitola-golf-club-red-ladies",
+      "name": "Red Ladies",
+      "yards": [
+        313,
+        302,
+        379,
+        329,
+        240,
+        113,
+        448,
+        134,
+        241,
+        334,
+        273,
+        120,
+        263,
+        402,
+        293,
+        138,
+        478,
+        290
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.1,
+          "slopeRating": 129,
+          "source": "https://www.golfcore.org/courses/kurmitola-golf-club/"
+        }
+      ]
+    }
+  ]
+}

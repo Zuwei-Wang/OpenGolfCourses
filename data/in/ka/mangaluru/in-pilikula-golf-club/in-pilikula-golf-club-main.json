@@ -1,0 +1,109 @@
+{
+  "id": "in-pilikula-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    5,
+    1,
+    9,
+    17,
+    13,
+    3,
+    7,
+    16,
+    18,
+    2,
+    4,
+    10,
+    14,
+    12,
+    6,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        340,
+        357,
+        528,
+        482,
+        348,
+        129,
+        312,
+        447,
+        439,
+        346,
+        352,
+        522,
+        478,
+        225,
+        166,
+        337,
+        498,
+        422
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/pilikula-golf-course/pilikula-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        264,
+        289,
+        473,
+        371,
+        242,
+        112,
+        269,
+        368,
+        392,
+        270,
+        284,
+        467,
+        367,
+        170,
+        153,
+        294,
+        419,
+        375
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/pilikula-golf-course/pilikula-golf-course",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

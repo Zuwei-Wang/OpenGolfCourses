@@ -1,0 +1,177 @@
+{
+  "id": "in-royal-calcutta-golf-club-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    17,
+    3,
+    13,
+    9,
+    5,
+    1,
+    15,
+    7,
+    2,
+    8,
+    14,
+    16,
+    4,
+    12,
+    18,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        359,
+        161,
+        442,
+        570,
+        410,
+        425,
+        421,
+        401,
+        429,
+        439,
+        451,
+        394,
+        233,
+        426,
+        503,
+        354,
+        382,
+        437
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.3,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/royal-calcutta-golf-club/royal-calcutta-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        350,
+        150,
+        388,
+        521,
+        396,
+        420,
+        388,
+        368,
+        396,
+        426,
+        422,
+        341,
+        196,
+        404,
+        494,
+        347,
+        367,
+        429
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.3,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/royal-calcutta-golf-club/royal-calcutta-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        309,
+        142,
+        368,
+        463,
+        382,
+        377,
+        333,
+        352,
+        316,
+        371,
+        359,
+        326,
+        157,
+        348,
+        409,
+        329,
+        357,
+        367
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/royal-calcutta-golf-club/royal-calcutta-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/royal-calcutta-golf-club/royal-calcutta-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        305,
+        137,
+        332,
+        451,
+        352,
+        330,
+        299,
+        326,
+        314,
+        367,
+        351,
+        283,
+        126,
+        323,
+        403,
+        327,
+        347,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/royal-calcutta-golf-club/royal-calcutta-golf-club"
+        }
+      ]
+    }
+  ]
+}

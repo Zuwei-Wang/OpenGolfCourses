@@ -1,0 +1,140 @@
+{
+  "id": "in-army-palmgrove-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    11,
+    7,
+    3,
+    1,
+    9,
+    17,
+    13,
+    15,
+    10,
+    2,
+    18,
+    6,
+    16,
+    12,
+    8,
+    14,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        411,
+        407,
+        202,
+        560,
+        430,
+        448,
+        354,
+        160,
+        385,
+        186,
+        394,
+        280,
+        310,
+        163,
+        307,
+        472,
+        482,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/army-palmgrove-golf-course/army-palmgrove-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        400,
+        366,
+        190,
+        488,
+        372,
+        440,
+        346,
+        156,
+        378,
+        174,
+        383,
+        254,
+        298,
+        158,
+        297,
+        467,
+        475,
+        310
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 115,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/army-palmgrove-golf-course/army-palmgrove-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        362,
+        321,
+        140,
+        454,
+        350,
+        427,
+        315,
+        152,
+        314,
+        150,
+        329,
+        193,
+        157,
+        150,
+        258,
+        433,
+        428,
+        290
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.9,
+          "slopeRating": 107,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/army-palmgrove-golf-course/army-palmgrove-golf-course",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

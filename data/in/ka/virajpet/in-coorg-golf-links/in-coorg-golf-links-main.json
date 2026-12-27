@@ -1,0 +1,171 @@
+{
+  "id": "in-coorg-golf-links-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    1,
+    13,
+    5,
+    3,
+    15,
+    17,
+    7,
+    2,
+    18,
+    6,
+    14,
+    10,
+    12,
+    16,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        359,
+        148,
+        368,
+        138,
+        298,
+        525,
+        335,
+        295,
+        350,
+        446,
+        163,
+        390,
+        170,
+        500,
+        167,
+        360,
+        555,
+        462
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/coorg-golf-links/coorg-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        345,
+        140,
+        340,
+        130,
+        290,
+        500,
+        320,
+        286,
+        340,
+        423,
+        150,
+        380,
+        152,
+        480,
+        155,
+        340,
+        545,
+        421
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.4,
+          "slopeRating": 115,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/coorg-golf-links/coorg-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "yards": [
+        340,
+        130,
+        320,
+        120,
+        270,
+        480,
+        305,
+        281,
+        340,
+        400,
+        133,
+        380,
+        143,
+        425,
+        140,
+        335,
+        495,
+        416
+      ],
+      "ratings": [
+        {
+          "courseRating": 64.1,
+          "slopeRating": 113,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/coorg-golf-links/coorg-golf-links"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        320,
+        125,
+        300,
+        120,
+        240,
+        400,
+        305,
+        266,
+        310,
+        377,
+        130,
+        320,
+        137,
+        420,
+        140,
+        300,
+        490,
+        358
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.5,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/coorg-golf-links/coorg-golf-links",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}
