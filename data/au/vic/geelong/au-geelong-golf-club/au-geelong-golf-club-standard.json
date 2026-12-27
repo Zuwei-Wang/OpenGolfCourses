@@ -1,0 +1,112 @@
+{
+  "id": "au-geelong-golf-club-standard",
+  "name": "Geelong",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "strokeIndex18": [
+    17,
+    3,
+    7,
+    1,
+    9,
+    11,
+    15,
+    13,
+    5,
+    18,
+    4,
+    8,
+    2,
+    10,
+    12,
+    16,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        307,
+        174,
+        308,
+        492,
+        131,
+        141,
+        280,
+        182,
+        267
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 31.8,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 34.2,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        279,
+        152,
+        284,
+        465,
+        120,
+        129,
+        267,
+        170,
+        243
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        260,
+        131,
+        261,
+        405,
+        109,
+        117,
+        229,
+        151,
+        221
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        3
+      ],
+      "ratings": []
+    }
+  ]
+}

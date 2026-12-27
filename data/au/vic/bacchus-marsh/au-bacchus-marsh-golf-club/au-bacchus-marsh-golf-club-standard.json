@@ -1,0 +1,157 @@
+{
+  "id": "au-bacchus-marsh-golf-club-standard",
+  "name": "Bacchus Marsh",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    18,
+    14,
+    13,
+    3,
+    8,
+    12,
+    6,
+    4,
+    16,
+    2,
+    11,
+    15,
+    5,
+    10,
+    9,
+    17,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        394,
+        280,
+        182,
+        382,
+        173,
+        404,
+        527,
+        432,
+        531,
+        355,
+        396,
+        200,
+        516,
+        354,
+        350,
+        173,
+        524,
+        435
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        383,
+        280,
+        175,
+        367,
+        167,
+        394,
+        505,
+        418,
+        521,
+        342,
+        384,
+        179,
+        503,
+        354,
+        326,
+        163,
+        503,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        313,
+        271,
+        161,
+        339,
+        162,
+        329,
+        418,
+        354,
+        467,
+        319,
+        312,
+        140,
+        434,
+        354,
+        232,
+        132,
+        466,
+        342
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

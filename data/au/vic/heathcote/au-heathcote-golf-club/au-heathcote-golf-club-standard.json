@@ -1,0 +1,157 @@
+{
+  "id": "au-heathcote-golf-club-standard",
+  "name": "Heathcote",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    16,
+    5,
+    14,
+    9,
+    4,
+    18,
+    1,
+    13,
+    6,
+    17,
+    2,
+    7,
+    10,
+    12,
+    15,
+    11,
+    3,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        476,
+        202,
+        342,
+        521,
+        384,
+        284,
+        413,
+        142,
+        584,
+        510,
+        430,
+        374,
+        167,
+        540,
+        342,
+        170,
+        421,
+        175
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        466,
+        191,
+        335,
+        521,
+        377,
+        282,
+        411,
+        135,
+        565,
+        493,
+        427,
+        364,
+        159,
+        531,
+        336,
+        162,
+        405,
+        164
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        414,
+        164,
+        323,
+        453,
+        314,
+        273,
+        404,
+        132,
+        463,
+        474,
+        371,
+        340,
+        131,
+        481,
+        300,
+        147,
+        364,
+        153
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

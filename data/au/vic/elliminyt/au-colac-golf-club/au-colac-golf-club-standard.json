@@ -1,0 +1,157 @@
+{
+  "id": "au-colac-golf-club-standard",
+  "name": "Colac",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    4,
+    9,
+    11,
+    17,
+    18,
+    15,
+    1,
+    8,
+    6,
+    3,
+    10,
+    5,
+    14,
+    12,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        332,
+        359,
+        154,
+        529,
+        305,
+        359,
+        140,
+        507,
+        211,
+        367,
+        404,
+        396,
+        373,
+        527,
+        357,
+        171,
+        346,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        358,
+        157,
+        527,
+        306,
+        357,
+        140,
+        501,
+        214,
+        367,
+        399,
+        396,
+        373,
+        527,
+        357,
+        174,
+        350,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        326,
+        319,
+        132,
+        437,
+        264,
+        344,
+        116,
+        434,
+        180,
+        317,
+        395,
+        361,
+        361,
+        486,
+        299,
+        144,
+        312,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

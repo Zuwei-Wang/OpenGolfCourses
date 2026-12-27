@@ -1,0 +1,157 @@
+{
+  "id": "au-neangar-park-golf-club-standard",
+  "name": "Neangar Park",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    12,
+    18,
+    7,
+    1,
+    4,
+    11,
+    3,
+    8,
+    16,
+    10,
+    14,
+    17,
+    6,
+    9,
+    15,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        401,
+        331,
+        209,
+        519,
+        424,
+        379,
+        194,
+        408,
+        470,
+        185,
+        517,
+        161,
+        277,
+        359,
+        309,
+        183,
+        502,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        315,
+        152,
+        495,
+        412,
+        364,
+        175,
+        392,
+        457,
+        157,
+        506,
+        148,
+        260,
+        340,
+        309,
+        167,
+        447,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        360,
+        315,
+        131,
+        463,
+        412,
+        364,
+        175,
+        339,
+        457,
+        153,
+        492,
+        148,
+        260,
+        340,
+        309,
+        167,
+        422,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

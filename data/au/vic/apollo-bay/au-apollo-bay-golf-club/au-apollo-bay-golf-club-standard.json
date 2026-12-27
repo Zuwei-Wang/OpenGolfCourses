@@ -1,0 +1,144 @@
+{
+  "id": "au-apollo-bay-golf-club-standard",
+  "name": "Apollo Bay",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    1,
+    7,
+    3,
+    17,
+    11,
+    5,
+    13,
+    16,
+    10,
+    2,
+    8,
+    4,
+    18,
+    12,
+    6,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        133,
+        279,
+        337,
+        340,
+        338,
+        287,
+        231,
+        198,
+        175,
+        130,
+        279,
+        367,
+        340,
+        338,
+        287,
+        231,
+        154,
+        175
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 106
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 32.0,
+          "slopeRating": 108
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        133,
+        276,
+        332,
+        337,
+        338,
+        283,
+        227,
+        186,
+        175,
+        130,
+        276,
+        363,
+        337,
+        338,
+        283,
+        227,
+        154,
+        175
+      ],
+      "pars": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.5,
+          "slopeRating": 118
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 34.0,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}
