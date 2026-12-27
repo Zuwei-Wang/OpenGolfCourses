@@ -1,0 +1,194 @@
+{
+  "id": "au-ranfurlie-golf-club-standard",
+  "name": "Ranfurlie",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    12,
+    10,
+    7,
+    1,
+    4,
+    17,
+    16,
+    6,
+    9,
+    11,
+    14,
+    5,
+    3,
+    13,
+    18,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        322,
+        530,
+        201,
+        407,
+        419,
+        458,
+        140,
+        512,
+        190,
+        588,
+        194,
+        377,
+        434,
+        442,
+        163,
+        297,
+        445,
+        557
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        311,
+        509,
+        179,
+        383,
+        402,
+        436,
+        128,
+        498,
+        171,
+        572,
+        178,
+        350,
+        419,
+        422,
+        151,
+        287,
+        437,
+        538
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        301,
+        501,
+        162,
+        360,
+        392,
+        428,
+        120,
+        490,
+        164,
+        544,
+        167,
+        342,
+        412,
+        412,
+        143,
+        279,
+        394,
+        507
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        301,
+        499,
+        156,
+        342,
+        359,
+        400,
+        105,
+        445,
+        137,
+        522,
+        137,
+        326,
+        379,
+        348,
+        136,
+        237,
+        385,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

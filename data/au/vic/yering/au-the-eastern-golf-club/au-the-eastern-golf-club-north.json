@@ -1,0 +1,231 @@
+{
+  "id": "au-the-eastern-golf-club-north",
+  "name": "North",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    5,
+    11,
+    1,
+    13,
+    9,
+    17,
+    3,
+    10,
+    4,
+    12,
+    6,
+    8,
+    18,
+    14,
+    2,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        427,
+        562,
+        446,
+        206,
+        598,
+        382,
+        390,
+        171,
+        483,
+        519,
+        428,
+        167,
+        559,
+        412,
+        346,
+        199,
+        441,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        422,
+        549,
+        431,
+        192,
+        587,
+        375,
+        384,
+        157,
+        453,
+        511,
+        417,
+        150,
+        550,
+        379,
+        339,
+        184,
+        422,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        382,
+        522,
+        392,
+        161,
+        545,
+        344,
+        362,
+        144,
+        442,
+        477,
+        364,
+        138,
+        518,
+        369,
+        302,
+        165,
+        409,
+        316
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        373,
+        513,
+        378,
+        145,
+        497,
+        287,
+        353,
+        131,
+        422,
+        464,
+        351,
+        120,
+        482,
+        336,
+        269,
+        152,
+        361,
+        264
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        335,
+        464,
+        338,
+        116,
+        492,
+        282,
+        322,
+        106,
+        388,
+        422,
+        305,
+        89,
+        443,
+        305,
+        235,
+        120,
+        357,
+        259
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

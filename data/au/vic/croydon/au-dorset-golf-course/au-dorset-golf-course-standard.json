@@ -1,0 +1,167 @@
+{
+  "id": "au-dorset-golf-course-standard",
+  "name": "Dorset",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    8,
+    12,
+    3,
+    14,
+    6,
+    10,
+    1,
+    16,
+    5,
+    11,
+    2,
+    15,
+    7,
+    13,
+    4,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        498,
+        377,
+        265,
+        392,
+        194,
+        347,
+        350,
+        151,
+        144,
+        276,
+        191,
+        350,
+        466,
+        401,
+        340,
+        404,
+        154,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

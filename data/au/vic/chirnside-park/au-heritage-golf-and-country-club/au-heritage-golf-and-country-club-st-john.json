@@ -1,0 +1,290 @@
+{
+  "id": "au-heritage-golf-and-country-club-st-john",
+  "name": "St John",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    2,
+    16,
+    12,
+    4,
+    10,
+    18,
+    5,
+    9,
+    8,
+    7,
+    17,
+    13,
+    6,
+    15,
+    3,
+    11,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        354,
+        455,
+        185,
+        576,
+        455,
+        392,
+        208,
+        443,
+        560,
+        410,
+        180,
+        526,
+        370,
+        449,
+        550,
+        445,
+        215,
+        495
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        354,
+        436,
+        185,
+        549,
+        437,
+        381,
+        157,
+        430,
+        524,
+        371,
+        180,
+        507,
+        360,
+        433,
+        537,
+        430,
+        187,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        332,
+        416,
+        168,
+        527,
+        433,
+        367,
+        135,
+        405,
+        512,
+        355,
+        178,
+        501,
+        354,
+        376,
+        521,
+        390,
+        167,
+        444
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        307,
+        384,
+        162,
+        507,
+        379,
+        350,
+        137,
+        395,
+        493,
+        353,
+        162,
+        457,
+        271,
+        362,
+        476,
+        382,
+        161,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        307,
+        384,
+        135,
+        507,
+        350,
+        350,
+        137,
+        302,
+        493,
+        344,
+        162,
+        457,
+        280,
+        315,
+        476,
+        347,
+        145,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        317,
+        135,
+        448,
+        350,
+        265,
+        127,
+        302,
+        447,
+        344,
+        162,
+        435,
+        280,
+        315,
+        464,
+        347,
+        145,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 102
+        },
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

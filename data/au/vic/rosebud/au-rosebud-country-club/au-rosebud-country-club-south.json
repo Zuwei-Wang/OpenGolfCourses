@@ -1,0 +1,157 @@
+{
+  "id": "au-rosebud-country-club-south",
+  "name": "South",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    8,
+    12,
+    14,
+    6,
+    2,
+    4,
+    16,
+    13,
+    15,
+    11,
+    3,
+    17,
+    5,
+    7,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        342,
+        507,
+        398,
+        171,
+        539,
+        392,
+        390,
+        211,
+        318,
+        354,
+        499,
+        164,
+        396,
+        162,
+        381,
+        369,
+        527,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        329,
+        487,
+        389,
+        160,
+        533,
+        384,
+        387,
+        190,
+        307,
+        343,
+        477,
+        154,
+        392,
+        152,
+        375,
+        361,
+        500,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        284,
+        471,
+        353,
+        153,
+        472,
+        376,
+        379,
+        145,
+        284,
+        299,
+        459,
+        141,
+        386,
+        131,
+        367,
+        349,
+        480,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "au-heritage-golf-and-country-club-henley",
+  "name": "Henley",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    13,
+    16,
+    12,
+    5,
+    11,
+    9,
+    18,
+    1,
+    10,
+    14,
+    15,
+    6,
+    8,
+    17,
+    3,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        393,
+        534,
+        334,
+        202,
+        405,
+        558,
+        421,
+        131,
+        465,
+        416,
+        355,
+        173,
+        563,
+        424,
+        156,
+        519,
+        591,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        371,
+        487,
+        299,
+        162,
+        390,
+        528,
+        379,
+        129,
+        406,
+        378,
+        317,
+        156,
+        514,
+        381,
+        135,
+        489,
+        550,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 137
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        353,
+        487,
+        299,
+        151,
+        362,
+        449,
+        334,
+        113,
+        366,
+        350,
+        301,
+        144,
+        460,
+        376,
+        116,
+        466,
+        498,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        328,
+        420,
+        268,
+        151,
+        357,
+        448,
+        326,
+        101,
+        347,
+        339,
+        289,
+        117,
+        459,
+        299,
+        103,
+        398,
+        486,
+        385
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

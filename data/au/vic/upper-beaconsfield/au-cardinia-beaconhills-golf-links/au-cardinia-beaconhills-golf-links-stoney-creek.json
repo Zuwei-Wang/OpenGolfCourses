@@ -1,0 +1,120 @@
+{
+  "id": "au-cardinia-beaconhills-golf-links-stoney-creek",
+  "name": "Stoney Creek",
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    7,
+    16,
+    2,
+    13,
+    18,
+    5,
+    8,
+    12,
+    4,
+    1,
+    9,
+    10,
+    11,
+    17,
+    14,
+    15,
+    3
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        401,
+        223,
+        489,
+        537,
+        347,
+        141,
+        392,
+        375,
+        346,
+        215,
+        398,
+        189,
+        347,
+        339,
+        359,
+        476,
+        353,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        401,
+        189,
+        363,
+        523,
+        327,
+        124,
+        327,
+        358,
+        316,
+        208,
+        397,
+        155,
+        297,
+        331,
+        328,
+        430,
+        318,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}
