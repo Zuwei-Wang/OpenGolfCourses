@@ -1,0 +1,194 @@
+{
+  "id": "au-nudgee-golf-club-bulka",
+  "name": "The Bulka",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    14,
+    12,
+    4,
+    6,
+    18,
+    8,
+    16,
+    10,
+    15,
+    1,
+    5,
+    9,
+    3,
+    17,
+    11,
+    13,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black-duck",
+      "name": "Black Duck",
+      "color": "black",
+      "yards": [
+        384,
+        185,
+        322,
+        400,
+        548,
+        131,
+        524,
+        168,
+        507,
+        138,
+        453,
+        409,
+        325,
+        460,
+        395,
+        319,
+        160,
+        378
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "green-kite",
+      "name": "Green Kite",
+      "color": "green",
+      "yards": [
+        363,
+        168,
+        300,
+        393,
+        521,
+        115,
+        509,
+        141,
+        475,
+        105,
+        418,
+        363,
+        300,
+        428,
+        363,
+        290,
+        141,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "orange-egret",
+      "name": "Orange Egret",
+      "color": "orange",
+      "yards": [
+        350,
+        149,
+        287,
+        370,
+        493,
+        115,
+        480,
+        129,
+        457,
+        106,
+        395,
+        354,
+        282,
+        412,
+        354,
+        280,
+        136,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "silver-turtle",
+      "name": "Silver Turtle",
+      "color": "silver",
+      "yards": [
+        346,
+        150,
+        285,
+        360,
+        448,
+        105,
+        467,
+        122,
+        454,
+        91,
+        383,
+        350,
+        268,
+        405,
+        340,
+        267,
+        136,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

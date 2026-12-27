@@ -1,0 +1,190 @@
+{
+  "id": "au-gailes-golf-club-standard",
+  "name": "Gailes",
+  "pars": [
+    5,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    14,
+    10,
+    18,
+    6,
+    8,
+    3,
+    4,
+    12,
+    2,
+    13,
+    11,
+    5,
+    9,
+    1,
+    7,
+    17,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        527,
+        510,
+        192,
+        260,
+        405,
+        220,
+        429,
+        392,
+        550,
+        420,
+        360,
+        147,
+        384,
+        375,
+        441,
+        401,
+        302,
+        526
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        518,
+        497,
+        185,
+        256,
+        398,
+        211,
+        421,
+        381,
+        544,
+        416,
+        354,
+        138,
+        377,
+        375,
+        441,
+        401,
+        293,
+        522
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        509,
+        490,
+        161,
+        252,
+        392,
+        183,
+        414,
+        372,
+        539,
+        412,
+        347,
+        128,
+        364,
+        364,
+        367,
+        427,
+        284,
+        518
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        498,
+        336,
+        135,
+        240,
+        377,
+        167,
+        390,
+        357,
+        468,
+        344,
+        301,
+        118,
+        350,
+        304,
+        420,
+        365,
+        274,
+        434
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

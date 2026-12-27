@@ -1,0 +1,250 @@
+{
+  "id": "au-pacific-harbour-golf-and-country-club-standard",
+  "name": "Pacific Harbour",
+  "pars": [
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    14,
+    11,
+    16,
+    3,
+    7,
+    17,
+    9,
+    4,
+    6,
+    8,
+    10,
+    18,
+    13,
+    1,
+    12,
+    5,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        545,
+        351,
+        541,
+        201,
+        425,
+        411,
+        155,
+        384,
+        413,
+        396,
+        583,
+        362,
+        149,
+        539,
+        430,
+        379,
+        224,
+        443
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        533,
+        336,
+        509,
+        176,
+        393,
+        385,
+        150,
+        350,
+        384,
+        377,
+        559,
+        340,
+        144,
+        515,
+        416,
+        362,
+        207,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "color": "grey",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "color": "jade",
+      "yards": [
+        466,
+        282,
+        462,
+        156,
+        351,
+        340,
+        125,
+        308,
+        350,
+        302,
+        486,
+        293,
+        117,
+        442,
+        354,
+        313,
+        172,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "par-3",
+      "name": "Par 3",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 54.0,
+          "slopeRating": 89
+        },
+        {
+          "group": "women",
+          "courseRating": 56.0,
+          "slopeRating": 89
+        }
+      ]
+    }
+  ]
+}

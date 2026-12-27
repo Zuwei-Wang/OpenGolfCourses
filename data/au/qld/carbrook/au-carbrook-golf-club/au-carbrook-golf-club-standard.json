@@ -1,0 +1,288 @@
+{
+  "id": "au-carbrook-golf-club-standard",
+  "name": "Carbrook",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    14,
+    5,
+    17,
+    2,
+    6,
+    18,
+    16,
+    9,
+    10,
+    12,
+    15,
+    1,
+    11,
+    7,
+    8,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        342,
+        164,
+        399,
+        504,
+        431,
+        423,
+        133,
+        530,
+        390,
+        371,
+        175,
+        465,
+        435,
+        185,
+        364,
+        560,
+        421,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        317,
+        159,
+        381,
+        492,
+        410,
+        392,
+        122,
+        524,
+        371,
+        354,
+        162,
+        455,
+        422,
+        164,
+        358,
+        525,
+        376,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4
+      ],
+      "yards": [
+        306,
+        153,
+        344,
+        439,
+        366,
+        361,
+        116,
+        509,
+        355,
+        328,
+        142,
+        446,
+        390,
+        126,
+        331,
+        491,
+        344,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 56.0,
+          "slopeRating": 91
+        },
+        {
+          "group": "women",
+          "courseRating": 61.0,
+          "slopeRating": 101
+        }
+      ]
+    }
+  ]
+}

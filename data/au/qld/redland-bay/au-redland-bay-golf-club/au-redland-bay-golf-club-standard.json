@@ -1,0 +1,194 @@
+{
+  "id": "au-redland-bay-golf-club-standard",
+  "name": "Redland Bay",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    1,
+    13,
+    5,
+    16,
+    10,
+    18,
+    6,
+    8,
+    7,
+    15,
+    2,
+    12,
+    17,
+    4,
+    11,
+    14,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        421,
+        410,
+        534,
+        188,
+        371,
+        148,
+        318,
+        340,
+        516,
+        414,
+        346,
+        428,
+        212,
+        551,
+        315,
+        168,
+        365,
+        511
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        398,
+        399,
+        493,
+        173,
+        357,
+        132,
+        313,
+        334,
+        506,
+        400,
+        337,
+        372,
+        183,
+        519,
+        303,
+        147,
+        341,
+        505
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        364,
+        388,
+        470,
+        154,
+        337,
+        121,
+        302,
+        289,
+        451,
+        349,
+        328,
+        361,
+        172,
+        443,
+        291,
+        131,
+        330,
+        447
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        346,
+        276,
+        350,
+        154,
+        290,
+        100,
+        293,
+        282,
+        355,
+        328,
+        322,
+        346,
+        128,
+        409,
+        262,
+        116,
+        326,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

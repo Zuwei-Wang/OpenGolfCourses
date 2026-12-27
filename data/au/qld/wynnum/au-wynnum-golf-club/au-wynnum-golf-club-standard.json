@@ -1,0 +1,189 @@
+{
+  "id": "au-wynnum-golf-club-standard",
+  "name": "Wynnum",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    9,
+    6,
+    1,
+    5,
+    16,
+    12,
+    14,
+    7,
+    11,
+    2,
+    17,
+    8,
+    13,
+    4,
+    15,
+    3,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        285,
+        510,
+        383,
+        451,
+        182,
+        121,
+        332,
+        325,
+        171,
+        297,
+        444,
+        474,
+        510,
+        291,
+        199,
+        136,
+        400,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        285,
+        499,
+        362,
+        439,
+        149,
+        118,
+        325,
+        315,
+        157,
+        284,
+        431,
+        463,
+        503,
+        287,
+        197,
+        126,
+        340,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}
