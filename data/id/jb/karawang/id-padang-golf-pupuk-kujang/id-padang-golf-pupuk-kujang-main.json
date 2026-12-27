@@ -1,0 +1,143 @@
+{
+  "id": "id-padang-golf-pupuk-kujang-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    9,
+    17,
+    3,
+    7,
+    13,
+    5,
+    15,
+    18,
+    12,
+    10,
+    6,
+    2,
+    4,
+    14,
+    8,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        379,
+        592,
+        389,
+        185,
+        412,
+        369,
+        153,
+        547,
+        308,
+        511,
+        152,
+        120,
+        387,
+        355,
+        339,
+        290,
+        306,
+        476
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/padang-golf-pupuk-kujang-cikampek/padang-golf-pupuk-kujang-cikampek"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        366,
+        586,
+        347,
+        180,
+        408,
+        364,
+        145,
+        539,
+        285,
+        463,
+        147,
+        117,
+        383,
+        349,
+        330,
+        280,
+        273,
+        400
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.1,
+          "slopeRating": 111,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/padang-golf-pupuk-kujang-cikampek/padang-golf-pupuk-kujang-cikampek"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        278,
+        501,
+        331,
+        124,
+        351,
+        267,
+        129,
+        446,
+        243,
+        456,
+        138,
+        98,
+        354,
+        301,
+        290,
+        235,
+        262,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.9,
+          "slopeRating": 109,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/padang-golf-pupuk-kujang-cikampek/padang-golf-pupuk-kujang-cikampek"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

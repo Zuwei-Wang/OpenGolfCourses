@@ -1,0 +1,142 @@
+{
+  "id": "kh-cambodia-golf-and-country-club-cambodia",
+  "name": "Cambodia Golf & Country Club",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    11,
+    3,
+    7,
+    1,
+    5,
+    13,
+    9,
+    15,
+    6,
+    4,
+    14,
+    2,
+    18,
+    8,
+    16,
+    10,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        541,
+        215,
+        403,
+        391,
+        410,
+        392,
+        178,
+        373,
+        540,
+        468,
+        450,
+        576,
+        425,
+        164,
+        591,
+        177,
+        365,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.1,
+          "slopeRating": 131,
+          "source": "https://www.golflux.com/course/cambodia-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        465,
+        196,
+        374,
+        360,
+        385,
+        341,
+        169,
+        351,
+        470,
+        422,
+        413,
+        530,
+        378,
+        154,
+        511,
+        143,
+        330,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 121,
+          "source": "https://www.golflux.com/course/cambodia-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        453,
+        146,
+        328,
+        306,
+        314,
+        322,
+        151,
+        305,
+        405,
+        367,
+        352,
+        510,
+        350,
+        128,
+        468,
+        131,
+        252,
+        270
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 119,
+          "source": "https://www.golflux.com/course/cambodia-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

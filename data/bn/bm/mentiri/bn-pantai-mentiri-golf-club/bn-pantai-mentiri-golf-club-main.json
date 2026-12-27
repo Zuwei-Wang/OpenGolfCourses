@@ -1,0 +1,145 @@
+{
+  "id": "bn-pantai-mentiri-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    1,
+    13,
+    5,
+    3,
+    7,
+    17,
+    11,
+    15,
+    10,
+    6,
+    12,
+    18,
+    4,
+    8,
+    14,
+    16,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        395,
+        395,
+        336,
+        416,
+        552,
+        344,
+        175,
+        493,
+        182,
+        369,
+        445,
+        494,
+        186,
+        413,
+        445,
+        161,
+        315,
+        561
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/pantai-mentiri-golf-club/pantai-mentiri-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        371,
+        299,
+        366,
+        535,
+        328,
+        153,
+        469,
+        172,
+        365,
+        429,
+        470,
+        175,
+        377,
+        436,
+        152,
+        297,
+        521
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.7,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/pantai-mentiri-golf-club/pantai-mentiri-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        342,
+        294,
+        339,
+        468,
+        277,
+        137,
+        456,
+        162,
+        317,
+        389,
+        454,
+        166,
+        324,
+        361,
+        143,
+        288,
+        457
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/pantai-mentiri-golf-club/pantai-mentiri-golf-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "id-sentul-highlands-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    5,
+    17,
+    1,
+    13,
+    11,
+    7,
+    9,
+    2,
+    6,
+    10,
+    18,
+    12,
+    14,
+    4,
+    8,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        468,
+        470,
+        540,
+        144,
+        443,
+        547,
+        186,
+        405,
+        427,
+        430,
+        626,
+        192,
+        339,
+        411,
+        175,
+        394,
+        580,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 143,
+          "source": "https://makamura.id/en/golf/course/sentul-highlands-golf-club-64?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        439,
+        434,
+        503,
+        138,
+        418,
+        524,
+        171,
+        381,
+        402,
+        410,
+        498,
+        165,
+        315,
+        387,
+        150,
+        362,
+        548,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 135,
+          "source": "https://makamura.id/en/golf/course/sentul-highlands-golf-club-64?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        419,
+        398,
+        479,
+        118,
+        398,
+        487,
+        148,
+        375,
+        376,
+        393,
+        487,
+        138,
+        287,
+        365,
+        126,
+        329,
+        526,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 130,
+          "source": "https://makamura.id/en/golf/course/sentul-highlands-golf-club-64?tab=hole"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        399,
+        359,
+        458,
+        104,
+        361,
+        420,
+        127,
+        343,
+        360,
+        372,
+        452,
+        114,
+        269,
+        352,
+        108,
+        315,
+        503,
+        318
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 132,
+          "source": "https://makamura.id/en/golf/course/sentul-highlands-golf-club-64?tab=hole"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        375,
+        284,
+        436,
+        90,
+        326,
+        360,
+        127,
+        313,
+        308,
+        342,
+        413,
+        114,
+        259,
+        332,
+        92,
+        287,
+        475,
+        270
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/sentul-highlands-golf-club/sentul-highlands-golf-club"
+        }
+      ],
+      "color": "yellow"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "id-padang-golf-halim-halim-i",
+  "name": "Halim I",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    15,
+    7,
+    17,
+    9,
+    1,
+    11,
+    3,
+    18,
+    12,
+    8,
+    14,
+    2,
+    4,
+    10,
+    16,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        400,
+        195,
+        377,
+        337,
+        338,
+        525,
+        441,
+        166,
+        559,
+        386,
+        554,
+        180,
+        360,
+        389,
+        507,
+        364,
+        176,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 128,
+          "source": "https://makamura.id/en/golf/course/padang-golf-halim-28"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        397,
+        189,
+        372,
+        332,
+        332,
+        521,
+        433,
+        163,
+        556,
+        381,
+        551,
+        175,
+        357,
+        385,
+        498,
+        362,
+        161,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 126,
+          "source": "https://makamura.id/en/golf/course/padang-golf-halim-28"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        379,
+        173,
+        339,
+        305,
+        316,
+        504,
+        417,
+        154,
+        542,
+        364,
+        535,
+        165,
+        344,
+        372,
+        476,
+        349,
+        151,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 123,
+          "source": "https://makamura.id/en/golf/course/padang-golf-halim-28"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        348,
+        155,
+        284,
+        288,
+        288,
+        470,
+        299,
+        151,
+        502,
+        312,
+        479,
+        150,
+        334,
+        327,
+        454,
+        296,
+        144,
+        337
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 123,
+          "source": "https://makamura.id/en/golf/course/padang-golf-halim-28"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

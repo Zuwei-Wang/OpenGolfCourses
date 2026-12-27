@@ -1,0 +1,207 @@
+{
+  "id": "id-sedayu-indo-golf-main",
+  "name": "The Links",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    3,
+    1,
+    7,
+    13,
+    17,
+    11,
+    15,
+    5,
+    18,
+    8,
+    16,
+    12,
+    6,
+    2,
+    14,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        442,
+        570,
+        525,
+        422,
+        186,
+        550,
+        225,
+        332,
+        469,
+        450,
+        434,
+        201,
+        361,
+        586,
+        408,
+        166,
+        607,
+        446
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.2,
+          "slopeRating": 147,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/sedayu-indo-golf-the-links/sedayu-indo-golf-the-links"
+        }
+      ],
+      "color": "gold"
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        388,
+        544,
+        497,
+        393,
+        186,
+        530,
+        225,
+        332,
+        469,
+        450,
+        406,
+        180,
+        362,
+        543,
+        408,
+        166,
+        607,
+        446
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.0,
+          "slopeRating": 145,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/sedayu-indo-golf-the-links/sedayu-indo-golf-the-links"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        355,
+        518,
+        459,
+        381,
+        165,
+        501,
+        210,
+        313,
+        436,
+        416,
+        373,
+        160,
+        289,
+        490,
+        364,
+        145,
+        575,
+        410
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.5,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/sedayu-indo-golf-the-links/sedayu-indo-golf-the-links"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        329,
+        462,
+        373,
+        367,
+        145,
+        452,
+        196,
+        296,
+        380,
+        366,
+        323,
+        135,
+        245,
+        444,
+        312,
+        128,
+        520,
+        345
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.4,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/sedayu-indo-golf-the-links/sedayu-indo-golf-the-links"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        274,
+        417,
+        267,
+        281,
+        113,
+        389,
+        157,
+        175,
+        322,
+        303,
+        271,
+        103,
+        197,
+        390,
+        268,
+        107,
+        460,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.5,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/sedayu-indo-golf-the-links/sedayu-indo-golf-the-links"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

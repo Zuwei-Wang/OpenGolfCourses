@@ -1,0 +1,196 @@
+{
+  "id": "sg-tanah-merah-country-club-garden-garden",
+  "name": "Garden Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    5,
+    13,
+    7,
+    3,
+    11,
+    17,
+    15,
+    9,
+    6,
+    16,
+    18,
+    14,
+    2,
+    4,
+    8,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        420,
+        219,
+        545,
+        350,
+        371,
+        341,
+        165,
+        322,
+        558,
+        372,
+        138,
+        318,
+        516,
+        190,
+        417,
+        328,
+        151,
+        521
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 124,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        420,
+        202,
+        545,
+        328,
+        350,
+        328,
+        154,
+        306,
+        536,
+        350,
+        138,
+        318,
+        494,
+        170,
+        399,
+        306,
+        140,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.8,
+          "slopeRating": 123,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/tanah-merah-country-club/garden"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        398,
+        170,
+        523,
+        306,
+        339,
+        317,
+        143,
+        290,
+        492,
+        328,
+        120,
+        296,
+        483,
+        148,
+        372,
+        283,
+        133,
+        483
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 117,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 131,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        377,
+        153,
+        492,
+        301,
+        330,
+        304,
+        132,
+        279,
+        478,
+        306,
+        109,
+        273,
+        472,
+        129,
+        350,
+        273,
+        113,
+        470
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.8,
+          "slopeRating": 112,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "source": "https://www.tmcc.org.sg/golf/handicap/"
+        }
+      ]
+    }
+  ]
+}

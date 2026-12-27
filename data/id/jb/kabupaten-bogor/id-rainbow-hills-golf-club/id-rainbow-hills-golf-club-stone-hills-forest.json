@@ -1,0 +1,181 @@
+{
+  "id": "id-rainbow-hills-golf-club-stone-hills-forest",
+  "name": "Stone Hills / Forest",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    3,
+    17,
+    5,
+    13,
+    11,
+    7,
+    1,
+    9,
+    8,
+    18,
+    14,
+    10,
+    6,
+    12,
+    2,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        384,
+        511,
+        176,
+        419,
+        171,
+        404,
+        453,
+        540,
+        412,
+        424,
+        389,
+        195,
+        524,
+        416,
+        170,
+        564,
+        378,
+        432
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 144,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/stone-hills-forest"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        359,
+        488,
+        157,
+        411,
+        162,
+        384,
+        442,
+        511,
+        389,
+        408,
+        373,
+        172,
+        506,
+        388,
+        145,
+        553,
+        337,
+        411
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.7,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/stone-hills-forest"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        335,
+        471,
+        137,
+        359,
+        150,
+        361,
+        365,
+        476,
+        389,
+        392,
+        357,
+        147,
+        491,
+        379,
+        136,
+        545,
+        322,
+        389
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.2,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/stone-hills-forest"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.4,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/stone-hills-forest"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        313,
+        399,
+        102,
+        291,
+        135,
+        303,
+        346,
+        445,
+        278,
+        374,
+        335,
+        124,
+        396,
+        334,
+        126,
+        488,
+        300,
+        320
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.1,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/stone-hills-forest"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "id-rancamaya-golf-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    9,
+    13,
+    1,
+    15,
+    17,
+    3,
+    7,
+    5,
+    14,
+    8,
+    18,
+    16,
+    10,
+    6,
+    4,
+    12,
+    2
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        390,
+        521,
+        182,
+        458,
+        375,
+        180,
+        424,
+        531,
+        401,
+        382,
+        550,
+        323,
+        510,
+        190,
+        427,
+        388,
+        195,
+        426
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.4,
+          "slopeRating": 140,
+          "source": "https://favs.golf/course/rancamaya-golf-country-club"
+        }
+      ],
+      "color": "gold"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        371,
+        501,
+        161,
+        437,
+        354,
+        157,
+        400,
+        505,
+        380,
+        364,
+        528,
+        305,
+        489,
+        170,
+        406,
+        365,
+        177,
+        401
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.7,
+          "slopeRating": 134,
+          "source": "https://favs.golf/course/rancamaya-golf-country-club"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        354,
+        480,
+        140,
+        405,
+        333,
+        136,
+        379,
+        479,
+        360,
+        338,
+        506,
+        290,
+        459,
+        149,
+        376,
+        341,
+        156,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 130,
+          "source": "https://favs.golf/course/rancamaya-golf-country-club"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        321,
+        420,
+        109,
+        372,
+        298,
+        114,
+        348,
+        425,
+        317,
+        301,
+        486,
+        272,
+        421,
+        128,
+        341,
+        278,
+        129,
+        327
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 129,
+          "source": "https://favs.golf/course/rancamaya-golf-country-club"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

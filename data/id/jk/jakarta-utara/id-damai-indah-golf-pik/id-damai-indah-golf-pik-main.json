@@ -1,0 +1,213 @@
+{
+  "id": "id-damai-indah-golf-pik-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    4,
+    8,
+    10,
+    14,
+    18,
+    12,
+    6,
+    2,
+    3,
+    7,
+    11,
+    17,
+    15,
+    5,
+    13,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        545,
+        447,
+        168,
+        384,
+        372,
+        506,
+        174,
+        418,
+        434,
+        459,
+        447,
+        209,
+        506,
+        359,
+        236,
+        416,
+        609,
+        455
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.4,
+          "slopeRating": 146,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/pantai-indah-kapuk"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        517,
+        421,
+        142,
+        350,
+        352,
+        482,
+        154,
+        385,
+        404,
+        427,
+        421,
+        187,
+        486,
+        331,
+        219,
+        377,
+        581,
+        418
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.9,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/pantai-indah-kapuk"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        489,
+        382,
+        113,
+        308,
+        314,
+        456,
+        137,
+        347,
+        366,
+        384,
+        378,
+        141,
+        455,
+        300,
+        187,
+        334,
+        538,
+        384
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.8,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/pantai-indah-kapuk"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/pantai-indah-kapuk"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        460,
+        322,
+        102,
+        273,
+        287,
+        429,
+        107,
+        318,
+        334,
+        352,
+        329,
+        125,
+        420,
+        273,
+        150,
+        299,
+        493,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/pantai-indah-kapuk"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        436,
+        322,
+        102,
+        273,
+        287,
+        392,
+        107,
+        318,
+        334,
+        352,
+        272,
+        87,
+        359,
+        273,
+        105,
+        259,
+        493,
+        330
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 111,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/damai-indah-golf-and-country-club/pantai-indah-kapuk"
+        }
+      ],
+      "color": "yellow"
+    }
+  ]
+}

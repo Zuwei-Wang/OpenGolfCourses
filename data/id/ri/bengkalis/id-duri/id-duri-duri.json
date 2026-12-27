@@ -1,0 +1,142 @@
+{
+  "id": "id-duri-duri",
+  "name": "Duri Golf Club",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    9,
+    17,
+    1,
+    11,
+    13,
+    3,
+    15,
+    18,
+    2,
+    12,
+    14,
+    10,
+    16,
+    6,
+    4,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        536,
+        180,
+        379,
+        381,
+        531,
+        374,
+        333,
+        400,
+        151,
+        175,
+        557,
+        340,
+        351,
+        236,
+        358,
+        550,
+        166,
+        538
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 129,
+          "source": "https://www.golfpass.com/courses/38195-duri-golf-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        491,
+        160,
+        359,
+        314,
+        496,
+        339,
+        318,
+        381,
+        132,
+        154,
+        525,
+        325,
+        329,
+        211,
+        350,
+        516,
+        141,
+        524
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.6,
+          "slopeRating": 120,
+          "source": "https://www.golfpass.com/courses/38195-duri-golf-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        470,
+        140,
+        315,
+        275,
+        469,
+        296,
+        277,
+        320,
+        118,
+        136,
+        482,
+        294,
+        276,
+        186,
+        325,
+        445,
+        125,
+        499
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 123,
+          "source": "https://www.golfpass.com/courses/38195-duri-golf-club/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "id-ria-bintan-ocean",
+  "name": "Ocean Course",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    3,
+    5,
+    11,
+    15,
+    9,
+    7,
+    13,
+    12,
+    10,
+    16,
+    4,
+    2,
+    14,
+    8,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        579,
+        148,
+        428,
+        382,
+        418,
+        418,
+        500,
+        396,
+        170,
+        378,
+        382,
+        200,
+        573,
+        488,
+        404,
+        558,
+        171,
+        487
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.9,
+          "slopeRating": 131,
+          "source": "https://www.riabintan.com/golf/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        554,
+        127,
+        387,
+        343,
+        382,
+        389,
+        483,
+        367,
+        151,
+        344,
+        350,
+        174,
+        547,
+        449,
+        371,
+        524,
+        148,
+        455
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/ria-bintan-golf-club/ocean-blue-ocean-green"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        536,
+        117,
+        362,
+        323,
+        362,
+        363,
+        467,
+        344,
+        138,
+        317,
+        328,
+        147,
+        539,
+        424,
+        347,
+        488,
+        126,
+        418
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.1,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/ria-bintan-golf-club/ocean-blue-ocean-green"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/ria-bintan-golf-club/ocean-blue-ocean-green"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        441,
+        102,
+        318,
+        277,
+        300,
+        309,
+        421,
+        278,
+        122,
+        270,
+        276,
+        122,
+        490,
+        353,
+        291,
+        424,
+        100,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.6,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/ria-bintan-golf-club/ocean-blue-ocean-green"
+        }
+      ]
+    }
+  ]
+}

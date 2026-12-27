@@ -1,0 +1,181 @@
+{
+  "id": "id-palm-hill-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    18,
+    2,
+    10,
+    6,
+    8,
+    4,
+    12,
+    14,
+    7,
+    5,
+    11,
+    3,
+    13,
+    17,
+    15,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        428,
+        330,
+        559,
+        392,
+        185,
+        448,
+        439,
+        207,
+        521,
+        393,
+        542,
+        399,
+        395,
+        195,
+        532,
+        410,
+        198,
+        461
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.7,
+          "slopeRating": 136,
+          "source": "https://www.golfify.io/courses/palm-hill-golf-club"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        400,
+        298,
+        519,
+        376,
+        167,
+        415,
+        380,
+        196,
+        495,
+        351,
+        500,
+        369,
+        377,
+        172,
+        502,
+        385,
+        177,
+        426
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.2,
+          "slopeRating": 133,
+          "source": "https://www.golfify.io/courses/palm-hill-golf-club"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        376,
+        259,
+        479,
+        336,
+        153,
+        379,
+        347,
+        178,
+        460,
+        314,
+        469,
+        334,
+        351,
+        155,
+        472,
+        347,
+        154,
+        390
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 131,
+          "source": "https://www.golfify.io/courses/palm-hill-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 69.3,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/palm-hill-golf-club/palm-hill-golf-club"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        287,
+        220,
+        452,
+        248,
+        138,
+        298,
+        314,
+        129,
+        369,
+        269,
+        427,
+        257,
+        305,
+        128,
+        442,
+        307,
+        113,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 128,
+          "source": "https://www.golfify.io/courses/palm-hill-golf-club"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

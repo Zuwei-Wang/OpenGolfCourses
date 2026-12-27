@@ -1,0 +1,213 @@
+{
+  "id": "id-trump-international-golf-club-lido-championship",
+  "name": "Championship",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    12,
+    4,
+    8,
+    10,
+    16,
+    6,
+    2,
+    14,
+    5,
+    9,
+    15,
+    11,
+    7,
+    1,
+    13,
+    3,
+    17
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        343,
+        452,
+        541,
+        203,
+        423,
+        361,
+        199,
+        587,
+        515,
+        594,
+        470,
+        190,
+        384,
+        517,
+        476,
+        151,
+        352,
+        401
+      ],
+      "ratings": [
+        {
+          "courseRating": 76.0,
+          "slopeRating": 146,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/trump-international-golf-club-lido/trump-international-golf-club-lido"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        311,
+        410,
+        519,
+        186,
+        396,
+        350,
+        176,
+        560,
+        489,
+        557,
+        448,
+        157,
+        372,
+        483,
+        451,
+        140,
+        322,
+        378
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.0,
+          "slopeRating": 145,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/trump-international-golf-club-lido/trump-international-golf-club-lido"
+        }
+      ],
+      "color": "gold"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        297,
+        387,
+        492,
+        175,
+        375,
+        332,
+        170,
+        526,
+        446,
+        535,
+        427,
+        142,
+        370,
+        472,
+        416,
+        126,
+        297,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/trump-international-golf-club-lido/trump-international-golf-club-lido"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        270,
+        360,
+        465,
+        148,
+        365,
+        309,
+        152,
+        501,
+        408,
+        504,
+        405,
+        135,
+        352,
+        451,
+        402,
+        120,
+        278,
+        320
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/trump-international-golf-club-lido/trump-international-golf-club-lido"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/trump-international-golf-club-lido/trump-international-golf-club-lido"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        233,
+        326,
+        408,
+        114,
+        309,
+        288,
+        95,
+        474,
+        376,
+        445,
+        329,
+        93,
+        260,
+        378,
+        362,
+        106,
+        261,
+        272
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/trump-international-golf-club-lido/trump-international-golf-club-lido"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

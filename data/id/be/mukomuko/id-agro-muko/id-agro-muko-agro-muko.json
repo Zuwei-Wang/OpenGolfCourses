@@ -1,0 +1,110 @@
+{
+  "id": "id-agro-muko-agro-muko",
+  "name": "Agro Muko Golf Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    3,
+    1,
+    7,
+    13,
+    17,
+    11,
+    15,
+    18,
+    12,
+    14,
+    4,
+    8,
+    16,
+    6,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        475,
+        265,
+        294,
+        357,
+        322,
+        184,
+        238,
+        407,
+        157,
+        305,
+        475,
+        179,
+        147,
+        297,
+        398,
+        305,
+        272,
+        390
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.9,
+          "slopeRating": 107,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/agro-muko-golf-course/agro-muko-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        392,
+        225,
+        246,
+        262,
+        250,
+        126,
+        156,
+        330,
+        113,
+        247,
+        357,
+        120,
+        126,
+        269,
+        309,
+        269,
+        243,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.1,
+          "slopeRating": 105,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/agro-muko-golf-course/agro-muko-golf-course"
+        }
+      ]
+    }
+  ]
+}

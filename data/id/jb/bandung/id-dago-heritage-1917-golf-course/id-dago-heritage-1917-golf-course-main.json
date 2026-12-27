@@ -1,0 +1,149 @@
+{
+  "id": "id-dago-heritage-1917-golf-course-main",
+  "name": "Main",
+  "pars": [
+    5,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    7,
+    15,
+    5,
+    1,
+    9,
+    13,
+    11,
+    16,
+    12,
+    4,
+    14,
+    6,
+    18,
+    10,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        494,
+        169,
+        200,
+        340,
+        300,
+        317,
+        262,
+        311,
+        277,
+        347,
+        171,
+        371,
+        322,
+        401,
+        87,
+        271,
+        331,
+        515
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.9,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/dago-heritage-1917-golf-club/dago-heritage-1917-golf-club"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        484,
+        161,
+        191,
+        336,
+        290,
+        310,
+        256,
+        296,
+        268,
+        341,
+        162,
+        360,
+        310,
+        383,
+        79,
+        260,
+        324,
+        495
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.7,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/dago-heritage-1917-golf-club/dago-heritage-1917-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.9,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/dago-heritage-1917-golf-club/dago-heritage-1917-golf-club"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        451,
+        142,
+        166,
+        296,
+        285,
+        252,
+        237,
+        274,
+        237,
+        291,
+        147,
+        293,
+        266,
+        362,
+        66,
+        223,
+        252,
+        431
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.7,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/dago-heritage-1917-golf-club/dago-heritage-1917-golf-club"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

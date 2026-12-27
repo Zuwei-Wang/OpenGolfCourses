@@ -1,0 +1,83 @@
+{
+  "id": "kh-city-golf-club-city",
+  "name": "City Golf Club",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    8,
+    9,
+    5,
+    3,
+    4,
+    6,
+    1,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        71,
+        65,
+        60,
+        75,
+        107,
+        100,
+        86,
+        130,
+        136
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 27.3,
+          "slopeRating": 87,
+          "source": "https://www.golfpass.com/travel-advisor/courses/43690-city-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 28.9,
+          "slopeRating": 89,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/cambodia/city-golf-club/city-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        58,
+        55,
+        50,
+        65,
+        92,
+        90,
+        75,
+        120,
+        120
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 26.5,
+          "slopeRating": 86,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/cambodia/city-golf-club/city-golf-club"
+        }
+      ]
+    }
+  ],
+  "isShortCourse": true
+}

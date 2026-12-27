@@ -1,0 +1,208 @@
+{
+  "id": "id-parahyangan-golf-bandung-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    7,
+    15,
+    1,
+    17,
+    5,
+    9,
+    13,
+    3,
+    16,
+    14,
+    10,
+    18,
+    2,
+    8,
+    6,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        397,
+        556,
+        434,
+        470,
+        200,
+        585,
+        401,
+        180,
+        415,
+        425,
+        442,
+        206,
+        284,
+        586,
+        217,
+        490,
+        594,
+        416
+      ],
+      "ratings": [
+        {
+          "courseRating": 75.9,
+          "slopeRating": 148,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/parahyangan-golf/parahyangan-golf"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        374,
+        530,
+        415,
+        452,
+        182,
+        564,
+        380,
+        165,
+        396,
+        398,
+        407,
+        199,
+        264,
+        566,
+        199,
+        457,
+        560,
+        393
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.8,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/parahyangan-golf/parahyangan-golf"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        351,
+        503,
+        390,
+        435,
+        162,
+        536,
+        355,
+        147,
+        374,
+        370,
+        390,
+        184,
+        249,
+        547,
+        179,
+        420,
+        527,
+        376
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.0,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/parahyangan-golf/parahyangan-golf"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        319,
+        462,
+        359,
+        424,
+        141,
+        498,
+        317,
+        93,
+        318,
+        340,
+        334,
+        149,
+        229,
+        516,
+        159,
+        387,
+        493,
+        352
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.8,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/parahyangan-golf/parahyangan-golf"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        285,
+        406,
+        319,
+        297,
+        121,
+        447,
+        278,
+        78,
+        275,
+        297,
+        313,
+        127,
+        220,
+        479,
+        129,
+        338,
+        450,
+        324
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/parahyangan-golf/parahyangan-golf"
+        }
+      ],
+      "color": "yellow"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "id-pondok-indah-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    7,
+    17,
+    11,
+    13,
+    5,
+    3,
+    1,
+    12,
+    18,
+    16,
+    2,
+    8,
+    6,
+    4,
+    14,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        384,
+        411,
+        398,
+        396,
+        212,
+        569,
+        434,
+        235,
+        631,
+        426,
+        372,
+        175,
+        443,
+        561,
+        415,
+        453,
+        193,
+        535
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.8,
+          "slopeRating": 139,
+          "source": "https://makamura.id/en/golf/course/pondok-indah-golf-course-25?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        358,
+        386,
+        379,
+        374,
+        190,
+        552,
+        410,
+        220,
+        592,
+        389,
+        352,
+        160,
+        422,
+        536,
+        394,
+        428,
+        174,
+        512
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.8,
+          "slopeRating": 138,
+          "source": "https://makamura.id/en/golf/course/pondok-indah-golf-course-25?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        325,
+        360,
+        359,
+        311,
+        166,
+        525,
+        380,
+        198,
+        538,
+        360,
+        324,
+        143,
+        389,
+        507,
+        372,
+        397,
+        146,
+        485
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 133,
+          "source": "https://makamura.id/en/golf/course/pondok-indah-golf-course-25?tab=hole"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        294,
+        332,
+        333,
+        282,
+        138,
+        432,
+        290,
+        137,
+        492,
+        325,
+        270,
+        129,
+        360,
+        408,
+        351,
+        368,
+        125,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.8,
+          "slopeRating": 134,
+          "source": "https://makamura.id/en/golf/course/pondok-indah-golf-course-25?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

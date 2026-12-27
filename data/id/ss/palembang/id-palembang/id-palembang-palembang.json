@@ -1,0 +1,142 @@
+{
+  "id": "id-palembang-palembang",
+  "name": "Palembang Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    6,
+    2,
+    16,
+    8,
+    18,
+    4,
+    14,
+    11,
+    15,
+    9,
+    17,
+    7,
+    3,
+    13,
+    5,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        390,
+        207,
+        355,
+        540,
+        136,
+        396,
+        304,
+        519,
+        312,
+        323,
+        180,
+        381,
+        167,
+        401,
+        573,
+        355,
+        350,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/kenten-heritage-1937-golf-course/kenten-heritage-1937-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        378,
+        180,
+        328,
+        521,
+        128,
+        383,
+        288,
+        511,
+        295,
+        308,
+        159,
+        369,
+        147,
+        363,
+        554,
+        330,
+        330,
+        419
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/kenten-heritage-1937-golf-course/kenten-heritage-1937-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        353,
+        155,
+        297,
+        430,
+        115,
+        320,
+        280,
+        419,
+        284,
+        300,
+        148,
+        328,
+        142,
+        304,
+        497,
+        317,
+        280,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/kenten-heritage-1937-golf-course/kenten-heritage-1937-golf-course"
+        }
+      ]
+    }
+  ]
+}

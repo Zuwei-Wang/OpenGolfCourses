@@ -1,0 +1,143 @@
+{
+  "id": "id-jagorawi-golf-country-club-old",
+  "name": "Old Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    11,
+    17,
+    7,
+    3,
+    13,
+    9,
+    15,
+    5,
+    2,
+    16,
+    10,
+    18,
+    6,
+    4,
+    12,
+    14,
+    8
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        557,
+        384,
+        201,
+        374,
+        536,
+        174,
+        372,
+        178,
+        506,
+        468,
+        197,
+        393,
+        191,
+        371,
+        499,
+        366,
+        401,
+        419
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jagorawi-golf-and-country-club/old"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        527,
+        346,
+        183,
+        359,
+        515,
+        159,
+        334,
+        149,
+        493,
+        458,
+        172,
+        376,
+        173,
+        336,
+        463,
+        339,
+        382,
+        367
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jagorawi-golf-and-country-club/old"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        419,
+        303,
+        150,
+        285,
+        456,
+        112,
+        307,
+        122,
+        431,
+        412,
+        142,
+        339,
+        149,
+        309,
+        390,
+        292,
+        325,
+        322
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.3,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jagorawi-golf-and-country-club/old"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

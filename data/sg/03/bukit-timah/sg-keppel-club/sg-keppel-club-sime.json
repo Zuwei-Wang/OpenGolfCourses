@@ -1,0 +1,184 @@
+{
+  "id": "sg-keppel-club-sime",
+  "name": "Sime Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    9,
+    15,
+    11,
+    5,
+    17,
+    13,
+    7,
+    3,
+    10,
+    12,
+    8,
+    18,
+    2,
+    14,
+    4,
+    6,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        420,
+        527,
+        209,
+        326,
+        386,
+        311,
+        195,
+        389,
+        482,
+        347,
+        171,
+        374,
+        139,
+        548,
+        355,
+        562,
+        404,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 134,
+          "source": "https://keppelclub.com.sg/sime-course-info/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        396,
+        507,
+        189,
+        304,
+        367,
+        289,
+        184,
+        370,
+        464,
+        324,
+        159,
+        349,
+        130,
+        523,
+        336,
+        515,
+        373,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 127,
+          "source": "https://keppelclub.com.sg/sime-course-info/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        370,
+        484,
+        161,
+        269,
+        358,
+        262,
+        162,
+        358,
+        435,
+        302,
+        147,
+        319,
+        115,
+        490,
+        296,
+        504,
+        344,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 121,
+          "source": "https://keppelclub.com.sg/sime-course-info/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 130,
+          "source": "https://keppelclub.com.sg/sime-course-info/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        352,
+        454,
+        142,
+        249,
+        308,
+        240,
+        132,
+        308,
+        416,
+        273,
+        138,
+        294,
+        104,
+        459,
+        262,
+        475,
+        308,
+        278
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.5,
+          "slopeRating": 124,
+          "source": "https://keppelclub.com.sg/sime-course-info/"
+        }
+      ]
+    }
+  ]
+}

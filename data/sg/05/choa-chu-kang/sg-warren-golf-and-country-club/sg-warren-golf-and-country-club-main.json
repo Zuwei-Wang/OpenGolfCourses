@@ -1,0 +1,224 @@
+{
+  "id": "sg-warren-golf-and-country-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    7,
+    1,
+    11,
+    15,
+    17,
+    9,
+    13,
+    3,
+    16,
+    14,
+    8,
+    2,
+    12,
+    6,
+    18,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        459,
+        538,
+        452,
+        205,
+        329,
+        349,
+        197,
+        539,
+        474,
+        398,
+        206,
+        429,
+        617,
+        163,
+        494,
+        161,
+        389,
+        460
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 144,
+          "source": "https://www.golfify.io/courses/warren-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        440,
+        526,
+        434,
+        198,
+        329,
+        349,
+        177,
+        492,
+        453,
+        373,
+        191,
+        410,
+        592,
+        144,
+        494,
+        161,
+        389,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 140,
+          "source": "https://www.golfify.io/courses/warren-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        411,
+        494,
+        392,
+        182,
+        297,
+        319,
+        159,
+        459,
+        420,
+        349,
+        163,
+        363,
+        547,
+        108,
+        494,
+        144,
+        363,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.1,
+          "slopeRating": 126,
+          "source": "https://www.golfify.io/courses/warren-golf-country-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.3,
+          "slopeRating": 142,
+          "source": "https://www.golfify.io/courses/warren-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4,
+        5
+      ],
+      "strokeIndex": [
+        7,
+        9,
+        1,
+        17,
+        11,
+        13,
+        15,
+        5,
+        3,
+        8,
+        16,
+        4,
+        2,
+        14,
+        10,
+        18,
+        6,
+        12
+      ],
+      "yards": [
+        353,
+        443,
+        373,
+        150,
+        297,
+        319,
+        122,
+        428,
+        397,
+        349,
+        140,
+        363,
+        493,
+        95,
+        417,
+        120,
+        363,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.5,
+          "slopeRating": 135,
+          "source": "https://www.golfify.io/courses/warren-golf-country-club"
+        }
+      ]
+    }
+  ]
+}

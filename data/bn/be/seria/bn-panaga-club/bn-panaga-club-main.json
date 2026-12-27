@@ -1,0 +1,178 @@
+{
+  "id": "bn-panaga-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    9,
+    5,
+    15,
+    7,
+    11,
+    1,
+    17,
+    4,
+    14,
+    10,
+    18,
+    8,
+    6,
+    2,
+    12,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        425,
+        177,
+        392,
+        547,
+        272,
+        396,
+        394,
+        439,
+        157,
+        393,
+        379,
+        164,
+        487,
+        403,
+        400,
+        237,
+        291,
+        508
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/panaga-club/panaga-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        406,
+        166,
+        374,
+        523,
+        267,
+        377,
+        371,
+        413,
+        149,
+        380,
+        368,
+        143,
+        485,
+        392,
+        383,
+        204,
+        286,
+        484
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/panaga-club/panaga-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        146,
+        335,
+        466,
+        258,
+        330,
+        327,
+        369,
+        141,
+        371,
+        335,
+        135,
+        388,
+        304,
+        320,
+        177,
+        231,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/panaga-club/panaga-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        358,
+        139,
+        323,
+        460,
+        247,
+        322,
+        313,
+        355,
+        132,
+        330,
+        324,
+        128,
+        377,
+        298,
+        317,
+        169,
+        225,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/brunei/panaga-club/panaga-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "id-rainbow-hills-golf-club-mountain-stone-hills",
+  "name": "Mountain / Stone Hills",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    4,
+    12,
+    18,
+    2,
+    8,
+    16,
+    10,
+    6,
+    15,
+    3,
+    17,
+    5,
+    13,
+    11,
+    7,
+    1,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        379,
+        402,
+        351,
+        610,
+        436,
+        168,
+        337,
+        186,
+        515,
+        384,
+        511,
+        176,
+        419,
+        171,
+        404,
+        453,
+        540,
+        412
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/mountain-stone-hills"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        352,
+        392,
+        329,
+        571,
+        414,
+        144,
+        312,
+        150,
+        489,
+        359,
+        488,
+        157,
+        411,
+        162,
+        384,
+        442,
+        511,
+        389
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.4,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/mountain-stone-hills"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        331,
+        383,
+        327,
+        540,
+        394,
+        140,
+        302,
+        129,
+        479,
+        335,
+        471,
+        137,
+        359,
+        150,
+        361,
+        365,
+        476,
+        377
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.6,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/mountain-stone-hills"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        307,
+        260,
+        259,
+        470,
+        312,
+        114,
+        280,
+        110,
+        452,
+        313,
+        399,
+        102,
+        291,
+        135,
+        303,
+        346,
+        445,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/mountain-stone-hills"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

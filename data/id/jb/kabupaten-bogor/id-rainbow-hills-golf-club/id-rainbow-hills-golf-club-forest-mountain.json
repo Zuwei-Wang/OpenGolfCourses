@@ -1,0 +1,181 @@
+{
+  "id": "id-rainbow-hills-golf-club-forest-mountain",
+  "name": "Forest / Mountain",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    13,
+    9,
+    3,
+    11,
+    5,
+    15,
+    1,
+    14,
+    4,
+    12,
+    18,
+    2,
+    8,
+    16,
+    10,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        424,
+        389,
+        195,
+        524,
+        416,
+        170,
+        564,
+        378,
+        432,
+        379,
+        402,
+        351,
+        610,
+        436,
+        168,
+        337,
+        186,
+        515
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.5,
+          "slopeRating": 143,
+          "source": "https://sharkclub.golf/courses/bukit_pelangi_rainbow_hill.html"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        408,
+        373,
+        172,
+        506,
+        388,
+        145,
+        553,
+        337,
+        411,
+        352,
+        392,
+        329,
+        571,
+        414,
+        144,
+        312,
+        150,
+        489
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.3,
+          "slopeRating": 137,
+          "source": "https://sharkclub.golf/courses/bukit_pelangi_rainbow_hill.html"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        392,
+        357,
+        147,
+        491,
+        379,
+        136,
+        545,
+        322,
+        389,
+        331,
+        383,
+        327,
+        540,
+        394,
+        140,
+        302,
+        129,
+        479
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.1,
+          "slopeRating": 134,
+          "source": "https://sharkclub.golf/courses/bukit_pelangi_rainbow_hill.html"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/rainbow-hills-golf/forest-mountaint"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        374,
+        335,
+        124,
+        396,
+        334,
+        126,
+        488,
+        300,
+        320,
+        307,
+        260,
+        259,
+        470,
+        312,
+        114,
+        280,
+        110,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.8,
+          "slopeRating": 133,
+          "source": "https://sharkclub.golf/courses/bukit_pelangi_rainbow_hill.html"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

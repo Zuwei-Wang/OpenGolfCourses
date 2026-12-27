@@ -1,0 +1,135 @@
+{
+  "id": "id-swargaloka-swargaloka",
+  "name": "Swargaloka Golf Club",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    3,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    7,
+    5,
+    11,
+    17,
+    15,
+    9,
+    1,
+    6,
+    8,
+    4,
+    12,
+    18,
+    16,
+    14,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        435,
+        172,
+        569,
+        385,
+        386,
+        363,
+        512,
+        183,
+        384,
+        456,
+        424,
+        443,
+        150,
+        131,
+        363,
+        512,
+        183,
+        416
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        430,
+        164,
+        552,
+        377,
+        381,
+        350,
+        503,
+        175,
+        360,
+        442,
+        402,
+        417,
+        131,
+        115,
+        350,
+        503,
+        175,
+        405
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.9,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/swargaloka-golf-club/swargaloka-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        399,
+        148,
+        500,
+        375,
+        375,
+        328,
+        383,
+        164,
+        323,
+        427,
+        317,
+        397,
+        110,
+        105,
+        328,
+        383,
+        164,
+        367
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/swargaloka-golf-club/swargaloka-golf-club"
+        }
+      ]
+    }
+  ]
+}

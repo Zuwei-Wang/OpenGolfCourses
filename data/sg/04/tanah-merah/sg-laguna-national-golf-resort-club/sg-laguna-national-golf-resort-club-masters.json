@@ -1,0 +1,184 @@
+{
+  "id": "sg-laguna-national-golf-resort-club-masters",
+  "name": "Masters Course",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    7,
+    13,
+    15,
+    3,
+    9,
+    17,
+    5,
+    8,
+    4,
+    18,
+    14,
+    10,
+    2,
+    6,
+    16,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        380,
+        559,
+        364,
+        387,
+        192,
+        426,
+        617,
+        180,
+        417,
+        432,
+        544,
+        208,
+        368,
+        447,
+        558,
+        440,
+        200,
+        382
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 155,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        365,
+        541,
+        338,
+        360,
+        186,
+        400,
+        565,
+        163,
+        399,
+        406,
+        521,
+        184,
+        362,
+        434,
+        518,
+        409,
+        183,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.8,
+          "slopeRating": 149,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        512,
+        319,
+        343,
+        155,
+        357,
+        521,
+        128,
+        333,
+        378,
+        493,
+        139,
+        331,
+        415,
+        474,
+        375,
+        152,
+        357
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 142,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 153,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        468,
+        262,
+        313,
+        122,
+        307,
+        503,
+        112,
+        299,
+        336,
+        448,
+        117,
+        299,
+        353,
+        435,
+        347,
+        113,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.7,
+          "slopeRating": 129,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    }
+  ]
+}

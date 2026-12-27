@@ -1,0 +1,168 @@
+{
+  "id": "id-merapi-golf-yogyakarta-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    16,
+    10,
+    18,
+    2,
+    6,
+    8,
+    14,
+    9,
+    5,
+    11,
+    7,
+    13,
+    1,
+    17,
+    3,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        439,
+        551,
+        400,
+        167,
+        515,
+        462,
+        448,
+        179,
+        425,
+        384,
+        211,
+        392,
+        561,
+        411,
+        433,
+        165,
+        562,
+        389
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        421,
+        545,
+        394,
+        159,
+        511,
+        454,
+        441,
+        175,
+        418,
+        377,
+        208,
+        379,
+        536,
+        405,
+        427,
+        159,
+        524,
+        381
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.3,
+          "slopeRating": 137,
+          "source": "https://www.golfify.io/courses/merapi-golf-yogyakarta"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        384,
+        512,
+        359,
+        138,
+        482,
+        416,
+        411,
+        155,
+        394,
+        347,
+        180,
+        343,
+        506,
+        365,
+        377,
+        133,
+        501,
+        344
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 133,
+          "source": "https://www.golfify.io/courses/merapi-golf-yogyakarta"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        477,
+        359,
+        114,
+        436,
+        384,
+        376,
+        131,
+        349,
+        306,
+        139,
+        314,
+        479,
+        324,
+        343,
+        112,
+        428,
+        316
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 133,
+          "source": "https://www.golfify.io/courses/merapi-golf-yogyakarta"
+        }
+      ]
+    }
+  ]
+}

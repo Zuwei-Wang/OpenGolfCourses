@@ -1,0 +1,171 @@
+{
+  "id": "id-the-royale-krakatau-golf-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    1,
+    9,
+    5,
+    17,
+    15,
+    3,
+    11,
+    4,
+    2,
+    14,
+    16,
+    18,
+    10,
+    8,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        340,
+        502,
+        410,
+        525,
+        387,
+        173,
+        341,
+        210,
+        346,
+        387,
+        547,
+        205,
+        341,
+        319,
+        465,
+        192,
+        332,
+        373
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 132,
+          "source": "https://makamura.id/en/golf/course/the-royale-krakatau-golf-country-club-12?tab=aturan"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        324,
+        483,
+        375,
+        505,
+        366,
+        113,
+        334,
+        172,
+        330,
+        370,
+        529,
+        194,
+        329,
+        293,
+        453,
+        180,
+        317,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 129,
+          "source": "https://makamura.id/en/golf/course/the-royale-krakatau-golf-country-club-12?tab=aturan"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        293,
+        443,
+        327,
+        455,
+        312,
+        107,
+        285,
+        148,
+        308,
+        340,
+        480,
+        167,
+        279,
+        271,
+        388,
+        167,
+        293,
+        290
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.2,
+          "slopeRating": 130,
+          "source": "https://makamura.id/en/golf/course/the-royale-krakatau-golf-country-club-12?tab=aturan"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        244,
+        388,
+        281,
+        399,
+        265,
+        107,
+        247,
+        109,
+        268,
+        257,
+        420,
+        124,
+        241,
+        244,
+        339,
+        118,
+        257,
+        252
+      ],
+      "ratings": [],
+      "color": "yellow"
+    }
+  ]
+}

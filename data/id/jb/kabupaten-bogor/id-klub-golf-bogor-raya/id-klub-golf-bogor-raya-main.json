@@ -1,0 +1,178 @@
+{
+  "id": "id-klub-golf-bogor-raya-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    18,
+    14,
+    4,
+    2,
+    16,
+    8,
+    6,
+    17,
+    13,
+    7,
+    5,
+    3,
+    9,
+    11,
+    15,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        522,
+        409,
+        184,
+        396,
+        435,
+        433,
+        192,
+        550,
+        388,
+        384,
+        191,
+        556,
+        422,
+        430,
+        236,
+        552,
+        191,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/klub-golf-bogor-raya/klub-golf-bogor-raya"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        510,
+        400,
+        155,
+        378,
+        414,
+        406,
+        179,
+        526,
+        374,
+        358,
+        182,
+        528,
+        396,
+        406,
+        217,
+        550,
+        175,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/klub-golf-bogor-raya/klub-golf-bogor-raya"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        480,
+        371,
+        139,
+        359,
+        386,
+        379,
+        157,
+        495,
+        348,
+        330,
+        166,
+        492,
+        366,
+        381,
+        191,
+        526,
+        164,
+        389
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.5,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/klub-golf-bogor-raya/klub-golf-bogor-raya"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        448,
+        339,
+        108,
+        305,
+        357,
+        340,
+        128,
+        466,
+        322,
+        288,
+        128,
+        452,
+        323,
+        338,
+        155,
+        457,
+        138,
+        282
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.7,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/klub-golf-bogor-raya/klub-golf-bogor-raya"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

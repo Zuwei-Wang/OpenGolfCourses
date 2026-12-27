@@ -1,0 +1,184 @@
+{
+  "id": "id-jakarta-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    15,
+    17,
+    7,
+    5,
+    3,
+    11,
+    9,
+    8,
+    10,
+    16,
+    2,
+    12,
+    4,
+    18,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        337,
+        422,
+        218,
+        184,
+        393,
+        422,
+        556,
+        316,
+        462,
+        418,
+        311,
+        191,
+        352,
+        352,
+        495,
+        183,
+        363,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 134,
+          "source": "https://makamura.id/en/golf/course/jakarta-golf-club-26?tab=hole"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        308,
+        402,
+        203,
+        171,
+        370,
+        410,
+        535,
+        299,
+        448,
+        395,
+        294,
+        180,
+        339,
+        338,
+        478,
+        171,
+        343,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.2,
+          "slopeRating": 132,
+          "source": "https://makamura.id/en/golf/course/jakarta-golf-club-26?tab=hole"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        297,
+        379,
+        190,
+        155,
+        352,
+        390,
+        514,
+        287,
+        437,
+        376,
+        279,
+        170,
+        325,
+        325,
+        465,
+        161,
+        331,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.3,
+          "slopeRating": 129,
+          "source": "https://makamura.id/en/golf/course/jakarta-golf-club-26?tab=hole"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 138,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/jakarta-golf-club/jakarta-golf-club"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        293,
+        312,
+        173,
+        137,
+        330,
+        364,
+        502,
+        276,
+        422,
+        354,
+        268,
+        159,
+        308,
+        308,
+        427,
+        150,
+        316,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.7,
+          "slopeRating": 135,
+          "source": "https://makamura.id/en/golf/course/jakarta-golf-club-26?tab=hole"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

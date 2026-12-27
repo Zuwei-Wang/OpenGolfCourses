@@ -1,0 +1,175 @@
+{
+  "id": "id-padang-golf-pangkalan-jati-main",
+  "name": "Main",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    7,
+    13,
+    1,
+    17,
+    5,
+    15,
+    11,
+    9,
+    10,
+    6,
+    18,
+    12,
+    4,
+    2,
+    16,
+    8,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        545,
+        387,
+        142,
+        406,
+        344,
+        372,
+        546,
+        197,
+        363,
+        370,
+        330,
+        490,
+        185,
+        376,
+        401,
+        150,
+        328,
+        504
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.8,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pangkalan-jati-golf-course/pangkalan-jati-golf-course"
+        }
+      ],
+      "color": "black"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        539,
+        382,
+        140,
+        400,
+        339,
+        366,
+        540,
+        195,
+        358,
+        364,
+        325,
+        484,
+        183,
+        371,
+        396,
+        148,
+        323,
+        499
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.5,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pangkalan-jati-golf-course/pangkalan-jati-golf-course"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        513,
+        359,
+        132,
+        382,
+        295,
+        340,
+        511,
+        175,
+        337,
+        344,
+        305,
+        466,
+        170,
+        349,
+        381,
+        132,
+        308,
+        481
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.6,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pangkalan-jati-golf-course/pangkalan-jati-golf-course"
+        }
+      ],
+      "color": "white"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        466,
+        308,
+        116,
+        328,
+        249,
+        289,
+        466,
+        156,
+        294,
+        294,
+        278,
+        417,
+        153,
+        311,
+        311,
+        125,
+        292,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 119,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/indonesia/pangkalan-jati-golf-course/pangkalan-jati-golf-course"
+        }
+      ],
+      "color": "red"
+    }
+  ]
+}

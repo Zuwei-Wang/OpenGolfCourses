@@ -1,0 +1,255 @@
+{
+  "id": "sg-laguna-national-golf-resort-club-classic",
+  "name": "Classic Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    2,
+    16,
+    8,
+    10,
+    18,
+    14,
+    6,
+    5,
+    15,
+    1,
+    11,
+    7,
+    17,
+    9,
+    13,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        417,
+        474,
+        558,
+        154,
+        382,
+        421,
+        182,
+        420,
+        534,
+        464,
+        231,
+        496,
+        591,
+        616,
+        400,
+        439,
+        204,
+        488
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.9,
+          "slopeRating": 155,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        393,
+        457,
+        532,
+        147,
+        378,
+        393,
+        178,
+        353,
+        501,
+        440,
+        196,
+        475,
+        538,
+        590,
+        370,
+        425,
+        193,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 150,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "yards": [
+        393,
+        436,
+        508,
+        147,
+        378,
+        393,
+        167,
+        353,
+        501,
+        420,
+        170,
+        383,
+        484,
+        590,
+        370,
+        387,
+        193,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 144,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/laguna-national-golf-resort-club/classic"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        352,
+        436,
+        508,
+        123,
+        335,
+        349,
+        167,
+        330,
+        467,
+        420,
+        170,
+        383,
+        484,
+        582,
+        327,
+        387,
+        184,
+        407
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 138,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 150,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        256,
+        337,
+        412,
+        107,
+        294,
+        317,
+        138,
+        266,
+        389,
+        379,
+        124,
+        343,
+        460,
+        541,
+        288,
+        346,
+        158,
+        361
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.2,
+          "slopeRating": 136,
+          "source": "https://sga.org.sg/golf-development/handicap/"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        237,
+        310,
+        408,
+        72,
+        259,
+        313,
+        114,
+        226,
+        360,
+        334,
+        87,
+        295,
+        416,
+        455,
+        249,
+        316,
+        97,
+        330
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.4,
+          "slopeRating": 114,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/laguna-national-golf-resort-club/classic"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/singapore/laguna-national-golf-resort-club/classic"
+        }
+      ]
+    }
+  ]
+}
