@@ -1,0 +1,86 @@
+{
+  "id": "ae-abu-dhabi-city-golf-club-main",
+  "name": "Abu Dhabi City Golf Club",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "yards": [
+        355,
+        385,
+        390,
+        150,
+        395,
+        305,
+        170,
+        610,
+        323
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.1,
+          "slopeRating": 132,
+          "source": "https://egfgolf.ae/courses/abu-dhabi-city-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        320,
+        365,
+        345,
+        130,
+        355,
+        275,
+        145,
+        452,
+        268
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 35.9,
+          "slopeRating": 131,
+          "source": "https://egfgolf.ae/courses/abu-dhabi-city-golf-club"
+        }
+      ]
+    }
+  ],
+  "strokeIndex18": [
+    10,
+    2,
+    12,
+    16,
+    6,
+    18,
+    14,
+    4,
+    8,
+    9,
+    1,
+    11,
+    15,
+    5,
+    17,
+    13,
+    3,
+    7
+  ]
+}

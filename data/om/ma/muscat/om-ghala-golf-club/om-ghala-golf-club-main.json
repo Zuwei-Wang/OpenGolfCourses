@@ -1,0 +1,124 @@
+{
+  "id": "om-ghala-golf-club-main",
+  "name": "Ghala Course",
+  "pars": [
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    17,
+    15,
+    5,
+    7,
+    13,
+    11,
+    1,
+    9,
+    8,
+    16,
+    10,
+    4,
+    14,
+    2,
+    6,
+    18,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        372,
+        147,
+        518,
+        538,
+        166,
+        373,
+        375,
+        414,
+        372,
+        352,
+        370,
+        162,
+        555,
+        377,
+        180,
+        553,
+        347,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/ghala-golf-club/ghala-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.6,
+          "slopeRating": 146,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/ghala-golf-club/ghala-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        113,
+        444,
+        477,
+        142,
+        332,
+        301,
+        299,
+        318,
+        298,
+        276,
+        139,
+        470,
+        284,
+        132,
+        449,
+        309,
+        315
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.3,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/ghala-golf-club/ghala-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 73.5,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/ghala-golf-club/ghala-golf-club"
+        }
+      ]
+    }
+  ]
+}

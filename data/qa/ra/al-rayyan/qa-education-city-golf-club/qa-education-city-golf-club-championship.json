@@ -1,0 +1,281 @@
+{
+  "id": "qa-education-city-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    1,
+    17,
+    9,
+    13,
+    5,
+    3,
+    11,
+    10,
+    4,
+    16,
+    6,
+    14,
+    18,
+    8,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        421,
+        539,
+        434,
+        194,
+        383,
+        593,
+        417,
+        454,
+        230,
+        389,
+        442,
+        179,
+        592,
+        402,
+        214,
+        458,
+        453,
+        513
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 139,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        397,
+        519,
+        427,
+        176,
+        359,
+        557,
+        398,
+        434,
+        208,
+        362,
+        429,
+        164,
+        573,
+        392,
+        201,
+        422,
+        425,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.4,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        370,
+        498,
+        392,
+        160,
+        340,
+        518,
+        374,
+        422,
+        182,
+        335,
+        398,
+        149,
+        549,
+        369,
+        180,
+        389,
+        390,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.8,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        340,
+        466,
+        361,
+        144,
+        334,
+        481,
+        349,
+        394,
+        172,
+        315,
+        361,
+        119,
+        513,
+        334,
+        168,
+        382,
+        359,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.2,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        429,
+        320,
+        128,
+        294,
+        464,
+        314,
+        361,
+        119,
+        303,
+        320,
+        105,
+        448,
+        305,
+        144,
+        355,
+        339,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.7,
+          "slopeRating": 121,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/education-city-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        297,
+        396,
+        290,
+        124,
+        261,
+        439,
+        303,
+        325,
+        110,
+        266,
+        309,
+        95,
+        409,
+        267,
+        137,
+        319,
+        326,
+        396
+      ],
+      "ratings": []
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        297,
+        387,
+        232,
+        119,
+        254,
+        399,
+        284,
+        315,
+        110,
+        256,
+        309,
+        74,
+        389,
+        257,
+        128,
+        311,
+        293,
+        351
+      ],
+      "ratings": []
+    }
+  ]
+}

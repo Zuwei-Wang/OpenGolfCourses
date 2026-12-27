@@ -1,0 +1,193 @@
+{
+  "id": "ae-saadiyat-beach-golf-club-main",
+  "name": "Saadiyat Beach Golf Club",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        483,
+        623,
+        221,
+        466,
+        481,
+        236,
+        494,
+        483,
+        611,
+        338,
+        553,
+        247,
+        416,
+        180,
+        440,
+        573,
+        478,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.8,
+          "slopeRating": 136,
+          "source": "https://egfgolf.ae/courses/saadiyat-beach-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        457,
+        576,
+        208,
+        406,
+        433,
+        229,
+        472,
+        424,
+        585,
+        322,
+        510,
+        219,
+        376,
+        168,
+        417,
+        560,
+        452,
+        363
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.3,
+          "slopeRating": 130,
+          "source": "https://egfgolf.ae/courses/saadiyat-beach-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        397,
+        531,
+        171,
+        373,
+        420,
+        213,
+        454,
+        417,
+        542,
+        296,
+        510,
+        207,
+        356,
+        151,
+        410,
+        534,
+        406,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.1,
+          "slopeRating": 126,
+          "source": "https://egfgolf.ae/courses/saadiyat-beach-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        360,
+        478,
+        161,
+        328,
+        379,
+        170,
+        402,
+        367,
+        497,
+        262,
+        421,
+        163,
+        312,
+        125,
+        337,
+        472,
+        360,
+        294
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 112,
+          "source": "https://egfgolf.ae/courses/saadiyat-beach-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.9,
+          "slopeRating": 126,
+          "source": "https://egfgolf.ae/courses/saadiyat-beach-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        307,
+        432,
+        121,
+        294,
+        346,
+        114,
+        370,
+        327,
+        420,
+        212,
+        416,
+        126,
+        267,
+        109,
+        331,
+        401,
+        305,
+        245
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.6,
+          "slopeRating": 118,
+          "source": "https://egfgolf.ae/courses/saadiyat-beach-golf-club"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "ae-al-zorah-golf-and-yacht-club-main",
+  "name": "Al Zorah Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    9,
+    5,
+    7,
+    11,
+    17,
+    3,
+    13,
+    1,
+    12,
+    18,
+    4,
+    2,
+    10,
+    16,
+    14,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        428,
+        200,
+        371,
+        555,
+        237,
+        538,
+        463,
+        422,
+        429,
+        393,
+        511,
+        446,
+        450,
+        418,
+        170,
+        354,
+        224,
+        560
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.7,
+          "slopeRating": 138,
+          "source": "https://egfgolf.ae/courses/al-zorah-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        383,
+        174,
+        343,
+        532,
+        209,
+        470,
+        402,
+        368,
+        382,
+        373,
+        480,
+        422,
+        415,
+        370,
+        146,
+        303,
+        203,
+        547
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.8,
+          "slopeRating": 135,
+          "source": "https://egfgolf.ae/courses/al-zorah-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "yards": [
+        362,
+        158,
+        309,
+        486,
+        172,
+        451,
+        385,
+        358,
+        369,
+        335,
+        439,
+        390,
+        383,
+        359,
+        138,
+        292,
+        189,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 131,
+          "source": "https://egfgolf.ae/courses/al-zorah-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "yards": [
+        340,
+        129,
+        275,
+        472,
+        161,
+        383,
+        335,
+        300,
+        310,
+        285,
+        394,
+        326,
+        335,
+        304,
+        100,
+        245,
+        136,
+        453
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.3,
+          "slopeRating": 128,
+          "source": "https://egfgolf.ae/courses/al-zorah-golf-club"
+        }
+      ]
+    }
+  ]
+}

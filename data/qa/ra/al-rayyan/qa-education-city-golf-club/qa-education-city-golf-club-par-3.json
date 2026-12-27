@@ -1,0 +1,80 @@
+{
+  "id": "qa-education-city-golf-club-par-3",
+  "name": "Par-3 Course",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    9,
+    6,
+    1,
+    4,
+    7,
+    5,
+    2,
+    8,
+    3
+  ],
+  "isShortCourse": true,
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        140,
+        90,
+        144,
+        131,
+        131,
+        154,
+        164,
+        100,
+        184
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        121,
+        75,
+        103,
+        107,
+        112,
+        115,
+        149,
+        83,
+        147
+      ],
+      "ratings": []
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        109,
+        62,
+        83,
+        91,
+        94,
+        71,
+        77,
+        62,
+        130
+      ],
+      "ratings": []
+    }
+  ]
+}

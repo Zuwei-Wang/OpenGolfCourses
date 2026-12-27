@@ -1,0 +1,211 @@
+{
+  "id": "bh-royal-golf-club-montgomerie",
+  "name": "Montgomerie Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    11,
+    7,
+    1,
+    5,
+    15,
+    17,
+    3,
+    13,
+    16,
+    12,
+    18,
+    4,
+    14,
+    2,
+    10,
+    8,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        424,
+        213,
+        578,
+        487,
+        408,
+        402,
+        174,
+        461,
+        541,
+        322,
+        353,
+        146,
+        587,
+        586,
+        474,
+        229,
+        429,
+        429
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.9,
+          "slopeRating": 141,
+          "source": "https://vpar.com/courses/the-royal-golf-club-bahrain"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        403,
+        187,
+        522,
+        442,
+        385,
+        387,
+        140,
+        441,
+        517,
+        308,
+        335,
+        136,
+        569,
+        540,
+        452,
+        217,
+        407,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.9,
+          "slopeRating": 137,
+          "source": "https://vpar.com/courses/the-royal-golf-club-bahrain"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        384,
+        176,
+        513,
+        424,
+        366,
+        372,
+        148,
+        419,
+        464,
+        293,
+        309,
+        120,
+        550,
+        492,
+        421,
+        189,
+        382,
+        392
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.1,
+          "slopeRating": 133,
+          "source": "https://vpar.com/courses/the-royal-golf-club-bahrain"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        133,
+        489,
+        352,
+        312,
+        325,
+        114,
+        336,
+        412,
+        258,
+        270,
+        109,
+        505,
+        441,
+        363,
+        150,
+        339,
+        349
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 132,
+          "source": "https://vpar.com/courses/the-royal-golf-club-bahrain"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        317,
+        99,
+        439,
+        317,
+        293,
+        298,
+        87,
+        326,
+        360,
+        221,
+        223,
+        95,
+        449,
+        411,
+        333,
+        122,
+        304,
+        305
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.9,
+          "slopeRating": 126,
+          "source": "https://vpar.com/courses/the-royal-golf-club-bahrain"
+        }
+      ]
+    }
+  ]
+}

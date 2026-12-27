@@ -1,0 +1,218 @@
+{
+  "id": "ae-emirates-golf-club-majlis",
+  "name": "Majlis Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    15,
+    11,
+    3,
+    7,
+    17,
+    1,
+    5,
+    10,
+    16,
+    2,
+    12,
+    4,
+    14,
+    8,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        469,
+        351,
+        601,
+        180,
+        451,
+        485,
+        186,
+        459,
+        488,
+        549,
+        169,
+        476,
+        550,
+        434,
+        190,
+        446,
+        359,
+        564
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.5,
+          "slopeRating": 151,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        415,
+        346,
+        530,
+        166,
+        431,
+        445,
+        160,
+        434,
+        440,
+        527,
+        161,
+        447,
+        540,
+        421,
+        178,
+        396,
+        332,
+        527
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.2,
+          "slopeRating": 146,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "tournament",
+      "name": "Tournament",
+      "yards": [
+        392,
+        346,
+        500,
+        166,
+        412,
+        431,
+        160,
+        434,
+        398,
+        527,
+        149,
+        427,
+        540,
+        400,
+        163,
+        351,
+        332,
+        527
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.7,
+          "slopeRating": 144,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        392,
+        331,
+        500,
+        157,
+        412,
+        431,
+        152,
+        389,
+        398,
+        523,
+        149,
+        427,
+        528,
+        400,
+        163,
+        351,
+        318,
+        511
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.9,
+          "slopeRating": 142,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 79.6,
+          "slopeRating": 152,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        318,
+        270,
+        451,
+        140,
+        349,
+        362,
+        124,
+        294,
+        343,
+        458,
+        120,
+        366,
+        470,
+        346,
+        144,
+        288,
+        266,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.7,
+          "slopeRating": 127,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.2,
+          "slopeRating": 141,
+          "source": "https://egfgolf.ae/courses/emirates-golf-club"
+        }
+      ]
+    }
+  ]
+}

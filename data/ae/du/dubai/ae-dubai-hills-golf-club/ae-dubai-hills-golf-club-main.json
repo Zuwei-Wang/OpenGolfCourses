@@ -1,0 +1,206 @@
+{
+  "id": "ae-dubai-hills-golf-club-main",
+  "name": "Dubai Hills Golf Club",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    13,
+    5,
+    11,
+    15,
+    1,
+    7,
+    3,
+    18,
+    12,
+    10,
+    16,
+    4,
+    8,
+    14,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        397,
+        164,
+        377,
+        450,
+        540,
+        324,
+        440,
+        605,
+        220,
+        380,
+        593,
+        462,
+        184,
+        457,
+        593,
+        408,
+        203,
+        486
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.8,
+          "slopeRating": 138,
+          "source": "https://egfgolf.ae/courses/dubai-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        378,
+        160,
+        354,
+        425,
+        520,
+        299,
+        421,
+        566,
+        206,
+        359,
+        530,
+        429,
+        166,
+        414,
+        544,
+        384,
+        191,
+        439
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 134,
+          "source": "https://egfgolf.ae/courses/dubai-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "yards": [
+        339,
+        142,
+        285,
+        352,
+        461,
+        276,
+        389,
+        516,
+        172,
+        317,
+        501,
+        379,
+        154,
+        380,
+        497,
+        345,
+        165,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.2,
+          "slopeRating": 128,
+          "source": "https://egfgolf.ae/courses/dubai-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "yards": [
+        253,
+        136,
+        246,
+        265,
+        393,
+        261,
+        333,
+        444,
+        124,
+        275,
+        417,
+        292,
+        103,
+        340,
+        468,
+        299,
+        130,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.9,
+          "slopeRating": 119,
+          "source": "https://egfgolf.ae/courses/dubai-hills-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        308,
+        136,
+        246,
+        305,
+        432,
+        261,
+        367,
+        486,
+        124,
+        275,
+        452,
+        346,
+        130,
+        340,
+        468,
+        321,
+        130,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 126,
+          "source": "https://egfgolf.ae/courses/dubai-hills-golf-club"
+        }
+      ]
+    }
+  ]
+}

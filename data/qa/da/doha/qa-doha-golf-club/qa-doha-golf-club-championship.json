@@ -1,0 +1,222 @@
+{
+  "id": "qa-doha-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    7,
+    5,
+    17,
+    3,
+    11,
+    15,
+    13,
+    1,
+    12,
+    14,
+    10,
+    6,
+    4,
+    2,
+    18,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        591,
+        433,
+        235,
+        412,
+        452,
+        484,
+        391,
+        195,
+        639,
+        548,
+        474,
+        452,
+        202,
+        410,
+        470,
+        307,
+        155,
+        587
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.8,
+          "slopeRating": 147,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/doha-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        591,
+        433,
+        235,
+        378,
+        452,
+        424,
+        391,
+        195,
+        639,
+        515,
+        412,
+        412,
+        202,
+        410,
+        470,
+        278,
+        155,
+        587
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.6,
+          "slopeRating": 145,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/doha-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        551,
+        417,
+        221,
+        361,
+        413,
+        402,
+        365,
+        185,
+        597,
+        487,
+        373,
+        363,
+        155,
+        377,
+        436,
+        268,
+        142,
+        527
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.1,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/doha-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        528,
+        398,
+        213,
+        342,
+        382,
+        379,
+        351,
+        161,
+        567,
+        463,
+        373,
+        349,
+        139,
+        356,
+        404,
+        246,
+        138,
+        512
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.3,
+          "slopeRating": 134,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/doha-golf-club/championship"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 143,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/doha-golf-club/championship"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        496,
+        337,
+        201,
+        321,
+        382,
+        355,
+        325,
+        149,
+        516,
+        425,
+        353,
+        324,
+        118,
+        336,
+        384,
+        236,
+        137,
+        472
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/doha-golf-club/championship"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.2,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/qatar/doha-golf-club/championship"
+        }
+      ]
+    }
+  ]
+}

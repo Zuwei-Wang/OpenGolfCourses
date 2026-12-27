@@ -1,0 +1,186 @@
+{
+  "id": "ae-trump-international-golf-club-dubai-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    13,
+    1,
+    17,
+    7,
+    3,
+    15,
+    9,
+    4,
+    10,
+    16,
+    8,
+    2,
+    14,
+    12,
+    18,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        439,
+        611,
+        217,
+        498,
+        224,
+        424,
+        481,
+        343,
+        561,
+        462,
+        388,
+        287,
+        599,
+        461,
+        167,
+        459,
+        156,
+        452
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.6,
+          "slopeRating": 133,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "yards": [
+        416,
+        586,
+        194,
+        469,
+        200,
+        396,
+        466,
+        318,
+        540,
+        442,
+        375,
+        268,
+        583,
+        436,
+        150,
+        435,
+        141,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        395,
+        549,
+        172,
+        443,
+        171,
+        364,
+        443,
+        294,
+        513,
+        418,
+        357,
+        252,
+        556,
+        410,
+        134,
+        403,
+        131,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 125,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 125,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        347,
+        489,
+        110,
+        317,
+        117,
+        297,
+        366,
+        214,
+        472,
+        329,
+        289,
+        185,
+        468,
+        299,
+        104,
+        364,
+        81,
+        271
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        },
+        {
+          "group": "women",
+          "courseRating": 68.4,
+          "slopeRating": 119,
+          "source": "https://egfgolf.ae/courses/trump-international-golf-club"
+        }
+      ]
+    }
+  ]
+}

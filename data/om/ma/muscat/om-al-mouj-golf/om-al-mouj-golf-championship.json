@@ -1,0 +1,241 @@
+{
+  "id": "om-al-mouj-golf-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    15,
+    3,
+    7,
+    13,
+    5,
+    1,
+    17,
+    9,
+    10,
+    12,
+    18,
+    16,
+    6,
+    2,
+    8,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        454,
+        377,
+        566,
+        363,
+        150,
+        437,
+        598,
+        184,
+        477,
+        418,
+        230,
+        543,
+        171,
+        395,
+        474,
+        590,
+        444,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        },
+        {
+          "group": "women",
+          "courseRating": 81.5,
+          "slopeRating": 151,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        409,
+        350,
+        548,
+        345,
+        143,
+        404,
+        571,
+        169,
+        449,
+        385,
+        202,
+        515,
+        160,
+        371,
+        439,
+        561,
+        405,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.7,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        },
+        {
+          "group": "women",
+          "courseRating": 78.9,
+          "slopeRating": 145,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        377,
+        299,
+        510,
+        324,
+        142,
+        356,
+        512,
+        131,
+        397,
+        345,
+        180,
+        486,
+        141,
+        340,
+        398,
+        521,
+        365,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 133,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        },
+        {
+          "group": "women",
+          "courseRating": 76.5,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        337,
+        283,
+        470,
+        280,
+        139,
+        340,
+        489,
+        117,
+        371,
+        311,
+        154,
+        471,
+        133,
+        301,
+        349,
+        479,
+        331,
+        345
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.3,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        251,
+        235,
+        385,
+        242,
+        113,
+        293,
+        400,
+        102,
+        346,
+        242,
+        144,
+        388,
+        123,
+        238,
+        288,
+        400,
+        193,
+        258
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.9,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.9,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/oman/al-mouj-golf/al-mouj-golf"
+        }
+      ]
+    }
+  ]
+}
