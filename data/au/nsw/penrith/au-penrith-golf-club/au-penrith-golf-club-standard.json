@@ -1,0 +1,251 @@
+{
+  "id": "au-penrith-golf-club-standard",
+  "name": "Penrith",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    6,
+    18,
+    13,
+    12,
+    9,
+    16,
+    10,
+    1,
+    5,
+    3,
+    7,
+    2,
+    15,
+    14,
+    4,
+    17,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        566,
+        409,
+        160,
+        350,
+        389,
+        563,
+        160,
+        359,
+        453,
+        421,
+        213,
+        557,
+        430,
+        319,
+        174,
+        424,
+        515,
+        370
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        548,
+        386,
+        147,
+        341,
+        381,
+        548,
+        141,
+        339,
+        446,
+        405,
+        205,
+        530,
+        414,
+        303,
+        155,
+        404,
+        498,
+        354
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        525,
+        370,
+        139,
+        329,
+        305,
+        525,
+        133,
+        324,
+        439,
+        395,
+        128,
+        460,
+        392,
+        250,
+        128,
+        388,
+        404,
+        339
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

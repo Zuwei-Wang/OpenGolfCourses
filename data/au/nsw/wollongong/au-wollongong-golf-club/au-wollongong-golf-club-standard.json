@@ -1,0 +1,271 @@
+{
+  "id": "au-wollongong-golf-club-standard",
+  "name": "Wollongong",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    8,
+    16,
+    18,
+    4,
+    6,
+    12,
+    10,
+    2,
+    17,
+    1,
+    5,
+    9,
+    7,
+    3,
+    11,
+    15,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        516,
+        382,
+        229,
+        315,
+        177,
+        361,
+        416,
+        184,
+        498,
+        144,
+        323,
+        190,
+        459,
+        568,
+        375,
+        430,
+        142,
+        556
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        498,
+        374,
+        222,
+        308,
+        161,
+        352,
+        407,
+        182,
+        498,
+        140,
+        318,
+        183,
+        398,
+        535,
+        375,
+        398,
+        132,
+        548
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        435,
+        370,
+        200,
+        274,
+        142,
+        338,
+        338,
+        176,
+        416,
+        140,
+        313,
+        179,
+        398,
+        511,
+        375,
+        365,
+        116,
+        517
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        476,
+        366,
+        208,
+        270,
+        142,
+        138,
+        397,
+        159,
+        493,
+        138,
+        287,
+        184,
+        385,
+        510,
+        370,
+        365,
+        116,
+        519
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        5,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        401,
+        332,
+        195,
+        269,
+        248,
+        138,
+        338,
+        141,
+        416,
+        135,
+        277,
+        170,
+        302,
+        448,
+        291,
+        341,
+        106,
+        456
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        5,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        }
+      ]
+    }
+  ]
+}

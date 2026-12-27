@@ -1,0 +1,379 @@
+{
+  "id": "au-campbelltown-golf-club-standard",
+  "name": "Campbelltown",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    17,
+    15,
+    3,
+    11,
+    5,
+    7,
+    1,
+    12,
+    2,
+    10,
+    18,
+    14,
+    8,
+    16,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black-ch",
+      "name": "Black (CH)",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "black-fw",
+      "name": "Black (FW)",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "gold-ch",
+      "name": "Gold (CH)",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "gold-fw",
+      "name": "Gold (FW)",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "silver-ch",
+      "name": "Silver (CH)",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "silver-fw",
+      "name": "Silver (FW)",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "silver-short-fw",
+      "name": "Silver (Short FW)",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "bronze-ch",
+      "name": "Bronze (CH)",
+      "color": "bronze",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "bronze-fw",
+      "name": "Bronze (FW)",
+      "color": "bronze",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

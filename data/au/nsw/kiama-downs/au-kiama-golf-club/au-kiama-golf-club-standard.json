@@ -1,0 +1,171 @@
+{
+  "id": "au-kiama-golf-club-standard",
+  "name": "Kiama",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "rangoon",
+      "name": "Rangoon",
+      "yards": [
+        429,
+        313,
+        326,
+        148,
+        402,
+        154,
+        545,
+        326,
+        190,
+        301,
+        154,
+        565,
+        200,
+        163,
+        436,
+        176,
+        210,
+        381
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "boneyard",
+      "name": "Boneyard",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "minnamurra",
+      "name": "Minnamurra",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "mystics",
+      "name": "Mystics",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

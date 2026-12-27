@@ -1,0 +1,226 @@
+{
+  "id": "au-stonecutters-ridge-golf-club-standard",
+  "name": "Stonecutters Ridge",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    10,
+    2,
+    14,
+    18,
+    4,
+    16,
+    8,
+    6,
+    9,
+    11,
+    3,
+    7,
+    15,
+    17,
+    1,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        569,
+        435,
+        424,
+        375,
+        352,
+        192,
+        352,
+        431,
+        424,
+        556,
+        162,
+        422,
+        388,
+        405,
+        540,
+        198,
+        165,
+        454
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        551,
+        400,
+        389,
+        371,
+        339,
+        160,
+        341,
+        420,
+        417,
+        524,
+        150,
+        409,
+        383,
+        377,
+        516,
+        174,
+        157,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        507,
+        372,
+        364,
+        343,
+        317,
+        150,
+        311,
+        387,
+        377,
+        494,
+        139,
+        381,
+        362,
+        357,
+        480,
+        166,
+        131,
+        383
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        484,
+        363,
+        354,
+        323,
+        312,
+        120,
+        271,
+        377,
+        347,
+        466,
+        133,
+        370,
+        350,
+        337,
+        447,
+        121,
+        126,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

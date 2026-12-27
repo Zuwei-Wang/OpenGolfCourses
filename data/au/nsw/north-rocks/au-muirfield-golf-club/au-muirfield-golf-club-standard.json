@@ -1,0 +1,362 @@
+{
+  "id": "au-muirfield-golf-club-standard",
+  "name": "Muirfield",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    7,
+    13,
+    17,
+    3,
+    5,
+    1,
+    11,
+    9,
+    12,
+    2,
+    6,
+    4,
+    10,
+    16,
+    8,
+    14,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        530,
+        161,
+        350,
+        361,
+        454,
+        164,
+        409,
+        386,
+        168,
+        414,
+        220,
+        459,
+        514,
+        311,
+        191,
+        437,
+        325,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        518,
+        148,
+        335,
+        339,
+        436,
+        155,
+        394,
+        373,
+        159,
+        408,
+        208,
+        443,
+        511,
+        302,
+        179,
+        404,
+        322,
+        311
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        509,
+        130,
+        314,
+        318,
+        411,
+        137,
+        375,
+        347,
+        126,
+        394,
+        179,
+        409,
+        497,
+        256,
+        165,
+        377,
+        250,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "green-ladies",
+      "name": "Green Ladies",
+      "color": "green",
+      "yards": [
+        509,
+        130,
+        314,
+        318,
+        411,
+        137,
+        375,
+        347,
+        126,
+        394,
+        179,
+        409,
+        497,
+        256,
+        165,
+        377,
+        250,
+        300
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        486,
+        115,
+        301,
+        301,
+        404,
+        121,
+        322,
+        344,
+        109,
+        375,
+        160,
+        399,
+        483,
+        284,
+        153,
+        375,
+        250,
+        300
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "yellow-ladies",
+      "name": "Yellow Ladies",
+      "color": "yellow",
+      "yards": [
+        486,
+        115,
+        301,
+        301,
+        404,
+        121,
+        322,
+        344,
+        109,
+        375,
+        160,
+        399,
+        483,
+        284,
+        153,
+        375,
+        250,
+        300
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        509,
+        130,
+        314,
+        318,
+        411,
+        126,
+        375,
+        357,
+        128,
+        394,
+        179,
+        409,
+        511,
+        256,
+        179,
+        377,
+        250,
+        300
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "magenta",
+      "name": "Magenta",
+      "color": "magenta",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}
