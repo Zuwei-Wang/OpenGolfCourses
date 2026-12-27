@@ -1,0 +1,152 @@
+{
+  "id": "au-bright-country-golf-club-standard",
+  "name": "Bright",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    15,
+    17,
+    1,
+    13,
+    9,
+    3,
+    7,
+    8,
+    14,
+    10,
+    2,
+    6,
+    18,
+    16,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        515,
+        413,
+        166,
+        299,
+        446,
+        173,
+        378,
+        428,
+        534,
+        392,
+        149,
+        374,
+        442,
+        564,
+        297,
+        154,
+        501,
+        428
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        487,
+        369,
+        142,
+        257,
+        372,
+        115,
+        357,
+        358,
+        448,
+        334,
+        126,
+        315,
+        402,
+        464,
+        252,
+        127,
+        437,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

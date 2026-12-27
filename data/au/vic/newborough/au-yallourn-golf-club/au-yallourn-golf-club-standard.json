@@ -1,0 +1,194 @@
+{
+  "id": "au-yallourn-golf-club-standard",
+  "name": "Yallourn",
+  "pars": [
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    4,
+    6,
+    18,
+    8,
+    2,
+    16,
+    14,
+    13,
+    11,
+    7,
+    3,
+    17,
+    5,
+    15,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        476,
+        166,
+        500,
+        359,
+        170,
+        363,
+        366,
+        138,
+        365,
+        314,
+        506,
+        217,
+        552,
+        177,
+        388,
+        313,
+        343,
+        402
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        474,
+        135,
+        484,
+        343,
+        160,
+        351,
+        355,
+        131,
+        358,
+        308,
+        495,
+        203,
+        539,
+        162,
+        377,
+        307,
+        331,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        464,
+        117,
+        465,
+        309,
+        135,
+        332,
+        297,
+        120,
+        330,
+        297,
+        429,
+        190,
+        479,
+        137,
+        318,
+        297,
+        312,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

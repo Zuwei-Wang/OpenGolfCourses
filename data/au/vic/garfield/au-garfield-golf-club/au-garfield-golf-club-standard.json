@@ -1,0 +1,217 @@
+{
+  "id": "au-garfield-golf-club-standard",
+  "name": "Garfield",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    18,
+    3,
+    15,
+    13,
+    1,
+    6,
+    8,
+    12,
+    7,
+    17,
+    4,
+    11,
+    5,
+    9,
+    16,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        3,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        448,
+        268,
+        344,
+        167,
+        295,
+        410,
+        350,
+        186,
+        142,
+        498,
+        147,
+        366,
+        120,
+        369,
+        328,
+        170,
+        481,
+        405
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        3,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        416,
+        273,
+        330,
+        170,
+        301,
+        416,
+        339,
+        137,
+        153,
+        476,
+        131,
+        362,
+        130,
+        372,
+        301,
+        170,
+        459,
+        416
+      ],
+      "pars": [
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        3,
+        5,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ]
+    }
+  ]
+}

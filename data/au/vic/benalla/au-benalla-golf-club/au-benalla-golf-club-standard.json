@@ -1,0 +1,217 @@
+{
+  "id": "au-benalla-golf-club-standard",
+  "name": "Benalla",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    7,
+    17,
+    15,
+    3,
+    9,
+    1,
+    5,
+    4,
+    12,
+    16,
+    10,
+    14,
+    6,
+    2,
+    8,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        348,
+        484,
+        208,
+        523,
+        349,
+        375,
+        396,
+        135,
+        384,
+        410,
+        364,
+        299,
+        148,
+        301,
+        370,
+        514,
+        382,
+        442
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        324,
+        459,
+        137,
+        449,
+        305,
+        330,
+        337,
+        112,
+        375,
+        365,
+        352,
+        287,
+        137,
+        247,
+        353,
+        435,
+        301,
+        423
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

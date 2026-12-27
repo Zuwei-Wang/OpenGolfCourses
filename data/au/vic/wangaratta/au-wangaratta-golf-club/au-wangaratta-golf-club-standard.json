@@ -1,0 +1,120 @@
+{
+  "id": "au-wangaratta-golf-club-standard",
+  "name": "Wangaratta",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    6,
+    8,
+    2,
+    4,
+    10,
+    11,
+    14,
+    15,
+    16,
+    1,
+    18,
+    3,
+    5,
+    12,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        280,
+        325,
+        314,
+        186,
+        417,
+        387,
+        178,
+        372,
+        137,
+        489,
+        132,
+        423,
+        110,
+        561,
+        382,
+        174,
+        487,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        280,
+        325,
+        304,
+        176,
+        417,
+        375,
+        178,
+        353,
+        137,
+        430,
+        132,
+        423,
+        110,
+        501,
+        306,
+        155,
+        304,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}
