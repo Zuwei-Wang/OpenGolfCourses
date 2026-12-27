@@ -1,0 +1,145 @@
+{
+  "id": "ph-alta-vista-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    14,
+    12,
+    4,
+    16,
+    6,
+    8,
+    2,
+    1,
+    5,
+    9,
+    17,
+    13,
+    7,
+    3,
+    11,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        326,
+        159,
+        311,
+        336,
+        354,
+        150,
+        443,
+        180,
+        482,
+        454,
+        403,
+        310,
+        148,
+        359,
+        215,
+        467,
+        396,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.6,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/alta-vista-golf-and-country-club/alta-vista-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        317,
+        120,
+        286,
+        323,
+        332,
+        130,
+        421,
+        144,
+        461,
+        424,
+        378,
+        290,
+        109,
+        314,
+        193,
+        425,
+        343,
+        467
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 120,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/alta-vista-golf-and-country-club/alta-vista-golf-and-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        308,
+        119,
+        257,
+        300,
+        306,
+        109,
+        376,
+        116,
+        432,
+        396,
+        360,
+        263,
+        81,
+        281,
+        171,
+        401,
+        306,
+        437
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/alta-vista-golf-and-country-club/alta-vista-golf-and-country-club"
+        }
+      ]
+    }
+  ]
+}

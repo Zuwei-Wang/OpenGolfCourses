@@ -1,0 +1,63 @@
+{
+  "id": "ph-paraiso-golf-course-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue-front",
+      "name": "Blue-Front",
+      "color": "blue",
+      "yards": [
+        369,
+        146,
+        558,
+        411,
+        311,
+        389,
+        412,
+        460,
+        176
+      ],
+      "ratings": []
+    },
+    {
+      "id": "blue-back",
+      "name": "Blue-Back",
+      "color": "blue",
+      "pars": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3
+      ],
+      "yards": [
+        381,
+        166,
+        394,
+        357,
+        320,
+        379,
+        422,
+        451,
+        160
+      ],
+      "ratings": []
+    }
+  ]
+}

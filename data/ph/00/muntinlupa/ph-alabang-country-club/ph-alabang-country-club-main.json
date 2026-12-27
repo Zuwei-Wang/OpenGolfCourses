@@ -1,0 +1,177 @@
+{
+  "id": "ph-alabang-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    17,
+    13,
+    5,
+    1,
+    7,
+    15,
+    3,
+    11,
+    9,
+    2,
+    8,
+    18,
+    16,
+    12,
+    14,
+    4,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        360,
+        380,
+        521,
+        439,
+        351,
+        185,
+        558,
+        203,
+        402,
+        465,
+        358,
+        162,
+        515,
+        375,
+        210,
+        480,
+        424,
+        544
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 140,
+          "source": "https://www.golfcore.org/courses/alabang-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        330,
+        355,
+        502,
+        419,
+        333,
+        156,
+        531,
+        174,
+        382,
+        432,
+        325,
+        148,
+        497,
+        358,
+        184,
+        437,
+        381,
+        510
+      ],
+      "ratings": []
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        313,
+        326,
+        476,
+        393,
+        305,
+        132,
+        499,
+        149,
+        361,
+        410,
+        307,
+        136,
+        473,
+        326,
+        153,
+        392,
+        354,
+        470
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 135,
+          "source": "https://www.golfcore.org/courses/alabang-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        292,
+        297,
+        420,
+        340,
+        277,
+        117,
+        475,
+        128,
+        318,
+        389,
+        277,
+        117,
+        446,
+        280,
+        116,
+        356,
+        309,
+        421
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.1,
+          "slopeRating": 109,
+          "source": "https://www.golfcore.org/courses/alabang-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 125,
+          "source": "https://www.golfcore.org/courses/alabang-country-club/"
+        }
+      ]
+    }
+  ]
+}

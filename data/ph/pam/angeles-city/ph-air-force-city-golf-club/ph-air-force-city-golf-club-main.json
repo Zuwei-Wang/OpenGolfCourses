@@ -1,0 +1,104 @@
+{
+  "id": "ph-air-force-city-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    14,
+    10,
+    4,
+    6,
+    12,
+    8,
+    2,
+    18,
+    5,
+    9,
+    15,
+    11,
+    13,
+    1,
+    16,
+    7,
+    3
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        298,
+        156,
+        553,
+        379,
+        376,
+        300,
+        363,
+        532,
+        118,
+        330,
+        342,
+        300,
+        423,
+        135,
+        420,
+        452,
+        362,
+        206
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.2,
+          "slopeRating": 117,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/air-force-city-golf-course/air-force-city-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        282,
+        120,
+        540,
+        369,
+        325,
+        290,
+        353,
+        522,
+        103,
+        300,
+        332,
+        280,
+        413,
+        125,
+        400,
+        422,
+        352,
+        196
+      ],
+      "ratings": []
+    }
+  ]
+}

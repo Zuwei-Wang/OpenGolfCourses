@@ -1,0 +1,142 @@
+{
+  "id": "ph-south-forbes-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    13,
+    7,
+    11,
+    17,
+    3,
+    15,
+    9,
+    5,
+    12,
+    16,
+    6,
+    14,
+    8,
+    2,
+    10,
+    18,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        526,
+        290,
+        329,
+        280,
+        100,
+        196,
+        143,
+        148,
+        307,
+        158,
+        106,
+        153,
+        295,
+        480,
+        357,
+        346,
+        303,
+        399
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.2,
+          "slopeRating": 116,
+          "source": "https://sharkclub.golf/courses/south_forbes_golf_club_south_forbes_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        492,
+        238,
+        294,
+        231,
+        95,
+        153,
+        114,
+        138,
+        279,
+        128,
+        89,
+        145,
+        236,
+        443,
+        278,
+        297,
+        217,
+        357
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.8,
+          "slopeRating": 110,
+          "source": "https://sharkclub.golf/courses/south_forbes_golf_club_south_forbes_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        483,
+        186,
+        203,
+        209,
+        69,
+        124,
+        112,
+        130,
+        250,
+        94,
+        89,
+        123,
+        192,
+        386,
+        227,
+        188,
+        189,
+        278
+      ],
+      "ratings": [
+        {
+          "courseRating": 60.7,
+          "slopeRating": 104,
+          "source": "https://sharkclub.golf/courses/south_forbes_golf_club_south_forbes_golf_club.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "ph-cebu-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    1,
+    17,
+    7,
+    15,
+    5,
+    3,
+    13,
+    9,
+    10,
+    2,
+    12,
+    18,
+    8,
+    16,
+    4,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        390,
+        510,
+        175,
+        371,
+        156,
+        311,
+        524,
+        424,
+        384,
+        344,
+        513,
+        413,
+        197,
+        354,
+        192,
+        529,
+        393,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.7,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/cebu-country-club/cebu-country-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        498,
+        165,
+        363,
+        152,
+        300,
+        482,
+        374,
+        376,
+        329,
+        503,
+        407,
+        191,
+        335,
+        165,
+        495,
+        363,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.9,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/cebu-country-club/cebu-country-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        361,
+        337,
+        160,
+        351,
+        127,
+        292,
+        450,
+        305,
+        305,
+        325,
+        460,
+        326,
+        152,
+        323,
+        149,
+        430,
+        343,
+        297
+      ],
+      "ratings": []
+    }
+  ]
+}

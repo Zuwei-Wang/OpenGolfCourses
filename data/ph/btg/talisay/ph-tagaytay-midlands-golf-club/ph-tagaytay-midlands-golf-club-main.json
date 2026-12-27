@@ -1,0 +1,171 @@
+{
+  "id": "ph-tagaytay-midlands-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    3,
+    15,
+    1,
+    17,
+    11,
+    13,
+    9,
+    5,
+    8,
+    10,
+    16,
+    4,
+    6,
+    2,
+    12,
+    18,
+    14
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        433,
+        592,
+        161,
+        463,
+        183,
+        539,
+        349,
+        410,
+        411,
+        428,
+        423,
+        137,
+        426,
+        439,
+        460,
+        492,
+        167,
+        514
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.5,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/tagaytay-midlands-golf-club/tagaytay-midlands-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        424,
+        577,
+        141,
+        445,
+        169,
+        499,
+        335,
+        388,
+        393,
+        401,
+        400,
+        127,
+        414,
+        423,
+        439,
+        472,
+        165,
+        496
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.8,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/tagaytay-midlands-golf-club/tagaytay-midlands-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        403,
+        505,
+        121,
+        411,
+        153,
+        478,
+        321,
+        366,
+        373,
+        376,
+        383,
+        115,
+        403,
+        382,
+        419,
+        459,
+        162,
+        481
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.3,
+          "slopeRating": 123,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/philippines/tagaytay-midlands-golf-club/tagaytay-midlands-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        300,
+        491,
+        100,
+        388,
+        130,
+        427,
+        306,
+        343,
+        356,
+        352,
+        344,
+        105,
+        314,
+        359,
+        362,
+        444,
+        149,
+        462
+      ],
+      "ratings": []
+    }
+  ]
+}

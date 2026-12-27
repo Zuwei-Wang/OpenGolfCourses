@@ -1,0 +1,128 @@
+{
+  "id": "ph-manila-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    11,
+    5,
+    15,
+    17,
+    7,
+    3,
+    9,
+    16,
+    18,
+    6,
+    8,
+    12,
+    2,
+    14,
+    4,
+    10
+  ],
+  "tees": [
+    {
+      "id": "championship",
+      "name": "Championship",
+      "yards": [
+        342,
+        463,
+        184,
+        509,
+        345,
+        151,
+        511,
+        443,
+        381,
+        371,
+        175,
+        383,
+        354,
+        176,
+        523,
+        200,
+        440,
+        534
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.6,
+          "slopeRating": 137,
+          "source": "https://www.golfcore.org/courses/manila-golf-and-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "yards": [
+        306,
+        440,
+        165,
+        481,
+        323,
+        123,
+        483,
+        418,
+        355,
+        347,
+        147,
+        360,
+        318,
+        155,
+        500,
+        171,
+        434,
+        513
+      ],
+      "ratings": []
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "yards": [
+        285,
+        390,
+        148,
+        428,
+        268,
+        102,
+        440,
+        379,
+        332,
+        311,
+        133,
+        344,
+        290,
+        138,
+        435,
+        147,
+        334,
+        482
+      ],
+      "ratings": []
+    }
+  ]
+}

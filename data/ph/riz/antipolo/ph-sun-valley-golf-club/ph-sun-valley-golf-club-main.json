@@ -1,0 +1,170 @@
+{
+  "id": "ph-sun-valley-golf-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    1,
+    6,
+    11,
+    3,
+    9,
+    14,
+    7,
+    17,
+    18,
+    8,
+    10,
+    4,
+    12,
+    5,
+    16,
+    15,
+    2
+  ],
+  "tees": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        380,
+        438,
+        150,
+        359,
+        471,
+        197,
+        373,
+        525,
+        514,
+        368,
+        372,
+        211,
+        403,
+        303,
+        196,
+        546,
+        355,
+        408
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 121,
+          "source": "https://www.golfpass.com/travel-advisor/courses/32205-sun-valley-golf-country-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        353,
+        438,
+        136,
+        312,
+        414,
+        178,
+        351,
+        498,
+        451,
+        337,
+        340,
+        187,
+        376,
+        272,
+        180,
+        522,
+        331,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.7,
+          "slopeRating": 119,
+          "source": "https://www.golfcore.org/courses/sun-valley-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        396,
+        116,
+        276,
+        377,
+        152,
+        327,
+        470,
+        420,
+        308,
+        292,
+        172,
+        352,
+        246,
+        167,
+        514,
+        302,
+        356
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.2,
+          "slopeRating": 115,
+          "source": "https://www.golfcore.org/courses/sun-valley-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        287,
+        331,
+        105,
+        217,
+        312,
+        117,
+        212,
+        440,
+        360,
+        276,
+        275,
+        139,
+        328,
+        232,
+        146,
+        485,
+        279,
+        339
+      ],
+      "ratings": []
+    }
+  ]
+}

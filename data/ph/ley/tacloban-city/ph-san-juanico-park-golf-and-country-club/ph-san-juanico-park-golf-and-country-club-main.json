@@ -1,0 +1,145 @@
+{
+  "id": "ph-san-juanico-park-golf-and-country-club-main",
+  "name": "Main",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    5,
+    5,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    15,
+    1,
+    5,
+    7,
+    13,
+    3,
+    17,
+    11,
+    6,
+    14,
+    2,
+    8,
+    18,
+    12,
+    4,
+    10,
+    16
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        360,
+        162,
+        391,
+        515,
+        486,
+        478,
+        337,
+        132,
+        191,
+        344,
+        150,
+        386,
+        475,
+        167,
+        328,
+        379,
+        443,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 137,
+          "source": "https://www.golfpass.com/travel-advisor/courses/43848-san-juanico-park-golf-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        349,
+        151,
+        371,
+        437,
+        468,
+        445,
+        292,
+        122,
+        161,
+        316,
+        135,
+        369,
+        435,
+        154,
+        303,
+        359,
+        413,
+        295
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.9,
+          "slopeRating": 131,
+          "source": "https://www.golfpass.com/travel-advisor/courses/43848-san-juanico-park-golf-country-club/scorecard-and-layout"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        320,
+        149,
+        308,
+        407,
+        455,
+        420,
+        261,
+        117,
+        146,
+        301,
+        126,
+        341,
+        412,
+        149,
+        288,
+        315,
+        352,
+        268
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.4,
+          "slopeRating": 124,
+          "source": "https://www.golfpass.com/travel-advisor/courses/43848-san-juanico-park-golf-country-club/scorecard-and-layout"
+        }
+      ]
+    }
+  ]
+}

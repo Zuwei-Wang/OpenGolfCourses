@@ -1,0 +1,124 @@
+{
+  "id": "ph-philippine-navy-golf-club-main",
+  "name": "Main",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    5,
+    5,
+    5,
+    3,
+    3,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        471,
+        447,
+        190,
+        324,
+        112,
+        343,
+        327,
+        162,
+        511,
+        160,
+        295,
+        160,
+        489,
+        510,
+        442,
+        115,
+        180,
+        380
+      ],
+      "ratings": [
+        {
+          "courseRating": 67.2,
+          "slopeRating": 129,
+          "source": "https://sharkclub.golf/courses/philippine_navy_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        443,
+        420,
+        180,
+        310,
+        96,
+        328,
+        293,
+        140,
+        490,
+        135,
+        285,
+        144,
+        452,
+        490,
+        425,
+        107,
+        160,
+        363
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.4,
+          "slopeRating": 126,
+          "source": "https://sharkclub.golf/courses/philippine_navy_golf_club.html"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        431,
+        405,
+        175,
+        300,
+        88,
+        316,
+        281,
+        130,
+        479,
+        122,
+        276,
+        130,
+        444,
+        466,
+        412,
+        100,
+        155,
+        351
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.2,
+          "slopeRating": 126,
+          "source": "https://sharkclub.golf/courses/philippine_navy_golf_club.html"
+        }
+      ]
+    }
+  ]
+}
