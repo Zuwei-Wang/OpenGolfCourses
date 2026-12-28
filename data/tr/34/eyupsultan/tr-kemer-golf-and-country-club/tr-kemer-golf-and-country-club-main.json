@@ -1,0 +1,180 @@
+{
+  "id": "tr-kemer-golf-and-country-club-main",
+  "name": "Kemer Golf & Country Club",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    1,
+    17,
+    7,
+    5,
+    15,
+    3,
+    11,
+    16,
+    10,
+    18,
+    6,
+    14,
+    4,
+    8,
+    12,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        484,
+        184,
+        422,
+        254,
+        389,
+        372,
+        162,
+        482,
+        336,
+        131,
+        232,
+        161,
+        497,
+        243,
+        398,
+        484,
+        184,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 140,
+          "source": "https://prices.beyond50.golf/turkey/kemer-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        463,
+        170,
+        411,
+        235,
+        364,
+        346,
+        145,
+        459,
+        320,
+        122,
+        225,
+        144,
+        463,
+        235,
+        355,
+        463,
+        170,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.5,
+          "slopeRating": 135,
+          "source": "https://prices.beyond50.golf/turkey/kemer-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        435,
+        151,
+        397,
+        222,
+        336,
+        315,
+        131,
+        442,
+        306,
+        105,
+        218,
+        139,
+        411,
+        224,
+        320,
+        435,
+        151,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.4,
+          "slopeRating": 125,
+          "source": "https://prices.beyond50.golf/turkey/kemer-golf-country-club/"
+        },
+        {
+          "group": "women",
+          "courseRating": 71.5,
+          "slopeRating": 136,
+          "source": "https://prices.beyond50.golf/turkey/kemer-golf-country-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        389,
+        121,
+        328,
+        207,
+        306,
+        315,
+        110,
+        416,
+        284,
+        97,
+        194,
+        121,
+        411,
+        205,
+        300,
+        389,
+        121,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.8,
+          "slopeRating": 129,
+          "source": "https://prices.beyond50.golf/turkey/kemer-golf-country-club/"
+        }
+      ]
+    }
+  ]
+}

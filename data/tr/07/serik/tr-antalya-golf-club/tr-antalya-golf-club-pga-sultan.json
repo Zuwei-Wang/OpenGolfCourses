@@ -1,0 +1,180 @@
+{
+  "id": "tr-antalya-golf-club-pga-sultan",
+  "name": "PGA Sultan Course",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    17,
+    15,
+    1,
+    7,
+    11,
+    3,
+    13,
+    9,
+    16,
+    12,
+    2,
+    10,
+    4,
+    14,
+    6,
+    18,
+    8
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        445,
+        168,
+        530,
+        459,
+        373,
+        240,
+        538,
+        203,
+        360,
+        395,
+        400,
+        474,
+        439,
+        408,
+        430,
+        589,
+        190,
+        442
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.3,
+          "slopeRating": 146,
+          "source": "https://owltourism.com/uploads/PGA-Sultan-EGA-Handicap-Slope-Rating.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        404,
+        152,
+        516,
+        437,
+        357,
+        224,
+        500,
+        190,
+        332,
+        361,
+        375,
+        462,
+        389,
+        357,
+        401,
+        487,
+        150,
+        422
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.6,
+          "slopeRating": 138,
+          "source": "https://owltourism.com/uploads/PGA-Sultan-EGA-Handicap-Slope-Rating.pdf"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        381,
+        133,
+        491,
+        416,
+        335,
+        206,
+        480,
+        176,
+        305,
+        337,
+        338,
+        427,
+        363,
+        324,
+        372,
+        474,
+        144,
+        397
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 131,
+          "source": "https://owltourism.com/uploads/PGA-Sultan-EGA-Handicap-Slope-Rating.pdf"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.9,
+          "slopeRating": 142,
+          "source": "https://owltourism.com/uploads/PGA-Sultan-EGA-Handicap-Slope-Rating.pdf"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        331,
+        109,
+        470,
+        366,
+        313,
+        183,
+        451,
+        148,
+        259,
+        311,
+        303,
+        397,
+        328,
+        295,
+        320,
+        400,
+        120,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.1,
+          "slopeRating": 132,
+          "source": "https://owltourism.com/uploads/PGA-Sultan-EGA-Handicap-Slope-Rating.pdf"
+        }
+      ]
+    }
+  ]
+}

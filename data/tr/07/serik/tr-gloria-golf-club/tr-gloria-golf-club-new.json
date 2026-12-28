@@ -1,0 +1,174 @@
+{
+  "id": "tr-gloria-golf-club-new",
+  "name": "New Course",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    5,
+    9,
+    1,
+    11,
+    17,
+    15,
+    7,
+    3,
+    12,
+    14,
+    10,
+    4,
+    2,
+    18,
+    6,
+    16,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        390,
+        566,
+        189,
+        607,
+        418,
+        176,
+        394,
+        484,
+        523,
+        418,
+        409,
+        232,
+        463,
+        479,
+        184,
+        542,
+        162,
+        498
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.6,
+          "slopeRating": 136,
+          "source": "https://vpar.com/courses/gloria-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        365,
+        534,
+        152,
+        579,
+        382,
+        149,
+        351,
+        397,
+        494,
+        395,
+        374,
+        217,
+        439,
+        455,
+        164,
+        521,
+        152,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.1,
+          "slopeRating": 128,
+          "source": "https://vpar.com/courses/gloria-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        336,
+        497,
+        131,
+        514,
+        343,
+        135,
+        335,
+        364,
+        445,
+        355,
+        357,
+        198,
+        413,
+        378,
+        150,
+        488,
+        136,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.6,
+          "slopeRating": 136,
+          "source": "https://vpar.com/courses/gloria-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        312,
+        464,
+        127,
+        467,
+        306,
+        127,
+        320,
+        359,
+        407,
+        350,
+        320,
+        183,
+        384,
+        350,
+        142,
+        445,
+        98,
+        410
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.9,
+          "slopeRating": 125,
+          "source": "https://vpar.com/courses/gloria-golf-club"
+        }
+      ]
+    }
+  ]
+}

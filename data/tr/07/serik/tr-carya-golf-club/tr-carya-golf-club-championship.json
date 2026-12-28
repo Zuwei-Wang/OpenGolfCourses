@@ -1,0 +1,206 @@
+{
+  "id": "tr-carya-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    12,
+    8,
+    4,
+    6,
+    10,
+    2,
+    14,
+    18,
+    5,
+    1,
+    13,
+    9,
+    17,
+    11,
+    15,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        428,
+        229,
+        455,
+        402,
+        398,
+        194,
+        605,
+        188,
+        419,
+        542,
+        375,
+        545,
+        408,
+        172,
+        540,
+        432,
+        444,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.9,
+          "slopeRating": 145,
+          "source": "https://best-golf-tips.com/en/golf-courses/turkey/carya-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        405,
+        198,
+        423,
+        382,
+        369,
+        164,
+        509,
+        171,
+        396,
+        519,
+        365,
+        519,
+        386,
+        155,
+        503,
+        421,
+        413,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 135,
+          "source": "https://best-golf-tips.com/en/golf-courses/turkey/carya-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        381,
+        176,
+        382,
+        363,
+        355,
+        147,
+        483,
+        148,
+        374,
+        505,
+        344,
+        506,
+        359,
+        139,
+        487,
+        364,
+        400,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.4,
+          "slopeRating": 130,
+          "source": "https://best-golf-tips.com/en/golf-courses/turkey/carya-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        359,
+        154,
+        362,
+        318,
+        316,
+        147,
+        475,
+        148,
+        344,
+        469,
+        324,
+        475,
+        338,
+        139,
+        470,
+        344,
+        354,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.9,
+          "slopeRating": 133,
+          "source": "https://best-golf-tips.com/en/golf-courses/turkey/carya-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        334,
+        122,
+        331,
+        306,
+        305,
+        93,
+        451,
+        130,
+        316,
+        431,
+        299,
+        422,
+        306,
+        119,
+        409,
+        284,
+        325,
+        334
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 127,
+          "source": "https://best-golf-tips.com/en/golf-courses/turkey/carya-golf-club/"
+        }
+      ]
+    }
+  ]
+}

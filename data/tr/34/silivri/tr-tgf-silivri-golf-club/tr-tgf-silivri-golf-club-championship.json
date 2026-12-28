@@ -1,0 +1,180 @@
+{
+  "id": "tr-tgf-silivri-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    6,
+    16,
+    8,
+    2,
+    14,
+    4,
+    12,
+    3,
+    11,
+    17,
+    1,
+    7,
+    15,
+    5,
+    13,
+    9
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        402,
+        319,
+        508,
+        192,
+        500,
+        409,
+        199,
+        417,
+        189,
+        374,
+        325,
+        148,
+        401,
+        482,
+        389,
+        390,
+        509,
+        403
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.4,
+          "slopeRating": 136,
+          "source": "https://prices.beyond50.golf/turkey/tgf-silivri-golf-tesisi-championship-course/"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        355,
+        307,
+        468,
+        179,
+        457,
+        387,
+        179,
+        392,
+        177,
+        348,
+        309,
+        133,
+        366,
+        451,
+        345,
+        368,
+        489,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.2,
+          "slopeRating": 127,
+          "source": "https://prices.beyond50.golf/turkey/tgf-silivri-golf-tesisi-championship-course/"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        331,
+        267,
+        414,
+        146,
+        411,
+        348,
+        153,
+        349,
+        164,
+        295,
+        277,
+        122,
+        335,
+        406,
+        316,
+        310,
+        449,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.2,
+          "slopeRating": 118,
+          "source": "https://prices.beyond50.golf/turkey/tgf-silivri-golf-tesisi-championship-course/"
+        },
+        {
+          "group": "women",
+          "courseRating": 72.4,
+          "slopeRating": 131,
+          "source": "https://prices.beyond50.golf/turkey/tgf-silivri-golf-tesisi-championship-course/"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        313,
+        260,
+        376,
+        119,
+        378,
+        319,
+        136,
+        336,
+        164,
+        253,
+        226,
+        103,
+        306,
+        378,
+        290,
+        285,
+        413,
+        284
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.4,
+          "slopeRating": 122,
+          "source": "https://prices.beyond50.golf/turkey/tgf-silivri-golf-tesisi-championship-course/"
+        }
+      ]
+    }
+  ]
+}

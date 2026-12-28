@@ -1,0 +1,174 @@
+{
+  "id": "tr-cornelia-golf-club-king",
+  "name": "King Course (Tiberius–Sempronia)",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    2,
+    12,
+    10,
+    4,
+    17,
+    15,
+    5,
+    13,
+    8,
+    1,
+    18,
+    14,
+    16,
+    11,
+    9,
+    6,
+    3
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        410,
+        594,
+        148,
+        408,
+        536,
+        165,
+        335,
+        404,
+        439,
+        377,
+        615,
+        151,
+        417,
+        221,
+        379,
+        533,
+        381,
+        459
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.8,
+          "slopeRating": 147,
+          "source": "https://vpar.com/courses/cornelia-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        378,
+        556,
+        136,
+        384,
+        514,
+        150,
+        302,
+        381,
+        401,
+        350,
+        594,
+        135,
+        397,
+        201,
+        349,
+        501,
+        360,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 142,
+          "source": "https://vpar.com/courses/cornelia-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        314,
+        521,
+        132,
+        340,
+        489,
+        147,
+        267,
+        351,
+        378,
+        327,
+        550,
+        132,
+        370,
+        183,
+        325,
+        475,
+        339,
+        418
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.8,
+          "slopeRating": 129,
+          "source": "https://vpar.com/courses/cornelia-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        292,
+        460,
+        101,
+        308,
+        467,
+        100,
+        208,
+        315,
+        342,
+        301,
+        510,
+        105,
+        338,
+        144,
+        300,
+        422,
+        299,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.6,
+          "slopeRating": 131,
+          "source": "https://vpar.com/courses/cornelia-golf-club"
+        }
+      ]
+    }
+  ]
+}

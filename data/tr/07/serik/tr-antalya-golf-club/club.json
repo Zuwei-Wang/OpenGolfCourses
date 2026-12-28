@@ -1,0 +1,26 @@
+{
+  "id": "tr-antalya-golf-club",
+  "name": "Antalya Golf Club",
+  "address": "Belek Turizm Merkezi Üçkum Tepesi Mevkii Yeni Mahalle No: 22, Kadriye, 07525 Serik/Antalya, Türkiye",
+  "reviewed": "2026-12-27",
+  "sources": [
+    "https://owltourism.com/uploads/PGA-Sultan-EGA-Handicap-Slope-Rating.pdf",
+    "https://owltourism.com/uploads/The-Pasha-EGA-Handicap-Slope-Rating.pdf",
+    "https://vpar.com/courses/antalya-golf-club",
+    "https://thegrint.com/golf-courses/rest-of-world/turkey/antalya-golf-club/sultan",
+    "https://thegrint.com/golf-courses/rest-of-world/turkey/antalya-golf-club/pasha"
+  ],
+  "code": "tr",
+  "region": "07",
+  "cityId": "serik",
+  "district": "serik",
+  "city": {
+    "en": "Serik"
+  },
+  "permission": "Factual data compiled from the Turkish Golf Federation course handicap charts and cross-checked against public golf databases (see sources; reviewed 2026-12-27). Hole lengths were published in metres and converted hole by hole to yards by dividing by 0.9144 and rounding once. Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": 36.8682362,
+    "longitude": 30.9955771
+  },
+  "locationSource": "https://www.openstreetmap.org/way/169450212"
+}

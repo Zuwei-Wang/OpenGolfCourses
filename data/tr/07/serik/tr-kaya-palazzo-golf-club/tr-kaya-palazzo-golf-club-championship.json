@@ -1,0 +1,174 @@
+{
+  "id": "tr-kaya-palazzo-golf-club-championship",
+  "name": "Championship Course",
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    9,
+    1,
+    17,
+    3,
+    13,
+    11,
+    15,
+    7,
+    16,
+    8,
+    12,
+    4,
+    14,
+    10,
+    18,
+    2,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        506,
+        332,
+        425,
+        161,
+        524,
+        178,
+        367,
+        353,
+        478,
+        332,
+        198,
+        412,
+        516,
+        208,
+        389,
+        170,
+        395,
+        552
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127,
+          "source": "https://vpar.com/courses/kaya-palazzo-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        490,
+        304,
+        401,
+        150,
+        497,
+        160,
+        346,
+        331,
+        459,
+        316,
+        182,
+        384,
+        493,
+        186,
+        370,
+        156,
+        372,
+        533
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.4,
+          "slopeRating": 121,
+          "source": "https://vpar.com/courses/kaya-palazzo-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        471,
+        277,
+        374,
+        139,
+        470,
+        139,
+        320,
+        302,
+        443,
+        307,
+        164,
+        352,
+        466,
+        165,
+        344,
+        145,
+        348,
+        502
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.6,
+          "slopeRating": 127,
+          "source": "https://vpar.com/courses/kaya-palazzo-golf-resort"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        451,
+        277,
+        350,
+        128,
+        470,
+        136,
+        293,
+        280,
+        435,
+        289,
+        139,
+        309,
+        425,
+        147,
+        323,
+        129,
+        325,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 122,
+          "source": "https://vpar.com/courses/kaya-palazzo-golf-resort"
+        }
+      ]
+    }
+  ]
+}

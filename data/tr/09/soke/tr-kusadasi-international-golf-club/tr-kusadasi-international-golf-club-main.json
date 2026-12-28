@@ -1,0 +1,174 @@
+{
+  "id": "tr-kusadasi-international-golf-club-main",
+  "name": "Kuşadası International Golf Club",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    14,
+    18,
+    2,
+    16,
+    12,
+    6,
+    10,
+    4,
+    11,
+    9,
+    15,
+    13,
+    1,
+    3,
+    5,
+    17,
+    7
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        425,
+        405,
+        174,
+        526,
+        184,
+        397,
+        414,
+        392,
+        554,
+        419,
+        392,
+        171,
+        376,
+        460,
+        502,
+        492,
+        173,
+        458
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 77.0,
+          "slopeRating": 155,
+          "source": "https://www.allsquaregolf.com/golf-courses/turkey/kusadasi-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        408,
+        371,
+        156,
+        492,
+        160,
+        357,
+        372,
+        348,
+        530,
+        395,
+        358,
+        147,
+        357,
+        441,
+        468,
+        474,
+        156,
+        409
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 152,
+          "source": "https://www.allsquaregolf.com/golf-courses/turkey/kusadasi-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        376,
+        329,
+        140,
+        460,
+        147,
+        328,
+        348,
+        325,
+        490,
+        348,
+        306,
+        133,
+        337,
+        402,
+        437,
+        445,
+        137,
+        374
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.6,
+          "slopeRating": 152,
+          "source": "https://www.allsquaregolf.com/golf-courses/turkey/kusadasi-international-golf-club"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        338,
+        301,
+        122,
+        413,
+        116,
+        304,
+        307,
+        283,
+        463,
+        299,
+        291,
+        127,
+        281,
+        381,
+        427,
+        392,
+        100,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.1,
+          "slopeRating": 141,
+          "source": "https://www.allsquaregolf.com/golf-courses/turkey/kusadasi-international-golf-club"
+        }
+      ]
+    }
+  ]
+}
