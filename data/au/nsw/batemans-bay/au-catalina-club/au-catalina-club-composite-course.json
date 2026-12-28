@@ -1,0 +1,212 @@
+{
+  "id": "au-catalina-club-composite-course",
+  "name": "Composite Course",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        322,
+        413,
+        523,
+        382,
+        203,
+        549,
+        149,
+        402,
+        405,
+        401,
+        379,
+        486,
+        366,
+        206,
+        388,
+        174,
+        494,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        322,
+        402,
+        517,
+        371,
+        182,
+        538,
+        132,
+        381,
+        366,
+        401,
+        379,
+        486,
+        366,
+        206,
+        388,
+        174,
+        494,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        316,
+        367,
+        429,
+        341,
+        156,
+        462,
+        128,
+        324,
+        370,
+        381,
+        352,
+        457,
+        324,
+        138,
+        350,
+        160,
+        423,
+        287
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 65.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "au-gosford-golf-club-standard",
+  "name": "Gosford",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

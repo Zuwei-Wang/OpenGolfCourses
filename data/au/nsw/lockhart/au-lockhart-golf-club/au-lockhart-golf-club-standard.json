@@ -1,0 +1,91 @@
+{
+  "id": "au-lockhart-golf-club-standard",
+  "name": "Lockhart",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        377,
+        505,
+        157,
+        383,
+        378,
+        395,
+        510,
+        145,
+        363,
+        384,
+        202,
+        409,
+        366,
+        376,
+        513,
+        162,
+        397,
+        514
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

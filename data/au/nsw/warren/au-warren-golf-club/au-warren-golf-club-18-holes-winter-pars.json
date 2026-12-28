@@ -1,0 +1,155 @@
+{
+  "id": "au-warren-golf-club-18-holes-winter-pars",
+  "name": "18 holes (Winter pars)",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue-winter",
+      "name": "Blue (Winter)",
+      "color": "blue",
+      "yards": [
+        397,
+        396,
+        384,
+        155,
+        421,
+        529,
+        408,
+        344,
+        463,
+        519,
+        364,
+        441,
+        154,
+        369,
+        358,
+        144,
+        342,
+        159
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 111
+        }
+      ]
+    },
+    {
+      "id": "blue-summer",
+      "name": "Blue (Summer)",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 104
+        }
+      ]
+    },
+    {
+      "id": "red-winter",
+      "name": "Red (Winter)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 113
+        }
+      ]
+    },
+    {
+      "id": "red-summer",
+      "name": "Red (Summer)",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 108
+        }
+      ]
+    }
+  ]
+}

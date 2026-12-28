@@ -1,0 +1,294 @@
+{
+  "id": "au-monash-country-club-standard",
+  "name": "Monash",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    16,
+    2,
+    10,
+    8,
+    6,
+    18,
+    14,
+    11,
+    1,
+    7,
+    13,
+    5,
+    9,
+    3,
+    17,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        568,
+        387,
+        160,
+        399,
+        177,
+        397,
+        413,
+        292,
+        531,
+        547,
+        422,
+        377,
+        344,
+        212,
+        539,
+        409,
+        144,
+        340
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 150
+        }
+      ]
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "color": "navy",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 136
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        481,
+        285,
+        121,
+        379,
+        147,
+        350,
+        367,
+        284,
+        449,
+        476,
+        399,
+        344,
+        319,
+        151,
+        424,
+        381,
+        129,
+        281
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "waratah",
+      "name": "Waratah",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

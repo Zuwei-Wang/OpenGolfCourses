@@ -1,0 +1,210 @@
+{
+  "id": "au-jamberoo-golf-club-standard",
+  "name": "Jamberoo",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    17,
+    13,
+    9,
+    11,
+    3,
+    5,
+    7,
+    1,
+    2,
+    16,
+    12,
+    6,
+    14,
+    10,
+    18,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        421,
+        291,
+        186,
+        337,
+        256,
+        318,
+        121,
+        284,
+        151,
+        369,
+        170,
+        503,
+        144,
+        432,
+        219,
+        340,
+        353,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        399,
+        276,
+        161,
+        324,
+        231,
+        306,
+        121,
+        281,
+        133,
+        354,
+        152,
+        469,
+        137,
+        411,
+        202,
+        330,
+        348,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "blue-red",
+      "name": "Blue-Red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

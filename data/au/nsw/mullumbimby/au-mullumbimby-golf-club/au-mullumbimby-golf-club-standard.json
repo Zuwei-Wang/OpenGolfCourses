@@ -1,0 +1,184 @@
+{
+  "id": "au-mullumbimby-golf-club-standard",
+  "name": "Mullumbimby",
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    12,
+    2,
+    16,
+    18,
+    6,
+    4,
+    14,
+    10,
+    7,
+    17,
+    13,
+    15,
+    11,
+    1,
+    3,
+    9,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        548,
+        398,
+        411,
+        514,
+        139,
+        377,
+        231,
+        365,
+        190,
+        522,
+        307,
+        175,
+        349,
+        366,
+        414,
+        408,
+        200,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        436,
+        319,
+        304,
+        405,
+        138,
+        267,
+        100,
+        287,
+        110,
+        409,
+        236,
+        115,
+        273,
+        240,
+        319,
+        320,
+        154,
+        313
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

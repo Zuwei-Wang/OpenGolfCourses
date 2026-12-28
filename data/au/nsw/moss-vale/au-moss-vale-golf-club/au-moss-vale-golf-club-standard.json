@@ -1,0 +1,301 @@
+{
+  "id": "au-moss-vale-golf-club-standard",
+  "name": "Moss Vale",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    6,
+    11,
+    8,
+    13,
+    5,
+    9,
+    16,
+    3,
+    14,
+    15,
+    18,
+    12,
+    17,
+    2,
+    4,
+    7,
+    10,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        365,
+        155,
+        313,
+        512,
+        398,
+        170,
+        510,
+        411,
+        339,
+        337,
+        135,
+        354,
+        337,
+        396,
+        440,
+        217,
+        547,
+        414
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 138
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        359,
+        150,
+        313,
+        512,
+        393,
+        154,
+        503,
+        402,
+        332,
+        334,
+        125,
+        339,
+        337,
+        385,
+        432,
+        210,
+        534,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 137
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        351,
+        141,
+        307,
+        498,
+        388,
+        139,
+        465,
+        351,
+        326,
+        329,
+        117,
+        320,
+        331,
+        352,
+        423,
+        210,
+        445,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        255,
+        141,
+        242,
+        462,
+        252,
+        100,
+        347,
+        268,
+        279,
+        325,
+        113,
+        208,
+        221,
+        276,
+        272,
+        210,
+        388,
+        264
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 100
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 118
+        }
+      ],
+      "pars": [
+        4,
+        3,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4
+      ]
+    }
+  ]
+}

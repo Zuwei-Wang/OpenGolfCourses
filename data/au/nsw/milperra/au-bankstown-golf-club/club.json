@@ -1,0 +1,25 @@
+{
+  "id": "au-bankstown-golf-club",
+  "name": "Bankstown Golf Club",
+  "address": "70 Ashford Avenue, Milperra NSW 2214",
+  "reviewed": "2026-12-27",
+  "sources": [
+    "https://www.bankstowngolf.com.au/cms/wp-content/uploads/2017/10/BGC20Alternate20Courses.pdf",
+    "https://www.golfpass.com/travel-advisor/courses/19127-bankstown-golf-club/scorecard-and-layout",
+    "https://www.golfhandicapp.com/courses/bankstown-gc",
+    "https://www.openstreetmap.org/way/175623022"
+  ],
+  "code": "au",
+  "region": "nsw",
+  "cityId": "milperra",
+  "district": "milperra",
+  "city": {
+    "en": "Milperra"
+  },
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-27). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Distances converted from published metres to yards (divided by 0.9144, rounded once). Australian integer Scratch Ratings recorded as courseRating (e.g. 72.0) per maintainer decision 2026-12-27: they are Golf Australia's official WHS ratings rounded to whole numbers. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": -33.9329631,
+    "longitude": 150.9835809
+  },
+  "locationSource": "https://www.openstreetmap.org/way/175623022"
+}

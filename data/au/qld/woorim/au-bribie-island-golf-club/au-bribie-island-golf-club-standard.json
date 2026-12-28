@@ -1,0 +1,165 @@
+{
+  "id": "au-bribie-island-golf-club-standard",
+  "name": "Bribie Island",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        382,
+        445,
+        490,
+        180,
+        544,
+        349,
+        162,
+        375,
+        408,
+        464,
+        440,
+        519,
+        366,
+        185,
+        360,
+        188,
+        526,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        371,
+        437,
+        477,
+        157,
+        515,
+        342,
+        150,
+        357,
+        398,
+        441,
+        423,
+        514,
+        357,
+        171,
+        334,
+        172,
+        518,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        332,
+        436,
+        448,
+        144,
+        504,
+        323,
+        142,
+        347,
+        352,
+        440,
+        313,
+        487,
+        344,
+        148,
+        301,
+        149,
+        482,
+        332
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

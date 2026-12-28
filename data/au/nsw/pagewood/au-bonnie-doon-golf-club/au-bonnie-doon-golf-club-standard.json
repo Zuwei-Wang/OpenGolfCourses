@@ -1,0 +1,194 @@
+{
+  "id": "au-bonnie-doon-golf-club-standard",
+  "name": "Bonnie Doon",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    4,
+    5,
+    3,
+    16,
+    13,
+    14,
+    17,
+    1,
+    11,
+    18,
+    10,
+    7,
+    15,
+    12,
+    9,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        467,
+        362,
+        422,
+        427,
+        472,
+        161,
+        511,
+        293,
+        475,
+        456,
+        186,
+        320,
+        182,
+        552,
+        131,
+        339,
+        311,
+        456
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        441,
+        322,
+        411,
+        413,
+        436,
+        138,
+        487,
+        283,
+        464,
+        436,
+        157,
+        311,
+        174,
+        518,
+        122,
+        330,
+        301,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        409,
+        272,
+        365,
+        336,
+        407,
+        115,
+        397,
+        277,
+        448,
+        431,
+        149,
+        281,
+        167,
+        484,
+        109,
+        320,
+        292,
+        411
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        384,
+        267,
+        262,
+        267,
+        349,
+        107,
+        334,
+        224,
+        441,
+        394,
+        125,
+        201,
+        84,
+        435,
+        126,
+        249,
+        283,
+        355
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

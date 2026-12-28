@@ -1,0 +1,180 @@
+{
+  "id": "au-yamba-golf-and-country-club-standard",
+  "name": "Yamba",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        507,
+        363,
+        166,
+        317,
+        402,
+        376,
+        377,
+        523,
+        178,
+        157,
+        444,
+        144,
+        513,
+        487,
+        422,
+        377,
+        200,
+        516
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        494,
+        349,
+        156,
+        293,
+        392,
+        364,
+        370,
+        515,
+        172,
+        148,
+        434,
+        138,
+        504,
+        478,
+        411,
+        364,
+        188,
+        505
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        471,
+        337,
+        142,
+        284,
+        374,
+        328,
+        323,
+        434,
+        166,
+        138,
+        425,
+        128,
+        436,
+        416,
+        367,
+        317,
+        160,
+        457
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        3,
+        5,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

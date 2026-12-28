@@ -1,0 +1,194 @@
+{
+  "id": "au-twin-creeks-golf-and-country-club-standard",
+  "name": "Twin Creeks",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    3,
+    15,
+    9,
+    13,
+    1,
+    7,
+    6,
+    16,
+    18,
+    8,
+    14,
+    10,
+    2,
+    12,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        393,
+        157,
+        330,
+        432,
+        561,
+        203,
+        378,
+        449,
+        596,
+        406,
+        570,
+        338,
+        389,
+        196,
+        574,
+        456,
+        178,
+        440
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 148
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        372,
+        147,
+        308,
+        411,
+        535,
+        175,
+        355,
+        433,
+        577,
+        390,
+        545,
+        316,
+        376,
+        191,
+        563,
+        442,
+        161,
+        424
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 145
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        350,
+        142,
+        291,
+        392,
+        521,
+        162,
+        340,
+        410,
+        551,
+        362,
+        527,
+        306,
+        347,
+        170,
+        507,
+        418,
+        151,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 142
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "color": "jade",
+      "yards": [
+        289,
+        124,
+        267,
+        370,
+        497,
+        141,
+        325,
+        386,
+        483,
+        340,
+        501,
+        285,
+        327,
+        150,
+        484,
+        386,
+        135,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 136
+        }
+      ]
+    }
+  ]
+}

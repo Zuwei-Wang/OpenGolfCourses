@@ -1,0 +1,124 @@
+{
+  "id": "au-urunga-golf-club-standard",
+  "name": "Urunga",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue-white",
+      "name": "Blue/White",
+      "yards": [
+        338,
+        484,
+        161,
+        419,
+        399,
+        390,
+        359,
+        346,
+        115,
+        338,
+        484,
+        201,
+        410,
+        490,
+        392,
+        189,
+        311,
+        115
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        487,
+        164,
+        420,
+        404,
+        321,
+        361,
+        314,
+        91,
+        336,
+        446,
+        196,
+        410,
+        446,
+        353,
+        191,
+        314,
+        91
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.1,
+          "slopeRating": 127
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 37.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

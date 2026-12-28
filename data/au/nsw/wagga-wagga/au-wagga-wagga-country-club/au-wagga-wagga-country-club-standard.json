@@ -1,0 +1,279 @@
+{
+  "id": "au-wagga-wagga-country-club-standard",
+  "name": "Wagga Wagga",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        407,
+        135,
+        505,
+        371,
+        437,
+        502,
+        159,
+        392,
+        342,
+        238,
+        347,
+        498,
+        414,
+        161,
+        539,
+        516,
+        410,
+        197
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "blue-women",
+      "name": "Blue (Women)",
+      "color": "blue",
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        5,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        407,
+        135,
+        505,
+        371,
+        437,
+        502,
+        159,
+        392,
+        342,
+        238,
+        347,
+        498,
+        414,
+        161,
+        539,
+        516,
+        410,
+        197
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white-women",
+      "name": "White (Women)",
+      "color": "white",
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        5,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red-women",
+      "name": "Red (Women)",
+      "color": "red",
+      "pars": [
+        4,
+        3,
+        5,
+        4,
+        5,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

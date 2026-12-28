@@ -1,0 +1,138 @@
+{
+  "id": "au-finley-golf-club-standard",
+  "name": "Finley",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        564,
+        348,
+        170,
+        397,
+        422,
+        154,
+        513,
+        337,
+        524,
+        486,
+        142,
+        501,
+        213,
+        396,
+        396,
+        361,
+        431,
+        149
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 55.0,
+          "slopeRating": 92
+        },
+        {
+          "group": "women",
+          "courseRating": 55.0,
+          "slopeRating": 98
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "au-ballina-golf-and-sports-club-standard",
+  "name": "Ballina",
+  "pars": [
+    5,
+    4,
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    6,
+    8,
+    2,
+    18,
+    14,
+    4,
+    16,
+    10,
+    7,
+    9,
+    15,
+    13,
+    5,
+    3,
+    1,
+    17,
+    11
+  ],
+  "tees": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        492,
+        379,
+        395,
+        542,
+        167,
+        527,
+        396,
+        357,
+        183,
+        401,
+        343,
+        148,
+        487,
+        434,
+        429,
+        464,
+        133,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "yellow-gold",
+      "name": "Yellow/Gold",
+      "color": "yellow",
+      "yards": [
+        477,
+        364,
+        374,
+        531,
+        150,
+        507,
+        387,
+        344,
+        166,
+        388,
+        322,
+        139,
+        482,
+        425,
+        407,
+        436,
+        120,
+        348
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "dark-green",
+      "name": "Dark Green",
+      "color": "green",
+      "yards": [
+        464,
+        320,
+        358,
+        436,
+        139,
+        372,
+        344,
+        336,
+        153,
+        375,
+        312,
+        127,
+        419,
+        339,
+        309,
+        421,
+        110,
+        341
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

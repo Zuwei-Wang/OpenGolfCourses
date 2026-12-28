@@ -1,0 +1,110 @@
+{
+  "id": "au-vincentia-golf-club-standard",
+  "name": "18 holes (13 fairways/greens, multiple tee zones)",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    8,
+    2,
+    6,
+    10,
+    14,
+    12,
+    16,
+    18,
+    3,
+    5,
+    9,
+    15,
+    7,
+    17,
+    11,
+    1,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        534,
+        381,
+        326,
+        370,
+        166,
+        468,
+        385,
+        390,
+        151,
+        197,
+        328,
+        165,
+        339,
+        534,
+        381,
+        326,
+        363,
+        466
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.5,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        500,
+        354,
+        261,
+        340,
+        153,
+        459,
+        374,
+        350,
+        144,
+        154,
+        323,
+        130,
+        257,
+        500,
+        365,
+        261,
+        354,
+        393
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "au-rich-river-golf-club-west",
+  "name": "West",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    2,
+    6,
+    18,
+    1,
+    15,
+    10,
+    8,
+    7,
+    17,
+    12,
+    13,
+    9,
+    3,
+    16,
+    11,
+    14,
+    4
+  ],
+  "tees": [
+    {
+      "id": "murray",
+      "name": "Murray",
+      "yards": [
+        390,
+        417,
+        408,
+        151,
+        431,
+        498,
+        387,
+        194,
+        389,
+        322,
+        355,
+        307,
+        366,
+        436,
+        317,
+        150,
+        525,
+        406
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "goulburn",
+      "name": "Goulburn",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "campaspe",
+      "name": "Campaspe",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "gunbower",
+      "name": "Gunbower",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 111
+        }
+      ]
+    }
+  ]
+}

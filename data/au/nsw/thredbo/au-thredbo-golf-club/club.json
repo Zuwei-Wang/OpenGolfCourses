@@ -1,0 +1,24 @@
+{
+  "id": "au-thredbo-golf-club",
+  "name": "Thredbo Golf Club",
+  "address": "Friday Drive, Thredbo NSW 2625",
+  "reviewed": "2026-12-27",
+  "sources": [
+    "https://www.thredbo.com.au/activities/golf/",
+    "https://www.hole19golf.com/courses/thredbo-golf-club",
+    "https://ausgolfhub.com.au/nsw/golf-courses/thredbo-golf-club/"
+  ],
+  "code": "au",
+  "region": "nsw",
+  "cityId": "thredbo",
+  "district": "thredbo",
+  "city": {
+    "en": "Thredbo"
+  },
+  "permission": "Factual data compiled from the public sources listed and cross-checked between them (see sources; reviewed 2026-12-27). Values are individual facts; no third-party compilation, text, rankings or artwork is reproduced, and no third-party database right is licensed by this record. Compilation contributed under CC BY 4.0 for the rights the contributor controls. Distances converted from published metres to yards (divided by 0.9144, rounded once) unless the source published yards directly. Australian integer Scratch Ratings recorded as courseRating (e.g. 72.0) per maintainer decision 2026-12-27: they are Golf Australia's official WHS ratings rounded to whole numbers. Coordinates from OpenStreetMap contributors, available under the Open Database License (ODbL), separate from the CC BY 4.0 grant above (see locationSource).",
+  "location": {
+    "latitude": -36.507526,
+    "longitude": 148.2969846
+  },
+  "locationSource": "https://www.openstreetmap.org/way/231040025"
+}
