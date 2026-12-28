@@ -1,0 +1,91 @@
+{
+  "id": "au-robinvale-golf-club-standard",
+  "name": "Robinvale",
+  "pars": [
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        163,
+        530,
+        332,
+        183,
+        432,
+        394,
+        177,
+        497,
+        128,
+        483,
+        200,
+        386,
+        363,
+        208,
+        492,
+        null,
+        372,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

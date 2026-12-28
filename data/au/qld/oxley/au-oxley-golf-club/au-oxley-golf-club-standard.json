@@ -1,0 +1,201 @@
+{
+  "id": "au-oxley-golf-club-standard",
+  "name": "Oxley",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    17,
+    14,
+    1,
+    16,
+    15,
+    18,
+    9,
+    5,
+    13,
+    10,
+    2,
+    7,
+    12,
+    4,
+    3,
+    11,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        383,
+        495,
+        191,
+        427,
+        176,
+        323,
+        142,
+        318,
+        413,
+        367,
+        506,
+        603,
+        227,
+        388,
+        434,
+        448,
+        387,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        379,
+        484,
+        178,
+        416,
+        168,
+        317,
+        135,
+        311,
+        408,
+        362,
+        491,
+        592,
+        221,
+        382,
+        427,
+        437,
+        381,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        375,
+        479,
+        167,
+        399,
+        157,
+        311,
+        127,
+        307,
+        389,
+        357,
+        475,
+        569,
+        213,
+        344,
+        416,
+        427,
+        372,
+        372
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        375,
+        463,
+        167,
+        389,
+        159,
+        311,
+        119,
+        285,
+        389,
+        362,
+        405,
+        511,
+        161,
+        324,
+        386,
+        363,
+        348,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": "au-heidelberg-golf-club-standard",
+  "name": "Heidelberg",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    5,
+    3,
+    13,
+    17,
+    11,
+    9,
+    1,
+    15,
+    14,
+    18,
+    12,
+    16,
+    4,
+    10,
+    6,
+    8,
+    2
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        416,
+        179,
+        417,
+        510,
+        293,
+        118,
+        359,
+        398,
+        540,
+        354,
+        511,
+        392,
+        189,
+        618,
+        412,
+        350,
+        172,
+        405
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 130
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        410,
+        174,
+        409,
+        505,
+        289,
+        118,
+        359,
+        392,
+        533,
+        348,
+        491,
+        385,
+        182,
+        610,
+        400,
+        340,
+        166,
+        388
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        388,
+        156,
+        404,
+        483,
+        284,
+        107,
+        340,
+        385,
+        524,
+        340,
+        472,
+        377,
+        167,
+        592,
+        396,
+        325,
+        150,
+        371
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        388,
+        141,
+        402,
+        373,
+        284,
+        93,
+        329,
+        374,
+        519,
+        328,
+        462,
+        369,
+        156,
+        507,
+        344,
+        264,
+        128,
+        354
+      ],
+      "pars": [
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red-short",
+      "name": "Red Short",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

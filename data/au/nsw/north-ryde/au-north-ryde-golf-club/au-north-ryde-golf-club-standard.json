@@ -1,0 +1,274 @@
+{
+  "id": "au-north-ryde-golf-club-standard",
+  "name": "North Ryde",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    8,
+    18,
+    5,
+    2,
+    14,
+    1,
+    7,
+    10,
+    12,
+    11,
+    16,
+    9,
+    17,
+    13,
+    4,
+    6,
+    15
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        377,
+        359,
+        141,
+        388,
+        406,
+        149,
+        455,
+        201,
+        518,
+        155,
+        311,
+        308,
+        502,
+        159,
+        319,
+        354,
+        552,
+        149
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        366,
+        348,
+        132,
+        377,
+        369,
+        129,
+        441,
+        175,
+        505,
+        139,
+        292,
+        279,
+        478,
+        116,
+        294,
+        314,
+        535,
+        136
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

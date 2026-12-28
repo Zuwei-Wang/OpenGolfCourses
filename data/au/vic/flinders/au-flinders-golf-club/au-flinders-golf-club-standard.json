@@ -1,0 +1,189 @@
+{
+  "id": "au-flinders-golf-club-standard",
+  "name": "Flinders",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    4,
+    10,
+    15,
+    8,
+    1,
+    2,
+    7,
+    13,
+    9,
+    17,
+    16,
+    3,
+    12,
+    5,
+    14,
+    11,
+    6
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        256,
+        332,
+        213,
+        297,
+        501,
+        421,
+        442,
+        383,
+        190,
+        376,
+        284,
+        153,
+        379,
+        167,
+        541,
+        334,
+        188,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        254,
+        322,
+        207,
+        279,
+        487,
+        382,
+        431,
+        364,
+        182,
+        350,
+        281,
+        139,
+        375,
+        152,
+        531,
+        326,
+        174,
+        317
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        264,
+        314,
+        214,
+        236,
+        458,
+        376,
+        372,
+        347,
+        176,
+        341,
+        264,
+        137,
+        378,
+        143,
+        497,
+        325,
+        171,
+        283
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        238,
+        302,
+        198,
+        235,
+        431,
+        235,
+        372,
+        344,
+        137,
+        327,
+        190,
+        96,
+        277,
+        124,
+        460,
+        294,
+        154,
+        242
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "au-donald-golf-club-standard",
+  "name": "Donald",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        355,
+        390,
+        194,
+        475,
+        379,
+        414,
+        175,
+        354,
+        340,
+        414,
+        398,
+        480,
+        409,
+        217,
+        375,
+        152,
+        443,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        330,
+        145,
+        419,
+        340,
+        404,
+        171,
+        339,
+        297,
+        401,
+        365,
+        425,
+        379,
+        170,
+        315,
+        110,
+        349,
+        335
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 103
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 110
+        }
+      ]
+    }
+  ]
+}

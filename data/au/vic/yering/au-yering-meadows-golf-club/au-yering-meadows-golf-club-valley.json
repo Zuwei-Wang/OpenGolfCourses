@@ -1,0 +1,301 @@
+{
+  "id": "au-yering-meadows-golf-club-valley",
+  "name": "Valley",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    11,
+    5,
+    14,
+    3,
+    7,
+    17,
+    15,
+    9,
+    2,
+    13,
+    10,
+    6,
+    18,
+    12,
+    8,
+    16,
+    1,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        551,
+        428,
+        185,
+        591,
+        364,
+        326,
+        187,
+        441,
+        416,
+        392,
+        363,
+        458,
+        142,
+        547,
+        359,
+        186,
+        457,
+        538
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 144
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        538,
+        404,
+        164,
+        559,
+        355,
+        305,
+        173,
+        410,
+        394,
+        375,
+        344,
+        436,
+        132,
+        518,
+        339,
+        165,
+        444,
+        531
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 134
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        472,
+        349,
+        144,
+        493,
+        331,
+        271,
+        147,
+        357,
+        332,
+        340,
+        313,
+        383,
+        110,
+        482,
+        268,
+        142,
+        372,
+        489
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "au-killara-golf-club-standard",
+  "name": "Killara",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    15,
+    14,
+    9,
+    13,
+    6,
+    5,
+    3,
+    16,
+    12,
+    8,
+    11,
+    17,
+    18,
+    2,
+    1,
+    10,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 142
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        365
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "gold-short",
+      "name": "Gold Short",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        330
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        209
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

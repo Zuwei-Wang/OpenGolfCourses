@@ -1,0 +1,120 @@
+{
+  "id": "au-belvoir-park-golf-club-standard",
+  "name": "Belvoir Park",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    11,
+    2,
+    15,
+    4,
+    14,
+    9,
+    18,
+    8,
+    6,
+    13,
+    12,
+    5,
+    3,
+    16,
+    7,
+    17,
+    10,
+    1
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        384,
+        416,
+        161,
+        344,
+        170,
+        342,
+        319,
+        207,
+        495,
+        491,
+        189,
+        395,
+        375,
+        309,
+        351,
+        156,
+        527,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        377,
+        431,
+        151,
+        254,
+        170,
+        336,
+        319,
+        207,
+        412,
+        423,
+        155,
+        352,
+        367,
+        268,
+        291,
+        144,
+        484,
+        343
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

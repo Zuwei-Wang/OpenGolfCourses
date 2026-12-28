@@ -1,0 +1,148 @@
+{
+  "id": "au-guyra-golf-club-standard",
+  "name": "Guyra",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        278,
+        424,
+        366,
+        530,
+        367,
+        416,
+        137,
+        386,
+        284,
+        148,
+        337,
+        515,
+        395,
+        496,
+        488,
+        418,
+        404,
+        202
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 115
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        278,
+        424,
+        332,
+        444,
+        367,
+        316,
+        137,
+        322,
+        110,
+        148,
+        289,
+        430,
+        319,
+        388,
+        377,
+        418,
+        296,
+        179
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 105
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 114
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "au-moe-golf-club-standard",
+  "name": "Moe",
+  "pars": [
+    4,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    7,
+    3,
+    9,
+    13,
+    1,
+    15,
+    17,
+    16,
+    2,
+    8,
+    12,
+    18,
+    4,
+    6,
+    10,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        383,
+        486,
+        481,
+        199,
+        366,
+        330,
+        420,
+        173,
+        350,
+        323,
+        441,
+        539,
+        367,
+        164,
+        410,
+        394,
+        364,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        324,
+        437,
+        459,
+        102,
+        328,
+        312,
+        361,
+        154,
+        328,
+        277,
+        416,
+        459,
+        339,
+        143,
+        385,
+        334,
+        344,
+        301
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "au-yarrawonga-mulwala-golf-club-resort-murray",
+  "name": "Murray",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    16,
+    7,
+    6,
+    13,
+    2,
+    14,
+    12,
+    1,
+    15,
+    17,
+    3,
+    8,
+    10,
+    11,
+    4,
+    18,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        373,
+        162,
+        394,
+        379,
+        514,
+        418,
+        366,
+        180,
+        572,
+        172,
+        529,
+        392,
+        201,
+        563,
+        370,
+        570,
+        137,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        362,
+        151,
+        366,
+        361,
+        498,
+        409,
+        343,
+        148,
+        550,
+        157,
+        497,
+        382,
+        191,
+        539,
+        354,
+        556,
+        129,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        322,
+        137,
+        323,
+        324,
+        445,
+        367,
+        309,
+        131,
+        511,
+        142,
+        452,
+        319,
+        162,
+        488,
+        335,
+        506,
+        102,
+        349
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 110
+        },
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 121
+        }
+      ]
+    }
+  ]
+}

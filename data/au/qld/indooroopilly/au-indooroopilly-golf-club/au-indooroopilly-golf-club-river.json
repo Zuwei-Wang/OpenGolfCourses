@@ -1,0 +1,207 @@
+{
+  "id": "au-indooroopilly-golf-club-river",
+  "name": "River",
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        365,
+        410,
+        540,
+        156,
+        383,
+        388,
+        515,
+        149,
+        340,
+        258,
+        383,
+        494,
+        387,
+        161,
+        431,
+        170,
+        453,
+        499
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        327,
+        355,
+        471,
+        145,
+        342,
+        344,
+        467,
+        131,
+        299,
+        244,
+        328,
+        476,
+        357,
+        142,
+        388,
+        140,
+        332,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

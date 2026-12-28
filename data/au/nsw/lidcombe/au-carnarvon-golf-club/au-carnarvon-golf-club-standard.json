@@ -1,0 +1,194 @@
+{
+  "id": "au-carnarvon-golf-club-standard",
+  "name": "Standard",
+  "pars": [
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    17,
+    1,
+    7,
+    11,
+    9,
+    15,
+    13,
+    5,
+    3,
+    14,
+    6,
+    12,
+    10,
+    2,
+    8,
+    4,
+    16,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        483,
+        448,
+        211,
+        553,
+        382,
+        412,
+        195,
+        404,
+        302,
+        501,
+        362,
+        188,
+        361,
+        444,
+        389,
+        177,
+        500,
+        441
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 81.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        478,
+        429,
+        191,
+        538,
+        374,
+        390,
+        167,
+        385,
+        288,
+        478,
+        341,
+        168,
+        346,
+        423,
+        369,
+        160,
+        487,
+        425
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        418,
+        365,
+        187,
+        458,
+        278,
+        374,
+        122,
+        338,
+        261,
+        459,
+        328,
+        156,
+        340,
+        351,
+        337,
+        147,
+        477,
+        388
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "color": "jade",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 118
+        }
+      ]
+    }
+  ]
+}

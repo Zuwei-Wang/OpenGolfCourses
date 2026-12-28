@@ -1,0 +1,190 @@
+{
+  "id": "au-the-links-shell-cove-standard",
+  "name": "The Links Shell Cove",
+  "pars": [
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    18,
+    14,
+    4,
+    6,
+    8,
+    16,
+    12,
+    2,
+    10,
+    1,
+    13,
+    5,
+    9,
+    7,
+    17,
+    15,
+    3,
+    11
+  ],
+  "tees": [
+    {
+      "id": "quarry",
+      "name": "Quarry",
+      "yards": [
+        540,
+        172,
+        185,
+        363,
+        185,
+        167,
+        325,
+        467,
+        344,
+        435,
+        149,
+        397,
+        389,
+        180,
+        296,
+        411,
+        540,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 131
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "brickyard",
+      "name": "Brickyard",
+      "yards": [
+        492,
+        141,
+        154,
+        348,
+        185,
+        135,
+        308,
+        467,
+        344,
+        405,
+        149,
+        343,
+        389,
+        180,
+        296,
+        381,
+        514,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "steelworks",
+      "name": "Steelworks",
+      "yards": [
+        460,
+        115,
+        154,
+        309,
+        166,
+        135,
+        308,
+        467,
+        315,
+        366,
+        127,
+        300,
+        348,
+        150,
+        261,
+        341,
+        477,
+        448
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "railyard",
+      "name": "Railyard",
+      "yards": [
+        423,
+        115,
+        106,
+        232,
+        130,
+        100,
+        258,
+        401,
+        241,
+        366,
+        109,
+        255,
+        305,
+        131,
+        230,
+        318,
+        413,
+        379
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 107
+        },
+        {
+          "group": "women",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

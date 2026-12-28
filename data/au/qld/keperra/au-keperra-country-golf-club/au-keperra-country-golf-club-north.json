@@ -1,0 +1,206 @@
+{
+  "id": "au-keperra-country-golf-club-north",
+  "name": "North",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    17,
+    7,
+    3,
+    15,
+    11,
+    1,
+    9,
+    5,
+    13,
+    4,
+    16,
+    12,
+    6,
+    8,
+    10,
+    2,
+    14,
+    18
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        435,
+        477,
+        218,
+        547,
+        358,
+        395,
+        434,
+        199,
+        411,
+        299,
+        412,
+        386,
+        413,
+        497,
+        406,
+        152,
+        282,
+        170
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        417,
+        474,
+        206,
+        534,
+        349,
+        381,
+        423,
+        185,
+        398,
+        278,
+        364,
+        316,
+        359,
+        478,
+        373,
+        147,
+        267,
+        151
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        393,
+        422,
+        192,
+        457,
+        341,
+        332,
+        363,
+        171,
+        348,
+        262,
+        342,
+        302,
+        350,
+        428,
+        339,
+        141,
+        259,
+        142
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        }
+      ]
+    }
+  ]
+}

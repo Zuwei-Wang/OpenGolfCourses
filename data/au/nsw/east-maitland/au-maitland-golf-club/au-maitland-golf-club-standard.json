@@ -1,0 +1,224 @@
+{
+  "id": "au-maitland-golf-club-standard",
+  "name": "Maitland",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    7,
+    13,
+    11,
+    5,
+    9,
+    15,
+    17,
+    3,
+    8,
+    12,
+    16,
+    4,
+    6,
+    10,
+    14,
+    18,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        400,
+        462,
+        202,
+        515,
+        163,
+        335,
+        519,
+        336,
+        395,
+        362,
+        185,
+        375,
+        133,
+        510,
+        479,
+        407,
+        165,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        374,
+        462,
+        197,
+        493,
+        163,
+        335,
+        468,
+        309,
+        381,
+        358,
+        185,
+        344,
+        133,
+        436,
+        472,
+        376,
+        147,
+        408
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        369,
+        454,
+        195,
+        460,
+        153,
+        318,
+        414,
+        218,
+        386,
+        350,
+        168,
+        344,
+        110,
+        432,
+        400,
+        376,
+        147,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        5,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}

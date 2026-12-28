@@ -1,0 +1,147 @@
+{
+  "id": "au-lancefield-golf-club-standard",
+  "name": "Lancefield",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    4,
+    16,
+    6,
+    10,
+    12,
+    8,
+    14,
+    18,
+    2,
+    17,
+    7,
+    9,
+    3,
+    5,
+    1,
+    15,
+    13,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        414,
+        483,
+        166,
+        506,
+        112,
+        539,
+        364,
+        312,
+        392,
+        392,
+        210,
+        383,
+        533,
+        399,
+        573,
+        172,
+        362,
+        150
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        407,
+        478,
+        151,
+        506,
+        112,
+        542,
+        364,
+        301,
+        386,
+        388,
+        205,
+        383,
+        533,
+        399,
+        536,
+        167,
+        360,
+        144
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        362,
+        429,
+        147,
+        432,
+        103,
+        434,
+        328,
+        290,
+        363,
+        378,
+        157,
+        371,
+        394,
+        363,
+        495,
+        161,
+        335,
+        137
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

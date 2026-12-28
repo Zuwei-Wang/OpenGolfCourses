@@ -1,0 +1,147 @@
+{
+  "id": "au-sale-golf-club-standard",
+  "name": "Sale",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    18,
+    14,
+    4,
+    6,
+    8,
+    12,
+    16,
+    2,
+    17,
+    11,
+    15,
+    13,
+    1,
+    9,
+    5,
+    3,
+    7
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        372,
+        396,
+        132,
+        393,
+        334,
+        184,
+        502,
+        462,
+        361,
+        366,
+        190,
+        420,
+        300,
+        147,
+        474,
+        457,
+        421,
+        401
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        326,
+        287,
+        125,
+        344,
+        261,
+        154,
+        397,
+        460,
+        357,
+        353,
+        184,
+        361,
+        261,
+        127,
+        456,
+        447,
+        342,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "au-ringwood-golf-course-standard",
+  "name": "Ringwood",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    16,
+    2,
+    6,
+    14,
+    12,
+    4,
+    8,
+    10,
+    18,
+    15,
+    17,
+    13,
+    11,
+    1,
+    7,
+    9,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        327,
+        425,
+        197,
+        501,
+        155,
+        552,
+        355,
+        160,
+        244,
+        326,
+        302,
+        157,
+        446,
+        425,
+        326,
+        208,
+        379,
+        358
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 112
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        420,
+        180,
+        497,
+        152,
+        531,
+        350,
+        154,
+        238,
+        320,
+        296,
+        152,
+        441,
+        422,
+        322,
+        203,
+        372,
+        353
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        307,
+        421,
+        180,
+        424,
+        154,
+        477,
+        316,
+        120,
+        220,
+        309,
+        288,
+        144,
+        406,
+        352,
+        282,
+        189,
+        361,
+        295
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        5,
+        3,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 69.0,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

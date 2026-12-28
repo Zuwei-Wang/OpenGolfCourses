@@ -1,0 +1,157 @@
+{
+  "id": "au-mooroopna-golf-club-standard",
+  "name": "Mooroopna",
+  "pars": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    8,
+    15,
+    7,
+    17,
+    11,
+    9,
+    5,
+    6,
+    18,
+    1,
+    2,
+    12,
+    10,
+    13,
+    16,
+    4,
+    14
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        544,
+        382,
+        515,
+        355,
+        323,
+        349,
+        182,
+        389,
+        414,
+        155,
+        427,
+        433,
+        518,
+        363,
+        493,
+        344,
+        213,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        519,
+        322,
+        449,
+        304,
+        319,
+        271,
+        160,
+        315,
+        363,
+        147,
+        371,
+        366,
+        479,
+        348,
+        470,
+        318,
+        183,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        449,
+        317,
+        440,
+        301,
+        317,
+        268,
+        98,
+        312,
+        361,
+        142,
+        366,
+        312,
+        449,
+        301,
+        449,
+        312,
+        178,
+        273
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

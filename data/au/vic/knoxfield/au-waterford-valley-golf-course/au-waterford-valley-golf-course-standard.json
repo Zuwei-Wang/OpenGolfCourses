@@ -1,0 +1,221 @@
+{
+  "id": "au-waterford-valley-golf-course-standard",
+  "name": "Waterford Valley",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    12,
+    8,
+    16,
+    3,
+    13,
+    5,
+    9,
+    7,
+    11,
+    18,
+    4,
+    17,
+    15,
+    2,
+    10,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        385,
+        196,
+        382,
+        377,
+        131,
+        665,
+        412,
+        573,
+        384,
+        406,
+        604,
+        411,
+        237,
+        561,
+        374,
+        447,
+        194,
+        419
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        361,
+        177,
+        342,
+        362,
+        130,
+        554,
+        393,
+        546,
+        360,
+        364,
+        584,
+        389,
+        219,
+        545,
+        312,
+        411,
+        183,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        177,
+        336,
+        325,
+        116,
+        514,
+        344,
+        503,
+        346,
+        361,
+        557,
+        344,
+        189,
+        519,
+        303,
+        384,
+        175,
+        366
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        172,
+        305,
+        314,
+        105,
+        428,
+        307,
+        487,
+        311,
+        344,
+        506,
+        293,
+        166,
+        492,
+        293,
+        354,
+        153,
+        312
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        }
+      ]
+    }
+  ]
+}

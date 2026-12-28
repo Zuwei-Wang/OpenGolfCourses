@@ -1,0 +1,108 @@
+{
+  "id": "au-pambula-merimbula-golf-club-merimbula-sapphire",
+  "name": "Merimbula-Sapphire",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3
+  ],
+  "strokeIndex": [
+    13,
+    15,
+    7,
+    9,
+    5,
+    11,
+    3,
+    17,
+    1,
+    16,
+    10,
+    14,
+    18,
+    6,
+    4,
+    2,
+    12,
+    8
+  ],
+  "tees": [
+    {
+      "id": "mens-white",
+      "name": "Mens (White)",
+      "yards": [
+        358,
+        149,
+        488,
+        339,
+        317,
+        486,
+        440,
+        139,
+        435,
+        357,
+        527,
+        332,
+        144,
+        519,
+        406,
+        427,
+        502,
+        189
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.3,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies",
+      "yards": [
+        347,
+        128,
+        456,
+        316,
+        295,
+        481,
+        361,
+        137,
+        362,
+        332,
+        467,
+        322,
+        133,
+        470,
+        372,
+        358,
+        444,
+        186
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.7,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

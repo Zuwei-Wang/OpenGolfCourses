@@ -1,0 +1,338 @@
+{
+  "id": "au-warragul-country-club-standard",
+  "name": "Warragul",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    7,
+    4,
+    2,
+    12,
+    6,
+    14,
+    10,
+    8,
+    18,
+    16,
+    15,
+    17,
+    1,
+    9,
+    11,
+    3,
+    5,
+    13
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        369,
+        401,
+        367,
+        293,
+        335,
+        271,
+        189,
+        455,
+        320,
+        315,
+        329,
+        495,
+        433,
+        370,
+        176,
+        365,
+        373,
+        199
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "color": "brown",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "color": "orange",
+      "yards": [
+        315,
+        338,
+        308,
+        218,
+        318,
+        238,
+        103,
+        null,
+        305,
+        304,
+        285,
+        456,
+        372,
+        363,
+        133,
+        329,
+        366,
+        133
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 106
+        },
+        {
+          "group": "women",
+          "courseRating": 63.0,
+          "slopeRating": 105
+        }
+      ]
+    }
+  ]
+}

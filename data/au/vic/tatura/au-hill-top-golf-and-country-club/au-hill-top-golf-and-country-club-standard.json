@@ -1,0 +1,217 @@
+{
+  "id": "au-hill-top-golf-and-country-club-standard",
+  "name": "Hill Top",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    10,
+    16,
+    9,
+    12,
+    13,
+    2,
+    8,
+    18,
+    17,
+    1,
+    4,
+    11,
+    15,
+    7,
+    14,
+    6,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        397,
+        357,
+        203,
+        523,
+        350,
+        162,
+        559,
+        364,
+        150,
+        484,
+        431,
+        413,
+        372,
+        182,
+        388,
+        357,
+        405,
+        367
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        351,
+        302,
+        153,
+        457,
+        273,
+        109,
+        490,
+        287,
+        126,
+        462,
+        431,
+        375,
+        366,
+        122,
+        381,
+        307,
+        334,
+        291
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

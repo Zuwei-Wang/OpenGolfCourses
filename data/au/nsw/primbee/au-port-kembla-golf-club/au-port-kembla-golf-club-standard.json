@@ -1,0 +1,226 @@
+{
+  "id": "au-port-kembla-golf-club-standard",
+  "name": "Port Kembla",
+  "pars": [
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    10,
+    5,
+    16,
+    2,
+    8,
+    6,
+    14,
+    18,
+    12,
+    13,
+    3,
+    17,
+    1,
+    7,
+    15,
+    9,
+    4,
+    11
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        375,
+        381,
+        192,
+        459,
+        561,
+        363,
+        302,
+        141,
+        562,
+        354,
+        399,
+        168,
+        446,
+        558,
+        197,
+        353,
+        401,
+        527
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 139
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 147
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        365,
+        372,
+        179,
+        441,
+        550,
+        351,
+        291,
+        131,
+        546,
+        347,
+        384,
+        152,
+        434,
+        511,
+        176,
+        340,
+        381,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "color": "green",
+      "yards": [
+        363,
+        355,
+        168,
+        432,
+        545,
+        339,
+        284,
+        130,
+        533,
+        340,
+        369,
+        136,
+        418,
+        492,
+        159,
+        328,
+        364,
+        480
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 141
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        355,
+        312,
+        163,
+        448,
+        483,
+        319,
+        285,
+        119,
+        464,
+        317,
+        350,
+        156,
+        329,
+        482,
+        141,
+        297,
+        401,
+        465
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        327,
+        312,
+        157,
+        425,
+        429,
+        305,
+        283,
+        106,
+        413,
+        302,
+        342,
+        138,
+        324,
+        425,
+        140,
+        283,
+        372,
+        432
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

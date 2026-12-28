@@ -1,0 +1,108 @@
+{
+  "id": "au-queanbeyan-golf-club-18-holes",
+  "name": "18 holes",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    12,
+    14,
+    3,
+    11,
+    13,
+    4,
+    18,
+    7,
+    10,
+    8,
+    16,
+    9,
+    2,
+    15,
+    5,
+    17,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        405,
+        392,
+        449,
+        427,
+        348,
+        182,
+        460,
+        153,
+        373,
+        372,
+        376,
+        155,
+        539,
+        430,
+        184,
+        556,
+        162,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

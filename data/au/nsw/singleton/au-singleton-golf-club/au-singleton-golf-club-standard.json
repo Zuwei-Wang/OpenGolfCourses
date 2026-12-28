@@ -1,0 +1,52 @@
+{
+  "id": "au-singleton-golf-club-standard",
+  "name": "Singleton",
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        429,
+        161,
+        541,
+        506,
+        460,
+        172,
+        376,
+        379,
+        210
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    }
+  ]
+}

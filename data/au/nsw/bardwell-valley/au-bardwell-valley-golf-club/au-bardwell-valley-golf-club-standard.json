@@ -1,0 +1,256 @@
+{
+  "id": "au-bardwell-valley-golf-club-standard",
+  "name": "Bardwell Valley",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    12,
+    8,
+    10,
+    4,
+    6,
+    18,
+    16,
+    14,
+    2,
+    5,
+    9,
+    17,
+    3,
+    11,
+    15,
+    1,
+    7,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        140,
+        363,
+        159,
+        408,
+        301,
+        153,
+        153,
+        307,
+        128,
+        362,
+        165,
+        218,
+        412,
+        179,
+        183,
+        397,
+        313,
+        177
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.0,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        127,
+        340,
+        148,
+        390,
+        299,
+        147,
+        140,
+        284,
+        125,
+        331,
+        154,
+        208,
+        397,
+        173,
+        166,
+        378,
+        309,
+        157
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        5,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        5,
+        3,
+        3,
+        5,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        5,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        5,
+        3,
+        3,
+        5,
+        4,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 104
+        },
+        {
+          "group": "women",
+          "courseRating": 64.0,
+          "slopeRating": 114
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "color": "purple",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.0,
+          "slopeRating": 101
+        },
+        {
+          "group": "women",
+          "courseRating": 62.0,
+          "slopeRating": 110
+        }
+      ]
+    }
+  ]
+}

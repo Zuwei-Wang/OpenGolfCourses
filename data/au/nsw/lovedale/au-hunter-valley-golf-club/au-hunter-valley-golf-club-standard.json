@@ -1,0 +1,157 @@
+{
+  "id": "au-hunter-valley-golf-club-standard",
+  "name": "Hunter Valley",
+  "pars": [
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    7,
+    1,
+    3,
+    5,
+    17,
+    13,
+    11,
+    15,
+    9,
+    14,
+    16,
+    18,
+    10,
+    4,
+    6,
+    8,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        324,
+        322,
+        121,
+        183,
+        437,
+        378,
+        429,
+        226,
+        563,
+        192,
+        287,
+        359,
+        436,
+        549,
+        361,
+        477,
+        174,
+        497
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        323,
+        302,
+        114,
+        161,
+        400,
+        352,
+        416,
+        215,
+        535,
+        164,
+        262,
+        331,
+        409,
+        530,
+        335,
+        465,
+        142,
+        446
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        306,
+        281,
+        103,
+        155,
+        328,
+        327,
+        393,
+        200,
+        500,
+        152,
+        262,
+        318,
+        393,
+        504,
+        312,
+        411,
+        135,
+        396
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    }
+  ]
+}

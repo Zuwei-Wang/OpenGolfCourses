@@ -1,0 +1,167 @@
+{
+  "id": "au-forbes-golf-club-18-holes",
+  "name": "18 holes",
+  "pars": [
+    3,
+    5,
+    3,
+    4,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3
+  ],
+  "strokeIndex": [
+    3,
+    16,
+    14,
+    7,
+    11,
+    18,
+    1,
+    8,
+    17,
+    9,
+    2,
+    15,
+    10,
+    5,
+    12,
+    6,
+    4,
+    13
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        210,
+        539,
+        163,
+        401,
+        350,
+        458,
+        517,
+        373,
+        142,
+        396,
+        441,
+        340,
+        421,
+        398,
+        479,
+        418,
+        449,
+        175
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3
+      ],
+      "yards": [
+        191,
+        464,
+        162,
+        384,
+        344,
+        458,
+        397,
+        265,
+        96,
+        293,
+        442,
+        307,
+        241,
+        346,
+        463,
+        349,
+        377,
+        142
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 116
+        }
+      ]
+    }
+  ]
+}

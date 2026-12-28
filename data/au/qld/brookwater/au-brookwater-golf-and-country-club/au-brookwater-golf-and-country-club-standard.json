@@ -1,0 +1,226 @@
+{
+  "id": "au-brookwater-golf-and-country-club-standard",
+  "name": "Brookwater",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    4,
+    2,
+    10,
+    6,
+    14,
+    8,
+    12,
+    18,
+    16,
+    5,
+    11,
+    9,
+    7,
+    17,
+    3,
+    15,
+    13,
+    1
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        416,
+        444,
+        392,
+        603,
+        183,
+        432,
+        213,
+        576,
+        352,
+        379,
+        384,
+        374,
+        603,
+        163,
+        436,
+        189,
+        528,
+        433
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 146
+        },
+        {
+          "group": "women",
+          "courseRating": 82.0,
+          "slopeRating": 154
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        384,
+        412,
+        367,
+        579,
+        170,
+        410,
+        179,
+        546,
+        329,
+        358,
+        355,
+        355,
+        583,
+        160,
+        409,
+        163,
+        503,
+        413
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 141
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "silver",
+      "yards": [
+        343,
+        375,
+        348,
+        546,
+        151,
+        371,
+        144,
+        499,
+        329,
+        337,
+        330,
+        334,
+        545,
+        143,
+        367,
+        142,
+        445,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "color": "jade",
+      "yards": [
+        343,
+        375,
+        308,
+        522,
+        120,
+        371,
+        144,
+        499,
+        220,
+        337,
+        330,
+        292,
+        523,
+        143,
+        346,
+        116,
+        445,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        289,
+        326,
+        300,
+        478,
+        112,
+        341,
+        125,
+        494,
+        220,
+        328,
+        325,
+        282,
+        515,
+        94,
+        338,
+        110,
+        384,
+        327
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 134
+        }
+      ]
+    }
+  ]
+}

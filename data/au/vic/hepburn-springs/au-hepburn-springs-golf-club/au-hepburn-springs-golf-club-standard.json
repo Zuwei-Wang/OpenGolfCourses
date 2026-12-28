@@ -1,0 +1,120 @@
+{
+  "id": "au-hepburn-springs-golf-club-standard",
+  "name": "Hepburn Springs",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    8,
+    18,
+    4,
+    16,
+    6,
+    14,
+    2,
+    12,
+    10,
+    17,
+    13,
+    5,
+    11,
+    7,
+    3,
+    1,
+    9,
+    15
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        346,
+        145,
+        323,
+        314,
+        319,
+        309,
+        433,
+        182,
+        184,
+        441,
+        132,
+        365,
+        197,
+        334,
+        196,
+        444,
+        185,
+        264
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 69.6,
+          "slopeRating": 119
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        339,
+        135,
+        309,
+        314,
+        319,
+        285,
+        353,
+        150,
+        166,
+        405,
+        132,
+        354,
+        197,
+        313,
+        196,
+        384,
+        165,
+        264
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 63.9,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 115
+        }
+      ]
+    }
+  ]
+}

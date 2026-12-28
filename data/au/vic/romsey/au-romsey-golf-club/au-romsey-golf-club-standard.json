@@ -1,0 +1,96 @@
+{
+  "id": "au-romsey-golf-club-standard",
+  "name": "Romsey",
+  "pars": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        177,
+        342,
+        296,
+        398,
+        377,
+        366,
+        479,
+        439,
+        412,
+        358,
+        398,
+        355,
+        366,
+        479,
+        161,
+        206,
+        481,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 119
+        }
+      ]
+    }
+  ]
+}

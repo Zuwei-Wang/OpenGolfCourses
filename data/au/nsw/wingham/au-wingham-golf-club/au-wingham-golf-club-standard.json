@@ -1,0 +1,235 @@
+{
+  "id": "au-wingham-golf-club-standard",
+  "name": "Wingham",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    13,
+    15,
+    7,
+    1,
+    3,
+    11,
+    17,
+    9,
+    6,
+    14,
+    16,
+    8,
+    2,
+    4,
+    12,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        393,
+        498,
+        170,
+        338,
+        418,
+        424,
+        175,
+        517,
+        346,
+        408,
+        451,
+        192,
+        338,
+        471,
+        424,
+        175,
+        517,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 130
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.5,
+          "slopeRating": 124,
+          "segment": "front9"
+        },
+        {
+          "group": "women",
+          "courseRating": 38.5,
+          "slopeRating": 131,
+          "segment": "front9"
+        },
+        {
+          "group": "men",
+          "courseRating": 35.5,
+          "slopeRating": 124,
+          "segment": "back9"
+        },
+        {
+          "group": "women",
+          "courseRating": 37.5,
+          "slopeRating": 127,
+          "segment": "back9"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        393,
+        448,
+        170,
+        338,
+        418,
+        424,
+        175,
+        517,
+        346,
+        408,
+        410,
+        192,
+        338,
+        471,
+        424,
+        175,
+        517,
+        346
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 127
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 35.0,
+          "slopeRating": 118,
+          "segment": "front9"
+        },
+        {
+          "group": "women",
+          "courseRating": 37.5,
+          "slopeRating": 129,
+          "segment": "front9"
+        },
+        {
+          "group": "men",
+          "courseRating": 35.0,
+          "slopeRating": 116,
+          "segment": "back9"
+        },
+        {
+          "group": "women",
+          "courseRating": 37.0,
+          "slopeRating": 124,
+          "segment": "back9"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        392,
+        448,
+        161,
+        336,
+        416,
+        370,
+        125,
+        457,
+        337,
+        381,
+        410,
+        183,
+        301,
+        399,
+        381,
+        167,
+        457,
+        299
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 113
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 34.0,
+          "slopeRating": 113,
+          "segment": "front9"
+        },
+        {
+          "group": "women",
+          "courseRating": 36.5,
+          "slopeRating": 125,
+          "segment": "front9"
+        },
+        {
+          "group": "men",
+          "courseRating": 34.0,
+          "slopeRating": 112,
+          "segment": "back9"
+        },
+        {
+          "group": "women",
+          "courseRating": 36.0,
+          "slopeRating": 120,
+          "segment": "back9"
+        }
+      ]
+    }
+  ]
+}

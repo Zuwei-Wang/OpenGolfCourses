@@ -1,0 +1,120 @@
+{
+  "id": "au-camperdown-golf-club-standard",
+  "name": "Camperdown",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    3,
+    13,
+    17,
+    5,
+    1,
+    7,
+    15,
+    9,
+    11,
+    8,
+    18,
+    12,
+    10,
+    2,
+    4,
+    16,
+    14,
+    6
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        363,
+        170,
+        293,
+        350,
+        392,
+        488,
+        290,
+        511,
+        184,
+        337,
+        489,
+        322,
+        363,
+        379,
+        187,
+        264,
+        177,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 125
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        304,
+        165,
+        281,
+        313,
+        360,
+        393,
+        279,
+        472,
+        176,
+        324,
+        428,
+        273,
+        336,
+        342,
+        143,
+        247,
+        142,
+        427
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 112
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 117
+        }
+      ]
+    }
+  ]
+}

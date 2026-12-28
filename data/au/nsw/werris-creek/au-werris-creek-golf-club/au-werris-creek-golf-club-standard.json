@@ -1,0 +1,66 @@
+{
+  "id": "au-werris-creek-golf-club-standard",
+  "name": "Werris Creek",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        387,
+        352,
+        330,
+        341,
+        249,
+        594,
+        159,
+        376,
+        191
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 33.0,
+          "slopeRating": 109
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "women",
+          "courseRating": 34.0,
+          "slopeRating": 114
+        }
+      ]
+    }
+  ]
+}

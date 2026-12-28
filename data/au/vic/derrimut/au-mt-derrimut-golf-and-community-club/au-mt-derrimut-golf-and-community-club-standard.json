@@ -1,0 +1,213 @@
+{
+  "id": "au-mt-derrimut-golf-and-community-club-standard",
+  "name": "Mt Derrimut",
+  "pars": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    12,
+    15,
+    13,
+    4,
+    16,
+    7,
+    11,
+    18,
+    2,
+    17,
+    6,
+    8,
+    9,
+    5,
+    14,
+    1,
+    10
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        407,
+        519,
+        375,
+        540,
+        392,
+        155,
+        424,
+        385,
+        151,
+        413,
+        326,
+        189,
+        566,
+        413,
+        173,
+        536,
+        444,
+        375
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        385,
+        487,
+        353,
+        517,
+        370,
+        137,
+        370,
+        363,
+        139,
+        392,
+        282,
+        164,
+        526,
+        392,
+        143,
+        495,
+        416,
+        344
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        359,
+        460,
+        334,
+        480,
+        342,
+        115,
+        341,
+        334,
+        128,
+        372,
+        259,
+        139,
+        484,
+        367,
+        115,
+        452,
+        370,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "short-course",
+      "name": "Short Course",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 52.0,
+          "slopeRating": 86
+        },
+        {
+          "group": "women",
+          "courseRating": 53.0,
+          "slopeRating": 92
+        }
+      ]
+    }
+  ]
+}

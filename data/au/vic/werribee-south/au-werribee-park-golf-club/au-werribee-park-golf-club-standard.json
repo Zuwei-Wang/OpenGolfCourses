@@ -1,0 +1,249 @@
+{
+  "id": "au-werribee-park-golf-club-standard",
+  "name": "Werribee Park",
+  "pars": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    13,
+    11,
+    17,
+    10,
+    1,
+    4,
+    6,
+    14,
+    8,
+    3,
+    12,
+    9,
+    15,
+    5,
+    18,
+    2,
+    7,
+    16
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        358,
+        387,
+        178,
+        542,
+        432,
+        387,
+        392,
+        191,
+        528,
+        432,
+        539,
+        404,
+        371,
+        420,
+        142,
+        583,
+        207,
+        339
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 140
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        303,
+        323,
+        173,
+        483,
+        402,
+        351,
+        381,
+        160,
+        456,
+        363,
+        463,
+        332,
+        304,
+        410,
+        131,
+        458,
+        171,
+        327
+      ],
+      "pars": [
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

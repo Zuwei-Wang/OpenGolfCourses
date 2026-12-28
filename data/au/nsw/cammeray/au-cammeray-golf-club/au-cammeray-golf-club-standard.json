@@ -1,0 +1,77 @@
+{
+  "id": "au-cammeray-golf-club-standard",
+  "name": "Cammeray",
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 25.5,
+          "slopeRating": 73
+        },
+        {
+          "group": "women",
+          "courseRating": 27.0,
+          "slopeRating": 77
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "group": "men",
+          "courseRating": 25.0,
+          "slopeRating": 67
+        },
+        {
+          "group": "women",
+          "courseRating": 26.0,
+          "slopeRating": 72
+        }
+      ]
+    }
+  ],
+  "isShortCourse": true
+}

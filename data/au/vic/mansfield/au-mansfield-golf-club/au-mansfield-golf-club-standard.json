@@ -1,0 +1,177 @@
+{
+  "id": "au-mansfield-golf-club-standard",
+  "name": "Mansfield",
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    14,
+    6,
+    18,
+    16,
+    2,
+    4,
+    12,
+    8,
+    10,
+    15,
+    3,
+    9,
+    7,
+    1,
+    11,
+    17,
+    13,
+    5
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        322,
+        521,
+        133,
+        475,
+        425,
+        401,
+        164,
+        337,
+        201,
+        296,
+        412,
+        180,
+        522,
+        408,
+        478,
+        159,
+        280,
+        328
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 127
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        312,
+        488,
+        119,
+        388,
+        417,
+        346,
+        131,
+        326,
+        188,
+        290,
+        386,
+        168,
+        509,
+        381,
+        456,
+        142,
+        272,
+        323
+      ],
+      "pars": [
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 114
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 101
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

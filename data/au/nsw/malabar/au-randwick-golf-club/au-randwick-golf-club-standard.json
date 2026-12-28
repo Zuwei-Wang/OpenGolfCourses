@@ -1,0 +1,162 @@
+{
+  "id": "au-randwick-golf-club-standard",
+  "name": "Randwick",
+  "pars": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    11,
+    13,
+    15,
+    9,
+    3,
+    5,
+    7,
+    14,
+    2,
+    12,
+    18,
+    6,
+    4,
+    16,
+    8,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        182,
+        361,
+        153,
+        223,
+        132,
+        256,
+        289,
+        162,
+        277,
+        118,
+        106,
+        171,
+        172,
+        317,
+        184,
+        384,
+        192,
+        199
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 60.0,
+          "slopeRating": 93
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        174,
+        361,
+        109,
+        219,
+        122,
+        252,
+        284,
+        142,
+        246,
+        113,
+        98,
+        157,
+        160,
+        312,
+        175,
+        384,
+        171,
+        190
+      ],
+      "pars": [
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        5,
+        3,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.0,
+          "slopeRating": 92
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 59.0,
+          "slopeRating": 91
+        }
+      ]
+    }
+  ]
+}

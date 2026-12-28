@@ -1,0 +1,120 @@
+{
+  "id": "au-maryborough-golf-club-standard",
+  "name": "Maryborough",
+  "pars": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    12,
+    4,
+    10,
+    2,
+    16,
+    6,
+    18,
+    8,
+    14,
+    3,
+    17,
+    7,
+    15,
+    11,
+    5,
+    13,
+    9,
+    1
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        348,
+        366,
+        509,
+        399,
+        365,
+        401,
+        341,
+        210,
+        160,
+        408,
+        129,
+        344,
+        177,
+        400,
+        396,
+        362,
+        369,
+        398
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 130
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        340,
+        347,
+        465,
+        340,
+        323,
+        351,
+        341,
+        210,
+        127,
+        408,
+        129,
+        269,
+        168,
+        400,
+        290,
+        291,
+        369,
+        384
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 66.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 129
+        }
+      ]
+    }
+  ]
+}

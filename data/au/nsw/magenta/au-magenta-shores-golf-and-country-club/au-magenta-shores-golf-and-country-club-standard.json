@@ -1,0 +1,231 @@
+{
+  "id": "au-magenta-shores-golf-and-country-club-standard",
+  "name": "Magenta Shores",
+  "pars": [
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    5,
+    3,
+    17,
+    1,
+    13,
+    11,
+    15,
+    7,
+    9,
+    8,
+    10,
+    12,
+    18,
+    14,
+    2,
+    16,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        398,
+        572,
+        442,
+        203,
+        387,
+        343,
+        148,
+        518,
+        479,
+        544,
+        365,
+        180,
+        357,
+        417,
+        136,
+        429,
+        395,
+        601
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 76.0,
+          "slopeRating": 142
+        },
+        {
+          "group": "women",
+          "courseRating": 82.0,
+          "slopeRating": 149
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        390,
+        540,
+        431,
+        187,
+        370,
+        331,
+        140,
+        502,
+        449,
+        525,
+        343,
+        161,
+        336,
+        407,
+        133,
+        408,
+        384,
+        586
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 138
+        },
+        {
+          "group": "women",
+          "courseRating": 80.0,
+          "slopeRating": 146
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        373,
+        522,
+        419,
+        178,
+        348,
+        311,
+        120,
+        478,
+        439,
+        502,
+        336,
+        150,
+        317,
+        389,
+        124,
+        382,
+        370,
+        492
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 135
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 143
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        336,
+        468,
+        376,
+        159,
+        319,
+        285,
+        128,
+        424,
+        377,
+        445,
+        294,
+        129,
+        283,
+        337,
+        117,
+        350,
+        344,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 129
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        287,
+        457,
+        331,
+        159,
+        284,
+        262,
+        128,
+        424,
+        377,
+        445,
+        294,
+        129,
+        283,
+        266,
+        117,
+        350,
+        344,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 123
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 131
+        }
+      ]
+    }
+  ]
+}

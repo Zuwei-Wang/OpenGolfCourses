@@ -1,0 +1,156 @@
+{
+  "id": "au-blackheath-golf-and-community-club-standard",
+  "name": "Blackheath Golf and Community Club",
+  "pars": [
+    5,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    8,
+    3,
+    17,
+    10,
+    6,
+    14,
+    12,
+    1,
+    16,
+    9,
+    13,
+    11,
+    4,
+    7,
+    2,
+    18,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        526,
+        172,
+        413,
+        492,
+        177,
+        399,
+        160,
+        350,
+        394,
+        480,
+        336,
+        337,
+        171,
+        209,
+        343,
+        384,
+        131,
+        377
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 117
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        510,
+        164,
+        405,
+        418,
+        145,
+        396,
+        132,
+        336,
+        386,
+        476,
+        322,
+        312,
+        153,
+        191,
+        290,
+        335,
+        136,
+        336
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ],
+      "pars": [
+        5,
+        3,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        4
+      ]
+    }
+  ]
+}

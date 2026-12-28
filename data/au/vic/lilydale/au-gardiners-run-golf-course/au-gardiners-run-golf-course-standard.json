@@ -1,0 +1,194 @@
+{
+  "id": "au-gardiners-run-golf-course-standard",
+  "name": "Gardiners Run",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    11,
+    15,
+    3,
+    18,
+    5,
+    9,
+    13,
+    7,
+    8,
+    12,
+    2,
+    10,
+    6,
+    17,
+    14,
+    16,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        401,
+        547,
+        170,
+        419,
+        319,
+        374,
+        195,
+        540,
+        410,
+        536,
+        180,
+        432,
+        390,
+        407,
+        350,
+        163,
+        544,
+        420
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 125
+        },
+        {
+          "group": "women",
+          "courseRating": 79.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        375,
+        507,
+        159,
+        358,
+        271,
+        338,
+        160,
+        499,
+        371,
+        498,
+        148,
+        395,
+        357,
+        369,
+        325,
+        143,
+        490,
+        386
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 128
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        350,
+        460,
+        135,
+        326,
+        248,
+        295,
+        137,
+        443,
+        347,
+        466,
+        121,
+        353,
+        319,
+        336,
+        290,
+        104,
+        411,
+        349
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 115
+        },
+        {
+          "group": "women",
+          "courseRating": 71.0,
+          "slopeRating": 118
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        290,
+        360,
+        135,
+        266,
+        226,
+        257,
+        137,
+        393,
+        281,
+        434,
+        121,
+        301,
+        319,
+        289,
+        230,
+        104,
+        411,
+        307
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 64.0,
+          "slopeRating": 108
+        },
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "au-medway-golf-club-standard",
+  "name": "Medway",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    9,
+    13,
+    7,
+    15,
+    5,
+    3,
+    11,
+    12,
+    8,
+    4,
+    14,
+    16,
+    6,
+    18,
+    10,
+    2
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        392,
+        283,
+        343,
+        323,
+        502,
+        245,
+        406,
+        151,
+        274,
+        182,
+        383,
+        401,
+        256,
+        492,
+        419,
+        513,
+        164,
+        464
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        5,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        371,
+        266,
+        325,
+        284,
+        483,
+        233,
+        346,
+        130,
+        259,
+        167,
+        369,
+        379,
+        238,
+        469,
+        397,
+        430,
+        153,
+        454
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        5,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 120
+        },
+        {
+          "group": "women",
+          "courseRating": 75.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        5,
+        3,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 116
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "par-3",
+      "name": "Par 3",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pars": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 54.0,
+          "slopeRating": 85
+        },
+        {
+          "group": "women",
+          "courseRating": 57.0,
+          "slopeRating": 85
+        }
+      ]
+    }
+  ]
+}

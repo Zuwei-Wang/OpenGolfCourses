@@ -1,0 +1,288 @@
+{
+  "id": "au-bermagui-country-club-standard",
+  "name": "Bermagui",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    1,
+    15,
+    3,
+    9,
+    7,
+    11,
+    5,
+    13,
+    16,
+    6,
+    18,
+    2,
+    4,
+    8,
+    10,
+    17,
+    12,
+    14
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        434,
+        478,
+        410,
+        423,
+        395,
+        195,
+        423,
+        194,
+        478,
+        382,
+        154,
+        414,
+        385,
+        361,
+        179,
+        515,
+        346,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "pars": [
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        5
+      ],
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 133
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 139
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "pars": [
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        5
+      ],
+      "yards": [
+        361,
+        434,
+        366,
+        383,
+        355,
+        148,
+        301,
+        142,
+        442,
+        354,
+        131,
+        406,
+        320,
+        318,
+        166,
+        446,
+        338,
+        417
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 124
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 136
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 62.0,
+          "slopeRating": 107
+        }
+      ]
+    },
+    {
+      "id": "beige",
+      "name": "Beige",
+      "color": "beige",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.0,
+          "slopeRating": 113
+        }
+      ]
+    }
+  ]
+}

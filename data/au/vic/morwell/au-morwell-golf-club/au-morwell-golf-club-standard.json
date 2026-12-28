@@ -1,0 +1,177 @@
+{
+  "id": "au-morwell-golf-club-standard",
+  "name": "Morwell",
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    8,
+    1,
+    12,
+    14,
+    17,
+    3,
+    10,
+    4,
+    2,
+    18,
+    13,
+    11,
+    7,
+    16,
+    5,
+    15,
+    6
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        371,
+        195,
+        431,
+        529,
+        359,
+        493,
+        420,
+        154,
+        394,
+        408,
+        149,
+        536,
+        331,
+        406,
+        180,
+        400,
+        377,
+        515
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 132
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 132
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        360,
+        184,
+        420,
+        518,
+        348,
+        489,
+        409,
+        143,
+        383,
+        397,
+        138,
+        525,
+        320,
+        395,
+        170,
+        389,
+        366,
+        504
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 128
+        },
+        {
+          "group": "women",
+          "courseRating": 77.0,
+          "slopeRating": 129
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        304,
+        163,
+        400,
+        468,
+        313,
+        433,
+        350,
+        126,
+        323,
+        384,
+        109,
+        502,
+        305,
+        347,
+        150,
+        346,
+        313,
+        443
+      ],
+      "strokeIndex": [
+        11,
+        8,
+        2,
+        4,
+        14,
+        13,
+        7,
+        16,
+        10,
+        1,
+        18,
+        3,
+        9,
+        12,
+        15,
+        6,
+        17,
+        5
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 73.0,
+          "slopeRating": 122
+        }
+      ]
+    }
+  ]
+}

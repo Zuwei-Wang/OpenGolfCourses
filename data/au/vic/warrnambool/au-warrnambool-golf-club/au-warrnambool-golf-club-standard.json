@@ -1,0 +1,157 @@
+{
+  "id": "au-warrnambool-golf-club-standard",
+  "name": "Warrnambool",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    14,
+    5,
+    3,
+    11,
+    6,
+    7,
+    9,
+    15,
+    18,
+    1,
+    2,
+    16,
+    13,
+    4,
+    8,
+    17,
+    12,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        487,
+        188,
+        384,
+        340,
+        358,
+        377,
+        386,
+        262,
+        145,
+        569,
+        421,
+        319,
+        128,
+        421,
+        198,
+        309,
+        534,
+        489
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 72.0,
+          "slopeRating": 126
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        470,
+        179,
+        381,
+        316,
+        347,
+        350,
+        376,
+        230,
+        132,
+        549,
+        421,
+        308,
+        112,
+        402,
+        188,
+        302,
+        497,
+        471
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 122
+        },
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 135
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        440,
+        164,
+        375,
+        277,
+        342,
+        311,
+        378,
+        200,
+        118,
+        491,
+        375,
+        287,
+        93,
+        375,
+        163,
+        295,
+        465,
+        430
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 130
+        }
+      ]
+    }
+  ]
+}

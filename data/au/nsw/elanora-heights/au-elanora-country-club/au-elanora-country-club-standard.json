@@ -1,0 +1,317 @@
+{
+  "id": "au-elanora-country-club-standard",
+  "name": "Elanora",
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    3,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    18,
+    8,
+    12,
+    4,
+    14,
+    6,
+    10,
+    2,
+    16,
+    5,
+    11,
+    1,
+    15,
+    7,
+    13,
+    3,
+    17,
+    9
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "color": "black",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 75.0,
+          "slopeRating": 137
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        377,
+        554,
+        307,
+        418,
+        159,
+        561,
+        201,
+        312,
+        402,
+        424,
+        542,
+        174,
+        309,
+        439,
+        407,
+        573,
+        133,
+        423
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 74.0,
+          "slopeRating": 133
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        357,
+        549,
+        299,
+        402,
+        142,
+        550,
+        180,
+        303,
+        402,
+        400,
+        526,
+        163,
+        296,
+        424,
+        396,
+        523,
+        127,
+        399
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 73.0,
+          "slopeRating": 127
+        },
+        {
+          "group": "women",
+          "courseRating": 78.0,
+          "slopeRating": 138
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        337,
+        486,
+        278,
+        396,
+        142,
+        470,
+        162,
+        296,
+        394,
+        400,
+        513,
+        157,
+        396,
+        405,
+        339,
+        509,
+        119,
+        394
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 71.0,
+          "slopeRating": 124
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "gold",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 76.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        337,
+        452,
+        278,
+        369,
+        129,
+        430,
+        149,
+        303,
+        394,
+        365,
+        467,
+        163,
+        287,
+        362,
+        381,
+        462,
+        119,
+        376
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 134
+        }
+      ]
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "color": "teal",
+      "yards": [
+        317,
+        452,
+        243,
+        369,
+        129,
+        402,
+        142,
+        296,
+        394,
+        365,
+        467,
+        157,
+        271,
+        362,
+        328,
+        462,
+        108,
+        362
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 68.0,
+          "slopeRating": 117
+        },
+        {
+          "group": "women",
+          "courseRating": 74.0,
+          "slopeRating": 131
+        }
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "color": "pink",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 61.0,
+          "slopeRating": 109
+        }
+      ]
+    }
+  ]
+}

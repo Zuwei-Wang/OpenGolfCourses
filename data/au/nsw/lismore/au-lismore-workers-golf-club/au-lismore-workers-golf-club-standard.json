@@ -1,0 +1,147 @@
+{
+  "id": "au-lismore-workers-golf-club-standard",
+  "name": "Lismore Workers",
+  "pars": [
+    5,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    7,
+    17,
+    9,
+    1,
+    11,
+    15,
+    3,
+    13,
+    5,
+    6,
+    16,
+    2,
+    12,
+    14,
+    10,
+    18,
+    8,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        482,
+        139,
+        355,
+        459,
+        175,
+        495,
+        412,
+        180,
+        445,
+        367,
+        141,
+        404,
+        180,
+        554,
+        558,
+        163,
+        404,
+        400
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 70.0,
+          "slopeRating": 126
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        471,
+        116,
+        336,
+        414,
+        165,
+        482,
+        395,
+        173,
+        418,
+        358,
+        132,
+        404,
+        167,
+        503,
+        474,
+        150,
+        388,
+        387
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 69.0,
+          "slopeRating": 116
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        421,
+        126,
+        279,
+        454,
+        161,
+        427,
+        331,
+        173,
+        341,
+        309,
+        112,
+        404,
+        167,
+        447,
+        468,
+        137,
+        344,
+        329
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 111
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 132
+        }
+      ]
+    }
+  ]
+}

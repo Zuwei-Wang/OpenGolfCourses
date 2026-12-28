@@ -1,0 +1,194 @@
+{
+  "id": "au-safety-beach-country-club-standard",
+  "name": "Safety Beach",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    5,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    12,
+    8,
+    18,
+    3,
+    16,
+    1,
+    15,
+    11,
+    2,
+    6,
+    14,
+    13,
+    17,
+    9,
+    4,
+    7,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "blue",
+      "yards": [
+        370,
+        190,
+        377,
+        104,
+        394,
+        172,
+        399,
+        282,
+        186,
+        528,
+        364,
+        137,
+        178,
+        254,
+        477,
+        363,
+        200,
+        350
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 67.0,
+          "slopeRating": 121
+        },
+        {
+          "group": "women",
+          "courseRating": 72.0,
+          "slopeRating": 123
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "color": "white",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 119
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 121
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "color": "red",
+      "yards": [
+        314,
+        184,
+        371,
+        102,
+        388,
+        153,
+        355,
+        265,
+        166,
+        487,
+        353,
+        96,
+        165,
+        248,
+        451,
+        355,
+        197,
+        326
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 65.0,
+          "slopeRating": 118
+        },
+        {
+          "group": "women",
+          "courseRating": 70.0,
+          "slopeRating": 120
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "color": "yellow",
+      "yards": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ratings": [
+        {
+          "group": "men",
+          "courseRating": 61.0,
+          "slopeRating": 109
+        },
+        {
+          "group": "women",
+          "courseRating": 66.0,
+          "slopeRating": 112
+        }
+      ]
+    }
+  ]
+}
