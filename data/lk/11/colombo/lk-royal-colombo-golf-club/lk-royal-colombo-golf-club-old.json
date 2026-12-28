@@ -1,0 +1,152 @@
+{
+  "id": "lk-royal-colombo-golf-club-old",
+  "name": "Old Course",
+  "pars": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    5,
+    7,
+    9,
+    1,
+    15,
+    11,
+    13,
+    17,
+    14,
+    4,
+    12,
+    10,
+    8,
+    6,
+    18,
+    2,
+    16
+  ],
+  "tees": [
+    {
+      "id": "lk-royal-colombo-golf-club-black",
+      "name": "Black",
+      "yards": [
+        423,
+        400,
+        441,
+        208,
+        412,
+        288,
+        508,
+        438,
+        172,
+        334,
+        400,
+        351,
+        195,
+        495,
+        531,
+        170,
+        445,
+        349
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.3,
+          "slopeRating": 127,
+          "source": "https://www.golflux.com/course/royal-colombo-golf-club/"
+        }
+      ]
+    },
+    {
+      "id": "lk-royal-colombo-golf-club-white",
+      "name": "White",
+      "yards": [
+        421,
+        380,
+        430,
+        191,
+        399,
+        280,
+        468,
+        404,
+        170,
+        332,
+        369,
+        318,
+        191,
+        480,
+        527,
+        165,
+        433,
+        345
+      ],
+      "ratings": []
+    },
+    {
+      "id": "lk-royal-colombo-golf-club-yellow",
+      "name": "Yellow",
+      "yards": [
+        404,
+        350,
+        390,
+        145,
+        372,
+        271,
+        425,
+        318,
+        132,
+        309,
+        310,
+        285,
+        149,
+        413,
+        527,
+        135,
+        391,
+        285
+      ],
+      "ratings": []
+    },
+    {
+      "id": "lk-royal-colombo-golf-club-red-ladies",
+      "name": "Red Ladies",
+      "yards": [
+        406,
+        339,
+        382,
+        164,
+        359,
+        275,
+        437,
+        334,
+        159,
+        300,
+        305,
+        284,
+        141,
+        414,
+        505,
+        147,
+        384,
+        339
+      ],
+      "ratings": []
+    }
+  ]
+}

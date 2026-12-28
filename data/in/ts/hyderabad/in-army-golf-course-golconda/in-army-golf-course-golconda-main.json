@@ -1,0 +1,84 @@
+{
+  "id": "in-army-golf-course-golconda-main",
+  "name": "Main Course (Army)",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    15,
+    17,
+    11,
+    3,
+    13,
+    1,
+    7,
+    5,
+    9,
+    18,
+    10,
+    12,
+    14,
+    8,
+    2,
+    16,
+    6,
+    4
+  ],
+  "tees": [
+    {
+      "id": "mens",
+      "name": "Mens",
+      "yards": [
+        343,
+        165,
+        350,
+        210,
+        315,
+        380,
+        150,
+        300,
+        400,
+        161,
+        370,
+        155,
+        332,
+        144,
+        410,
+        343,
+        360,
+        315
+      ],
+      "ratings": [
+        {
+          "courseRating": 66.0,
+          "slopeRating": 110,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/army-golf-course-golconda/army-golf-course-golconda",
+          "group": "men"
+        },
+        {
+          "courseRating": 67.2,
+          "slopeRating": 112,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/army-golf-course-golconda/army-golf-course-golconda",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

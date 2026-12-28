@@ -1,0 +1,152 @@
+{
+  "id": "in-qutab-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    1,
+    17,
+    11,
+    15,
+    7,
+    13,
+    3,
+    5,
+    9,
+    18,
+    12,
+    10,
+    14,
+    6,
+    8,
+    4,
+    2,
+    16
+  ],
+  "tees": [
+    {
+      "id": "in-qutab-golf-course-championship",
+      "name": "Championship",
+      "yards": [
+        430,
+        333,
+        357,
+        318,
+        397,
+        207,
+        397,
+        552,
+        345,
+        127,
+        331,
+        423,
+        173,
+        179,
+        333,
+        520,
+        433,
+        329
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.5,
+          "slopeRating": 127,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/qutab-golf-course/qutab-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 75.8,
+          "slopeRating": 135,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/qutab-golf-course/qutab-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "in-qutab-golf-course-regular",
+      "name": "Regular",
+      "yards": [
+        420,
+        314,
+        324,
+        295,
+        368,
+        182,
+        365,
+        513,
+        327,
+        116,
+        316,
+        400,
+        150,
+        154,
+        319,
+        493,
+        410,
+        305
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 122,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/qutab-golf-course/qutab-golf-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 74.5,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/qutab-golf-course/qutab-golf-course"
+        }
+      ]
+    },
+    {
+      "id": "in-qutab-golf-course-red-ladies",
+      "name": "Red Ladies",
+      "yards": [
+        389,
+        295,
+        297,
+        274,
+        332,
+        151,
+        312,
+        488,
+        300,
+        85,
+        284,
+        367,
+        122,
+        127,
+        273,
+        460,
+        384,
+        279
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 70.8,
+          "slopeRating": 128,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/qutab-golf-course/qutab-golf-course"
+        }
+      ]
+    }
+  ]
+}

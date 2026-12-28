@@ -1,0 +1,108 @@
+{
+  "id": "in-eagle-golf-course-eepta-main",
+  "name": "Main Course (Army)",
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    4,
+    3,
+    5,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    15,
+    11,
+    1,
+    5,
+    9,
+    17,
+    7,
+    13,
+    3,
+    10,
+    8,
+    18,
+    4,
+    6,
+    16,
+    14,
+    2,
+    12
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        438,
+        209,
+        438,
+        380,
+        498,
+        138,
+        541,
+        516,
+        434,
+        370,
+        545,
+        139,
+        357,
+        396,
+        300,
+        155,
+        376,
+        511
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.1,
+          "slopeRating": 129,
+          "source": "https://www.grassy.golf/courses/eepta-eagle-golf-course-in-tg"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        346,
+        182,
+        372,
+        325,
+        314,
+        88,
+        476,
+        409,
+        372,
+        295,
+        436,
+        99,
+        299,
+        268,
+        201,
+        109,
+        282,
+        417
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.9,
+          "slopeRating": 123,
+          "source": "https://www.grassy.golf/courses/eepta-eagle-golf-course-in-tg"
+        }
+      ]
+    }
+  ]
+}

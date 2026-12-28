@@ -1,0 +1,157 @@
+{
+  "id": "in-coimbatore-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    5,
+    4,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5
+  ],
+  "strokeIndex": [
+    4,
+    2,
+    10,
+    6,
+    12,
+    18,
+    16,
+    8,
+    14,
+    9,
+    7,
+    3,
+    17,
+    13,
+    11,
+    5,
+    1,
+    15
+  ],
+  "tees": [
+    {
+      "id": "black",
+      "name": "Black",
+      "yards": [
+        554,
+        560,
+        394,
+        473,
+        192,
+        306,
+        151,
+        390,
+        425,
+        351,
+        406,
+        464,
+        110,
+        394,
+        358,
+        181,
+        421,
+        530
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.1,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-coimbatore-golf-club/the-coimbatore-golf-club"
+        },
+        {
+          "courseRating": 79.4,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-coimbatore-golf-club/the-coimbatore-golf-club",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        554,
+        560,
+        366,
+        381,
+        192,
+        306,
+        130,
+        390,
+        376,
+        351,
+        368,
+        464,
+        110,
+        345,
+        358,
+        181,
+        421,
+        530
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.9,
+          "slopeRating": 129,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-coimbatore-golf-club/the-coimbatore-golf-club"
+        },
+        {
+          "courseRating": 78.2,
+          "slopeRating": 137,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-coimbatore-golf-club/the-coimbatore-golf-club",
+          "group": "women"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        507,
+        489,
+        348,
+        353,
+        156,
+        290,
+        98,
+        346,
+        344,
+        321,
+        343,
+        398,
+        101,
+        337,
+        350,
+        136,
+        348,
+        442
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.7,
+          "slopeRating": 125,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-coimbatore-golf-club/the-coimbatore-golf-club"
+        },
+        {
+          "courseRating": 73.5,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-coimbatore-golf-club/the-coimbatore-golf-club",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

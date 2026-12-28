@@ -1,0 +1,102 @@
+{
+  "id": "in-noida-golf-course-main",
+  "name": "Main Course",
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    9,
+    13,
+    15,
+    3,
+    17,
+    1,
+    7,
+    11,
+    5,
+    18,
+    4,
+    10,
+    2,
+    8,
+    14,
+    16,
+    6,
+    12
+  ],
+  "tees": [
+    {
+      "id": "in-noida-golf-course-blue",
+      "name": "Blue",
+      "yards": [
+        520,
+        345,
+        205,
+        410,
+        190,
+        425,
+        365,
+        550,
+        435,
+        175,
+        390,
+        417,
+        430,
+        520,
+        382,
+        245,
+        560,
+        425
+      ],
+      "ratings": [
+        {
+          "courseRating": 72.6,
+          "slopeRating": 130,
+          "source": "https://golftraxx.com/scorecard?course_name=Noida+Golf+Club&fulladdress=&zipcode=INDIA&static=true"
+        }
+      ]
+    },
+    {
+      "id": "in-noida-golf-course-white",
+      "name": "White",
+      "yards": [
+        505,
+        330,
+        180,
+        395,
+        180,
+        400,
+        345,
+        520,
+        380,
+        140,
+        345,
+        380,
+        405,
+        505,
+        352,
+        180,
+        520,
+        400
+      ],
+      "ratings": []
+    }
+  ]
+}

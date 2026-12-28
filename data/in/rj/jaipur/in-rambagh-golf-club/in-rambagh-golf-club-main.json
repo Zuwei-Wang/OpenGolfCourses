@@ -1,0 +1,133 @@
+{
+  "id": "in-rambagh-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    5,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    3,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    10,
+    12,
+    4,
+    16,
+    14,
+    18,
+    8,
+    6,
+    2,
+    13,
+    11,
+    7,
+    15,
+    1,
+    9,
+    17,
+    3,
+    5
+  ],
+  "tees": [
+    {
+      "id": "in-rambagh-golf-club-white",
+      "name": "White",
+      "yards": [
+        355,
+        200,
+        405,
+        190,
+        375,
+        175,
+        390,
+        525,
+        530,
+        350,
+        210,
+        390,
+        170,
+        560,
+        405,
+        165,
+        510,
+        398
+      ],
+      "ratings": [
+        {
+          "courseRating": 69.7,
+          "slopeRating": 119,
+          "source": "https://sharkclub.golf/courses/rambagh_golf_course.html"
+        }
+      ]
+    },
+    {
+      "id": "in-rambagh-golf-club-yellow",
+      "name": "Yellow",
+      "yards": [
+        345,
+        190,
+        395,
+        180,
+        365,
+        165,
+        380,
+        515,
+        520,
+        340,
+        200,
+        380,
+        160,
+        550,
+        393,
+        155,
+        500,
+        388
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.2,
+          "slopeRating": 115,
+          "source": "https://sharkclub.golf/courses/rambagh_golf_course.html"
+        }
+      ]
+    },
+    {
+      "id": "in-rambagh-golf-club-red",
+      "name": "Red",
+      "yards": [
+        275,
+        155,
+        350,
+        145,
+        315,
+        135,
+        340,
+        470,
+        460,
+        275,
+        160,
+        325,
+        130,
+        486,
+        335,
+        130,
+        425,
+        340
+      ],
+      "ratings": []
+    }
+  ]
+}

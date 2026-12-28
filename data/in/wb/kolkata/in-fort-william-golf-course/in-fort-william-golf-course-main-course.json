@@ -1,0 +1,114 @@
+{
+  "id": "in-fort-william-golf-course-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    5,
+    3,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    4,
+    5,
+    5
+  ],
+  "strokeIndex": [
+    9,
+    17,
+    3,
+    13,
+    5,
+    1,
+    7,
+    15,
+    11,
+    10,
+    8,
+    18,
+    14,
+    12,
+    16,
+    6,
+    4,
+    2
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        315,
+        179,
+        374,
+        200,
+        498,
+        403,
+        560,
+        203,
+        295,
+        509,
+        326,
+        175,
+        313,
+        345,
+        158,
+        393,
+        553,
+        615
+      ],
+      "ratings": [
+        {
+          "courseRating": 70.4,
+          "slopeRating": 126,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/fort-william-golf-course-fwepta/fort-william-golf-course-fwepta"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        260,
+        146,
+        270,
+        167,
+        421,
+        335,
+        413,
+        170,
+        272,
+        443,
+        277,
+        151,
+        286,
+        287,
+        129,
+        294,
+        447,
+        509
+      ],
+      "ratings": [
+        {
+          "courseRating": 65.3,
+          "slopeRating": 110,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/fort-william-golf-course-fwepta/fort-william-golf-course-fwepta"
+        },
+        {
+          "group": "women",
+          "courseRating": 70.4,
+          "slopeRating": 124,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/fort-william-golf-course-fwepta/fort-william-golf-course-fwepta"
+        }
+      ]
+    }
+  ]
+}

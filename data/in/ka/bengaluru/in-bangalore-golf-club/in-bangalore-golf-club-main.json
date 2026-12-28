@@ -1,0 +1,116 @@
+{
+  "id": "in-bangalore-golf-club-main",
+  "name": "Main Course",
+  "pars": [
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    5,
+    4
+  ],
+  "strokeIndex": [
+    3,
+    11,
+    7,
+    5,
+    13,
+    9,
+    15,
+    1,
+    17,
+    14,
+    2,
+    4,
+    18,
+    8,
+    12,
+    16,
+    6,
+    10
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "yards": [
+        415,
+        398,
+        350,
+        512,
+        167,
+        338,
+        119,
+        553,
+        181,
+        187,
+        430,
+        325,
+        148,
+        358,
+        366,
+        339,
+        537,
+        395
+      ],
+      "ratings": [
+        {
+          "courseRating": 68.3,
+          "slopeRating": 120,
+          "source": "https://www.golfcore.org/courses/bangalore-golf-course/",
+          "group": "men"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        348,
+        351,
+        341,
+        413,
+        118,
+        269,
+        108,
+        541,
+        129,
+        163,
+        397,
+        291,
+        103,
+        302,
+        290,
+        314,
+        493,
+        307
+      ],
+      "ratings": [
+        {
+          "courseRating": 63.9,
+          "slopeRating": 112,
+          "source": "https://www.golfcore.org/courses/bangalore-golf-course/",
+          "group": "men"
+        },
+        {
+          "courseRating": 70.6,
+          "slopeRating": 121,
+          "source": "https://www.golfcore.org/courses/bangalore-golf-course/",
+          "group": "women"
+        }
+      ]
+    }
+  ]
+}

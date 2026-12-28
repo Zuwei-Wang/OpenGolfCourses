@@ -1,0 +1,177 @@
+{
+  "id": "in-delhi-golf-club-lodhi",
+  "name": "Lodhi Course",
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    3,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4,
+    3,
+    5
+  ],
+  "strokeIndex": [
+    13,
+    7,
+    1,
+    9,
+    17,
+    5,
+    15,
+    11,
+    3,
+    4,
+    8,
+    16,
+    2,
+    12,
+    14,
+    6,
+    18,
+    10
+  ],
+  "tees": [
+    {
+      "id": "in-delhi-golf-club-black",
+      "name": "Black",
+      "yards": [
+        515,
+        374,
+        464,
+        416,
+        172,
+        398,
+        195,
+        522,
+        444,
+        428,
+        427,
+        194,
+        384,
+        507,
+        338,
+        412,
+        166,
+        556
+      ],
+      "ratings": [
+        {
+          "courseRating": 74.2,
+          "slopeRating": 136,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/lodhi-course"
+        }
+      ]
+    },
+    {
+      "id": "in-delhi-golf-club-blue",
+      "name": "Blue",
+      "yards": [
+        497,
+        361,
+        454,
+        395,
+        162,
+        385,
+        177,
+        511,
+        432,
+        414,
+        411,
+        180,
+        367,
+        477,
+        322,
+        378,
+        156,
+        533
+      ],
+      "ratings": [
+        {
+          "courseRating": 73.1,
+          "slopeRating": 132,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/lodhi-course"
+        }
+      ]
+    },
+    {
+      "id": "in-delhi-golf-club-white",
+      "name": "White",
+      "yards": [
+        483,
+        347,
+        421,
+        376,
+        152,
+        364,
+        163,
+        499,
+        417,
+        410,
+        394,
+        163,
+        358,
+        459,
+        301,
+        363,
+        145,
+        507
+      ],
+      "ratings": [
+        {
+          "courseRating": 71.5,
+          "slopeRating": 130,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/lodhi-course"
+        },
+        {
+          "group": "women",
+          "courseRating": 77.9,
+          "slopeRating": 140,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/lodhi-course"
+        }
+      ]
+    },
+    {
+      "id": "in-delhi-golf-club-red-ladies",
+      "name": "Red Ladies",
+      "yards": [
+        474,
+        334,
+        406,
+        350,
+        141,
+        348,
+        160,
+        467,
+        364,
+        396,
+        381,
+        145,
+        332,
+        459,
+        284,
+        350,
+        133,
+        491
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 75.4,
+          "slopeRating": 131,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/lodhi-course"
+        }
+      ]
+    }
+  ]
+}

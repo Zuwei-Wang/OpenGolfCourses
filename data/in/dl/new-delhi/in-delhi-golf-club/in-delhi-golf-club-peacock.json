@@ -1,0 +1,77 @@
+{
+  "id": "in-delhi-golf-club-peacock",
+  "name": "Peacock Course",
+  "pars": [
+    3,
+    4,
+    3,
+    4,
+    3,
+    3,
+    3,
+    5,
+    3
+  ],
+  "strokeIndex": [],
+  "isShortCourse": true,
+  "tees": [
+    {
+      "id": "in-delhi-golf-club-peacock-blue",
+      "name": "Blue",
+      "yards": [
+        130,
+        272,
+        175,
+        313,
+        205,
+        150,
+        157,
+        479,
+        176
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 30.4,
+          "slopeRating": 105,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/peacock"
+        },
+        {
+          "group": "women",
+          "courseRating": 32.0,
+          "slopeRating": 107,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/peacock"
+        }
+      ]
+    },
+    {
+      "id": "in-delhi-golf-club-peacock-white",
+      "name": "White",
+      "yards": [
+        116,
+        247,
+        168,
+        292,
+        179,
+        129,
+        114,
+        427,
+        149
+      ],
+      "ratings": [],
+      "nineHoleRatings": [
+        {
+          "courseRating": 29.7,
+          "slopeRating": 103,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/peacock"
+        },
+        {
+          "group": "women",
+          "courseRating": 30.3,
+          "slopeRating": 105,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/the-delhi-golf-club/peacock"
+        }
+      ]
+    }
+  ]
+}

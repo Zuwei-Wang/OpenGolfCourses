@@ -1,0 +1,103 @@
+{
+  "id": "in-cockerel-golf-club-ranchi-main-course",
+  "name": "Main Course",
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    3,
+    5,
+    5,
+    3,
+    4,
+    4,
+    4
+  ],
+  "strokeIndex": [
+    5,
+    11,
+    17,
+    9,
+    3,
+    7,
+    13,
+    15,
+    1,
+    4,
+    16,
+    14,
+    6,
+    10,
+    18,
+    12,
+    2,
+    8
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "yards": [
+        374,
+        470,
+        154,
+        336,
+        370,
+        374,
+        280,
+        147,
+        409,
+        435,
+        465,
+        177,
+        526,
+        490,
+        158,
+        335,
+        420,
+        384
+      ],
+      "ratings": []
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "yards": [
+        328,
+        442,
+        140,
+        306,
+        326,
+        344,
+        255,
+        140,
+        372,
+        405,
+        445,
+        160,
+        500,
+        470,
+        135,
+        305,
+        373,
+        360
+      ],
+      "ratings": [
+        {
+          "group": "women",
+          "courseRating": 68.2,
+          "slopeRating": 115,
+          "source": "https://thegrint.com/golf-courses/rest-of-world/india/cepta-cockerel-golf-club/cepta-cockerel-golf-club"
+        }
+      ]
+    }
+  ]
+}
